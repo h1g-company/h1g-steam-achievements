@@ -1,0 +1,558 @@
+{
+  "appid": 2570810,
+  "wiki": "ys10",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "MASTER OF NORDICS",
+      "hidden": 0,
+      "description": "全ての実績を入手する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/84782ac4ee1668d0f4d852b6a51d1492800b048b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/1e93a5c0e3ce9a5ad7990aff080c0403cd4e1d15.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "TROPHY_DISCOVER_RATE_COMP",
+      "defaultvalue": 0,
+      "displayName": "稀代の冒険家",
+      "hidden": 0,
+      "description": "各海域の総合発見率を１００％にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8807ada7fb5b255a86c8717cd5d4a47be06c46bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/ceb2a6e096ca62d114f299688cc7b876e8da0577.jpg",
+      "percent": "24.1"
+    },
+    {
+      "name": "TROPHY_DISCOVER_RATE_HALF",
+      "defaultvalue": 0,
+      "displayName": "腕利き冒険家",
+      "hidden": 0,
+      "description": "総合発見率を５０％以上にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/f94e698360ef48618a547ebf16337d58b74adb95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/626671bd169d068d70a432a3b2fad4da60b949f8.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "TROPHY_QUEST_COMP",
+      "defaultvalue": 0,
+      "displayName": "名高き請負人",
+      "hidden": 0,
+      "description": "クエスト達成率を１００％にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6cdde0be597853d94d233237c1f39042dc12a216.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/9e83659922f71b4cd971151acbeb9783ed40305a.jpg",
+      "percent": "28.4"
+    },
+    {
+      "name": "TROPHY_FRIENDLY_MAX_ALL",
+      "defaultvalue": 0,
+      "displayName": "サンドラス号の星",
+      "hidden": 0,
+      "description": "全人物の親密度をＭＡＸにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8c5838581ec30bd8b2a7526f45e78404bb1b407e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/2a09472af1a3fdcd46d2b10507c0ca17ea053de0.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "TROPHY_CHARA_NOTE_COMP",
+      "defaultvalue": 0,
+      "displayName": "広がる人脈",
+      "hidden": 0,
+      "description": "日誌「人物」開封率を１００％にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/093de24407ec4d37efd819decc42ca9e71a29e92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/c838876eec5e02e6c2515ce32a9b2f20d1e60e07.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "TROPHY_RECIPE_NOTE_COMP",
+      "defaultvalue": 0,
+      "displayName": "多彩なる食卓",
+      "hidden": 0,
+      "description": "日誌「料理」開封率を１００％にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6487fa74a97a5f7dec2be984ec39bdf5c0abe983.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/fa173404695fb0cf0076a78fa93e62f464bc606c.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "TROPHY_MONS_NOTE_COMP",
+      "defaultvalue": 0,
+      "displayName": "バトルマニア",
+      "hidden": 0,
+      "description": "日誌「バトル」開封率を１００％にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/3c63b8c732b96d1b0ae44989f2e8eb3e380001a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/dbc72a382efea379ff319bdea0cc6b7bcaf41520.jpg",
+      "percent": "24.1"
+    },
+    {
+      "name": "TROPHY_FISH_NOTE_COMP",
+      "defaultvalue": 0,
+      "displayName": "釣り名人",
+      "hidden": 0,
+      "description": "日誌「釣り」開封率を１００％にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/9305cb9b8ef3aacc5a721c4e8f7e9b1881ff1b09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/c42596acc87014c3694b9332ae081c5b48dae1e9.jpg",
+      "percent": "29.2"
+    },
+    {
+      "name": "TROPHY_MARINE_NOTE_COMP",
+      "defaultvalue": 0,
+      "displayName": "海洋生物学者",
+      "hidden": 0,
+      "description": "日誌「海洋生物」開封率を１００％にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/0fff40dd02fd65875b59690b9f7c3387c1f824ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/b3c4fdd332bbf3d0b7090e6edcdadc04011c109a.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "TROPHY_LUNE_STONE_COMP",
+      "defaultvalue": 0,
+      "displayName": "ノーマン研究家",
+      "hidden": 0,
+      "description": "隠し以外全てのルーンストーンＬＰを調べる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/170e95f34f42358ab6d01024f7676496b4db6bff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/99590d2276198a56f02e52599b89ee366cd4e02b.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "TROPHY_TALK_ON_SHIP",
+      "defaultvalue": 0,
+      "displayName": "気ままな雑談",
+      "hidden": 0,
+      "description": "アクションメニューから船上会話を読む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/30726d819ec9e86335a7b60d02903039632ff642.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/4cec132c94654c533d93f7927f7e6377af022060.jpg",
+      "percent": "68.8"
+    },
+    {
+      "name": "TROPHY_USE_BENTO_COUNT",
+      "defaultvalue": 0,
+      "displayName": "腹が減っては冒険はできぬ",
+      "hidden": 0,
+      "description": "冒険弁当を１０回以上使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/c3c522f9b39c6f517d4c208e2c07f3babcfc38bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/78ba18ce267c679ec3cab48dde044ccc64d97f11.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "TROPHY_USE_POTION_COUNT",
+      "defaultvalue": 0,
+      "displayName": "ポーションドリンカー",
+      "hidden": 0,
+      "description": "瓶薬を２０回以上使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/b5596d06d80f3fc48d779b41a0b29612210cb23d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/cf0f0539bc66a56091d84e4e6d38bbb7a71ca3c7.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "TROPHY_PLAY_WITH_ADOL",
+      "defaultvalue": 0,
+      "displayName": "赤毛のアドル",
+      "hidden": 0,
+      "description": "アドルでとことん冒険した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8a7ed0aa2844a5483c1051c77f9d5161c6c3a3b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/60db54624f99925886510aef88dc5a033d7feebf.jpg",
+      "percent": "45.7"
+    },
+    {
+      "name": "TROPHY_PLAY_WITH_KARGIA",
+      "defaultvalue": 0,
+      "displayName": "蒼撃のカージャ",
+      "hidden": 0,
+      "description": "カージャでとことん冒険した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6d324a806f2887714a0d351a64dcdaf9fbba5773.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/f9886a2a33b2c03530fe65ef2ca2254287d5f7ba.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "TROPHY_COMBI_MODE",
+      "defaultvalue": 0,
+      "displayName": "苛烈なるコンビ",
+      "hidden": 0,
+      "description": "【コンビモード総使用時間】30分達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8c06c85dde4aed7a018a9dd45b573d0155defda5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/3aee669233c6c8fc2c44549b9ece3d3a891cd0f8.jpg",
+      "percent": "47.8"
+    },
+    {
+      "name": "TROPHY_RESTAURANT",
+      "defaultvalue": 0,
+      "displayName": "船上高級レストラン",
+      "hidden": 0,
+      "description": "サンドラス号の食堂でLv3の食事会を発生させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/275a35e3a6a9f221532cc8097b41939bf3d2152e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/89b8f77132d732848d35c796d0688e6f5094fd77.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "TROPHY_MOVE_SO_FAR",
+      "defaultvalue": 0,
+      "displayName": "遥かなる探索",
+      "hidden": 0,
+      "description": "アドルとカージャの総移動距離を３００クリメライ以上にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/11245dc887d44431a9ccc8220ec5f9ce4db1490e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8601671bacf743ec26502f151c8358039fe936d0.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "TROPHY_SHIP_SO_FAR",
+      "defaultvalue": 0,
+      "displayName": "果てしなき航海",
+      "hidden": 0,
+      "description": "サンドラス号の総移動距離を１００，０００クリメライ以上にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/4b2a8b9911eab337a9052e656e9b883e0d94cc46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/3fbefe5ead1e3ee1fee27198e35bea273b479cdb.jpg",
+      "percent": "44.4"
+    },
+    {
+      "name": "TROPHY_JUST_GUARD_COUNT",
+      "defaultvalue": 0,
+      "displayName": "堅固なる盾",
+      "hidden": 0,
+      "description": "ジャストガード発動回数を１００回以上にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/ebb1fa84ba5e02d269e45cdc09e1a687271a6371.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/97305ffe7f5ce2ea79940fb2d06eb5aabbcfd85d.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "TROPHY_SPEED_ATTACK_COUNT",
+      "defaultvalue": 0,
+      "displayName": "神速なる回避",
+      "hidden": 0,
+      "description": "スピードアタックを１００回以上ダッシュで回避する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/fe1e41fec99691c32b94321461df36147a9d338b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/15c96d18b39d942d0fed7227c356bbea6f596142.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "TROPHY_SKILL_CHAIN_COUNT",
+      "defaultvalue": 0,
+      "displayName": "巧みなる武技",
+      "hidden": 0,
+      "description": "スキルチェインを９９にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/1abee61d92a3d9029ebf9679a17dfcda8e2a1fb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/a5130352977e5bfeafe75b5507468c81a32a35df.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "TROPHY_MANA_ACTION_COUNT",
+      "defaultvalue": 0,
+      "displayName": "気鋭のマナ使い",
+      "hidden": 0,
+      "description": "１００回以上マナアクション（マナストリング・マナバースト・マナライド・マナセンス）を使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/35db65a2ca14cd875eb793e36c5c5852abfa3d33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/201bc09897f9766a8d88d5a405ef61ca69ae7811.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "TROPHY_SHIP_EX_ARMS_COUNT",
+      "defaultvalue": 0,
+      "displayName": "勇猛なる戦艦",
+      "hidden": 0,
+      "description": "船のＥＸ兵装を１００回以上使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6a065621439ab2b952c6e38452a8c06f2a24e0d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/74efa008d23dd6423754e88dd6613333928c546b.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "TROPHY_MANA_SAIL_COUNT",
+      "defaultvalue": 0,
+      "displayName": "自由なる風",
+      "hidden": 0,
+      "description": "船のマナセイルを１００回以上使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/202a7b1230214d39ba1a0d1afa71224efcc6fae4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/5b0108d758b9bb04637d748cb973c7e15e4bf971.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "TROPHY_MANA_BARRIER_COUNT",
+      "defaultvalue": 0,
+      "displayName": "輝ける障壁",
+      "hidden": 0,
+      "description": "船のマナバリアを３０分以上使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/c9cc671afb61522137cced5ac5deb6a2ce796794.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/9b3876ac0b8206c6d6888c7147aa4e0f5d7e0b8f.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "TROPHY_KILL_COUNT",
+      "defaultvalue": 0,
+      "displayName": "ブレイブウォリアー",
+      "hidden": 0,
+      "description": "敵を１０００体以上撃破する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/3ee5df6980f2e0b501e330b2aedc4d3ab170bcc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/ab828c0749b92f1830bc001202f081223bff862c.jpg",
+      "percent": "48.7"
+    },
+    {
+      "name": "TROPHY_KILL_GREEGER_COUNT",
+      "defaultvalue": 0,
+      "displayName": "グリーガーキラー",
+      "hidden": 0,
+      "description": "グリーガーを５００体以上撃破する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/604c56424c9b757e5662723490a3986ac3e99288.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/4564127ae874a98b5d083a714a968c4ea1658ea6.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "TROPHY_ENEMY_SHIP_COUNT",
+      "defaultvalue": 0,
+      "displayName": "グレイトバトルシップ",
+      "hidden": 0,
+      "description": "海上の敵を５００回以上撃破する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/3e0f7db93a8a982b8027e5d2ab7f62d0194e674b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/aca32f8aa198a95d42afc23627a6c195310cd257.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "TROPHY_RELEASE_LINE",
+      "defaultvalue": 0,
+      "displayName": "心海の境地",
+      "hidden": 0,
+      "description": "解放メニューの最終階層解放（レベルもしくは晶石消費）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/39c73f83b088a7f2349cc5d76a235da28158776d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/82bc76445c5d4f526b95d3e740c847afe4f2c08e.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "TROPHY_MANA_ABILITY_COMP",
+      "defaultvalue": 0,
+      "displayName": "鮮やかなる能力",
+      "hidden": 0,
+      "description": "解放メニューで赤青黄任意系統の１０Ｌｉｎｅアビリティを発動した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/1a431ff1dac679a465c4dacb43bf4f8cabee4d33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/504ba69141960a8162aa9b2a3bef383eb4c52ab0.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "TROPHY_DARK_ABILITY_COMP",
+      "defaultvalue": 0,
+      "displayName": "昏き能力",
+      "hidden": 0,
+      "description": "解放メニューで暗黒系統の１０Ｌｉｎｅアビリティを発動した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6fff7e673c4d88f620e4f66f01cd4f50cba72c32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/14958cab2c6e9412857bf6e2e2376011ef816ac5.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "TROPHY_WEAPON_COMP",
+      "defaultvalue": 0,
+      "displayName": "至境の武具",
+      "hidden": 0,
+      "description": "最強剣・斧・軽装備・重装備を全てやり込みで入手する専用素材で強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/78002866bf38e431b3b63721f7a331343d934767.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/92d1043996b1be952114928c1cdece01c3067264.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "TROPHY_SHIP_REPAIRED_ALL",
+      "defaultvalue": 0,
+      "displayName": "完璧なる戦艦",
+      "hidden": 0,
+      "description": "全ての船改修項目をこなす。（NPC救出ボーナスも含めて）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/7d166f14edbccb88e9027bbf2091738d6b46aa85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/5b176898dbb54c7f754d0ae5543bee094e74c0b7.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "TROPHY_TENTION_GAUGE_MAX",
+      "defaultvalue": 0,
+      "displayName": "最高の追い風",
+      "hidden": 0,
+      "description": "テンションゲージを最大（Ｌｖ１０）にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/239afe92cb034092bf21ed1f10156972409ae29a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/0c4fe002c2f49ac5bb7f8e3313dad4708c54e6c4.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "TROPHY_AVORDAGE_S_RANK",
+      "defaultvalue": 0,
+      "displayName": "華麗なる奪還",
+      "hidden": 0,
+      "description": "任意の奪還戦でＳ評価を取る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/e92db69bf447885486f9f6981a5e7c468e48878c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/d472d7a415600664a4f7e2eb5cbc5d9221a2b885.jpg",
+      "percent": "56.1"
+    },
+    {
+      "name": "TROPHY_AVORDAGE_COMP",
+      "defaultvalue": 0,
+      "displayName": "奪還王",
+      "hidden": 0,
+      "description": "全ての奪還戦（全１１箇所）をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/bff20112184768d401068cb299d0c3a2d109ed5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/7a437583e03cc0faeb4e92a40a5646816bbe78d3.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "TROPHY_FAKE_SHIP_COMP",
+      "defaultvalue": 0,
+      "displayName": "正義なる船",
+      "hidden": 0,
+      "description": "偽装商船を全部倒す（全３箇所）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/361c7fb0f1197d1020f34a7bf5972ed1d5090c3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8ec3443e8685c8eac358435902a835fe50dbd8c1.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "TROPHY_PICKARD_COMP",
+      "defaultvalue": 0,
+      "displayName": "ピッカード愛好家",
+      "hidden": 0,
+      "description": "サシュに全てのピッカード（計５種類）を渡す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/53989240ea6eed5b34aa659643c62b55b1f2993c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/9438a67641af7cd0abdee02bdb5d20b670e7eafd.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "TROPHY_SECRET_BOSS",
+      "defaultvalue": 0,
+      "displayName": "無双の討伐者",
+      "hidden": 0,
+      "description": "隠しボスを倒したら入手（タイムアタック以外）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8a8d8269884e3347979db16a024a4d6177443294.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/f5b8bde9eb0d51e5239d5a6f6cd4beba95f749de.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "TROPHY_RESCUE_CARNAC_COMP",
+      "defaultvalue": 0,
+      "displayName": "カルナックの英雄",
+      "hidden": 0,
+      "description": "全ての住民を回収する。（リラ以外、最速はガリバー団長救出で入手）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/bbe8968efa94ebe21fc2acac087646955d953d02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/07863e6a7692657c406944bdb525705afee3ec49.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "TROPHY_DIFFICULTY_NIGHTMARE",
+      "defaultvalue": 0,
+      "displayName": "悪夢を超えし者",
+      "hidden": 0,
+      "description": "難易度ナイトメア以上（オプションでナイトメア以下に変更したことなく）ゲームをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/09d6f28ecc6ed1bb5253b87e8161c7f79b4ebc0b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/eecb65540a41899a2dad0a30291b78d153d2512b.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "TROPHY_SCENARIO_BEGIN",
+      "defaultvalue": 0,
+      "displayName": "新たなる冒険",
+      "hidden": 0,
+      "description": "ゲームを開始し、最初のフリー操作になる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/edd65c74bb45d5404f108dda1c0265c581b40a55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8b12302461eff1495cd22eabb9a08acce26c9940.jpg",
+      "percent": "90.1"
+    },
+    {
+      "name": "TROPHY_SCENARIO_0",
+      "defaultvalue": 0,
+      "displayName": "「襲撃」",
+      "hidden": 0,
+      "description": "プロローグ「襲撃」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/9b352a7a4d9db468b5a90ce88a8d73c5e3cbf76d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/a041a4fd5164c3aeb8d1a4f89a8f87f96974bf8c.jpg",
+      "percent": "85.5"
+    },
+    {
+      "name": "TROPHY_SCENARIO_1",
+      "defaultvalue": 0,
+      "displayName": "「カルナック」",
+      "hidden": 0,
+      "description": "第Ⅰ部「カルナック」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/b47a4b1318199863f6c94cc6cb4138dfb0b97b20.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/20f46b6c3bf445edca0e0554d50d20d599920492.jpg",
+      "percent": "72.7"
+    },
+    {
+      "name": "TROPHY_SCENARIO_2",
+      "defaultvalue": 0,
+      "displayName": "「盾の姉弟」",
+      "hidden": 0,
+      "description": "第Ⅱ部「盾の姉弟」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/87866dde4391bce2797b85a47059eea42e31b46e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/70f41f744a0fcfd224e9cee5e72a6cefcd3273a0.jpg",
+      "percent": "66.7"
+    },
+    {
+      "name": "TROPHY_SCENARIO_3",
+      "defaultvalue": 0,
+      "displayName": "「光の射す方へ」",
+      "hidden": 0,
+      "description": "第Ⅲ部「光の射す方へ」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6544018ae5516dd2ad8e34f989cf94606b64c839.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/b912311643f09b502c48f9819045058991274f50.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "TROPHY_SCENARIO_4",
+      "defaultvalue": 0,
+      "displayName": "「白い闇」",
+      "hidden": 0,
+      "description": "第Ⅳ部「白い闇」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/59194d70ad8983bbb12060148c0eb376731df8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/d29b46c2059ca75892ed2bd50d679a7661b09e0e.jpg",
+      "percent": "52.6"
+    },
+    {
+      "name": "TROPHY_SCENARIO_5",
+      "defaultvalue": 0,
+      "displayName": "「反撃の狼煙」",
+      "hidden": 0,
+      "description": "第Ⅴ部「反撃の狼煙」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/67f09c17a9cd64587a8772995b2c19567704e7f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8b48742c02076ab66948343b1f81e507f8d6698b.jpg",
+      "percent": "49.2"
+    },
+    {
+      "name": "TROPHY_SCENARIO_6",
+      "defaultvalue": 0,
+      "displayName": "「天空の鏡」",
+      "hidden": 0,
+      "description": "第Ⅵ部「天空の鏡」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/8bbdf969e386164817122e27935d3673ee26fb22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/b04e9186f732d16692a7ca4a39605b531c91b621.jpg",
+      "percent": "46.9"
+    },
+    {
+      "name": "TROPHY_SCENARIO_7",
+      "defaultvalue": 0,
+      "displayName": "「フルーメン大海戦」",
+      "hidden": 0,
+      "description": "第Ⅶ部「フルーメン大海戦」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/9f0298e22cc0c202c6437b0d8519403d81c7cc11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6595e64b900985e5102b0a49232a5d744a912a4a.jpg",
+      "percent": "45.4"
+    },
+    {
+      "name": "TROPHY_SCENARIO_8",
+      "defaultvalue": 0,
+      "displayName": "「リラ」",
+      "hidden": 0,
+      "description": "第Ⅷ部「リラ」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/6ecba88b7ba0a9be55fc1d63fa9711b90f2ed866.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/c248a1b98ae1fa14893a910ec104ae23016e01b3.jpg",
+      "percent": "45.1"
+    },
+    {
+      "name": "TROPHY_SCENARIO_9",
+      "defaultvalue": 0,
+      "displayName": "「開闢の海」",
+      "hidden": 0,
+      "description": "第Ⅸ部「開闢の海」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/83524fb5f317cf7aeb94d91e4b990b333d387768.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/f9690562113b4e0d26af7b529faee5bd1c39c840.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "TROPHY_SCENARIO_10",
+      "defaultvalue": 0,
+      "displayName": "「北人の失楽園」",
+      "hidden": 0,
+      "description": "第Ⅹ部「北人の失楽園（イース・ノーディクス）」をクリアし、エンディングを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/33af76a88bd8f68b86e75686139e2b0b1ccc6027.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2570810/69175cefe60d678980305efce76387bbd5063f0b.jpg",
+      "percent": "42.8"
+    }
+  ]
+}

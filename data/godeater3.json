@@ -1,0 +1,312 @@
+{
+  "appid": 899440,
+  "wiki": "godeater3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "P_01",
+      "defaultvalue": 0,
+      "displayName": "全てを繋ぐもの",
+      "hidden": 0,
+      "description": "すべてのトロフィーを手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2f4c926d6ddc492957c1f1abf468ce382ca77bd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "B_02",
+      "defaultvalue": 0,
+      "displayName": "対抗適応型ゴッドイーター",
+      "hidden": 0,
+      "description": "AGE適合試験を生き残り、幾年の月日が流れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "94.7"
+    },
+    {
+      "name": "B_04",
+      "defaultvalue": 0,
+      "displayName": "ターニングポイント",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "69.9"
+    },
+    {
+      "name": "S_06",
+      "defaultvalue": 0,
+      "displayName": "人類の希望",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "B_08",
+      "defaultvalue": 0,
+      "displayName": "ソルティ・ケーキ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "B_10",
+      "defaultvalue": 0,
+      "displayName": "ハウンドのルート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "S_12",
+      "defaultvalue": 0,
+      "displayName": "夢の先へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "B_13",
+      "defaultvalue": 0,
+      "displayName": "おかえり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/ad68d982b8f0b04aa96580f9638cf66c403113f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "B_03",
+      "defaultvalue": 0,
+      "displayName": "偽りの天道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "B_05",
+      "defaultvalue": 0,
+      "displayName": "外道を極めしもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "B_07",
+      "defaultvalue": 0,
+      "displayName": "百骸の王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "S_09",
+      "defaultvalue": 0,
+      "displayName": "深層の皇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/ad68d982b8f0b04aa96580f9638cf66c403113f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "B_11",
+      "defaultvalue": 0,
+      "displayName": "貪り喰らうモノ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/ad68d982b8f0b04aa96580f9638cf66c403113f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "B_14",
+      "defaultvalue": 0,
+      "displayName": "神を喰らう",
+      "hidden": 0,
+      "description": "アラガミを捕喰し、力を得ることに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/28dea4cd6b50af298fdec15aea0ba2493ba43c36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "80.8"
+    },
+    {
+      "name": "B_15",
+      "defaultvalue": 0,
+      "displayName": "力を託して",
+      "hidden": 0,
+      "description": "仲間のリンクバーストに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "62.3"
+    },
+    {
+      "name": "B_16",
+      "defaultvalue": 0,
+      "displayName": "繋がる想い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/57c910c9b9ac00720a2f440b4b2377f1468a915b.jpg",
+      "percent": "73.0"
+    },
+    {
+      "name": "S_17",
+      "defaultvalue": 0,
+      "displayName": "繋ぐ者たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/24653cf4a59602c30ec6a0ceed0d277fee986ea7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "G_34",
+      "defaultvalue": 0,
+      "displayName": "達人への道",
+      "hidden": 0,
+      "description": "４０個のミッションでＳＳＳグレードを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/ad68d982b8f0b04aa96580f9638cf66c403113f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "B_19",
+      "defaultvalue": 0,
+      "displayName": "踏破の心得",
+      "hidden": 0,
+      "description": "初めて踏破ミッションをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "G_20",
+      "defaultvalue": 0,
+      "displayName": "達人の頂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/ad68d982b8f0b04aa96580f9638cf66c403113f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "B_21",
+      "defaultvalue": 0,
+      "displayName": "何処かの、誰かと",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "B_22",
+      "defaultvalue": 0,
+      "displayName": "技術の結晶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "53.6"
+    },
+    {
+      "name": "B_23",
+      "defaultvalue": 0,
+      "displayName": "湧き起こる衝動",
+      "hidden": 0,
+      "description": "初めてバーストアーツを放った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "74.5"
+    },
+    {
+      "name": "B_24",
+      "defaultvalue": 0,
+      "displayName": "新たな装備",
+      "hidden": 0,
+      "description": "初めて装備パーツを合成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/57c910c9b9ac00720a2f440b4b2377f1468a915b.jpg",
+      "percent": "64.3"
+    },
+    {
+      "name": "B_35",
+      "defaultvalue": 0,
+      "displayName": "神機整備",
+      "hidden": 0,
+      "description": "初めて装備パーツを強化した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "53.5"
+    },
+    {
+      "name": "S_25",
+      "defaultvalue": 0,
+      "displayName": "ジャックポット",
+      "hidden": 0,
+      "description": "最高ランクかつ最高レベルの遺された神機を発見した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "S_26",
+      "defaultvalue": 0,
+      "displayName": "歴戦の相棒",
+      "hidden": 0,
+      "description": "一種類の近接武器、または銃身の使用回数が２００回になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "B_27",
+      "defaultvalue": 0,
+      "displayName": "自慢の逸品",
+      "hidden": 0,
+      "description": "ＲＡＮＫ７の装備を初めて手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "S_28",
+      "defaultvalue": 0,
+      "displayName": "我が兵装に死角なし",
+      "hidden": 0,
+      "description": "全種類の近接武器、銃身、装甲においてＲＡＮＫ７の装備を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "B_30",
+      "defaultvalue": 0,
+      "displayName": "結合崩壊、確認！",
+      "hidden": 0,
+      "description": "初めて結合崩壊に成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/edffacb67167123c22a9594b8ce8cb38607ebff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "69.8"
+    },
+    {
+      "name": "S_31",
+      "defaultvalue": 0,
+      "displayName": "結合崩壊の極意",
+      "hidden": 0,
+      "description": "結合崩壊を１００回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/2033b99b8175ebd48d549e6893862fccfdaefa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "33.4"
+    },
+    {
+      "name": "G_33",
+      "defaultvalue": 0,
+      "displayName": "かけがえのない人",
+      "hidden": 0,
+      "description": "全てのパーソナルアビリティを習得した仲間とともに、ミッションをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/ad68d982b8f0b04aa96580f9638cf66c403113f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/899440/00a1133f2a2a46b31dcfb9bea76b509be972c49f.jpg",
+      "percent": "4.4"
+    }
+  ]
+}

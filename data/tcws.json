@@ -1,0 +1,281 @@
+{
+  "appid": 1340480,
+  "wiki": "tcws",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TCWS_CHAPTER1",
+      "defaultvalue": 0,
+      "displayName": "召喚",
+      "hidden": 0,
+      "description": "エイブラマーの儀式を完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/5a2115d6a3fba4c66e5d3847d860a005b8c414c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/9528b19c1e957f173d7cbf4ad62c184e1a16f6b0.jpg",
+      "percent": "77.5"
+    },
+    {
+      "name": "TCWS_CHAPTER2",
+      "defaultvalue": 0,
+      "displayName": "魔女の誕生",
+      "hidden": 0,
+      "description": "第 2 章に到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/2a5828f3b569a561480f766a3056970b24a1e02d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/696b70a06bc15b64a2d5c3b78c6051ce196dfabb.jpg",
+      "percent": "75.9"
+    },
+    {
+      "name": "TCWS_CHAPTER3",
+      "defaultvalue": 0,
+      "displayName": "コヴンの魔女たち",
+      "hidden": 0,
+      "description": "第 3 章に到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/da708f392cdf7959ae5c68676fe70983fbce3914.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/677c4898b6eae1f90c1fc8ba3272628fb445f1a5.jpg",
+      "percent": "72.8"
+    },
+    {
+      "name": "TCWS_CHAPTER4",
+      "defaultvalue": 0,
+      "displayName": "後を継ぐ者",
+      "hidden": 0,
+      "description": "第 4 章に到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/9d02285089bc5f68dad0e67a647e7b98362b97ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/c26c4adbf80e70b878aa2047abb3b2935f2e995c.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "TCWS_CHAPTER5",
+      "defaultvalue": 0,
+      "displayName": "価値観",
+      "hidden": 0,
+      "description": "第 5 章に到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/7878c9b6ac2024b35e6752d19c1702b6862c962d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/a0082a5d6397ae9c96fa06bb8ced3b42d1a03e47.jpg",
+      "percent": "55.9"
+    },
+    {
+      "name": "TCWS_CHAPTER6",
+      "defaultvalue": 0,
+      "displayName": "狂騒",
+      "hidden": 0,
+      "description": "第 6 章に到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/567eab26cd79df8ebb685ced68cacfc51bcbb30b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/c6033c1405346ad80b660202a3653d8b446be88a.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "TCWS_CHAPTER7",
+      "defaultvalue": 0,
+      "displayName": "摂理",
+      "hidden": 0,
+      "description": "第 7 章に到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/e334fe54854aa675f125b4710e5e41f42851dec4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/b58fbf933f48eb3131bd78ae8edad21ec8afb554.jpg",
+      "percent": "48.1"
+    },
+    {
+      "name": "TCWS_END",
+      "defaultvalue": 0,
+      "displayName": "プレイしてくれてありがとう！",
+      "hidden": 0,
+      "description": "エンドクレジットを見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/0bcf0a1bca9882eb773e8ac345e4c626829a3636.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/0d1c147f3eabaced9228a92d346d26ca45fc345b.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "TCWS_UTOPIA",
+      "defaultvalue": 0,
+      "displayName": "ユートピア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/e0b9a9ac83e9369baf4699e8e5111615893cf7e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/9b463382449d349c7f3cb0f6737716f559d7bc0c.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "TCWS_FIRST_CARD",
+      "defaultvalue": 0,
+      "displayName": "カード作成",
+      "hidden": 0,
+      "description": "最初のカードを作成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/c7947353fb8d7c5defd3e8364a0d54962985f1a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/037fd2ef3ea599423fcadb114158aa12d50b3014.jpg",
+      "percent": "87.1"
+    },
+    {
+      "name": "TCWS_7_CARDS",
+      "defaultvalue": 0,
+      "displayName": "デッキ作成",
+      "hidden": 0,
+      "description": "7枚のカードを所持する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/aa1e9ac6803eb40f9a9bd6056b3e8239f4a401eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/7f624d5a688da78c512b0f0b4bb1ba2223c87afb.jpg",
+      "percent": "67.0"
+    },
+    {
+      "name": "TCWS_FULL_DECK",
+      "defaultvalue": 0,
+      "displayName": "大アルカナ",
+      "hidden": 0,
+      "description": "22枚のカードを所持する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/701f94c2e15c18947cb0c0353c455db7d8e57a36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/b3d0c1e88fec1d14c0f6c937d4bf21eea3ee661d.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "TCWS_COSMIC_WHEEL",
+      "defaultvalue": 0,
+      "displayName": "宇宙の輪",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/a09146bb083dadac0c48de75ff613f6b07820639.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/4caed18d8b21540545a264be0c1b789c16fb16dd.jpg",
+      "percent": "49.9"
+    },
+    {
+      "name": "TCWS_DISPEL",
+      "defaultvalue": 0,
+      "displayName": "エントロピー",
+      "hidden": 0,
+      "description": "カードを削除する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/fabc639a8d1f0d7178fcc6f83c70bccf99e8f101.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/e3b01b0089ce0110f0538db653e1832cdec53c6b.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "TCWS_FAVORITE",
+      "defaultvalue": 0,
+      "displayName": "有力候補",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/b2064000983fe7f26bc252b6a2416c27cbb147cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/8204a7b2fc77fff3379b19ac50ad3867c85d0632.jpg",
+      "percent": "44.9"
+    },
+    {
+      "name": "TCWS_WINNER",
+      "defaultvalue": 0,
+      "displayName": "祝勝会",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/20f8d46a8e481208ec4db772f9d5859244afca68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/d03110c2412d85d4d772503923bd4802d1e1c9c0.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "TCWS_GRETHE",
+      "defaultvalue": 0,
+      "displayName": "禁忌の姉妹",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/39cd3b4766d209a5a3a53c8fdf26337a0544a577.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/72d4db1671bc3bf7b292a850b9772fff8e43c957.jpg",
+      "percent": "55.4"
+    },
+    {
+      "name": "TCWS_COVEN",
+      "defaultvalue": 0,
+      "displayName": "魔女は皆美しい",
+      "hidden": 0,
+      "description": "すべての魔女に会う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/da71f55c1a30fe203644085e23629831c2b7b44e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/870ce67c2020e2b9a1b5af6ef9ef261de5ffb723.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "TCWS_PEPPERMANCER",
+      "defaultvalue": 0,
+      "displayName": "期待の新人",
+      "hidden": 0,
+      "description": "ペッパーマンサーを仲間に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/3907e971bc6deb2cc1a222b2e804e2fe1250fa6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/17a8d323d8da8307bf3e2ea4f828c1f3357fa791.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "TCWS_VEGAN",
+      "defaultvalue": 0,
+      "displayName": "ヴィーガンフレンドリー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/c5e30d78993828ca5314e44ba6f80ba5d8a06897.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/d9c2f2080ffed80296e0da001717342ca5ccd23f.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "TCWS_PITHCLOTH",
+      "defaultvalue": 0,
+      "displayName": "生気の衣",
+      "hidden": 0,
+      "description": "生気の衣のシンボルを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/ec1b210d93aaf195db1b3ea9e87c58cedf05d0b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/96f19ad47f6ced7ce442a8276a91983097439b65.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "TCWS_PENITENT",
+      "defaultvalue": 0,
+      "displayName": "悔悟者",
+      "hidden": 0,
+      "description": "悔悟者のアルカナを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/c81aa48a526fb042d36f24998f2271abb55928dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/48d7dbe4172dfb4580f9c13e148dc158af1a026f.jpg",
+      "percent": "57.8"
+    },
+    {
+      "name": "TCWS_GAETHERYAN",
+      "defaultvalue": 0,
+      "displayName": "ゲイテリアン",
+      "hidden": 0,
+      "description": "ゲイテリアンのアルカナを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/87dae66acd00d022468230ee5cf102cd3c5d254d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/f362afb8b6b4fcb4aba2aa3dfceb4fd97124fe46.jpg",
+      "percent": "56.8"
+    },
+    {
+      "name": "TCWS_COPPERSMITH",
+      "defaultvalue": 0,
+      "displayName": "銅鍛冶",
+      "hidden": 0,
+      "description": "銅鍛冶のアルカナを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/76d1b7f74951e3752b554831df4db102c95101fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/9745faaa22f158efce9902c4ff101ed4583cf9b5.jpg",
+      "percent": "61.6"
+    },
+    {
+      "name": "TCWS_YU_STUDIO",
+      "defaultvalue": 0,
+      "displayName": "元素を極めし者",
+      "hidden": 0,
+      "description": "ユーエニアの工房のスフィアを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/4ca745fc16804ff9c6e397be7c723f88ef162ac4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/7fbc41ddb03f3404505ade6fc949e6e95b939afa.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "TCWS_STUDY",
+      "defaultvalue": 0,
+      "displayName": "読書家",
+      "hidden": 0,
+      "description": "魔法の本をすべて読む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/fb8006684ffa50fdb844e09f384c6ea8d8e004e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/7a9cf9ccf83145e8f360982bee618a0702303243.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "TCWS_FICTION",
+      "defaultvalue": 0,
+      "displayName": "現実逃避",
+      "hidden": 0,
+      "description": "インタラクティブ・フィクションをすべて読む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/730e568b4564738e3486c9894e05d02535bbd4e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/1ee460e126891a4d83bb33a17a9a822f97aa0bc6.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "TCWS_DEMOGRAPHICS",
+      "defaultvalue": 0,
+      "displayName": "情報は力",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/8c822d2db9bc342d19b8e3ab5d52f1609259d65f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1340480/831d0c58982abdc871381bb3b3dbcb2f4ef6890f.jpg",
+      "percent": "30.2"
+    }
+  ]
+}

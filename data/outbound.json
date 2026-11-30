@@ -1,0 +1,316 @@
+{
+  "appid": 2681030,
+  "wiki": "outbound",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_START_YOUR_JOURNEY",
+      "defaultvalue": 0,
+      "displayName": "旅の始まり",
+      "hidden": 0,
+      "description": "アウトドアの旅を始めよう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/d7d2bd5f6a9ad4a24fb425a1fe84b65249114faf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/c3aa3e79b27742face7a44e471015227e46a0da1.jpg",
+      "percent": "83.0"
+    },
+    {
+      "name": "ACH_ENTER_COAST",
+      "defaultvalue": 0,
+      "displayName": "海岸へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/92fe32dd5080898393244bd52431cac3e60e2668.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/8464ef459ca8b2a876eab1b5597585d6d5a77742.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "ACH_ENTER_CANYONS",
+      "defaultvalue": 0,
+      "displayName": "渓谷へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/febcc50e1d256165064f75c8b98de6f8cc321974.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/9d16fe5437ff9aef368b7f8a0429b22b7c1a72c2.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "ACH_ENTER_MOUNTAINS",
+      "defaultvalue": 0,
+      "displayName": "山岳地帯へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/99d3bdc9c23d48d3e0697c3d52f850e02b5deb4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/ec37894f8e399110c92cea22e07aeaa1023eb20f.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "ACH_MAX_BUILD_WEIGHT",
+      "defaultvalue": 0,
+      "displayName": "これ以上負担をかけないで",
+      "hidden": 0,
+      "description": "車両の上に最大積載重量まで建築する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/543337fa222ab4c8d93f31818d880d7c137ee1e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/4ccc42c1a28fe5b33e28be8d09466ae795ad29e3.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "ACH_PET_DOG",
+      "defaultvalue": 0,
+      "displayName": "犬を撫でられる？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/657eb66584e11ad773dc4ded305e7dc273bf9f49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/e1d439153dc3acbff1e18a0f2178f09a6b0e2bed.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "ACH_FIX_WINDMILL",
+      "defaultvalue": 0,
+      "displayName": "くるくる回れ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/7ad5498948793977d43da657538e2a884c14a2fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/ebd905e84a8ef84174c8d9b2e5ae768a559efeed.jpg",
+      "percent": "52.3"
+    },
+    {
+      "name": "ACH_FIX_LIGHTHOUSE",
+      "defaultvalue": 0,
+      "displayName": "エジソンもにっこり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/e8254b48d8a8b46f297d4dc3d5cc79200fd11c17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/59188c309cfabeb9e9357302abaaa46e5a491277.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "ACH_FIX_TRANSPORT_FERRY",
+      "defaultvalue": 0,
+      "displayName": "フェリー・ポピンズ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/2b3afe4dbdf76de30879d3615124041e947a7f98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/a84d48558e1570ea05e639f4a24cf120837e7502.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "ACH_FESTIVAL_SITES",
+      "defaultvalue": 0,
+      "displayName": "パーティーアニマル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/7d2d141cc1f5a12b15cb5a1e058d434bc8bf1dd5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/40fc84a54b9510b1ed77a4f51378a9facedc8e24.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACH_DELIVER_RESEARCH",
+      "defaultvalue": 0,
+      "displayName": "認定研究員",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/acffe435c50972582778068a72f17db3ba23ced4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/5afff1325ece04fb6622b0690e12de9d19e17a68.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ACH_VEHICLE_PAINTING",
+      "defaultvalue": 0,
+      "displayName": "色とりどりの混乱",
+      "hidden": 0,
+      "description": "車両を10回塗装する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/1155c311099cff2bca8f0ee66a17ade353a31887.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/480907db71256c96cdf20ad92446e985d27944ac.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ACH_GEAR_PUZZLE",
+      "defaultvalue": 0,
+      "displayName": "歯車の達人",
+      "hidden": 0,
+      "description": "歯車のパズルを解く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/28f61e9113bf24671568ece350814f71941b0fa6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/e4de7d5e56b59b18c4a6e52f51f9045396e590e0.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "ACH_RECYCLE",
+      "defaultvalue": 0,
+      "displayName": "リサイクルマニア",
+      "hidden": 0,
+      "description": "100個のがらくたをリサイクルする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/dfc52b40942a25ee7856f7d15be32bae259e0712.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/e5d17cf815029cbd5e99d83e2bbd5f532a6dbb72.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "ACH_PLAYER_UPGRADE",
+      "defaultvalue": 0,
+      "displayName": "最高の装い",
+      "hidden": 0,
+      "description": "パンツと服装を最高の品にアップグレードする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/f694034857f3b8002772ab557d2a000656a472f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/d779b04abfec4eab9b673994a537b23dd4cc4ccb.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACH_CLOTHING_ALL_COLORS",
+      "defaultvalue": 0,
+      "displayName": "ファッショニスタ",
+      "hidden": 0,
+      "description": "クローゼットを使い、あらゆる色の服に着替える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/55c3cd3e3f158c607dc95f685c092eb9bb7bdc80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/e2c92c6dfbf15d7e1cea836c15e965ce8eb5f04e.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "ACH_HARVEST_CROPS",
+      "defaultvalue": 0,
+      "displayName": "園芸の才能",
+      "hidden": 0,
+      "description": "少なくとも30個の作物を植えて収穫する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/5a82fefd579092f1c249aff00bedecc3a50019f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/086fd3dba8e24acfcaf2734105dce7e383ec5df9.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "ACH_EXPLORE_FIREWATCH",
+      "defaultvalue": 0,
+      "displayName": "トゥーフォークスの思い出",
+      "hidden": 0,
+      "description": "火の見やぐらを探索する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/f4c692b6045e462c4efaace98ed9cea424f3f330.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/833779c63c43ef1e75b97a42b61516628e9a3435.jpg",
+      "percent": "85.5"
+    },
+    {
+      "name": "ACH_ADOPT_COMPANION",
+      "defaultvalue": 0,
+      "displayName": "もふもふの親友",
+      "hidden": 0,
+      "description": "もふもふの友達を家族に迎える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/4f7a95948468d9c915f272835b356895c95db0f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/309ccbfba93648638f35811d3c66e7357ddecbec.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "ACH_BOTTLE_CAPS",
+      "defaultvalue": 0,
+      "displayName": "キャップ満載の宝庫！",
+      "hidden": 0,
+      "description": "ボトルキャップを100個集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/458d03b1bbc127d5cd35f78aa07c700c4c52d436.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/ed14107e4b6b1255c45a3b4f4bafce655295c0cf.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "ACH_ALL_VEHICLE_UPGRADES",
+      "defaultvalue": 0,
+      "displayName": "フル装備",
+      "hidden": 0,
+      "description": "利用可能なすべての車両アップグレードを製作する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/44b56b6b25d592112dc73955223b7da1e4f96eb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/3db70405866b26e19d0b032c2385dbc20c3c045b.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACH_ALL_CAMPFIRES",
+      "defaultvalue": 0,
+      "displayName": "闇夜を照らせ",
+      "hidden": 0,
+      "description": "すべてのキャンプファイヤーに火をつける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/9b5a9b049d64e4c934db1f0c32561437ea02423a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/6acac3c3ddb303a90af3fac79795a4df0851164c.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACH_ALL_RECIPES",
+      "defaultvalue": 0,
+      "displayName": "料理しすぎ！",
+      "hidden": 0,
+      "description": "すべての料理レシピを少なくとも1回調理する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/98e7cfe50a2d968b28f432d5f228a211580592e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/43d77f073d5b436f0913a61fe390fe71046e6d1e.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "ACH_ALL_GACHA_MACHINES",
+      "defaultvalue": 0,
+      "displayName": "全部ゲット",
+      "hidden": 0,
+      "description": "すべてのキャップ・アンド・スナップの設計図を集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/5fe52a2675169ad25d4264c54d5efd96b8cc5c57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/854266d4fea184e3f0de7674a9a545bd14e9ec17.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACH_FESTIVAL_ENDING",
+      "defaultvalue": 0,
+      "displayName": "フェスティバル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/2eacaaced2a3af1153301ba675a928e93b9d76c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/5f664d0fcc282014f66f60be1db32fe947f3766f.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACH_ALL_CAIRNS",
+      "defaultvalue": 0,
+      "displayName": "ケルンの達人",
+      "hidden": 0,
+      "description": "すべてのケルンを積み上げる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/29889e0c63dedca110fa54ab14ff844481758892.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/331793cadcc2bdd72382b4cc6b86f2904f1a4c56.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ACH_ALL_PAINTINGS",
+      "defaultvalue": 0,
+      "displayName": "キャンパー・ヴァン・ゴッホ",
+      "hidden": 0,
+      "description": "すべての絵画を集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/c2cbfef54850e7ef6f271699435fbd4512b74d83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/127a3470929d66a85bb3f8df159f2fc5c51e7df4.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACH_ALL_GNOMES",
+      "defaultvalue": 0,
+      "displayName": "ノーム・スイート・ノーム",
+      "hidden": 0,
+      "description": "すべてのノームを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/9da158206aa8dea5bf8969af7e4ac0d6e66a8635.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/cb66bb93bf5b2dba7e32b9e2912223ed922cb50e.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACH_FAINT_CANYONS",
+      "defaultvalue": 0,
+      "displayName": "くたばっているらしい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/e38119323e117b25089aa974eda49e10f0405e04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/59106896b830a7fcd0c871ae8ec588570062e958.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACH_RIDE_AIR_BALLOON",
+      "defaultvalue": 0,
+      "displayName": "どこまでも空高く！",
+      "hidden": 0,
+      "description": "熱気球に乗る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/bda5295e24974a47d87751d84817c4739174f755.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/63a10e54b958a0de3d14f3385cf999226f952fdb.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "ACH_DEV_GNOMES",
+      "defaultvalue": 0,
+      "displayName": "開発者とご対面！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/d0ecb737da23e4732670e08768bec5e75eca6a44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/dc826debc0e7a4bdc575753ce5cf16a4024d489e.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "ACH_UP_BALLOONS",
+      "defaultvalue": 0,
+      "displayName": "空飛ぶ家",
+      "hidden": 0,
+      "description": "車両に少なくとも10基の高効率風力タービンを設置する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/a66b6f49f6a194266c14770b2d7cbbafdde8e0c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2681030/3eaba43feb44efc919370684667747e3e85c4129.jpg",
+      "percent": "2.3"
+    }
+  ]
+}

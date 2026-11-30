@@ -1,0 +1,158 @@
+{
+  "appid": 1781030,
+  "wiki": "fishingparadise",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "初めの一歩",
+      "hidden": 0,
+      "description": "初めてメインクエストをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/6f6b01d16118662e23c749f8c52e4b594399043c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/62193cb8e088a5da6855305e8e203f4155f19bd1.jpg",
+      "percent": "93.4"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "愛しの我が家",
+      "hidden": 0,
+      "description": "家が完成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/a6cecd52ea686bf9512639e4b522c7bda02524e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/bd0c1ade82d8285197cdb311a424e5e61c300625.jpg",
+      "percent": "72.9"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "本当の天国",
+      "hidden": 0,
+      "description": "神魚マーテルと再会した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/5f7fc9fd7c213ce678cf42e13a28fdd030fb1cfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/ad98245d414e0c07f13d5787b33a3d0cec5eadf9.jpg",
+      "percent": "36.8"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "天国のNo.1",
+      "hidden": 0,
+      "description": "釣り大会で優勝した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/c41f7c45b807e637bedeab3dcbe648317f1366a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/8992cda8559b74e652ac809c0b8a213510612173.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "独りじゃない",
+      "hidden": 0,
+      "description": "「友情の証」を全て集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/d7268f79af14c63fe2da04d0b3024b56615f6dfd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/d7cc95dacc980cb412fe1c17a10b63bcfb80e737.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "無二の親友",
+      "hidden": 0,
+      "description": "初めて友達の好感度がMAXになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/87fe283280543344f3fc0544c7979ad46e6d0c93.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/cdb9fbe654c45ee66817a8fd076dc0414d51ebf2.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "友達いっぱい",
+      "hidden": 0,
+      "description": "友達が全員揃った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/fa684096dd1e3889ad9af98e325952157f4c9789.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/9c10e9a88e106fecec0058afeee6d783008e38e7.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "図鑑完成",
+      "hidden": 0,
+      "description": "魚を全種類釣った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/b73506985f68a4c1a7a0c4cd7edf6c25595dfa3e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/6015e97d1af5ab6b0b13087458cd0e103d7aa632.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "試食王",
+      "hidden": 0,
+      "description": "レストランの全メニューを試食した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/e9e821e6ed043495d43f6c15b190c39977b672df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/3582c0eca3330aea953246eaa36377dc8c75d6a6.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "完全無欠",
+      "hidden": 0,
+      "description": "全パラメータをMAXにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/cb121abd1498e0da7e3d3834dcef2e2fd9937849.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/1383cc6679e9029d6fa18287fbf6064362b7e07c.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "釣り大好き",
+      "hidden": 0,
+      "description": "魚を合計300匹釣った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/17b1feb4c05438aca9fdb4d3d7c08b69116a0a23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/867c97452e653ad3babd65efac4346f462087166.jpg",
+      "percent": "52.3"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "釣り中毒",
+      "hidden": 0,
+      "description": "魚を合計1000匹釣った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/ff30bc337fc3db8ac9c8bca6bdb690507bc3b4db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/3fd3da8c8d4553b9d2a800ffd0caf9edfcec5e56.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "大物ハンター",
+      "hidden": 0,
+      "description": "100cm以上の魚を釣った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/272855bbfe45feba8774225ea7ed6f641a55db6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/57003cba70e910135f80dc4aeb084e536363b6f2.jpg",
+      "percent": "55.8"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "海獣ハンター",
+      "hidden": 0,
+      "description": "1000cm以上の魚を釣った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/69c1d4c6e2687bfdfefb2ddbf05b75e6a8ed2243.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/8b840bb6ab1a2877dc3858889eaaf228760dede7.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "Hoooo!!",
+      "hidden": 0,
+      "description": "ヒロキがビーチチェアを満喫した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/aa00b557a4d80dc68eb4bea02822deefb6c70585.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1781030/3636d0e80e15e2a40937fbbde6bfb3a6dd09774d.jpg",
+      "percent": "29.1"
+    }
+  ]
+}

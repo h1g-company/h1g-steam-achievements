@@ -1,0 +1,200 @@
+{
+  "appid": 2436570,
+  "wiki": "dq_builders",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_01_TUTORIAL",
+      "defaultvalue": 0,
+      "displayName": "旅のはじまり",
+      "hidden": 0,
+      "description": "穴から脱出し、冒険がはじまった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/c3940907820b5253b2d1149796db19fd0c8b6b70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "94.3"
+    },
+    {
+      "name": "TROPHY_02_FIRST_ROOM",
+      "defaultvalue": 0,
+      "displayName": "新米ビルダー",
+      "hidden": 0,
+      "description": "はじめて部屋をつくった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/964171877c968a9c4493a915c90c3ea673e385a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "89.5"
+    },
+    {
+      "name": "TROPHY_03_CLEAR_STAGE_1",
+      "defaultvalue": 0,
+      "displayName": "メルキド編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/b1a5acabbfb429a6d4deb3a7809a3b55bc7c7e56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "TROPHY_04_CLEAR_STAGE_2",
+      "defaultvalue": 0,
+      "displayName": "リムルダール編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/f8c4c387d9fdd054e7eeb9175835d5433caaa09c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "TROPHY_05_CLEAR_STAGE_3",
+      "defaultvalue": 0,
+      "displayName": "マイラ・ガライヤ編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/43d7e1b58b83fcb70bc7c7fbe4f6825e35951925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "TROPHY_06_CLEAR_STAGE_4",
+      "defaultvalue": 0,
+      "displayName": "ラダトーム編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/bbeac9fd8b25d1a9087d33f3666e3e67596bb70e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "TROPHY_07_COMPLETE_STAGE_1",
+      "defaultvalue": 0,
+      "displayName": "メルキド編チャレンジコンプリート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/e625a11e37078d61678bcb89ee71826cc5368769.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "TROPHY_08_COMPLETE_STAGE_2",
+      "defaultvalue": 0,
+      "displayName": "リムルダール編チャレンジコンプリート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/9e31a7c999e8d47ec4b966b789c60f4c262013ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "TROPHY_09_COMPLETE_STAGE_3",
+      "defaultvalue": 0,
+      "displayName": "マイラ・ガライヤ編チャレンジコンプリート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/eae398ba5f4bc5a244bfc865e670d0b90cbd682f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "TROPHY_10_COMPLETE_STAGE_4",
+      "defaultvalue": 0,
+      "displayName": "ラダトーム編チャレンジコンプリート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/22283942d11946d1708bc49ba70e67e1afec69c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "TROPHY_11_COMPLETE_BLUEPRINT",
+      "defaultvalue": 0,
+      "displayName": "設計図ビルダー",
+      "hidden": 0,
+      "description": "設計図を10枚完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/8ea86d9e7e92ccd830b90163719c0bb48f64ffcf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "TROPHY_12_CRAFT",
+      "defaultvalue": 0,
+      "displayName": "クラフト職人",
+      "hidden": 0,
+      "description": "クラフトを200回おこなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/71ee2e5ff9914e17a419eb7e75d010c31803ba91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "TROPHY_13_KILL_MONSTER",
+      "defaultvalue": 0,
+      "displayName": "まものハンター",
+      "hidden": 0,
+      "description": "モンスターを500匹たおした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/06f429deb7225762491a9f917a8f5e3bd0cc7c7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "TROPHY_14_BREAK_OBJECT",
+      "defaultvalue": 0,
+      "displayName": "オブジェクトブレイカー",
+      "hidden": 0,
+      "description": "オブジェクトを1000個こわした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/62b695d835e31c72e8504665298c2759f4589f78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "70.6"
+    },
+    {
+      "name": "TROPHY_15_PUT_OBJECT",
+      "defaultvalue": 0,
+      "displayName": "オブジェクトマスター",
+      "hidden": 0,
+      "description": "オブジェクトを2000個おいた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/4c1150d81a833e4e44e90b69aa04df7b72d07b5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "50.6"
+    },
+    {
+      "name": "TROPHY_16_GET_ACCESSORY",
+      "defaultvalue": 0,
+      "displayName": "アクセサリコレクター",
+      "hidden": 0,
+      "description": "アクセサリを5種入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/bdd2488cca6032453715891603e242c736bca92d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "TROPHY_18_ROOM_RECIPE",
+      "defaultvalue": 0,
+      "displayName": "ルームコーディネーター",
+      "hidden": 0,
+      "description": "部屋レシピを20種発見した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/9951d1393e2166ff85ec9af98eb9ce5c7e951ade.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "TROPHY_17_EAT_FOOD",
+      "defaultvalue": 0,
+      "displayName": "美食家",
+      "hidden": 0,
+      "description": "食べ物を8種類食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/b426dca3e3f76e841042a2705a43eb0f265337c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "43.9"
+    },
+    {
+      "name": "TROPHY_19_MAGIC_BALL_KILL",
+      "defaultvalue": 0,
+      "displayName": "爆破テクニシャン",
+      "hidden": 0,
+      "description": "まほうの玉で敵を4体同時にたおした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/8a8513ee03f468946dff972e7632799b112f680b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "TROPHY_20_UNLOCK_ALL_ACHIEVEMENT",
+      "defaultvalue": 0,
+      "displayName": "全実績アンロック",
+      "hidden": 0,
+      "description": "全ての実績をアンロックした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/6eb84487b7c4b0aed32631ec57cf21b35f67d12a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2436570/7fc67d61d4dffd3b4debfb0ae847c646f1e90478.jpg",
+      "percent": "10.5"
+    }
+  ]
+}

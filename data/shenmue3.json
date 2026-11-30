@@ -1,0 +1,609 @@
+{
+  "appid": 878670,
+  "wiki": "shenmue3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "complete",
+      "defaultvalue": 0,
+      "displayName": "莎木覇者",
+      "hidden": 0,
+      "description": "すべての実績を解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/6228b3df7c887cd4358f6cd99cf7baea478f617e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f260194ae5c32b58ccfefccad405654a685b7cfe.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "crude_drug_hakkason",
+      "defaultvalue": 0,
+      "displayName": "凄腕の山菜ハンター",
+      "hidden": 0,
+      "description": "白鹿村の生薬をすべて採取した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "crude_drug_chobu",
+      "defaultvalue": 0,
+      "displayName": "凄腕の山菜マスター",
+      "hidden": 0,
+      "description": "鳥舞の生薬をすべて採取した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "crude_drug_all",
+      "defaultvalue": 0,
+      "displayName": "凄腕の山菜キング",
+      "hidden": 0,
+      "description": "全ての生薬を採取した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "fishing_hakkason",
+      "defaultvalue": 0,
+      "displayName": "うわさの釣り上手",
+      "hidden": 0,
+      "description": "白鹿村の全ての釣りポイントで釣りをした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "fishing_chobu",
+      "defaultvalue": 0,
+      "displayName": "うわさの釣り職人",
+      "hidden": 0,
+      "description": "鳥舞の全ての釣りポイントで釣りをした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "fishing_all",
+      "defaultvalue": 0,
+      "displayName": "うわさの釣り名人",
+      "hidden": 0,
+      "description": "全ての釣りポイントで釣りをした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "catch_fishing",
+      "defaultvalue": 0,
+      "displayName": "太公望",
+      "hidden": 0,
+      "description": "魚を1000匹釣った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b67943bcf83fe09874c8bcf0431a6129278f227d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/15b14b249a67cf3bb9e9524c53f967c81f104f86.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "money1",
+      "defaultvalue": 0,
+      "displayName": "近所の小金持ち",
+      "hidden": 0,
+      "description": "所持金が1000元を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "money2",
+      "defaultvalue": 0,
+      "displayName": "村一番の金持ち",
+      "hidden": 0,
+      "description": "所持金が5000元を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "money3",
+      "defaultvalue": 0,
+      "displayName": "街一番の大金持ち",
+      "hidden": 0,
+      "description": "所持金が10000元を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "bet_money1",
+      "defaultvalue": 0,
+      "displayName": "さすらいの初級ギャンブラー",
+      "hidden": 0,
+      "description": "所持木札が20000木札を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "bet_money2",
+      "defaultvalue": 0,
+      "displayName": "さすらいの中堅ギャンブラー",
+      "hidden": 0,
+      "description": "所持木札が50000木札を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "bet_money3",
+      "defaultvalue": 0,
+      "displayName": "さすらいの凄腕ギャンブラー",
+      "hidden": 0,
+      "description": "所持木札が500000木札を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b67943bcf83fe09874c8bcf0431a6129278f227d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/15b14b249a67cf3bb9e9524c53f967c81f104f86.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "shopping1",
+      "defaultvalue": 0,
+      "displayName": "一般客",
+      "hidden": 0,
+      "description": "店で10品買い物した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "shopping2",
+      "defaultvalue": 0,
+      "displayName": "お得意様",
+      "hidden": 0,
+      "description": "店で100品買い物した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "shopping3",
+      "defaultvalue": 0,
+      "displayName": "お店始める？",
+      "hidden": 0,
+      "description": "店で1000品買い物した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b67943bcf83fe09874c8bcf0431a6129278f227d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/15b14b249a67cf3bb9e9524c53f967c81f104f86.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "gacha1",
+      "defaultvalue": 0,
+      "displayName": "カプセルマン",
+      "hidden": 0,
+      "description": "グルッパで5シリーズ集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "gacha2",
+      "defaultvalue": 0,
+      "displayName": "カプセルスター",
+      "hidden": 0,
+      "description": "グルッパで15シリーズ集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "gacha3",
+      "defaultvalue": 0,
+      "displayName": "カプセルヒーロー",
+      "hidden": 0,
+      "description": "グルッパの全てのシリーズを集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b67943bcf83fe09874c8bcf0431a6129278f227d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/15b14b249a67cf3bb9e9524c53f967c81f104f86.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "clear_hakkason",
+      "defaultvalue": 0,
+      "displayName": "白鹿村",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "clear_chobu",
+      "defaultvalue": 0,
+      "displayName": "鳥舞",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "subquest",
+      "defaultvalue": 0,
+      "displayName": "情けは人の為ならず",
+      "hidden": 0,
+      "description": "全てのサブクエストを終えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "hide_and_seek",
+      "defaultvalue": 0,
+      "displayName": "子供好き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "bell_tower",
+      "defaultvalue": 0,
+      "displayName": "絶景",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "butoku1",
+      "defaultvalue": 0,
+      "displayName": "功",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/c9b9492dc0a34026bad8d92237babc36705ebdc6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "butoku2",
+      "defaultvalue": 0,
+      "displayName": "戒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "butoku3",
+      "defaultvalue": 0,
+      "displayName": "胆",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "butoku4",
+      "defaultvalue": 0,
+      "displayName": "義",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "kojo",
+      "defaultvalue": 0,
+      "displayName": "古城",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "meet_ren",
+      "defaultvalue": 0,
+      "displayName": "腐れ縁",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "hanabashi",
+      "defaultvalue": 0,
+      "displayName": "花橋の秘密",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "vip",
+      "defaultvalue": 0,
+      "displayName": "V・I・P",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "skill_complete",
+      "defaultvalue": 0,
+      "displayName": "技マスター",
+      "hidden": 0,
+      "description": "全ての技書を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b67943bcf83fe09874c8bcf0431a6129278f227d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/15b14b249a67cf3bb9e9524c53f967c81f104f86.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "street_fight",
+      "defaultvalue": 0,
+      "displayName": "バトルマスター",
+      "hidden": 0,
+      "description": "闘技場で36人以上に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "minigame_highscore",
+      "defaultvalue": 0,
+      "displayName": "ハイスコアマスター",
+      "hidden": 0,
+      "description": "全てのミニゲームでハイスコアを出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "woodchop",
+      "defaultvalue": 0,
+      "displayName": "チョップマスター",
+      "hidden": 0,
+      "description": "薪割りで1000本割った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "DLCSQ_reunion_zhang",
+      "defaultvalue": 0,
+      "displayName": "お久しぶり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "DLCSQ_disappear_zhang",
+      "defaultvalue": 0,
+      "displayName": "張さんはどこへ？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "DLCSQ_blue_spiders",
+      "defaultvalue": 0,
+      "displayName": "また一人消えた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "DLCSQ_save_zhang",
+      "defaultvalue": 0,
+      "displayName": "きっとまた会える",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "DLCSQ_chawan_all",
+      "defaultvalue": 0,
+      "displayName": "茶碗陣巡礼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "DLCSQ_chawan_hours",
+      "defaultvalue": 0,
+      "displayName": "石の上にも三年",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "DLCSQ_snake_power",
+      "defaultvalue": 0,
+      "displayName": "棚からぼた餅",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/c9b9492dc0a34026bad8d92237babc36705ebdc6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "DLCSQ_raw_oyster",
+      "defaultvalue": 0,
+      "displayName": "食あたり注意",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "DLCSQ_crab_shaomai",
+      "defaultvalue": 0,
+      "displayName": "美味しいシュウマイ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "DLCSQ_peking_duck",
+      "defaultvalue": 0,
+      "displayName": "中身は食べないのか？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "DLCSQ_canned_corn",
+      "defaultvalue": 0,
+      "displayName": "缶切りがない！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "DLCSQ_monk_maniac",
+      "defaultvalue": 0,
+      "displayName": "どこに需要があるんだ？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "DLCCS_flower_bird",
+      "defaultvalue": 0,
+      "displayName": "「花鳥風月」クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "DLCCS_roll_it",
+      "defaultvalue": 0,
+      "displayName": "「上でやったり」クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "DLCCS_lucky_hit",
+      "defaultvalue": 0,
+      "displayName": "「落とし玉」クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "DLCCS_frog_race",
+      "defaultvalue": 0,
+      "displayName": "「カエルレース」クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "DLCCS_turtle_race",
+      "defaultvalue": 0,
+      "displayName": "「カメレース」クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "DLCCS_lost_kids",
+      "defaultvalue": 0,
+      "displayName": "イタズラ小僧救助",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "DLCCS_star_girl",
+      "defaultvalue": 0,
+      "displayName": "妹思いの兄へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "DLCCS_collect_cloth",
+      "defaultvalue": 0,
+      "displayName": "おしゃれ拳法家",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b67943bcf83fe09874c8bcf0431a6129278f227d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/15b14b249a67cf3bb9e9524c53f967c81f104f86.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "DLCBR_short_course",
+      "defaultvalue": 0,
+      "displayName": "最強のスプリンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "DLCBR_middle_course",
+      "defaultvalue": 0,
+      "displayName": "爆進のミドルディスタンス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "DLCBR_long_course",
+      "defaultvalue": 0,
+      "displayName": "栄光のステイヤー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "DLCBR_all_course",
+      "defaultvalue": 0,
+      "displayName": "キング・オブ・バトルラリー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/edf84d7712d747b17bcb6d685b47269f1170371c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/f3a15fe7675845dfe898a87b66caaf09732a2bdd.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "DLCBR_bailu_chan1",
+      "defaultvalue": 0,
+      "displayName": "白鹿ちゃんハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "DLCBR_bailu_chan2",
+      "defaultvalue": 0,
+      "displayName": "白鹿ちゃんマニア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "DLCBR_bailu_chan3",
+      "defaultvalue": 0,
+      "displayName": "白鹿ちゃんマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b67943bcf83fe09874c8bcf0431a6129278f227d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/15b14b249a67cf3bb9e9524c53f967c81f104f86.jpg",
+      "percent": "2.7"
+    }
+  ]
+}

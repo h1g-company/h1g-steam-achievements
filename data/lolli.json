@@ -1,0 +1,508 @@
+{
+  "appid": 2658450,
+  "wiki": "lolli",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_001",
+      "defaultvalue": 0,
+      "displayName": "駆け出しゾンビハンター",
+      "hidden": 0,
+      "description": "Chop2Shop.Zomでコンボを購入し、使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/d9fabe2faf83bb55ad759ec4b6dc0782e3cf6044.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/fa3978cbd929af5d873b1efd5c1cb2a9af3aff71.jpg",
+      "percent": "78.4"
+    },
+    {
+      "name": "ACHIEVEMENT_002",
+      "defaultvalue": 0,
+      "displayName": "毒物野郎を除去完了！",
+      "hidden": 0,
+      "description": "プロローグステージのハズマットを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/3c71799d777fdcf3c064b0ff2e13ba2ffef3ad04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/d740a7940e6adb435552e5f47d1070eda1b67c09.jpg",
+      "percent": "81.8"
+    },
+    {
+      "name": "ACHIEVEMENT_003",
+      "defaultvalue": 0,
+      "displayName": "モヒカン野郎の悲鳴！",
+      "hidden": 0,
+      "description": "ゼッドを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/e53e0ccad42333ff04ac5ef7ed07d44b3d10f721.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/bc189dc7922e69115e3ac08397f4248a8399eaa0.jpg",
+      "percent": "61.0"
+    },
+    {
+      "name": "ACHIEVEMENT_004",
+      "defaultvalue": 0,
+      "displayName": "海賊ごっこはおしまい！",
+      "hidden": 0,
+      "description": "ビッケを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/bceb774ec060de7a1051cae8774fa7db18f0e435.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/f153789c7728cc56e858a1a0a1c034bd305afc72.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "ACHIEVEMENT_005",
+      "defaultvalue": 0,
+      "displayName": "くさい女は消えた！",
+      "hidden": 0,
+      "description": "マリスカを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/7b779ee252a1f74d65e0dbbc9baa08892c532cff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/d96b2cd0b9b6a8a30bc967b22cd6f997cc3addab.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "ACHIEVEMENT_006",
+      "defaultvalue": 0,
+      "displayName": "ディスコは終わった！",
+      "hidden": 0,
+      "description": "ジョーズィーを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/eb4fd62188db680443b3665b20a97e5bea6d1d58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/b93ea570fc9277de599793b637d2ce5b3df876c8.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "ACHIEVEMENT_007",
+      "defaultvalue": 0,
+      "displayName": "ロックンロールの時代は古い！",
+      "hidden": 0,
+      "description": "ルイスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/e72eb5db061946418fc5bd04877fcb2edc7cdd1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/cdb30e11461fec98d215b6b2485aa36d95b4a493.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "ACHIEVEMENT_008",
+      "defaultvalue": 0,
+      "displayName": "デカブツ野郎は地獄行き！",
+      "hidden": 0,
+      "description": "キラビリーを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/39b9a14fa567272243be8b0c2f5c6267292dd60c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/6eebac13fc6d23975f7c6a13908f89d89e5a2914.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "ACHIEVEMENT_009",
+      "defaultvalue": 0,
+      "displayName": "尻軽娘",
+      "hidden": 0,
+      "description": "馬跳びを１０回連続で成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/4466b708a8ebde046195457e8f2ebcb0563c912e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/e4dbbaf4c633ba8047b512630a438dc13b347d3b.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACHIEVEMENT_010",
+      "defaultvalue": 0,
+      "displayName": "そっちの方が興味津津",
+      "hidden": 0,
+      "description": "コスチュームのスカートを1回のぞいた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/17c7e7fc3039997b380d82c0fe9dc3713c036595.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/ddbed1ce5214ea240cb61fe9a4ef9049c716834b.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "ACHIEVEMENT_011",
+      "defaultvalue": 0,
+      "displayName": "コーディリア公認スナイパー",
+      "hidden": 0,
+      "description": "ヘッドショットを計30回達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/5c86cc22d0b59e3766014780a40264d7dc434cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/4edf984835422e531807df73893ff592d7dc9a86.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ACHIEVEMENT_012",
+      "defaultvalue": 0,
+      "displayName": "スパークルハンティングマスター",
+      "hidden": 0,
+      "description": "スパークルハンティングで7匹を記録した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/b8b4b17dc7ae5e6bd9e0fad03d5d626556a46aa4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/18aab2a144f58f9afa7f55f4f12ba420dcd4a33b.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "ACHIEVEMENT_013",
+      "defaultvalue": 0,
+      "displayName": "スケスケヒロイン",
+      "hidden": 0,
+      "description": "雷攻撃を10回受けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/37c61ae4030538e3da5676ce9171b1eb5b65bbdc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/fa177e26bb17b7cf13726080a82afbccaf7328b9.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ACHIEVEMENT_014",
+      "defaultvalue": 0,
+      "displayName": "スーパーショッパー",
+      "hidden": 0,
+      "description": "Chop2Shop.Zomで10000メダル消費した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/e41b536fcf6b6e4cad155682f3e6c6a2058c546f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/78204457ecd3e87cfa9c03d9c6c02140e1c085ed.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHIEVEMENT_015",
+      "defaultvalue": 0,
+      "displayName": "ニック大好きっ！",
+      "hidden": 0,
+      "description": "ニックに計100回キスをした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/bb2eb8a6696f9e7974345bb6594c0418b41a659c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/2755d2917c4eec4de530d4a86961c7998836710c.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_016",
+      "defaultvalue": 0,
+      "displayName": "JULI51",
+      "hidden": 0,
+      "description": "ドロップキックを計51回成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/64fb5c0b98df362d2ced9c7d978e4726bb42ff73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/423dfaab8314236d1d08e04b77ef742b1f2276c7.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ACHIEVEMENT_017",
+      "defaultvalue": 0,
+      "displayName": "タイムアタックゾンビハンター",
+      "hidden": 0,
+      "description": "タイムアタックをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/a59d234def0d4add6f65e77613a639127f9c82d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/3c250903dde0db3a2fc0a54087e42ebcdff2134c.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACHIEVEMENT_018",
+      "defaultvalue": 0,
+      "displayName": "ゾンビどんぶり普通盛",
+      "hidden": 0,
+      "description": "ゾンビを計500匹倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/688c14544cc47189c4925d698e56f39201f09b00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/5e0e0cde06fe94586099021f615c862f3c1735c3.jpg",
+      "percent": "50.6"
+    },
+    {
+      "name": "ACHIEVEMENT_019",
+      "defaultvalue": 0,
+      "displayName": "ゾンビどんぶり特盛",
+      "hidden": 0,
+      "description": "ゾンビを計3000匹倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/141e1f088ae0dfb43b4d737464530e2d26750880.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/64ad935f6a8b582bdae52c518746d3a085490f20.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACHIEVEMENT_020",
+      "defaultvalue": 0,
+      "displayName": "ゾンビで稼いだ小金持ち",
+      "hidden": 0,
+      "description": "1000メダル獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/85d2c0ac773ef78f0571bf46bd2ac8a6a6b31cc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/492ade5542e26b96a0fde9b2ab3e74bf145df1f8.jpg",
+      "percent": "70.2"
+    },
+    {
+      "name": "ACHIEVEMENT_021",
+      "defaultvalue": 0,
+      "displayName": "ゾンビで稼いだミリオネア",
+      "hidden": 0,
+      "description": "10000メダル獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/a4970f599fad24c59d9bd4775bda89d70ba2cc57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/7905e4fd05464cb0b735878d1a4823e1a9b5c55d.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "ACHIEVEMENT_022",
+      "defaultvalue": 0,
+      "displayName": "サンロメロナイツ救世主",
+      "hidden": 0,
+      "description": "全ステージの生存者を救出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/bb9f1754ab6e67e8743c669d123a1102f97c26b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/e3f859a970cd0eacbc2daaee9a647535afe348c7.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "ACHIEVEMENT_023",
+      "defaultvalue": 0,
+      "displayName": "ロリポップコレクター",
+      "hidden": 0,
+      "description": "ロリポップキャンディをすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/59b9c13bbfc33337df2aaaf1bb790e8828aafc40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/ce5dcb6534f4bb7a978e3c350b9022cd48212977.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACHIEVEMENT_024",
+      "defaultvalue": 0,
+      "displayName": "電話魔",
+      "hidden": 0,
+      "description": "テレフォンボイスをすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/7722ebe883ef37043901b05f9ea806d2b3955ad7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/4a5275cc097324788f67da82cfd6d184917c8db3.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "ACHIEVEMENT_025",
+      "defaultvalue": 0,
+      "displayName": "ゾンビ愛好家",
+      "hidden": 0,
+      "description": "ゾンビアルバムを完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/a979faba67598c3adf95a4b6a37e281d1546e996.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/3f07320b9b6b9b441c705d747deb7ef4ec6269d9.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHIEVEMENT_026",
+      "defaultvalue": 0,
+      "displayName": "人間レコード",
+      "hidden": 0,
+      "description": "MY BEST MUSICのレコードをすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/c4350b47a5f8b1acada92f22c265135a47cf3b91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/8d8e903d6b53bf8effdd04adab3bba8130f78a5b.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACHIEVEMENT_027",
+      "defaultvalue": 0,
+      "displayName": "パーフェクトボディ",
+      "hidden": 0,
+      "description": "ジュリエットの能力を最大限に引き出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/7c88e47b6919bf3dd1b29b8496321fc1d6293cd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/9a5d67bc080fae152acafd1ba8f01e472ccc8487.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "ACHIEVEMENT_028",
+      "defaultvalue": 0,
+      "displayName": "スシマスター",
+      "hidden": 0,
+      "description": "コンボをすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/463aca9e8857ab66c529b3aefdd0d3e537440f32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/85ce6dc3adb2ba4d3085a3f312862bd3e0d7085e.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "ACHIEVEMENT_029",
+      "defaultvalue": 0,
+      "displayName": "見慣れたモヒカン",
+      "hidden": 0,
+      "description": "ゼッド戦 モヒカンを計15回避ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/92e90a4352185e95476b5e54dfbd115bc212299f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/4e135ec4ab28bb035d6e8ee236b589532bc4b74b.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "ACHIEVEMENT_030",
+      "defaultvalue": 0,
+      "displayName": "崖っぷち生還記念",
+      "hidden": 0,
+      "description": "ビッケ戦 船べりから間一髪生還した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/2ddc3cbf047e1d98a26c91056c4a420713ed0b0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/f906b82c0cffc33c0b66e1cc8581f3b51cd0ca82.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "ACHIEVEMENT_031",
+      "defaultvalue": 0,
+      "displayName": "サードアイ",
+      "hidden": 0,
+      "description": "マリスカ戦 シャボン攻撃をすべてかわした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/2a064137befc0cd6164e5b86b2dfd19661211fe7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/f81e7e8bd4a99eec7c7eaa9c6a9c7efd76e95717.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "ACHIEVEMENT_032",
+      "defaultvalue": 0,
+      "displayName": "瀬戸際UFOフィニッシュ",
+      "hidden": 0,
+      "description": "ジョーズィー戦 残り10秒以内で止めを刺した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/93665d2356cfcf369bc1bf56a171961b097dd730.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/809b0e1c914150d14fce808470081eacdd34cba9.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ACHIEVEMENT_033",
+      "defaultvalue": 0,
+      "displayName": "エレファントトレーナー",
+      "hidden": 0,
+      "description": "ルイス戦 計10回のツバゼリに勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/7077fbb44e03ccd8d3c7c107edd86c78fb92a7f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/eca41e787828c88d924dc19f4831dfecf0766eb4.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACHIEVEMENT_034",
+      "defaultvalue": 0,
+      "displayName": "指きりげんまん",
+      "hidden": 0,
+      "description": "キラビリー戦 計20本の指を切った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/3044065ad86bf2d5676ac88d1fa80d9ebdc11e1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/90fd81904add6acb1a9c5b15d9411ed11484dd67.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "ACHIEVEMENT_035",
+      "defaultvalue": 0,
+      "displayName": "ライフガード",
+      "hidden": 0,
+      "description": "プロローグステージ すべての生存者を救出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/b0b914cfad324b5a85d6ec859dd86aeabb15fb97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/a42172000707ba62056ef4a317865eb0d111ee27.jpg",
+      "percent": "88.0"
+    },
+    {
+      "name": "ACHIEVEMENT_036",
+      "defaultvalue": 0,
+      "displayName": "非行少女誕生",
+      "hidden": 0,
+      "description": "オブジェクトを計300個壊した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/8810ad0d6290684f6ed4467aecc1a18d6ec4a08c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/34210c307e84ad2a15d75d22eeb946270ded414c.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "ACHIEVEMENT_037",
+      "defaultvalue": 0,
+      "displayName": "守銭奴レーサー",
+      "hidden": 0,
+      "description": "Stage2 屋上チェーンソーダッシュで全コインゲット",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/607a19c1ba48126233bd612e879f3a53133c435f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/9a13a213dfec20835b257af31c59002e32a86dde.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_038",
+      "defaultvalue": 0,
+      "displayName": "刈り取り伝説",
+      "hidden": 0,
+      "description": "Stage3 コンバインで最初の畑の草を全て刈り取った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/8b1f688ec5973525e8f56e084c045c45896c9f0d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/54be3299c3eb4f2cea52f323877691276291d77c.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "ACHIEVEMENT_039",
+      "defaultvalue": 0,
+      "displayName": "高所作業員",
+      "hidden": 0,
+      "description": "Stage4 ビル登りゲームで弾を撃たなかった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/5d892f1995c99a647899d1f92fbef425aa5bd11c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/00f3199ee8377738ccda263f915c5bc1fa0519d2.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "ACHIEVEMENT_040",
+      "defaultvalue": 0,
+      "displayName": "妹ったらほっとけないわ！",
+      "hidden": 0,
+      "description": "Stage5 ロザリンドの鉄球にあたらずクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/b3f570dd4a9ed170fdd00da30e542a2ea4bba828.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/5a7bccb2c06c5533a7366aca5b7ad6f74d74b171.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACHIEVEMENT_041",
+      "defaultvalue": 0,
+      "displayName": "人間廃車工場",
+      "hidden": 0,
+      "description": "Stage6 全てのキルカー連続成功",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/d67bdf5fdd1cbd3538a5d76adc9f847df0cebd3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/317e328635f2c94e16dd9127fb9febf11be54bd1.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ACHIEVEMENT_042",
+      "defaultvalue": 0,
+      "displayName": "スーパールーキーガール",
+      "hidden": 0,
+      "description": "プロローグステージ パパのクリアタイムを抜いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/dea5def0b0ba41ac7edc79fdeac7fc2d3123d317.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/25b861263b2deae12a3452d643686bd909f50059.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "ACHIEVEMENT_043",
+      "defaultvalue": 0,
+      "displayName": "スーパーパンクガール",
+      "hidden": 0,
+      "description": "Stage1 パパのクリアタイムを抜いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/7771a1c5ff665918ac66a6831d4ac934dd2ad11d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/01cf6017bf38030b019e2e0decd8ae73b7072e10.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "ACHIEVEMENT_044",
+      "defaultvalue": 0,
+      "displayName": "スーパーバイキングガール",
+      "hidden": 0,
+      "description": "Stage2 パパのクリアタイムを抜いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/e47f6a98ad138d97b1f18e502584939ab296e3a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/ea1c73dba301eba5279a0a8f43db73803249fb5a.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACHIEVEMENT_045",
+      "defaultvalue": 0,
+      "displayName": "スーパーサイケデリックガール",
+      "hidden": 0,
+      "description": "Stage3 パパのクリアタイムを抜いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/77e8452316a35af2bfdd677c303a45629bdc2907.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/a72196dd34ef4ed195780ad787bfe2f6870dc74f.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ACHIEVEMENT_046",
+      "defaultvalue": 0,
+      "displayName": "スーパーファンキーガール",
+      "hidden": 0,
+      "description": "Stage4 パパのクリアタイムを抜いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/13a54032e82edd814c424285bae35d889e0a07c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/3f422776ada66b05220f71b81246ff470fab343e.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_047",
+      "defaultvalue": 0,
+      "displayName": "スーパーロッカーガール",
+      "hidden": 0,
+      "description": "Stage5 パパのクリアタイムを抜いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/cfef03f803cd0fa555d1f43050d4eba99a983cd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/22a869ec47cda784201b0d3e46640368bc4412ed.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACHIEVEMENT_048",
+      "defaultvalue": 0,
+      "displayName": "スーパーゾンビハンター",
+      "hidden": 0,
+      "description": "Stage6 パパのクリアタイムを抜いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/27b9f841e9a4b0724b8679b376ca566aaa30be4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/746ee506cf431a5bf130d13827b9e372d03051b2.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "ACHIEVEMENT_049",
+      "defaultvalue": 0,
+      "displayName": "ハッピーバースデー！おめでとう",
+      "hidden": 0,
+      "description": "ハッピーエンドをみた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/adb4c32dd86138b65571c09bc458451de2a29aac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/9317712817fb145540c9de4a43e85462600c3534.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ACHIEVEMENT_050",
+      "defaultvalue": 0,
+      "displayName": "恐怖のハッピーバースデー",
+      "hidden": 0,
+      "description": "バッドエンドをみた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/db1e308c9b29bf62aad215975ed77be9e6c95542.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2658450/3c8dbc725f905d7406f68334be76b1ddeab9bc31.jpg",
+      "percent": "22.6"
+    }
+  ]
+}

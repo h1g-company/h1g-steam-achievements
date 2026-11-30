@@ -1,0 +1,458 @@
+{
+  "appid": 3029540,
+  "wiki": "gbtw_ja",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "GBTW_ACH_2407_QUEST_1",
+      "defaultvalue": 0,
+      "displayName": "艦船設計者(ビギナー)",
+      "hidden": 0,
+      "description": "軍艦進水回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/e88bd1353210ab152b40d75a2869b5479160a746.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/16acb6e1883b87e043c8afa816a308e0bb0ebd48.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_2",
+      "defaultvalue": 0,
+      "displayName": "艦船設計者(ベテラン)",
+      "hidden": 0,
+      "description": "軍艦進水回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/52a4ea32f133af30270fe1c5d29adead2a371358.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/97e7d372a71ced708af18a51c23bbb78bc9ea119.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_3",
+      "defaultvalue": 0,
+      "displayName": "艦船設計者(エリート)",
+      "hidden": 0,
+      "description": "軍艦進水回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/365f04f57697166170717df78b3fa0c1a95d1f2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/ffaf6c5175f932c386212a23c387d1717a688bbc.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_4",
+      "defaultvalue": 0,
+      "displayName": "新入り戦略家",
+      "hidden": 0,
+      "description": "アルマダ艦隊の撃退に挑戦",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/10be3ec03897e939fd58431367c6c6411c2be783.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/70429aaa131d3b7f379a1291e4861fb3b02912bf.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_5",
+      "defaultvalue": 0,
+      "displayName": "ベテラン戦略家",
+      "hidden": 0,
+      "description": "アルマダ艦隊の撃退に挑戦",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/5192f0c97e707005ece8b228b90bd83c51eca76e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/910c8dc324fbaf178d0ff533187daf5f484b43f4.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_6",
+      "defaultvalue": 0,
+      "displayName": "最強海軍提督",
+      "hidden": 0,
+      "description": "アルマダ艦隊の撃退に挑戦",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/1401495d4e6a81693498039a92fd4c300528171b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/c4093e762b6e0352750ee8d6cce3be3f95e721ce.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_7",
+      "defaultvalue": 0,
+      "displayName": "エンジニア(ビギナー)",
+      "hidden": 0,
+      "description": "機甲師団生産",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/04575830a0d072b683745232124f22d5bd2fdf42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/66f0592e346c7939819728c9539bf6ebe260d5ae.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_8",
+      "defaultvalue": 0,
+      "displayName": "エンジニア(ベテラン)",
+      "hidden": 0,
+      "description": "機甲師団生産",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/c00d35257f51de0c23122a98bff617e4a124d825.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/cb761c9c2cacea96afaf205abeea310678f6623e.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_9",
+      "defaultvalue": 0,
+      "displayName": "エンジニア(エリート)",
+      "hidden": 0,
+      "description": "機甲師団生産",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/939fe3f5abdcd1c3a6ceddef41b8314b3569d664.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/ffd2e2a7ef8c2b01a4469b3eeabcc20cf2b2177c.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_10",
+      "defaultvalue": 0,
+      "displayName": "スパイ(ビギナー)",
+      "hidden": 0,
+      "description": "偵察回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/48cb0fca6e43a502cd4ffa066f01314b5bf1d118.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/be33ce5aa452e3659e2fd35dd91f9a927ffdb71d.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_11",
+      "defaultvalue": 0,
+      "displayName": "スパイ(ベテラン)",
+      "hidden": 0,
+      "description": "偵察回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/9ca693b4b6bd189cea7babc2e4b3d8ff68fcaa39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/87e684d52aec31c6b9fceed6a1c7560e2a6678d0.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_12",
+      "defaultvalue": 0,
+      "displayName": "スパイ(エリート)",
+      "hidden": 0,
+      "description": "偵察回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/1a97f29fd4b0dc727d692aaeb675272487e070fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/8d557860cc6cd728a11499d0405dc7a038725e75.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_13",
+      "defaultvalue": 0,
+      "displayName": "装備開発者",
+      "hidden": 0,
+      "description": "装備製作回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/7daabd8cce1a7847033dbaaf56e48144f1cc281f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/2ea3e33c29037b2269262902c07fef5025b41d8d.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_14",
+      "defaultvalue": 0,
+      "displayName": "上級装備開発者",
+      "hidden": 0,
+      "description": "装備製作回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/c933e17af3f32a2516bfd1480b521db0b70fece4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/f74cd5a42e511a5f0869e0c22dd21756c31542f9.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_15",
+      "defaultvalue": 0,
+      "displayName": "装備開発マスター",
+      "hidden": 0,
+      "description": "装備製作回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/c9ac47c647a824638c2026a7a49394a775257f59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/fafa2caaf4c6f0284996d87638aa7933e6485c00.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_16",
+      "defaultvalue": 0,
+      "displayName": "装備研究者",
+      "hidden": 0,
+      "description": "装備強化回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/31bcb1e1d87d8adedd002d640b066339b15b044e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/60cbe4a52258a0818a0751b7ba992ecc728714a0.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_17",
+      "defaultvalue": 0,
+      "displayName": "上級装備研究者",
+      "hidden": 0,
+      "description": "装備強化回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/83bdc8996ca4066b30dd3943b2f729921c57c0c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/cbc4ed04d721c47874e56ff2aeb1f03d63fb89a8.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_18",
+      "defaultvalue": 0,
+      "displayName": "装備研究マスター",
+      "hidden": 0,
+      "description": "装備強化回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/fd5e0a380db5f68661583b2315ab2da52b74f285.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/db9b754a3cb07f7c98e5d85e08bccf4607a62510.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_19",
+      "defaultvalue": 0,
+      "displayName": "補給輸送士官",
+      "hidden": 0,
+      "description": "貿易出航回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/71a0005eb43e1d0b3c88d58b7a7184162dc3e7ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/9aedbc6b894d2cfd5e40c16b9af23601f113f17c.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_20",
+      "defaultvalue": 0,
+      "displayName": "航海士",
+      "hidden": 0,
+      "description": "貿易出航回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/2fbbf7b938a2937ef5a7fe30b1584d8125330817.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/6337805ab432e5ec0e50b8d8fe447dd3825215ad.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_21",
+      "defaultvalue": 0,
+      "displayName": "豪商",
+      "hidden": 0,
+      "description": "貿易出航回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/e3109542a2f96c3ac4239851309d45d3af63d212.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/200d1492a72efbbad805d9f826237579bb434e7e.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_22",
+      "defaultvalue": 0,
+      "displayName": "技術の始まり",
+      "hidden": 0,
+      "description": "研究回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/e50abeecf1de810a6f10391e925e07690588de77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/61308c0069e4d1561c3fbfb5bff6707d6a17ed24.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_23",
+      "defaultvalue": 0,
+      "displayName": "技術の発展",
+      "hidden": 0,
+      "description": "研究回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/0ad2d1b82bfcbdfd5a4241d18f4c67f581c30a38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/94d033ca7be304bb1c78a5a95c185cb1695d5514.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_24",
+      "defaultvalue": 0,
+      "displayName": "最高の技術者",
+      "hidden": 0,
+      "description": "研究回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/62a053efc7a47f6d284544e5ae9e86a196bde41f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/63d0d32cc30baf5fad1f2ddb0bb40df3ace496f6.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_25",
+      "defaultvalue": 0,
+      "displayName": "新入りパイロット",
+      "hidden": 0,
+      "description": "ガンシップ生産",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/3f4afd3daab8def4e9cd95fa88e03c0c843c6da2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/6df34501ee902d7ace3c2c30a7be545ac98f096c.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_26",
+      "defaultvalue": 0,
+      "displayName": "ベテランパイロット",
+      "hidden": 0,
+      "description": "ガンシップ生産",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/c1286f69229c7fc331e10c4e572e7f16da86267c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/480b4b5870c078017086b97a90062728d1dca17a.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_27",
+      "defaultvalue": 0,
+      "displayName": "トップガン",
+      "hidden": 0,
+      "description": "ガンシップ生産",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/83b0d80c696e23677034ac0e43b2b4d916430548.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/91f05feee09155c85ae91ccf57076f692bb9a7d8.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_28",
+      "defaultvalue": 0,
+      "displayName": "新入りガンシップエンジニア",
+      "hidden": 0,
+      "description": "ガンシップアップグレード",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/28db5bd78587e370d25624c42a0743d1a9b2c268.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/a683e3d2561b088466d7326754a72d3a0a4e3762.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_29",
+      "defaultvalue": 0,
+      "displayName": "ベテランガンシップエンジニア",
+      "hidden": 0,
+      "description": "ガンシップアップグレード",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/8f82142ec25e3df3c1a167d93dc4c9a338f42f49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/6909b0b21e70bf4e2d6ecb7c569b745042817611.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_30",
+      "defaultvalue": 0,
+      "displayName": "ガンシップの職人",
+      "hidden": 0,
+      "description": "ガンシップアップグレード",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/139782ec9f92931dc07ff63288deca34f2cc2b95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/2b61c2cb7947ee865a707953d8bd7608e28b679e.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_34",
+      "defaultvalue": 0,
+      "displayName": "小隊長級指揮官",
+      "hidden": 0,
+      "description": "英雄1個獲得(ランク関係なし)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/cd39d6c09b5aa31321d4346e76d00ee15a2572d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/474ea67bc37355d04c744507f7b5d5d4a226434a.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_35",
+      "defaultvalue": 0,
+      "displayName": "中隊長級指揮官",
+      "hidden": 0,
+      "description": "英雄3個獲得(ランク関係なし)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/406622258f93827507334087c78e182e61e5e074.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/bbcdf0b47efbede9b928c83bbb65c7697e51a154.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_36",
+      "defaultvalue": 0,
+      "displayName": "大君の提督",
+      "hidden": 0,
+      "description": "英雄10個獲得(ランク関係なし)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/1acac1eb0db66708a2772d27d86f530dbcea11b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/72c5a32c26239274dd53e7500b8a3d9d9a71f09a.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_37",
+      "defaultvalue": 0,
+      "displayName": "防御指揮訓練",
+      "hidden": 0,
+      "description": "フォートレスウェーブ30回達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/e1a43737ccae8721d217e6c477ef2896a400430a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/beb02502a8e429d9a77dab06201d04ced42eb4ee.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_38",
+      "defaultvalue": 0,
+      "displayName": "防御指揮官の任官",
+      "hidden": 0,
+      "description": "フォートレスウェーブ50回達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/25c7180a62d9e87913a09dfcbab66fc3414d52a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/1ada41aa098a7064e7ec2ecb552e0f49bb21f61e.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_39",
+      "defaultvalue": 0,
+      "displayName": "天下無双の防御名将",
+      "hidden": 0,
+      "description": "フォートレスウェーブ100回達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/08823b1c90f295cada17fe788294412c1ea45f1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/6cdc6ad171d3c026dbcdf97ec30d79148b72c82b.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_40",
+      "defaultvalue": 0,
+      "displayName": "連合研究員",
+      "hidden": 0,
+      "description": "連合研究に資源支援回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/8b917408c34c5d0d1a8b5ef22a2c37d49f3ace5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/fa41819a93d24f3324b75615d870283232e26ba5.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_41",
+      "defaultvalue": 0,
+      "displayName": "連合の首席研究員",
+      "hidden": 0,
+      "description": "連合研究に資源支援回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/87a83b2fe690652d3633852c20182e3c88e925ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/022201770b8a9a9cd4b942766578921cc06d69e0.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_42",
+      "defaultvalue": 0,
+      "displayName": "連合の最高の頭脳",
+      "hidden": 0,
+      "description": "連合研究における資源支援の回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/0b87052990c99386bf15c4249cef6755c40127b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/031e9dbc6895c0565d6d9b929134100fab7eac02.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_43",
+      "defaultvalue": 0,
+      "displayName": "特殊戦団専門家ファイター",
+      "hidden": 0,
+      "description": "特殊戦団で空襲試行回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/472f0f0e6b0f5e07559a843e5ec9f5cb4a002461.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/bab7bc0cc790361e6d4dfdc656a98ccb634ff1d6.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_44",
+      "defaultvalue": 0,
+      "displayName": "特殊戦団専門打撃技術",
+      "hidden": 0,
+      "description": "特殊戦団で空襲試行回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/896bc46feedd94dd007aaf158223495be5dcb150.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/8c4ff66a1e80752fdf1559fab35dd10aca25debd.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_45",
+      "defaultvalue": 0,
+      "displayName": "連合編隊指揮官",
+      "hidden": 0,
+      "description": "特殊戦団で空襲試行回数",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/705039b1e035fcccbac8671f1e9c915477dbee95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/633b75695a9220fa14a42d84f02d96df7a3fa6ab.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_46",
+      "defaultvalue": 0,
+      "displayName": "空中戦ファイター",
+      "hidden": 0,
+      "description": "スカイエースステージプレイ成功",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/e58bb21a29e2b29e0d3bd3ec12d72cdad8b044f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/ef30c5afb42ceca1ce2da5bdb06209b9834aba04.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_47",
+      "defaultvalue": 0,
+      "displayName": "空中戦編隊長",
+      "hidden": 0,
+      "description": "スカイエースステージプレイ成功",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/8f4f274fc568ca088a278bd72f648cfe3288b441.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/b276164c4f949d9eb6955121cb1455091f849295.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "GBTW_ACH_2407_QUEST_48",
+      "defaultvalue": 0,
+      "displayName": "蒼天での恐怖",
+      "hidden": 0,
+      "description": "スカイエースステージプレイ成功",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/1231b4453d9d330f692143dea3080157c5d8b4fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/e0f9e5200e4a4c23fac28a54a690ddac6e4d86a3.jpg",
+      "percent": "10.6"
+    }
+  ]
+}

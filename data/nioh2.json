@@ -1,0 +1,888 @@
+{
+  "appid": 1325200,
+  "wiki": "nioh2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "仁王",
+      "hidden": 0,
+      "description": "全ての実績を解除した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/9ead6e8ee77b0a1332dde250484ea501e8cf9a4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "TROPHY_ACHIEVE_LEVEL_A",
+      "defaultvalue": 0,
+      "displayName": "侍の始まり",
+      "hidden": 0,
+      "description": "レベル10に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/3eea92555cdb2beb9c0ea79fa83a9d4099b520f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "70.2"
+    },
+    {
+      "name": "TROPHY_ACHIEVE_LEVEL_B",
+      "defaultvalue": 0,
+      "displayName": "一廉の侍",
+      "hidden": 0,
+      "description": "レベル100に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/f5b002b6612f3a39beae02263c64a3bdd474ddfa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "TROPHY_MISSION_01",
+      "defaultvalue": 0,
+      "displayName": "夢の始まり",
+      "hidden": 0,
+      "description": "藤吉郎と相棒になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/d525f280826c31eca24874c9437a1385bc953ed7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "72.9"
+    },
+    {
+      "name": "TROPHY_MISSION_02",
+      "defaultvalue": 0,
+      "displayName": "霹靂たる功名",
+      "hidden": 0,
+      "description": "今川義元を討ち取り、侍に取り立てられた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/269c582dbf86d93aa9304d0a3c06bf8d3baaa7fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "53.8"
+    },
+    {
+      "name": "TROPHY_MISSION_03",
+      "defaultvalue": 0,
+      "displayName": "秀吉の名",
+      "hidden": 0,
+      "description": "藤吉郎と二人で一つの名を名乗ることにした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/f88dad34c207f9b2fdfcaf7214db2c2a14fc3295.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "TROPHY_MISSION_04",
+      "defaultvalue": 0,
+      "displayName": "違えし道",
+      "hidden": 0,
+      "description": "藤吉郎と袂を分かった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/94c9fc3cc7eca2c6327e2b9437bc4778288e2cb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "TROPHY_MISSION_05",
+      "defaultvalue": 0,
+      "displayName": "夢の代償",
+      "hidden": 0,
+      "description": "藤吉郎を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/bac3d08eb1f9723650dae5331ed58cd45e403fc3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "TROPHY_MISSION_06",
+      "defaultvalue": 0,
+      "displayName": "母と子",
+      "hidden": 0,
+      "description": "中陰の間で母と再会した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/d782fd09b9af602d9f27e967acbdba32e2d25c4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "TROPHY_MISSION_07",
+      "defaultvalue": 0,
+      "displayName": "定め",
+      "hidden": 0,
+      "description": "最後の定めを果たした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/dd751d0af44a813e70fb6da2261668b5c9e3a254.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "TROPHY_MISSION_08",
+      "defaultvalue": 0,
+      "displayName": "夢のまた夢",
+      "hidden": 0,
+      "description": "中陰の間から旅立つ藤吉郎を見送った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/19e89178781b63ca281cd367e55f2ebe348785d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "31.5"
+    },
+    {
+      "name": "TROPHY_SPIRIT_WEAPON_MAX",
+      "defaultvalue": 0,
+      "displayName": "妖怪武器の心",
+      "hidden": 0,
+      "description": "妖怪武器の５段階目の思念を聞いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/5ad44b322765a4205b40807e110ceeb14bc30bc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_KATANA",
+      "defaultvalue": 0,
+      "displayName": "刀を極めし者",
+      "hidden": 0,
+      "description": "刀の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/44dca9bd2e8b3d3723701e31629ec703745b17bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_NITOU",
+      "defaultvalue": 0,
+      "displayName": "二刀を極めし者",
+      "hidden": 0,
+      "description": "二刀の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/f97de41dfe006f0a9d8e13d63350e2ce05efc51d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_YARI",
+      "defaultvalue": 0,
+      "displayName": "槍を極めし者",
+      "hidden": 0,
+      "description": "槍の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/cddf6d2cb6faac7cf430680946b922a26e27aec7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_ONO",
+      "defaultvalue": 0,
+      "displayName": "斧を極めし者",
+      "hidden": 0,
+      "description": "斧の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/d436e895b05003beec612596d793b6383fa6f778.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_KAMA",
+      "defaultvalue": 0,
+      "displayName": "鎖鎌を極めし者",
+      "hidden": 0,
+      "description": "鎖鎌の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/ecb1438f307cacc61449d6a8a7b8c7a3393db65b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_ODACHI",
+      "defaultvalue": 0,
+      "displayName": "大太刀を極めし者",
+      "hidden": 0,
+      "description": "大太刀の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/486f72ef4e52cd716ae3ae9439882ad3a499f006.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_TONFA",
+      "defaultvalue": 0,
+      "displayName": "旋棍を極めし者",
+      "hidden": 0,
+      "description": "旋棍の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/d286de83cd65ad070e69bbee1452af5df71ce8ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_TEONO",
+      "defaultvalue": 0,
+      "displayName": "手斧を極めし者",
+      "hidden": 0,
+      "description": "手斧の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/659f2edbef9e1e47c3bff721d72e4f440c469e6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_NAGIGAMA",
+      "defaultvalue": 0,
+      "displayName": "薙刀鎌を極めし者",
+      "hidden": 0,
+      "description": "薙刀鎌の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/c9ec9f7bc88edee9786655917d652d49294969e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_NIN",
+      "defaultvalue": 0,
+      "displayName": "忍術を極めし者",
+      "hidden": 0,
+      "description": "忍術の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/ff69b43c9e87285c69aeef0fd6f8420f024ef397.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "TROPHY_SKILL_HIDDEN_ONMYOU",
+      "defaultvalue": 0,
+      "displayName": "陰陽術を極めし者",
+      "hidden": 0,
+      "description": "陰陽術の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/a5c5406b63b66a8f2a484ff25baa96feb60f08fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "TROPHY_SPIRIT_ACTION_ATTACK",
+      "defaultvalue": 0,
+      "displayName": "特技",
+      "hidden": 0,
+      "description": "特技・猛、特技・迅、特技・幻のそれぞれで５回ずつ大技への対抗に成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/a96841917c4cdd0b1b553b03d1b5f950b78c72c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "TROPHY_FIRST_FUSION",
+      "defaultvalue": 0,
+      "displayName": "魂合わせ",
+      "hidden": 0,
+      "description": "魂合わせを行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b37546f45f1568a563b3cccac54d31d077667a16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "40.8"
+    },
+    {
+      "name": "TROPHY_FIRST_FORGING",
+      "defaultvalue": 0,
+      "displayName": "新たな名品との出会い",
+      "hidden": 0,
+      "description": "鍛造を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/1474d25bb14b1d64186359c5397f81e21a6aa822.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "TROPHY_FIRST_REMODELING",
+      "defaultvalue": 0,
+      "displayName": "改造",
+      "hidden": 0,
+      "description": "改造を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/454f51178baa134d0fd260e74a150a6ee31787ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "TROPHY_APPRAISAL_TEASET",
+      "defaultvalue": 0,
+      "displayName": "数寄者",
+      "hidden": 0,
+      "description": "茶器を５０回鑑定した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/c2bf4bf70ab6828965e765de6665c10718ae7992.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "TROPHY_FIRST_SET_KAKEJIKU",
+      "defaultvalue": 0,
+      "displayName": "書に親しむ者",
+      "hidden": 0,
+      "description": "庵に書の掛け軸を設定した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/e4b4634fbbc7f22a1c6d154f1cfb7f101e94c377.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "TROPHY_FIRST_KODAMA_SHOP",
+      "defaultvalue": 0,
+      "displayName": "木霊のガラクタ市",
+      "hidden": 0,
+      "description": "木霊のガラクタ市を利用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/695fedd917a8511673a7bf335fbbbfbab2159138.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "57.2"
+    },
+    {
+      "name": "TROPHY_ACHIEVE_COOP",
+      "defaultvalue": 0,
+      "displayName": "共に歩みし者",
+      "hidden": 0,
+      "description": "常世同行・もしくは共闘可能なNPCとミッションを１０回クリアした。（義刃塚は除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/f55038dfb5ac8c698178491d7c3328b8db06e160.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "TROPHY_USE_GIJINDUKA",
+      "defaultvalue": 0,
+      "displayName": "義刃塚",
+      "hidden": 0,
+      "description": "義刃塚ですけびとを１０回招喚した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/2ea4a0ada3bdfdae75f1a802f874d8f65a562702.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "TROPHY_FIRST_OUMA",
+      "defaultvalue": 0,
+      "displayName": "黄昏の時を歩む者",
+      "hidden": 0,
+      "description": "初めて逢魔が時ミッションをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/8029bf71bcac8634581103e505c3e34a36c00636.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "TROPHY_FIRST_SPA",
+      "defaultvalue": 0,
+      "displayName": "湯の癒し",
+      "hidden": 0,
+      "description": "初めて温泉につかった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/262143daad7a393618aa9e2c48f03579bd75d1fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "62.3"
+    },
+    {
+      "name": "TROPHY_COMPLETE_SPA",
+      "defaultvalue": 0,
+      "displayName": "オンセン愛好家",
+      "hidden": 0,
+      "description": "全ての温泉に入った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/f411702d7bc60ed402f272496f2431429533d428.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "TROPHY_COMPLETE_ENEMY",
+      "defaultvalue": 0,
+      "displayName": "妖怪退治の専門家",
+      "hidden": 0,
+      "description": "全種類の妖怪を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/d00e1b3eacd95a1fc8d103ae8cce06e830d31e17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "TROPHY_COMPLETE_KODAMA",
+      "defaultvalue": 0,
+      "displayName": "木霊を導きし者",
+      "hidden": 0,
+      "description": "全ての木霊を回収した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/a39a51ac9e51ab0bd000a394c6a1812da989f6ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "TROPHY_COMPLETE_GUARDIAN",
+      "defaultvalue": 0,
+      "displayName": "守護する者達",
+      "hidden": 0,
+      "description": "全ての守護霊を得た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/f0c1b46abf3b47d6249bfddb9bf11b5baff84484.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "TROPHY_FIRST_SUDAMA_TRADE",
+      "defaultvalue": 0,
+      "displayName": "魑魅",
+      "hidden": 0,
+      "description": "初めて魑魅と交換した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/ec2b9af4745cf45327e7da9a4743336908755ed1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "56.9"
+    },
+    {
+      "name": "TROPHY_FIRST_GET_TAMASHIRO",
+      "defaultvalue": 0,
+      "displayName": "魂代",
+      "hidden": 0,
+      "description": "初めて魂代を得た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/ac06b658d22eb362d0cad1719295de25b1eb07e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "78.5"
+    },
+    {
+      "name": "TROPHY_KODAMA_TAMASHIRO",
+      "defaultvalue": 0,
+      "displayName": "木霊の魂代",
+      "hidden": 0,
+      "description": "木霊の魂代を得た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/f48f5f4c1dff7b70adfa598b5c777a3dff9f2b17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "TROPHY_COMPLETE_TAMASHIRO",
+      "defaultvalue": 0,
+      "displayName": "魂代を統べる者",
+      "hidden": 0,
+      "description": "全ての魂代を得た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/25e21bea5bc8466a86ee61e23b24c4d86608f503.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "TROPHY_TAMASHIRO_RANK",
+      "defaultvalue": 0,
+      "displayName": "魂重ね",
+      "hidden": 0,
+      "description": "いずれかの魂代をランク９にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b8a0b1c0f9742dd2d31af5fa002fb5edcd881c81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "TROPHY_COMPLETE_MAP_ITEM",
+      "defaultvalue": 0,
+      "displayName": "旅人",
+      "hidden": 0,
+      "description": "地図上の隠しアイテムを１０個見つけた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/21d4235cd6a89d7a77737c3c8a954bf1e2ca758f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "TROPHY_COMPLETE_TOKOYAMI",
+      "defaultvalue": 0,
+      "displayName": "常闇を許さぬ者",
+      "hidden": 0,
+      "description": "メインミッションの常闇をすべて晴らした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/e20fff823659459d29edece5b1d80ae1b35367b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "TROPHY_GOZUMEZU",
+      "defaultvalue": 0,
+      "displayName": "牛頭馬頭",
+      "hidden": 0,
+      "description": "一つのミッションで牛頭鬼・馬頭鬼の両方を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b90fc54d9ce36aaf40fcda0034eb9e90b6260da2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "59.9"
+    },
+    {
+      "name": "TROPHY_COMPLETE_KUSO",
+      "defaultvalue": 0,
+      "displayName": "糞玉皆伝",
+      "hidden": 0,
+      "description": "糞好きの竜之丞に気に入られ、製法書「蜷局蛇形兜」を貰った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/a017b25100fdf9925bcdd1159a1cdb30cd5754a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "TROPHY_COMPLETE_USURABI",
+      "defaultvalue": 0,
+      "displayName": "秘めたる想い",
+      "hidden": 0,
+      "description": "メインミッション「燃え落つ焔」で薄氷蝶にすべて触れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/c94b76c35c8d80b55d5bd031fe00b79086245633.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "TROPHY_COMPLETE_KUSABI",
+      "defaultvalue": 0,
+      "displayName": "浄化一掃",
+      "hidden": 0,
+      "description": "メインミッション「衝天の魔」で全てのアムリタ楔を破壊した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/165572dbea585ef1920f95d27aa5f80edc2641be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "TROPHY_SHIRAHEBI_STATUE",
+      "defaultvalue": 0,
+      "displayName": "白蛇信奉",
+      "hidden": 0,
+      "description": "メインミッション「蝮の神域」で白蛇像を破壊せずにボスを撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/1df46b161243fbd3d6549ae7004b67e2b783bd36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "TROPHY_COMPLETE_7YARI",
+      "defaultvalue": 0,
+      "displayName": "一騎当千",
+      "hidden": 0,
+      "description": "メインミッション「醍醐の花見」で七本槍をすべて倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/9ffad046dbc12aef7a7f33ae2c0d5141d3134906.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "TROPHY_COMPLETE_TATARIMOKKE",
+      "defaultvalue": 0,
+      "displayName": "鎧袖一触",
+      "hidden": 0,
+      "description": "メインミッション「退き口に待つもの」で道中のたたりもっけを全て撃退した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/c57e36dde897dc1c119ac8b0f23fdd359c4c6521.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "TROPHY_DEFEAT_CH1_GOZUKI",
+      "defaultvalue": 0,
+      "displayName": "果敢",
+      "hidden": 0,
+      "description": "メインミッション「桜禍の村」で牛頭鬼を撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/ffd733cdd6d2214c0ca834cba913766f07417e68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "60.3"
+    },
+    {
+      "name": "TROPHY_GYUKI_HIT_SEKI",
+      "defaultvalue": 0,
+      "displayName": "策士",
+      "hidden": 0,
+      "description": "メインミッション「滲みゆく覆水」で牛鬼に堰を直撃させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/33ebd5f94488ec2d9fcbf55554d178220467c11a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "TROPHY_COMPLETE_BELL",
+      "defaultvalue": 0,
+      "displayName": "万鐘の音",
+      "hidden": 0,
+      "description": "メインミッション「滅びの晩鐘」で全ての鐘を鳴らした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/730c19da2258ea52cd12508a947eecbdb39a70fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "TROPHY_DLC1_MISSION_01",
+      "defaultvalue": 0,
+      "displayName": "等しき光",
+      "hidden": 0,
+      "description": "「嵐凪ぐ笛声」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/a9beb325703321068784204f6ce71f82f5c73405.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "TROPHY_DLC1_MISSION_02",
+      "defaultvalue": 0,
+      "displayName": "託されし闘志",
+      "hidden": 0,
+      "description": "「人妖相克の果て」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/3cfb9aeaa92ec1b04309dda74b20720a1e75748f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "TROPHY_DLC1_MISSION_03",
+      "defaultvalue": 0,
+      "displayName": "鵺退治",
+      "hidden": 0,
+      "description": "「暗影蠢く鞍馬」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/e52d5114637d1bf848cbdc86792d303a7d7f5a9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "TROPHY_DLC1_COMPLETE_KODAMA",
+      "defaultvalue": 0,
+      "displayName": "源平合戦の導き手",
+      "hidden": 0,
+      "description": "「牛若戦記」の木霊を全て回収した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/c6183a1a733417798edb6e19e3ca36c59657673e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "TROPHY_DLC1_HIDDEN_SANSETSU",
+      "defaultvalue": 0,
+      "displayName": "仕込棍を極めし者",
+      "hidden": 0,
+      "description": "仕込棍の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/2617a896444788c35d2360ccc62b9b32dc1aed9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "TROPHY_DLC1_UTAHUDA_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "歌人の足跡",
+      "hidden": 0,
+      "description": "「西行の歌札」を全て集めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b1f56d00ae2bf036de0fd5baaf587d3df7dcbc6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "TROPHY_DLC1_COMPLETE_SPA",
+      "defaultvalue": 0,
+      "displayName": "秘湯愛好家",
+      "hidden": 0,
+      "description": "「牛若戦記」の全ての温泉に入った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/773e634edd81c89fc69e360234494078043d2744.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "TROPHY_DLC1_COMPLETE_BIG_BOW",
+      "defaultvalue": 0,
+      "displayName": "切り開く大矢",
+      "hidden": 0,
+      "description": "「嵐凪ぐ笛声」に設置されている大弓を全て使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/502f8a37edb728fcbe6b46d663e615cf62522d7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "TROPHY_DLC1_COMPLETE_GOLDEN_AMRITA",
+      "defaultvalue": 0,
+      "displayName": "許されざる輝き",
+      "hidden": 0,
+      "description": "「人妖相克の果て」の金山エリアで破壊できる黄金アムリタを150個破壊した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/02ef7f7995da719e588bfde6c821f7de061e5cd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "TROPHY_DLC1_KNOCK_OFF_YOSHITSUNE",
+      "defaultvalue": 0,
+      "displayName": "天狗挫き",
+      "hidden": 0,
+      "description": "「人妖相克の果て」の橋の欄干に乗った状態の義経を攻撃で叩き落とした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/6125f9302ed10d04ed18f23937a2ef6d475fa8dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "TROPHY_DLC1_EMAKI_CLEAR_10",
+      "defaultvalue": 0,
+      "displayName": "百鬼夜行を恐れぬ者",
+      "hidden": 0,
+      "description": "絵巻ミッションを10回クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/62185e3ab98a6edf66b66c699ca21046ae0c2d74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "TROPHY_DLC2_MISSION_01",
+      "defaultvalue": 0,
+      "displayName": "鬼凰相搏",
+      "hidden": 0,
+      "description": "「火中の涼音」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/042096d046f2a86d1744914c6ad44ba314e80d7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "TROPHY_DLC2_MISSION_02",
+      "defaultvalue": 0,
+      "displayName": "京を守る仁王",
+      "hidden": 0,
+      "description": "「妖巣の大門」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/5fd1b0177b4aec119c39951c5dc06d369b0b0ab8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "TROPHY_DLC2_MISSION_03",
+      "defaultvalue": 0,
+      "displayName": "為すべきこと",
+      "hidden": 0,
+      "description": "「大内裏地獄変」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/92f923afe57a4330ed2bb84805c9301732cd5a04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "TROPHY_DLC2_COMPLETE_KODAMA",
+      "defaultvalue": 0,
+      "displayName": "平安京の導き手",
+      "hidden": 0,
+      "description": "「平安京討魔伝」の木霊を全て回収した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/e2246bcebadd04d57391ba9b8595cd33ba7c53fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "TROPHY_DLC2_HIDDEN_TEKKOU",
+      "defaultvalue": 0,
+      "displayName": "手甲を極めし者",
+      "hidden": 0,
+      "description": "手甲の奥義スキルを会得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/db92723c183cb869837983acf97c197b8b3cc64d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "TROPHY_DLC2_GOMA_FIRE_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "大内裏を照らす焔",
+      "hidden": 0,
+      "description": "「大内裏地獄変」で全ての護摩の火を焚いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/e4d8635dabd282fe411a89566267395899425369.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "TROPHY_DLC2_COMPLETE_SPA",
+      "defaultvalue": 0,
+      "displayName": "名湯訪問者",
+      "hidden": 0,
+      "description": "「平安京討魔伝」の全ての温泉に入った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/0866dfd2707df22ba7c22ba5d7e7a5c225fde601.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "TROPHY_DLC2_MISSION_04",
+      "defaultvalue": 0,
+      "displayName": "超忍に認められし者",
+      "hidden": 0,
+      "description": "「龍の一族」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/4840898652f230dc9c1c6233f85cc3c064691d1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "TROPHY_DLC2_TSUCHIGUMO",
+      "defaultvalue": 0,
+      "displayName": "土蜘蛛滅却",
+      "hidden": 0,
+      "description": "揃え効果「龍の忍者」を持つ装備を一つ以上装備して、土蜘蛛を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/1d5588af27a501deae9aaf12f74bbfe423c23e63.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "TROPHY_DLC2_OBOROGURUMA_AMRITA",
+      "defaultvalue": 0,
+      "displayName": "簾内の輝き",
+      "hidden": 0,
+      "description": "朧車の屋形からアムリタ結晶を10回以上出現させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/bf596911d5c051063528106281c6ee14c3312075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "TROPHY_DLC2_COMPLETE_NANGYOU",
+      "defaultvalue": 0,
+      "displayName": "難行に挑みし者",
+      "hidden": 0,
+      "description": "難行の石の達成度を100％にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/21027997d431c71a02fbd74608cb14ea46b10c8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "TROPHY_DLC3_MISSION_01",
+      "defaultvalue": 0,
+      "displayName": "因業の嚆矢",
+      "hidden": 0,
+      "description": "「太初の鬼」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/c2e415535bfcb5744673068526c49e0a182ca5e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "TROPHY_DLC3_MISSION_02",
+      "defaultvalue": 0,
+      "displayName": "人と和する夢",
+      "hidden": 0,
+      "description": "「見果てぬ夢」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b58e9905419b2105dd1431f4f1bbd0fea4f2e0a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "TROPHY_DLC3_COMPLETE_KODAMA",
+      "defaultvalue": 0,
+      "displayName": "太初の導き手",
+      "hidden": 0,
+      "description": "「太初の侍秘史」の木霊を全て回収した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/148a65cbb39b0a39279272d4dbf9cf11f2dde4fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "TROPHY_DLC3_SHINSUI",
+      "defaultvalue": 0,
+      "displayName": "あやかし祓いの樽",
+      "hidden": 0,
+      "description": "「太初の鬼」で神水の樽を使って敵の気力を削った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/6289e8fea5aa49d663e4fadfdeea5d77c719816d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "TROPHY_DLC3_MISSION_03",
+      "defaultvalue": 0,
+      "displayName": "危険を呼ぶ芳香",
+      "hidden": 0,
+      "description": "「誘われし古妖」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/3f2706aab4e0046885139536c3d4d91304636f07.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "TROPHY_DLC3_COMPLETE_SPA",
+      "defaultvalue": 0,
+      "displayName": "湯巡り道楽",
+      "hidden": 0,
+      "description": "「太初の侍秘史」の全ての温泉に入った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/9c5b9c219642138ce2028fa9d3148842c86b47b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "TROPHY_DLC3_MUJINA_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "共存共栄",
+      "hidden": 0,
+      "description": "「見果てぬ夢」にいるムジナを全て助けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/1a1ad9e02a8ffb1955aa87e59a9c3cd39a08b82f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "TROPHY_DLC3_SHIKI_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "荒ぶる鬼の巣窟",
+      "hidden": 0,
+      "description": "「見果てぬ夢」の四鬼を全て倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/38e129b03030f30e896b085df081d00f539bd957.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "TROPHY_DLC3_MISSION_04",
+      "defaultvalue": 0,
+      "displayName": "至強への道",
+      "hidden": 0,
+      "description": "難易度「修羅の夢路」以上で「人妖手合」をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/6fb79f074009f36576d9b39115144f3d68db50bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "TROPHY_DLC3_FUDE_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "厚き弔い",
+      "hidden": 0,
+      "description": "「鎮魂の梵字」で大師流の筆を全て回収した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/cba8608cf5a0729bca6d2e7349f2b6ba8bec1c90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "TROPHY_DLC3_COMPLETE_SUB92_GIJINDUKA",
+      "defaultvalue": 0,
+      "displayName": "在りし日の旅路",
+      "hidden": 0,
+      "description": "「懐かしき輝き」で義刃塚から藤吉郎、源義経、源頼光の助力を得た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b6644ca909b64d09c22a4e3beb3ebab59bada862.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1325200/b48e21762d11c2f721be09654335da1b9e28acee.jpg",
+      "percent": "5.7"
+    }
+  ]
+}

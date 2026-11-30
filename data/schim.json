@@ -1,0 +1,244 @@
+{
+  "appid": 1519710,
+  "wiki": "schim",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "250_car_interact",
+      "defaultvalue": 0,
+      "displayName": "ブッブー！",
+      "hidden": 0,
+      "description": "クラクションを250回ならす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/84e9f8ef8b070eda5f1c588d06cc000da3bfc195.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/84e9f8ef8b070eda5f1c588d06cc000da3bfc195.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "1000_shadows",
+      "defaultvalue": 0,
+      "displayName": "影踏み",
+      "hidden": 0,
+      "description": "1,000回、影におじゃまする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/d3295c41a8dd366411ea9e114177123946832550.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/d3295c41a8dd366411ea9e114177123946832550.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "100_litter_interact",
+      "defaultvalue": 0,
+      "displayName": "ポイ捨てマスター",
+      "hidden": 0,
+      "description": "100回ポイ捨てする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/f6f70fafde27f938d61eef95bb04604731edf387.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/f6f70fafde27f938d61eef95bb04604731edf387.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "50_watersplashes",
+      "defaultvalue": 0,
+      "displayName": "ざっぶ～ん！",
+      "hidden": 0,
+      "description": "水に50回飛び込む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/29736c6fdec295f79be0da47e80a806452e1bd0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/29736c6fdec295f79be0da47e80a806452e1bd0a.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "reunited",
+      "defaultvalue": 0,
+      "displayName": "新しいはじまり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/13172744cf3fc45513c69f0b453acab09eb9ea98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/13172744cf3fc45513c69f0b453acab09eb9ea98.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "on_your_own",
+      "defaultvalue": 0,
+      "displayName": "ひとりぼっち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/e5c400d0592af816c0f37ee88ad854d41a14c0a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/e5c400d0592af816c0f37ee88ad854d41a14c0a9.jpg",
+      "percent": "74.8"
+    },
+    {
+      "name": "big_schim_interact",
+      "defaultvalue": 0,
+      "displayName": "(◎_◎)",
+      "hidden": 0,
+      "description": "大きなスキムとふれあう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/d7ee367ef3b73a229ab5500f63729da690669bcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/d7ee367ef3b73a229ab5500f63729da690669bcd.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "box_of_chocolates",
+      "defaultvalue": 0,
+      "displayName": "味は食べてからのお楽しみ",
+      "hidden": 0,
+      "description": "大人になる前に箱入りチョコレートを見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/fe943d7fef209e3f875a602ecd2dc84227709d7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/fe943d7fef209e3f875a602ecd2dc84227709d7c.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "bye_garden",
+      "defaultvalue": 0,
+      "displayName": "遊んでくれてありがと！",
+      "hidden": 0,
+      "description": "裏庭でみんなに手を振ってさよならする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/5c4991d2911c3043ffd84e1a7f45aa46a405293a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/5c4991d2911c3043ffd84e1a7f45aa46a405293a.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "100_meter_slide",
+      "defaultvalue": 0,
+      "displayName": "すいすい～",
+      "hidden": 0,
+      "description": "合計100メートルすべる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/3f56bf806f7f73c12f96ce1e9043672355dca31e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/3f56bf806f7f73c12f96ce1e9043672355dca31e.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "50_animal_interact",
+      "defaultvalue": 0,
+      "displayName": "アニマルトレーナー",
+      "hidden": 0,
+      "description": "動物に50回、インタラクトする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/db4ef6c7920e4f70773f41112d3be1598e254b4c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/db4ef6c7920e4f70773f41112d3be1598e254b4c.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "all_collectables",
+      "defaultvalue": 0,
+      "displayName": "コレクター",
+      "hidden": 0,
+      "description": "迷子のスキムを全員持ち主に再会させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/fde25f9496690e01b700951ac2a2672c179fd471.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/fde25f9496690e01b700951ac2a2672c179fd471.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "turn_on_light",
+      "defaultvalue": 0,
+      "displayName": "光あれ！",
+      "hidden": 0,
+      "description": "明かりをつける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/bee564c86feb813b291d09e925b1ce822c570ab1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/bee564c86feb813b291d09e925b1ce822c570ab1.jpg",
+      "percent": "59.7"
+    },
+    {
+      "name": "zero_death_escape",
+      "defaultvalue": 0,
+      "displayName": "アンタッチャブル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/c15ac3bfce29ba65e16840228a6f467dc84ad8bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/c15ac3bfce29ba65e16840228a6f467dc84ad8bc.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "checked_in_everywhere",
+      "defaultvalue": 0,
+      "displayName": "駅めぐり",
+      "hidden": 0,
+      "description": "すべての駅の改札を通る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/4c5d49bd9dde7fe0a92cb07f172983c321abe9ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/4c5d49bd9dde7fe0a92cb07f172983c321abe9ed.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "500_travelling",
+      "defaultvalue": 0,
+      "displayName": "ヒッチハイカー",
+      "hidden": 0,
+      "description": "乗り物で500メートル移動する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/89edc703159d16e6d031537287c2c46efb6051ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/89edc703159d16e6d031537287c2c46efb6051ce.jpg",
+      "percent": "47.6"
+    },
+    {
+      "name": "waterhose_backyard",
+      "defaultvalue": 0,
+      "displayName": "いたずらっ子！",
+      "hidden": 0,
+      "description": "ホースで裏庭のすべての物に水をかける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/9f42c26dd891e0d87abbc9b63b6fef28d5f190aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/9f42c26dd891e0d87abbc9b63b6fef28d5f190aa.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "interact_all",
+      "defaultvalue": 0,
+      "displayName": "来た、見た、インタラクトした",
+      "hidden": 0,
+      "description": "あらゆる物にインタラクトする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/51049040c6bfa494979cc0e9ee294bbe82878c01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/51049040c6bfa494979cc0e9ee294bbe82878c01.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "fire_extinguished",
+      "defaultvalue": 0,
+      "displayName": "消火完了",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/7c82aac0cf05af1d02b05fb6ed50198a93b4a52a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/7c82aac0cf05af1d02b05fb6ed50198a93b4a52a.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "5000_shadows",
+      "defaultvalue": 0,
+      "displayName": "プロ級の影踏み",
+      "hidden": 0,
+      "description": "5,000回、影におじゃまする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/30d9ba8922369b9e9a891354d225aefc3edd484d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/30d9ba8922369b9e9a891354d225aefc3edd484d.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "hole_in_one",
+      "defaultvalue": 0,
+      "displayName": "ホールインワン",
+      "hidden": 0,
+      "description": "ゴルフ場でホールインワンを打つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/2cf82f6ebc38435c8e99cd1b78e6e7f86951425a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/2cf82f6ebc38435c8e99cd1b78e6e7f86951425a.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "complete_no_respawn",
+      "defaultvalue": 0,
+      "displayName": "受けて立つ！",
+      "hidden": 0,
+      "description": "1度も失敗せずに全ステージクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/ca957af963e8beeb281421711e5ae5b33730a05b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/ca957af963e8beeb281421711e5ae5b33730a05b.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "complete_no_extrajump",
+      "defaultvalue": 0,
+      "displayName": "床触れず",
+      "hidden": 0,
+      "description": "「追加ジャンプ」をOFFにして全ステージクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/83ecfcd66c3f3aa70e0afde48eb9a29e0f96d437.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/83ecfcd66c3f3aa70e0afde48eb9a29e0f96d437.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "riskymode",
+      "defaultvalue": 0,
+      "displayName": "ハラハラモード",
+      "hidden": 0,
+      "description": "「ハラハラモード」をONにして全ステージクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/3c92aa2bb69284255bb8a95406662bb763ad08b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1519710/3c92aa2bb69284255bb8a95406662bb763ad08b5.jpg",
+      "percent": "0.5"
+    }
+  ]
+}

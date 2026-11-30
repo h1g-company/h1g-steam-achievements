@@ -1,0 +1,188 @@
+{
+  "appid": 3905010,
+  "wiki": "op-restaurant",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "SEA_6",
+      "defaultvalue": 0,
+      "displayName": "祝！ニセモノ成敗",
+      "hidden": 0,
+      "description": "最凶の海を制覇した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/bd0ed2fcee5362d94b828193107c8818f5492467.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/8adcfd0097cd06fb688ada34ac596cb28f24e15b.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "RECIPE_GOLD",
+      "defaultvalue": 0,
+      "displayName": "もはやレシピは辞典級",
+      "hidden": 0,
+      "description": "料理を200種類つくった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/dce962fffb00d6bd8f932df6e433e5756f68be71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/d88008ffffad27b2ea1a7d7467c228b98ac68c7f.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "RECIPE_SILVER",
+      "defaultvalue": 0,
+      "displayName": "メニューの多さに自信アリ",
+      "hidden": 0,
+      "description": "料理を100種類つくった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/2c85369271f0559136286bf83b01186142e9549e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/e8db25c95739f76ffc8c92c301f525c4ae898e97.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "RECIPE_BRONZE",
+      "defaultvalue": 0,
+      "displayName": "いい調子です！",
+      "hidden": 0,
+      "description": "料理を10種類つくった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/15a28d77c85b8986d41ae88fc3e7594370a46cb7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/143df9416c2b0c232f3e719a90ac6fc78619252d.jpg",
+      "percent": "69.1"
+    },
+    {
+      "name": "VISIT_GOLD",
+      "defaultvalue": 0,
+      "displayName": "新時代の歌い手ご来店",
+      "hidden": 0,
+      "description": "ウタがはじめて来店した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/5a9e414aab212fb898963b122d2d7849a44ff37d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/0ba8e58166e6ce71c5f1077496ca3621a1df0cc5.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "VISIT_SILVER",
+      "defaultvalue": 0,
+      "displayName": "海軍英雄ご来店",
+      "hidden": 0,
+      "description": "ガープがはじめて来店した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/8bff2f1ededdaa0ada5d077a429135b9ad86d2f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/9f1ddfaa83749cab08bf3fbeab16a0ecb4ce9c5e.jpg",
+      "percent": "38.3"
+    },
+    {
+      "name": "VISIT_BRONZE",
+      "defaultvalue": 0,
+      "displayName": "千両道化ご来店",
+      "hidden": 0,
+      "description": "バギーがはじめて来店した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/e4b02737d5965957feb3f9a7545f5315e209631b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/018ea93cc41a4aa0686aa92a33704fbf1a90682b.jpg",
+      "percent": "69.6"
+    },
+    {
+      "name": "FAN_GOLD",
+      "defaultvalue": 0,
+      "displayName": "大人気の海上レストラン",
+      "hidden": 0,
+      "description": "お客さんが200人ファンになった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/57a75efc6aaba8844506801d8d1b730c3bfec80d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/c94e0b116a5bd4b9d6764535a1a10882e225335b.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "FAN_SILVER",
+      "defaultvalue": 0,
+      "displayName": "ウワサの海上レストラン",
+      "hidden": 0,
+      "description": "お客さんが100人ファンになった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/ba3701e87e19e0b96dba1e4f1a213a01a37fd142.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/f9c1560edcc83d4de7292b16860277416dae3596.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "FAN_BRONZE",
+      "defaultvalue": 0,
+      "displayName": "いらっしゃいませイカ野郎",
+      "hidden": 0,
+      "description": "はじめてファンができた証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/aaa5cb5e862a0b4d0a145fe13104e920158bc4e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/77b554eec96ef4dfa77aed433d40cefa7246901b.jpg",
+      "percent": "75.3"
+    },
+    {
+      "name": "CHANGE_NIKA",
+      "defaultvalue": 0,
+      "displayName": "集結！新四皇",
+      "hidden": 0,
+      "description": "新四皇が全員来店した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/1303f1b6c6791991f2565c30029dd577dc3495b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/34e4efedf0c08e0ec5d65e880ea37098a2cb5d5d.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "FAVORITE_SETMENU",
+      "defaultvalue": 0,
+      "displayName": "麦わらの一味のお墨付き",
+      "hidden": 0,
+      "description": "お墨付きをそろえたセットメニューを作った証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/be73938faa2f4532e1badea67464a128f142767f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/361fdcbc09c1edcb8ab8a6a64342f8001d5909b4.jpg",
+      "percent": "45.3"
+    },
+    {
+      "name": "MUGIWARA",
+      "defaultvalue": 0,
+      "displayName": "なんて心強さ！",
+      "hidden": 0,
+      "description": "麦わらの一味が全員合流した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/3c0a4dcf9137e03d59bfd53a0739181813434796.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/3f2033447153e873d297a93e2bdd6b2ac705d1de.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "DREAM",
+      "defaultvalue": 0,
+      "displayName": "ご期待にお応えします",
+      "hidden": 0,
+      "description": "1人のお客さんの希望をすべて叶えた証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/927768e446f4fa638245482a7889ce9f2262b4ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/a4c47905f89baa2f9a75d16e05009f0e3e6d70d3.jpg",
+      "percent": "64.7"
+    },
+    {
+      "name": "OPEN_BARATIE",
+      "defaultvalue": 0,
+      "displayName": "バラティエ2号店オープン！",
+      "hidden": 0,
+      "description": "海上レストランをオープンした証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/7cf5e3d56f7de67a96d02720045102383748efda.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/8750e06a1d7567da07355b5a5283ff3d84c67953.jpg",
+      "percent": "90.2"
+    },
+    {
+      "name": "SEA_7",
+      "defaultvalue": 0,
+      "displayName": "みんな大好き海上レストラン",
+      "hidden": 0,
+      "description": "不思議な海を制覇した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/d98137fd41bbac5b7a6e95125719e33b34435659.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/ef840e2ed0f643c52f3851cf53bc8fb8e164c8c9.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "RANKING_1",
+      "defaultvalue": 0,
+      "displayName": "世界一の海上レストラン",
+      "hidden": 0,
+      "description": "レストランランキングで1位を獲得した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/4f03bfe87348539126e3da5fa9a64729c5eb8332.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/9bca46723986d60a85dfb4467c6327c56b515b41.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "RESTAURANT_STATUE",
+      "defaultvalue": 0,
+      "displayName": "食いてェ奴にゃ食わせてやる！",
+      "hidden": 0,
+      "description": "「ごちそうレストランの像」を入手した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/03b9839cfebf4bfd59b45392a0fe83d2b9aa74b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3905010/7585779716ce999ff824a8a425e39539c79d9c38.jpg",
+      "percent": "7.2"
+    }
+  ]
+}

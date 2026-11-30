@@ -1,0 +1,143 @@
+{
+  "appid": 696180,
+  "wiki": "bulletwitch",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH01",
+      "defaultvalue": 0,
+      "displayName": "終わりの始まり",
+      "hidden": 0,
+      "description": "ステージ1をクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/421f892bf06b0eb74c02180278ba8fd354ab7bd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/dd05fc0571de9a7914095f7ec43ae3c2ad33932d.jpg",
+      "percent": "54.5"
+    },
+    {
+      "name": "ACH02",
+      "defaultvalue": 0,
+      "displayName": "都市陥落",
+      "hidden": 0,
+      "description": "ステージ2をクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/8fbbf3d65c550a7ab01440862b5f3ad2a0828a0b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/94f9b8931d705bc59c682acae513a01a0aebac79.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "ACH03",
+      "defaultvalue": 0,
+      "displayName": "高度10000ftの死闘",
+      "hidden": 0,
+      "description": "ステージ3をクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/36e2fb9818a4bf2340bc9c28e4465687e7e037ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/bf98266a4ac2ad9fa9b53cd1c457f41985280f8c.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "ACH04",
+      "defaultvalue": 0,
+      "displayName": "狂気の山",
+      "hidden": 0,
+      "description": "ステージ4をクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/bd719f11b8e5ce3a8fb78f2947d71eaa01baa858.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/28a2129fffb26c712aec5d499cb37f9ac2679a1e.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "ACH05",
+      "defaultvalue": 0,
+      "displayName": "呪われた森",
+      "hidden": 0,
+      "description": "ステージ5をクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/d9821587ea41c257c9f9f7421cfc3f2e7dcbe729.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/a326805c660d6e24b9629855979be37a9e7241d5.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "ACH06",
+      "defaultvalue": 0,
+      "displayName": "最後の戦い",
+      "hidden": 0,
+      "description": "ステージ6をクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/da027e75022d0586e6b59594a4755449812415ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/86c4e381bf08992bf46650cf1605d29ad77865b5.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACH07",
+      "defaultvalue": 0,
+      "displayName": "新入り",
+      "hidden": 0,
+      "description": "難易度「ＥＡＳＹ」で全ステージをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/e4f779096b505ae3a647df34a3ccf534e73d5865.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/bc3eaec2a4dd51ba7e1a8f3e6a6d7afd505d5d91.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "ACH08",
+      "defaultvalue": 0,
+      "displayName": "魔女見習い",
+      "hidden": 0,
+      "description": "難易度「ＮＯＲＭＡＬ」で全ステージをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/f8d047f0d2f07c094a66498825a33636276faf1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/220503da226ccf3d230a023aa81a7af956b929c7.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACH09",
+      "defaultvalue": 0,
+      "displayName": "侍者",
+      "hidden": 0,
+      "description": "難易度「ＨＡＲＤ」で全ステージをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/8c417f79d2e23d76174169bfeb3e8de250394729.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/fac42f8212a281d1b36700d06cf02967ca7a0e52.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "ACH10",
+      "defaultvalue": 0,
+      "displayName": "一人前",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/e763aea99f6e478b5217cb684cf9df9e711d70f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/becfadd02c6fc30e64f8f238a41c14e0f3420ba9.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "ACH11",
+      "defaultvalue": 0,
+      "displayName": "弾丸の魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/9d08827bed724e9f86cfa08bd19ece38ef229ba9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/28f27b6b998e27ae43a6bfb68d4fe6d03d34c688.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACH12",
+      "defaultvalue": 0,
+      "displayName": "戦闘狂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/9b1da34840ed0a9a3330f8de86c41428504e7654.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/a4b2e4f39152029e632c7fa132cb1a7f132ee2c8.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACH13",
+      "defaultvalue": 0,
+      "displayName": "全てを見た者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/3a7ef287354984102a32e52ea02a96db6267c389.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/c04632f46ca583e683f5b439ce2739c3dabffb5c.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACH14",
+      "defaultvalue": 0,
+      "displayName": "完全武装",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/74fb8993f82615f4d9b72ca0f2290a2e7725a25a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/696180/1786f5a7017fec29ec6d308e031b308ca18cb367.jpg",
+      "percent": "6.4"
+    }
+  ]
+}

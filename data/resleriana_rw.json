@@ -1,0 +1,387 @@
+{
+  "appid": 3259600,
+  "wiki": "resleriana_rw",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_PLT_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "紅の錬金術士と白の守護者",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/00dec2a2718a04c4da9ee8e025607905909acc24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "TROPHY_EVENT_001",
+      "defaultvalue": 0,
+      "displayName": "運命の出会い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "91.4"
+    },
+    {
+      "name": "TROPHY_EVENT_002",
+      "defaultvalue": 0,
+      "displayName": "冒険の始まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "81.2"
+    },
+    {
+      "name": "TROPHY_EVENT_003",
+      "defaultvalue": 0,
+      "displayName": "妖精の町",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "72.7"
+    },
+    {
+      "name": "TROPHY_EVENT_004",
+      "defaultvalue": 0,
+      "displayName": "ハルフェンの悲劇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "64.6"
+    },
+    {
+      "name": "TROPHY_EVENT_005",
+      "defaultvalue": 0,
+      "displayName": "黄金郷の伝説",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "TROPHY_EVENT_006",
+      "defaultvalue": 0,
+      "displayName": "一つ屋根の下で",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "54.9"
+    },
+    {
+      "name": "TROPHY_EVENT_007",
+      "defaultvalue": 0,
+      "displayName": "錬金党、撃退？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "49.9"
+    },
+    {
+      "name": "TROPHY_EVENT_008",
+      "defaultvalue": 0,
+      "displayName": "異質な亜空",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "46.9"
+    },
+    {
+      "name": "TROPHY_EVENT_009",
+      "defaultvalue": 0,
+      "displayName": "次の目標、収穫祭！！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "TROPHY_EVENT_010",
+      "defaultvalue": 0,
+      "displayName": "白の錬金術士と白の守護者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "39.6"
+    },
+    {
+      "name": "TROPHY_EVENT_011",
+      "defaultvalue": 0,
+      "displayName": "いつか絶対、また会おう！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "TROPHY_EVENT_012",
+      "defaultvalue": 0,
+      "displayName": "二人のヤドリギ堂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "TROPHY_EVENT_013",
+      "defaultvalue": 0,
+      "displayName": "アルレビス学園",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "49.9"
+    },
+    {
+      "name": "TROPHY_EVENT_014",
+      "defaultvalue": 0,
+      "displayName": "かわいいもの大好き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "42.8"
+    },
+    {
+      "name": "TROPHY_EVENT_015",
+      "defaultvalue": 0,
+      "displayName": "大魔法使いにお任せ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "TROPHY_EVENT_016",
+      "defaultvalue": 0,
+      "displayName": "町一番のお菓子屋さん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "TROPHY_EVENT_017",
+      "defaultvalue": 0,
+      "displayName": "ギルマスの親心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "TROPHY_EVENT_018",
+      "defaultvalue": 0,
+      "displayName": "他者を大事にできる人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "68.8"
+    },
+    {
+      "name": "TROPHY_EVENT_019",
+      "defaultvalue": 0,
+      "displayName": "お疲れ様、と笑い合うため",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "TROPHY_EVENT_020",
+      "defaultvalue": 0,
+      "displayName": "未知を求める小さき学者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "42.8"
+    },
+    {
+      "name": "TROPHY_SYSTEM_001",
+      "defaultvalue": 0,
+      "displayName": "戦闘のベテラン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "TROPHY_SYSTEM_002",
+      "defaultvalue": 0,
+      "displayName": "みんなの力！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "TROPHY_SYSTEM_003",
+      "defaultvalue": 0,
+      "displayName": "ブレイクマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "45.1"
+    },
+    {
+      "name": "TROPHY_SYSTEM_004",
+      "defaultvalue": 0,
+      "displayName": "流れるコンボ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "94.5"
+    },
+    {
+      "name": "TROPHY_SYSTEM_005",
+      "defaultvalue": 0,
+      "displayName": "一撃必殺",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "TROPHY_SYSTEM_006",
+      "defaultvalue": 0,
+      "displayName": "やってみよう！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "90.0"
+    },
+    {
+      "name": "TROPHY_SYSTEM_007",
+      "defaultvalue": 0,
+      "displayName": "才能あるかも？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "70.3"
+    },
+    {
+      "name": "TROPHY_SYSTEM_008",
+      "defaultvalue": 0,
+      "displayName": "ベテラン錬金術師",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/141887702e364733ecee543a66e2c6015541f6d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "TROPHY_SYSTEM_009",
+      "defaultvalue": 0,
+      "displayName": "活性化コレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "TROPHY_SYSTEM_010",
+      "defaultvalue": 0,
+      "displayName": "究極のアイテム",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "TROPHY_SYSTEM_011",
+      "defaultvalue": 0,
+      "displayName": "古代の知識",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "TROPHY_SYSTEM_012",
+      "defaultvalue": 0,
+      "displayName": "第一歩！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "78.8"
+    },
+    {
+      "name": "TROPHY_SYSTEM_013",
+      "defaultvalue": 0,
+      "displayName": "大賑わい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/141887702e364733ecee543a66e2c6015541f6d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "TROPHY_SYSTEM_014",
+      "defaultvalue": 0,
+      "displayName": "ご利用は計画的に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "TROPHY_SYSTEM_015",
+      "defaultvalue": 0,
+      "displayName": "敏腕経営者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "TROPHY_SYSTEM_016",
+      "defaultvalue": 0,
+      "displayName": "たーる！！！！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "TROPHY_SYSTEM_017",
+      "defaultvalue": 0,
+      "displayName": "一流の冒険者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "TROPHY_SYSTEM_018",
+      "defaultvalue": 0,
+      "displayName": "道具の探究者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/1cade89797595454e720596670f968988f39d1c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "TROPHY_SYSTEM_019",
+      "defaultvalue": 0,
+      "displayName": "探索のエキスパート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "TROPHY_BATTLE_001",
+      "defaultvalue": 0,
+      "displayName": "魂の解放者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/141887702e364733ecee543a66e2c6015541f6d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "TROPHY_BATTLE_002",
+      "defaultvalue": 0,
+      "displayName": "大物食い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/8e24e4b11c5d888931827b69838c4beca66b6b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3259600/d4ae8b9e196130e7d0174df95a9732b0f1413108.jpg",
+      "percent": "23.4"
+    }
+  ]
+}

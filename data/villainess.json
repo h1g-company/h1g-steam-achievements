@@ -1,0 +1,322 @@
+{
+  "appid": 2454960,
+  "wiki": "villainess",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PROLOGUE_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "物語の始まり",
+      "hidden": 0,
+      "description": "配信艦で帝都を脱出する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/5b3434e364a85b3f94f3602703f66919f9b853d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/0281b353ba274a0a208049164d6368df35828096.jpg",
+      "percent": "91.2"
+    },
+    {
+      "name": "FIRST_SHIP_USE",
+      "defaultvalue": 0,
+      "displayName": "配信デビュー",
+      "hidden": 0,
+      "description": "初めて配信艦を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/c54b826741d98844a8f839640646686e5936198c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/660bd1c34e24005f337ae42e7b145bf1e66750d9.jpg",
+      "percent": "85.3"
+    },
+    {
+      "name": "CHAPTER1_B_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "建国宣言",
+      "hidden": 0,
+      "description": "スカーレット帝国の建国を宣言する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/fd41e7d64dc593ccc599ed147f287d321b9a20ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/6dda438f8f362f78c2b47835a7cf32a1e99f7141.jpg",
+      "percent": "73.9"
+    },
+    {
+      "name": "CHAPTER2_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "本土進出",
+      "hidden": 0,
+      "description": "ミッドランドウエストを制圧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/15a51e4284439d5b7054d0fd14514172effec5e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/a917e1b7444b0f94cd170b19ecb4c8a5843c79ab.jpg",
+      "percent": "62.9"
+    },
+    {
+      "name": "CHAPTER3_A_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "夜襲なんて聞いてない",
+      "hidden": 0,
+      "description": "襲撃してきたA.C.E.たちを全員撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/9d24c3f85a05a018de3697f87eacd9ddc6f479eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/feadc4a480ad6e172bdfec4d3249bb45599451cf.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "CHAPTER3_B_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "壮大な親子喧嘩",
+      "hidden": 0,
+      "description": "ミッドランドイーストを制圧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/434ae6ad6dc41a424aba69f14bf9f9291c194ecb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/8ae61646a24d742e0f547b0a65bb546abb9b9fce.jpg",
+      "percent": "49.9"
+    },
+    {
+      "name": "CHAPTER4_A_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "皇帝の出陣",
+      "hidden": 0,
+      "description": "グウィンの出陣を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/40e4b5aba488d804da6906532dd90d1527e8fe83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/e0f9833e1f9886946ecd9ad6eda327df6f89abfe.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "RUBEUS_SAPIRUS_SPAWN",
+      "defaultvalue": 0,
+      "displayName": "真相は目前",
+      "hidden": 0,
+      "description": "貴族たちの暗殺現場を目撃して真相に近づく",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/42ab77f4f27bd17422d46c4f30f21c37437fc90e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/4fafd2ae5f4640083e4baa9e50731e03d7b688f7.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "ALMERIA_SPAWN",
+      "defaultvalue": 0,
+      "displayName": "シスターの正体",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/36d0929e1f339164285b38875ea927e937112342.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/56ea5b3e77a760d97b5986ba62a6c8c17e2701b8.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "CHAPTER4_B_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "決戦前夜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/4052f9344757d2cbfd5ff550554753bb3cc14bfc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/b5bd2f2b2d2d2adbb702f5ec5ec39796bf7658fb.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "LILY_SAVED",
+      "defaultvalue": 0,
+      "displayName": "待たせたな！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/ff4cec76668f138e7aa12c04b1f213ad72a7d2a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/cae3e3c491fa97862187364fc51c7d67aa5a48dc.jpg",
+      "percent": "31.5"
+    },
+    {
+      "name": "RATE_OVER_50",
+      "defaultvalue": 0,
+      "displayName": "悪逆のストラテジー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/350dd63be6fee0f74f90d83038f10e0e73930562.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/c0859350df458a0f88d8d26a0aa4501503f168fa.jpg",
+      "percent": "28.5"
+    },
+    {
+      "name": "ENDING_A",
+      "defaultvalue": 0,
+      "displayName": "誓ってあげます",
+      "hidden": 0,
+      "description": "全ての仲間とハッピーエンドを迎える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/398ee04b907f740cd6c65a837c294c1d76dd8e00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/e89ea4a9c1ea32b84400a63066a306515951518f.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ENDING_D",
+      "defaultvalue": 0,
+      "displayName": "ふたりの魔王",
+      "hidden": 0,
+      "description": "2人だけのハッピーエンドを迎える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/948a1656b5c7fc12d844ee634940bd4bf3a8cd78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/349b05238ba09deec2b13d5ee50edebdfb824824.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "CHAPTER2_WEST_DETOUR",
+      "defaultvalue": 0,
+      "displayName": "急がば回れ",
+      "hidden": 0,
+      "description": "アストレアの森にある迂回路を抜ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/da4e5a384b03b9fb78c434301123f381b50b9123.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/29f2611bc79fb130ab8a05fd55d27f27c18a2196.jpg",
+      "percent": "65.6"
+    },
+    {
+      "name": "CHAPTER5_LILY_SPEECH",
+      "defaultvalue": 0,
+      "displayName": "間違ってもいい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/16263169681b1149830b2db188ddbf3c762f8f5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/b7479225aa855ed61c5d51df1043dfbbba290df6.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "CHAPTER5_SCARLET_SPEECH",
+      "defaultvalue": 0,
+      "displayName": "正しさなど無価値",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/2d8b9925d61b67903c350950a22d05a40048e9aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/d06dce2c84b56d0b50816c7985f27c55c0c4138b.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "CHAPTER1_SUPPLY_CUT",
+      "defaultvalue": 0,
+      "displayName": "キホンの「キ」",
+      "hidden": 0,
+      "description": "イリジア方面軍の補給線を遮断する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/2f7df2092818d97048dfe08dbe8918269edd71c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/f9ca338f85683b27a11ba3935270c6024a7799da.jpg",
+      "percent": "67.2"
+    },
+    {
+      "name": "CHAPTER2_DRAGON_NEST_DESTRUCTION",
+      "defaultvalue": 0,
+      "displayName": "ド派手な一発",
+      "hidden": 0,
+      "description": "103高地からドラゴンズネスト基地を砲撃する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/dc33339a151cf65598ce90a3b4a6b3fe3bf4105d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/d1e003143797189066c45421aea046ebe796da0e.jpg",
+      "percent": "52.1"
+    },
+    {
+      "name": "CHAPTER3_BRIDGE_CONNECTED",
+      "defaultvalue": 0,
+      "displayName": "悪逆のやり口",
+      "hidden": 0,
+      "description": "設備員を脅してグレイスゲート橋梁をつなぐ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/51e5dcab6289e112ee51b4e40e125807f5c0bdbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/05bed575e36d815a8732a6c3628670a6e76fa5a2.jpg",
+      "percent": "54.6"
+    },
+    {
+      "name": "CHAPTER3_SANJAY_FURY",
+      "defaultvalue": 0,
+      "displayName": "妹思い",
+      "hidden": 0,
+      "description": "サンジャイを怒らせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/6e05a163f678b2364069f1ae948444867863b5b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/7536ef903788d901eef6d4a27b44ae855e3e6682.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "CHAPTER4_HAROLD_WIN",
+      "defaultvalue": 0,
+      "displayName": "指揮者の欠けた楽団",
+      "hidden": 0,
+      "description": "ハロルドに勝利してエリート兵を弱体化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/aeaa35377da6e3b6c4e481f8281beff82a32a616.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/e8bf93700e35a8b7b5be019118172ee6dcc1c770.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "FIRST_FELLOW",
+      "defaultvalue": 0,
+      "displayName": "初めてのバックダンサー",
+      "hidden": 0,
+      "description": "初めて誰かを仲間にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/f80cf4ae1a6a0c98419373bcdeeef4cebfc40960.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/93b6e8aabdc74bc7da0912fec0525b72a279a15b.jpg",
+      "percent": "80.2"
+    },
+    {
+      "name": "FIRST_KILL",
+      "defaultvalue": 0,
+      "displayName": "やっぱり2人旅",
+      "hidden": 0,
+      "description": "初めて敵将を拒絶する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/4b8940f00448f0ecf70919acc73bf38f54fa6dfb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/fe4206a8dcccb13c5b9856bd4dc878ffa0ba89e1.jpg",
+      "percent": "50.1"
+    },
+    {
+      "name": "FIRST_TIPS_READ",
+      "defaultvalue": 0,
+      "displayName": "革命も基礎が大事",
+      "hidden": 0,
+      "description": "初めて戦闘の心得を読む",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/f55f8a6cd19d0ea1123f167e58091917df7a868b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/1b5a3631075d8a9f114226b7e591406229f9522b.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "FIRST_BOND_STORY_READ",
+      "defaultvalue": 0,
+      "displayName": "絆の物語",
+      "hidden": 0,
+      "description": "初めて絆の物語を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/3c870586c458aea1d4a84525371bd0573f059cbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/266176c6d3f15ea224acc96d754522b4064193e9.jpg",
+      "percent": "74.2"
+    },
+    {
+      "name": "FIRST_GAME_OVER",
+      "defaultvalue": 0,
+      "displayName": "レッツ死に戻り",
+      "hidden": 0,
+      "description": "初めてゲームオーバーになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/17a58110b3b3d60388a8f5ba5240077ec4c3d509.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/9045354e0e7edf050c36a4a2ce30d8ef227c0b37.jpg",
+      "percent": "80.2"
+    },
+    {
+      "name": "FIRST_SHIP_SKILL_GET",
+      "defaultvalue": 0,
+      "displayName": "期待の新番組",
+      "hidden": 0,
+      "description": "新しい配信艦スキルを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/a845cc5c74cc3e9d2b0b824851d969bbcc66bf2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/d6a258987194ed62309056d943d0f3f231aed719.jpg",
+      "percent": "69.6"
+    },
+    {
+      "name": "FIRST_UNISON_SKILL_GET",
+      "defaultvalue": 0,
+      "displayName": "絆の力",
+      "hidden": 0,
+      "description": "いずれかの絆スキルを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/fa78eff2c8376553de2b4709cf21455680c32ac0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/3c515da5e605a8eaacb81e3589122d45810dc01c.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "REBECCA_UNMASKED",
+      "defaultvalue": 0,
+      "displayName": "100年に1人の逸材",
+      "hidden": 0,
+      "description": "レベッカの素顔を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/c6ed96ccb855de400e58d457eb170996f096c0bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/44b485362dee294ff3b82c84b3d978939497ed5c.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "LEVEL_10_REACHED",
+      "defaultvalue": 0,
+      "displayName": "新戦術導入",
+      "hidden": 0,
+      "description": "仲間の誰かがレベル１０に達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/75c26c02eb75fd5c23c977d140fa4820e6c7dea9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/46ffa42cee218eb8f8b8c918dbcdb819b9f2df10.jpg",
+      "percent": "73.9"
+    },
+    {
+      "name": "LEVEL_40_REACHED",
+      "defaultvalue": 0,
+      "displayName": "兵法を極めしもの",
+      "hidden": 0,
+      "description": "仲間の誰かがレベル最大に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/65245449ac0845b885b140e49567688ba48ab3c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2454960/2bf11219030cb97a0d119d294344b50240458d7d.jpg",
+      "percent": "42.7"
+    }
+  ]
+}

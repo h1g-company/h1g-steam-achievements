@@ -1,0 +1,305 @@
+{
+  "appid": 1967430,
+  "wiki": "ghosttrick",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ７：０２～ＰＭ７：３１",
+      "hidden": 0,
+      "description": "第１章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/60639e666754793ebf6d19087c91781e5c86192e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/dc975cf54b38799ff4e77565de1781f7dfae4256.jpg",
+      "percent": "82.8"
+    },
+    {
+      "name": "ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ７：３１～ＰＭ８：０４",
+      "hidden": 0,
+      "description": "第２章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/94b058d252bff42911a97c004984f37f3fed0442.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/c7daae3a5a3071eb7dd25a10dec6f3d6be1251a5.jpg",
+      "percent": "71.3"
+    },
+    {
+      "name": "ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ８：０４～ＰＭ８：２３",
+      "hidden": 0,
+      "description": "第３章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/6ead7242e8c3a17b8d9f81452273692ca4d05b53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/4744ad1ede75fbfc3e00b332f9a1b8899c260588.jpg",
+      "percent": "66.9"
+    },
+    {
+      "name": "ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ８：２３～ＰＭ８：３４",
+      "hidden": 0,
+      "description": "第４章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/901c347cc1e0904a06b5d795cfc5d98112b15f15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/29a745101c247f0f69e4749568a6102c076196bb.jpg",
+      "percent": "62.8"
+    },
+    {
+      "name": "ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ８：３４～ＰＭ９：０３",
+      "hidden": 0,
+      "description": "第５章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/a1a9767147a81ff83ca9a154789ac6f34cdaa46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/2514c7326e49bd3d31b327791c311c5d39d4e47b.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ９：０３～ＰＭ１０：０５",
+      "hidden": 0,
+      "description": "第６章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/9f6c8f1bbd94363d53fea4d011a0822e8761c3a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/fed18056c68b6fe24e99788b9be520cc43c9aca1.jpg",
+      "percent": "56.5"
+    },
+    {
+      "name": "ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ１０：０５～ＰＭ１０：５５",
+      "hidden": 0,
+      "description": "第７章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/8118fc9d9b4a6af8e790de0bb138f33de63323a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/e512230b89a8e17c2e2ae5a9ec697251879ee452.jpg",
+      "percent": "54.8"
+    },
+    {
+      "name": "ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ１０：５５～ＰＭ１１：０９",
+      "hidden": 0,
+      "description": "第８章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/48a09e58dc1e427c0383fd9124212fab5f056822.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/25598e42f33a3f4180dfe4e4b47786519a033fd6.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ１１：１３～ＰＭ１１：４１",
+      "hidden": 0,
+      "description": "第９章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/12166385e142e21aba77c7b0bb78031524ee3d20.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/435df7b9a2f37f576d50efbf62b67d0df7842ff4.jpg",
+      "percent": "51.6"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "ＰＭ１１：４１～ＡＭ１２：１０",
+      "hidden": 0,
+      "description": "第１０章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/11ea5df501bd1caa5e680836562533532352d4f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/5d253ee35eb21477e4145b2c5d2c552fb2de4207.jpg",
+      "percent": "50.6"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "ＡＭ１２：１０～ＡＭ１２：２５",
+      "hidden": 0,
+      "description": "第１１章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/6f53e86b41ef2405a74457f54bfab8d2a7661a08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/e377430a5785c880348f47b86c46f700c7eb2c27.jpg",
+      "percent": "50.0"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "ＡＭ１２：２５～ＡＭ１２：５１",
+      "hidden": 0,
+      "description": "第１２章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/2c277e17c2e595bd9f238e2609b453b985b78778.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/43f5165d2e646628f37ad1ff45e0a514c068e8d8.jpg",
+      "percent": "49.7"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "ＡＭ１２：５１～ＡＭ１：２８",
+      "hidden": 0,
+      "description": "第１３章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/47b3c8bffb12283e68955edc75b64dc1820b36cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/c7ad228e5dbdd2a9cff6e4684fbc52f3793b97ec.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "ＡＭ１：２８～ＡＭ２：５５",
+      "hidden": 0,
+      "description": "第１４章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/abcd241f2c6e22def3b4a40f9dc6d4ca9a55cf65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/b800d93b65386f179c493d79e8688b21295cc8c7.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "ＡＭ２：５５～ＡＭ３：３９",
+      "hidden": 0,
+      "description": "第１５章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/c8782656666b61e65db88cc671153aec3e4be01a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/c1d9cabcc4ac2262ba308ef09347461768f9dd4a.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "ＡＭ４：１９～ＡＭ５：１０",
+      "hidden": 0,
+      "description": "第１６章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/94d6ffe6f2d5fcb0e038e7933485886fdc3a7c09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/41f1fd4b7850310b371fd431e9e1b98f005def0c.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "ＡＭ５：１０～ＡＭ５：４２",
+      "hidden": 0,
+      "description": "第１７章クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/7ff09f6174944f77c83205d5e4d3e72fb9f7cf4c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/161a5faab6152e9b60655da066de6e949e120f4e.jpg",
+      "percent": "47.3"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "更新完了！",
+      "hidden": 0,
+      "description": "ゴースト トリッククリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/7cb7693183689541f5a623b33f5b9f2ff1bad6c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/5e4b86c2d6946742217b62cb41701ae22fe3b0bb.jpg",
+      "percent": "46.6"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "コウキシンノカタマリ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/88b4f33982c281daf9854f6af61648e4904e1db6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/37f6f13adcaf47984b3dce5705a2535f4fe8a6b7.jpg",
+      "percent": "63.1"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "ナニモセズニハイラレナイ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/835f2e895f2b80ac1024c5edec4c981cba7f6ef1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/34bfe533525f7b86c4f69c8ea364be8956317e99.jpg",
+      "percent": "50.3"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "オナジカタチハノガサナイ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/b36fa39b9f83ec8d7828c9e3dfb63ecfbfc6d8e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/f407656484e2b325affbdc114c976be687bef8a7.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "カイキ・ミッシツノナゾ",
+      "hidden": 0,
+      "description": "【第５章】最後の運命更新後、1度も死亡させずに更新完了",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/bd5d9972a043d0df055afa2909a35cb95b200419.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/6d19374f4ea3cf7795d35ed9d52bef2a43101a67.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "アカイヒカリニゴヨウジン",
+      "hidden": 0,
+      "description": "【第９章】1度も失敗せずに外へ誘導",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/634bc896433ec4b0bb025ba5b6e12f83a7d03103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/c2468dd9ebfb46fe9db345d4bbb61971300092d0.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "クスリノノミスギ",
+      "hidden": 0,
+      "description": "【第１０章】最後の運命更新後、1度も死亡させずに更新完了",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/8525a124c46470d745cd26fc0952f574cda17b47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/07fd01d64e41c30fdfb1bd4581d50b768132a128.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "テンジョウノトラワレビト",
+      "hidden": 0,
+      "description": "【第１３章】狙いすまして見張りを2回目で捕獲",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/eaee926fa520740a5f75e6c5965fc770c4a47edf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/1f12bef0a1c98647fd9417e2ced32d536ca1d078.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "タグイマレナシッパイ",
+      "hidden": 0,
+      "description": "【第１４章】ラグビーボールをミノくんから遠ざけて失敗",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/7de92e313f73215e82cfdacd522195bb32a586eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/5dba18a1a33642917e99a9cb35d3160e47310b5a.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "ダルマサンガコロンダ",
+      "hidden": 0,
+      "description": "【第１５章】最後の運命更新後、1度も死亡させずに更新完了",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/aee3ee94efd327fb4cb0d3a9437dec9794fb9ae5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/9eedff73b44d42dc32e6d1e820a9c22d76526c24.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "シンメイショタンジョウ",
+      "hidden": 0,
+      "description": "【最終章】大きなシンボルを落として失敗",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/d53482564a77f3147f09a5f6f163a501153edcde.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/ec2610cfb0b1f910f293ac54e0b194b4ccbb7696.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "トカズニハイラレナイ",
+      "hidden": 0,
+      "description": "ゴーストパズル５×５を全てクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/85ef1d8c265879e3c915e13d2c75cf92adb4573d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/a9262c2e310f63875e7f2c85fd80b59a66c8fdb3.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "ゴーストトリックマスター",
+      "hidden": 0,
+      "description": "全てのチャレンジを達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/e565ad9fcb5083c5b990743212388978831cb66c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1967430/9ec7432d10dc5cb99cdc994d7d87ec9bbb879048.jpg",
+      "percent": "10.2"
+    }
+  ]
+}

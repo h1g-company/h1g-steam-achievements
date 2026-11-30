@@ -1,0 +1,238 @@
+{
+  "appid": 2654470,
+  "wiki": "bunnygarden",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "FIRST_BAR",
+      "defaultvalue": 0,
+      "displayName": "初入店",
+      "hidden": 0,
+      "description": "初めて入店した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/33a1565359427e4a1135facf14f5abfe6ad6cc97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "95.2"
+    },
+    {
+      "name": "FIRST_DRUNK",
+      "defaultvalue": 0,
+      "displayName": "酔っちゃった…",
+      "hidden": 0,
+      "description": "キャストを酔わせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/be809a608f76ce16263a66c8206060d9f83f83bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "69.0"
+    },
+    {
+      "name": "FIRST_AFTER",
+      "defaultvalue": 0,
+      "displayName": "初アフター",
+      "hidden": 0,
+      "description": "初めてアフターへ行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/851e81c490d511d39c15e91160cc0947681743ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "74.1"
+    },
+    {
+      "name": "SWIM_WEAR_DAY",
+      "defaultvalue": 0,
+      "displayName": "いい水着じゃないか",
+      "hidden": 0,
+      "description": "水着イベント日に入店した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/ea903dfc6c9fa7a98ab84a9396772920059769fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "64.1"
+    },
+    {
+      "name": "PLAY_HAND_SUMO",
+      "defaultvalue": 0,
+      "displayName": "手押し相撲",
+      "hidden": 0,
+      "description": "手押し相撲をプレイした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/396e22dafab12883e27a93a70fe48577e77d1c78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "71.5"
+    },
+    {
+      "name": "PLAY_T_GAME",
+      "defaultvalue": 0,
+      "displayName": "Tゲーム",
+      "hidden": 0,
+      "description": "Tゲームをプレイした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/0d3208776e0f1601ee15590836308b0c3989298d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "74.2"
+    },
+    {
+      "name": "PLAY_CHEKI",
+      "defaultvalue": 0,
+      "displayName": "チェキ撮影",
+      "hidden": 0,
+      "description": "チェキ撮影をプレイした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/edd4a19acc8043480c52cc3bb6fd0ce8fe070add.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "76.6"
+    },
+    {
+      "name": "TRAVEL_KANA",
+      "defaultvalue": 0,
+      "displayName": "花奈と旅行",
+      "hidden": 0,
+      "description": "花奈と旅行に行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/52a19a2dc4f3edb7adac5150563f633ba3113912.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "TRAVEL_RIN",
+      "defaultvalue": 0,
+      "displayName": "凜と旅行",
+      "hidden": 0,
+      "description": "凜と旅行に行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/b05b399c1430df54a5d050e95f683ad0b36ae248.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "TRAVEL_MIUKA",
+      "defaultvalue": 0,
+      "displayName": "美羽香と旅行",
+      "hidden": 0,
+      "description": "美羽香と旅行に行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/7f8eae918b1e0a8c1c2f4767126491a370914efc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "INVITE_BIRTHDAY_KANA",
+      "defaultvalue": 0,
+      "displayName": "花奈の誕生日",
+      "hidden": 0,
+      "description": "花奈からバースデーイベントに誘われる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/44c20dd3840f3973402004d1d9f4947e8fe3bb35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "INVITE_BIRTHDAY_RIN",
+      "defaultvalue": 0,
+      "displayName": "凜の誕生日",
+      "hidden": 0,
+      "description": "凜からバースデーイベントに誘われる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/cd1d6607ef777f35b435ba78a0909b3c68599874.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "INVITE_BIRTHDAY_MIUKA",
+      "defaultvalue": 0,
+      "displayName": "美羽香の誕生日",
+      "hidden": 0,
+      "description": "美羽香からバースデーイベントに誘われる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/0fbb828a16d1edb45e127487e7ae95cdb471a80d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "24.1"
+    },
+    {
+      "name": "ORIGINAL_CHAMPAGNE_KANA",
+      "defaultvalue": 0,
+      "displayName": "花奈のオリシャン",
+      "hidden": 0,
+      "description": "花奈のオリシャンを購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/95a2c8e1876a175150e44446d5b49ddec66a8bae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "ORIGINAL_CHAMPAGNE_RIN",
+      "defaultvalue": 0,
+      "displayName": "凜のオリシャン",
+      "hidden": 0,
+      "description": "凜のオリシャンを購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/e0657c44885077f36eb17f9cd29dcde2e7b7127a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "ORIGINAL_CHAMPAGNE_MIUKA",
+      "defaultvalue": 0,
+      "displayName": "美羽香のオリシャン",
+      "hidden": 0,
+      "description": "美羽香のオリシャンを購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/9d49f92b05349aa4ac02a5bcc22fb637abb99349.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "PANTIES_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "俺はパンツが好き",
+      "hidden": 0,
+      "description": "全てのパンツをプレゼントした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/81ad83af839aa919db66e5468a81332dbbe27499.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "PANSTO_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "俺はパンストが好き",
+      "hidden": 0,
+      "description": "キャスト全員にパンストをプレゼントした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/104bff736c6243ad210e14077d74d8521f9868cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "CLEAR_KANA",
+      "defaultvalue": 0,
+      "displayName": "花奈と結ばれた",
+      "hidden": 0,
+      "description": "花奈のハッピーエンドを見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/2ba7fc49f2eb72bd41361453385ae387ae514954.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "CLEAR_RIN",
+      "defaultvalue": 0,
+      "displayName": "凜と結ばれた",
+      "hidden": 0,
+      "description": "凜のハッピーエンドを見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/52746da5a62d16281dcabc6eb297664cf9a46a59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "CLEAR_MIUKA",
+      "defaultvalue": 0,
+      "displayName": "美羽香と結ばれた",
+      "hidden": 0,
+      "description": "美羽香のハッピーエンドを見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/8615a956e0b8007041868953bda032910a2d74a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "CLEAR_HAREM",
+      "defaultvalue": 0,
+      "displayName": "ハーレムエンド",
+      "hidden": 0,
+      "description": "ハーレムルートのハッピーエンドを見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/cd658abf9db1d38ac344dae0b254c90777015ff7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "MAX_CAMERA_ZOOM",
+      "defaultvalue": 0,
+      "displayName": "大丈夫バレてない…",
+      "hidden": 0,
+      "description": "ドリンク用意中に最大までズームをした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/81059815904be30ea76249df582b070f547dda47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2654470/168255f1534fef67b5455cf217de827c4263e12f.jpg",
+      "percent": "82.5"
+    }
+  ]
+}

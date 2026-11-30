@@ -1,0 +1,588 @@
+{
+  "appid": 3907240,
+  "wiki": "girlsfrontline",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "different_gun_10",
+      "defaultvalue": 0,
+      "displayName": "小さな喜び",
+      "hidden": 0,
+      "description": "異なる戦術人形を10体集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/909dfa595fcfdadf7bbf36dc6a49e97f11119162.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e627067fa0266ff2b589f0f31a719311c623b7bb.jpg",
+      "percent": "77.6"
+    },
+    {
+      "name": "different_gun_60",
+      "defaultvalue": 0,
+      "displayName": "熱狂ハンター",
+      "hidden": 0,
+      "description": "異なる戦術人形を60体集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c1dc7c1a97e5591e865c89b5d065d9011b305d95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/4cf768a2020ae21b5727f74f913a70709fdcd562.jpg",
+      "percent": "68.6"
+    },
+    {
+      "name": "if_rank5_gun_1",
+      "defaultvalue": 0,
+      "displayName": "運命の出会い",
+      "hidden": 0,
+      "description": "★5の戦術人形を初めて手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e1ce8163a10b1be1bde0f9215d4df93a0d2ac33a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/8af2aafd7a0e868ad86a4bfab95c86b04c57d5d3.jpg",
+      "percent": "75.5"
+    },
+    {
+      "name": "enemy_die_1",
+      "defaultvalue": 0,
+      "displayName": "ファーストブラッド",
+      "hidden": 0,
+      "description": "戦闘勝利時において初めて敵を撃破。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c9b44f26251e2f9768a0336de6a637d82ae3f872.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/714c70ec0fd0915e62d49efa27e016bf50255542.jpg",
+      "percent": "84.3"
+    },
+    {
+      "name": "enemy_die_1000",
+      "defaultvalue": 0,
+      "displayName": "無双",
+      "hidden": 0,
+      "description": "戦闘勝利時において累計1000体の敵を撃破。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/85a719696baf2c9a22b01e0cf7497c10abae419e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/fcd75f6b7b6ec2c5da88c894e08dd6287c64516c.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "mission_win_1",
+      "defaultvalue": 0,
+      "displayName": "記念すべき瞬間",
+      "hidden": 0,
+      "description": "任意のステージで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/69a04110b03cb6248db483449e14b9123263a6e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/d729226b80f618b9dd70e0b51074f7916126e331.jpg",
+      "percent": "84.2"
+    },
+    {
+      "name": "mission_win_100",
+      "defaultvalue": 0,
+      "displayName": "栄誉勲章",
+      "hidden": 0,
+      "description": "任意のステージで100回勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/99cd3ec048cb9909ac6089deac23b0e6b98bb3d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e94f0ba6d8ada48e6a027e074fa0a09020970eed.jpg",
+      "percent": "61.6"
+    },
+    {
+      "name": "mission_lose_1",
+      "defaultvalue": 0,
+      "displayName": "初めての反省",
+      "hidden": 0,
+      "description": "任意のステージで初めて敗北する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/b234f9790a5904ab30785fc162999c8f099f5b06.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/4e0d1acc084ba2d3d19ef9d75daf819c9a0c7484.jpg",
+      "percent": "72.5"
+    },
+    {
+      "name": "operation_1",
+      "defaultvalue": 0,
+      "displayName": "最初の元手",
+      "hidden": 0,
+      "description": "後方支援を初めて完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/0797f445fd9f9b1a73a0ef2b1d80625ba26f5bf2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ed40b9a1b20df2af43a55cff9764fde5b42cb88a.jpg",
+      "percent": "74.2"
+    },
+    {
+      "name": "operation_100",
+      "defaultvalue": 0,
+      "displayName": "働きながら学ぶ",
+      "hidden": 0,
+      "description": "後方支援を100回完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/97526caa6cf86f2cf4aceda67373d3eb56b109b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/391f8ca38d31845c5d803e8b01cf925de34faf59.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "get_equip_rank5_1",
+      "defaultvalue": 0,
+      "displayName": "ドル箱特許",
+      "hidden": 0,
+      "description": "金ランク装備を初めて手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/d95d304a0a76e64cd12c9e8936548708f8a61d5d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/7f1fa48b76540c0e4665da2b74f7d52dea7f8b09.jpg",
+      "percent": "70.4"
+    },
+    {
+      "name": "soul_bond_gun_1",
+      "defaultvalue": 0,
+      "displayName": "誓約のスティグマ",
+      "hidden": 0,
+      "description": "戦術人形と初めて誓約を結ぶ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ecbfef47c32de83a00eeefdd078a5bd17b62d38c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/8256752ba92e13bbf9034f2b956f9f1590a3c55b.jpg",
+      "percent": "48.1"
+    },
+    {
+      "name": "favor150_gun_1",
+      "defaultvalue": 0,
+      "displayName": "幸せのターミナル",
+      "hidden": 0,
+      "description": "戦術人形の好感度が150に達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/9d3167c798ede64aa391ca844f77ffed1d6d8701.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/46472bb2ce3a2c3840220fe5f40c2d46c9bb089f.jpg",
+      "percent": "46.9"
+    },
+    {
+      "name": "gasha_count_1",
+      "defaultvalue": 0,
+      "displayName": "越境調達",
+      "hidden": 0,
+      "description": "初めて家具を購入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/223b5f92a5685057fe50892021bb1549a2dc159d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/3f5e590bbbbebe594eb1a03e8c4b6d9b9bcbe031.jpg",
+      "percent": "68.1"
+    },
+    {
+      "name": "different_skin_1",
+      "defaultvalue": 0,
+      "displayName": "私、キレイ？",
+      "hidden": 0,
+      "description": "初めてスキンを解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/4d201eea3560fd8d561754821989a2887ba45e72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/3ea020860f309fdc4f5f9116692a70edb6963604.jpg",
+      "percent": "64.1"
+    },
+    {
+      "name": "adopt_pet_1",
+      "defaultvalue": 0,
+      "displayName": "飼っていいの？",
+      "hidden": 0,
+      "description": "ペットを初めて飼う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/6b82771f1098398cf005b50247ae42c3203db2a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/76ccb08702ce9b6e8fa3c48ca0ada7b8cb75c66c.jpg",
+      "percent": "59.9"
+    },
+    {
+      "name": "different_fairy_1",
+      "defaultvalue": 0,
+      "displayName": "戦術妖精",
+      "hidden": 0,
+      "description": "妖精を初めて手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/37109be132d76339556d7e58342a34c950301604.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/b5a69554b6f72dbc9247122fb0b4cb0cb1d372b8.jpg",
+      "percent": "66.0"
+    },
+    {
+      "name": "squad_get_type1_unit_1",
+      "defaultvalue": 0,
+      "displayName": "戦争は火力",
+      "hidden": 0,
+      "description": "初めて火力支援小隊を解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/fb1800d0333b1d3bb27dec6e03174487de2b6906.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/00c936e2b37c6b2ff4866bf316d60219de72f2e7.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "explore_has_time_100",
+      "defaultvalue": 0,
+      "displayName": "揺らめく小舟",
+      "hidden": 0,
+      "description": "探索を累計100時間行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a609f417a265252c5fc8e86a2c81f513dba0b2bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a3fba2378d3c9fb08667cb3b5ab05ea9b57f4af0.jpg",
+      "percent": "54.1"
+    },
+    {
+      "name": "sangvis_daily_retrieval_5",
+      "defaultvalue": 0,
+      "displayName": "草むらで虫捕り",
+      "hidden": 0,
+      "description": "累計5回融合勢力ユニットの通常回収を行う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/5d8cae3a66ebc19e31b7fe40fde982b1722ae003.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/0db1fe5cc095327107d4143e7f6045154ac47fdc.jpg",
+      "percent": "46.9"
+    },
+    {
+      "name": "different_vehicle_1",
+      "defaultvalue": 0,
+      "displayName": "トリトン",
+      "hidden": 0,
+      "description": "機動装甲の図鑑を合計1個以上開放する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/d3a197d85e4e52ccd154507619e6f7116e0b536d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e5fcc273d0aedac37d1d67aa1b42d975e855983e.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "c_mission_1",
+      "defaultvalue": 0,
+      "displayName": "小規模の鉄血",
+      "hidden": 0,
+      "description": "メイン任務第1章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a9b5a335b6969292cb558fb09eaf6741da4c0f9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/8d6f50719ab7f6dd622a933a37aa15a7f0aad839.jpg",
+      "percent": "50.9"
+    },
+    {
+      "name": "c_mission_2",
+      "defaultvalue": 0,
+      "displayName": "落ちた角砂糖",
+      "hidden": 0,
+      "description": "メイン任務第2章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/66c9b5046bbd48ec157da47105970146ca61a15e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/b8efc9daea324596db3ffd19c877c73d967e9aa2.jpg",
+      "percent": "49.8"
+    },
+    {
+      "name": "c_mission_3",
+      "defaultvalue": 0,
+      "displayName": "ハンターと餌",
+      "hidden": 0,
+      "description": "メイン任務第3章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/3f9952e0752d1498a29fc4abdfffff389241f1be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e22371c2768f91141cbaeafe9f28f9ab2cfcaa4d.jpg",
+      "percent": "49.1"
+    },
+    {
+      "name": "c_mission_4",
+      "defaultvalue": 0,
+      "displayName": "本当の演目",
+      "hidden": 0,
+      "description": "メイン任務第4章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/1c5eb0f52246ff0c6fc0c97798e13d114664725c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ec3fbca68ad40bb6f72aa94f3811d39a564fe5de.jpg",
+      "percent": "48.7"
+    },
+    {
+      "name": "c_mission_5",
+      "defaultvalue": 0,
+      "displayName": "起床の時間",
+      "hidden": 0,
+      "description": "メイン任務第5章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/5a1d096efbbdb3fe1be05f9260968ca40e2279a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/195d9679ac964ddaae464fd91ff6d509dd1bd6ae.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "c_mission_5.5",
+      "defaultvalue": 0,
+      "displayName": "最初のキューブ",
+      "hidden": 0,
+      "description": "常設イベントキューブ作戦+をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/1f73ccc6c0f03d1ae406169d8bf2bb2e717bb3ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/4bab22010637af3cf27d8d61439093a9697d7a6f.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "c_mission_6",
+      "defaultvalue": 0,
+      "displayName": "彼女の選択",
+      "hidden": 0,
+      "description": "メイン任務第6章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e561244d01e6fa82d2635db150ee73fdbe8ea33f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/8f90a9a1ca760e93de949abfa6ab6b67642025cd.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "c_mission_7",
+      "defaultvalue": 0,
+      "displayName": "代理隊長",
+      "hidden": 0,
+      "description": "メイン任務第7章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e6c67aeb0b845dab3d4f9303f0a2034b35a6707a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/458bb04b292bf21a0209fb86c26683c735a98024.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "c_mission_7.5",
+      "defaultvalue": 0,
+      "displayName": "ジュピターの下で",
+      "hidden": 0,
+      "description": "常設イベント低体温症をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/45e43bdd8e2af2a285eca641dc82f69eb2f4a111.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/61ea8689c2f8b58024276754f9d24e6185a7054c.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "c_mission_8",
+      "defaultvalue": 0,
+      "displayName": "別れを告げる者たち",
+      "hidden": 0,
+      "description": "メイン任務第8章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/82c787ac55462671ee280682f1799fa31058aac3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a049474f843810d6f9e0145260178502505e5bfe.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "c_mission_8.5",
+      "defaultvalue": 0,
+      "displayName": "墜ちる夢",
+      "hidden": 0,
+      "description": "常設イベント深層映写をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/24c6b3a65c70a9ca311b1546feab273e87df1646.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c5fb7f264f4b042208611c18333d134e2047fe05.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "c_mission_9",
+      "defaultvalue": 0,
+      "displayName": "黒鉄の天秤",
+      "hidden": 0,
+      "description": "メイン任務第9章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a9838c6c261bf4db1cef109cea8d68e301bbe8fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/0fa1671297c13dd87341f57510571b333b3ca31b.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "c_mission_10",
+      "defaultvalue": 0,
+      "displayName": "ここにて、雨落ちる",
+      "hidden": 0,
+      "description": "メイン任務第10章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/83c0256a29eaa5bcf3ff717e2438836723913109.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/f774b1c2828645c01a1185fc7cddba34518955e4.jpg",
+      "percent": "29.6"
+    },
+    {
+      "name": "c_mission_10.5",
+      "defaultvalue": 0,
+      "displayName": "最後の可能性",
+      "hidden": 0,
+      "description": "常設イベント特異点をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/191e560f9edbcbc087b7890608ecfc289d9158fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/f49a81113029bd0996cacbe49913466df2a9774f.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "c_mission_10.75",
+      "defaultvalue": 0,
+      "displayName": "あの両手を握って",
+      "hidden": 0,
+      "description": "常設イベント秩序乱流をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/4e8e234536a9bc5a1c584896c268dd061bf343b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/71fab4a1a37bc0222774d592988fe94963302b01.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "c_mission_11",
+      "defaultvalue": 0,
+      "displayName": "魂を作るのは",
+      "hidden": 0,
+      "description": "メイン任務第11章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/cbd4d7943bbeffe61068628346d7dadb5a1083fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/818eb30c1b376acca065e8b0190c6d59d95e10ea.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "c_mission_11.5",
+      "defaultvalue": 0,
+      "displayName": "深紅の幕引き",
+      "hidden": 0,
+      "description": "常設イベント異性体をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/b41e5184b3e5788328454041977a93a0348f4bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/6bfd74e5e3da073e6b2b1ddecb1d4ae33ea5e944.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "c_mission_11.75",
+      "defaultvalue": 0,
+      "displayName": "エピフィラムの海",
+      "hidden": 0,
+      "description": "常設イベント連鎖分裂をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/7b365ba1e450b18647692c52f36c9fa24e1cfa08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/d33f150b4407f2f2f0f5ef341756543ff6332a9b.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "c_mission_12",
+      "defaultvalue": 0,
+      "displayName": "あなたに誓って",
+      "hidden": 0,
+      "description": "メイン任務第12章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a5a8e48a96944c1fe294fa734c18bfe5eabc1685.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/26f1ae5c5482672ca0aa238100d41a83ea55fe5e.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "c_mission_12.5",
+      "defaultvalue": 0,
+      "displayName": "栄光はここに",
+      "hidden": 0,
+      "description": "常設イベント偏極光をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/37569c168ba7eac432e85a58d6066d95b3878d70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/6b7f200d2fca16fb2047130cfee51afe21de9e43.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "c_mission_13",
+      "defaultvalue": 0,
+      "displayName": "バラバラになった物を組み合わさって",
+      "hidden": 0,
+      "description": "メイン任務第13章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ff26e0c2f8a0f28022fb0c41b1e98fe3617ac991.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c8bce0c7097861bf11552460518c7f4081055a0c.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "c_mission_13.25",
+      "defaultvalue": 0,
+      "displayName": "謎深まる",
+      "hidden": 0,
+      "description": "常設イベント双連乱数をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/04d3026370c65cb58580ef217782daba193f3297.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c88e4f4f5a73b82506572845dabaa702c6d70858.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "c_mission_13.5",
+      "defaultvalue": 0,
+      "displayName": "さようなら、ロビン",
+      "hidden": 0,
+      "description": "常設イベント鏡像論をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/3e3270bde17951036cb5240084685a5aae7e9e8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/f3689afb208a4762e978fd4e185906746e1be7d2.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "c_mission_13.75",
+      "defaultvalue": 0,
+      "displayName": "グリフィンエフェクト",
+      "hidden": 0,
+      "description": "常設イベント回帰定理をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ab9338a4a76e294f66a3b66a42e91a8b0fb05213.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ad2d2b411c24233fbb12f0d17b3cff1ffe20ae29.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "c_mission_13.8",
+      "defaultvalue": 0,
+      "displayName": "真の方向",
+      "hidden": 0,
+      "description": "常設イベント静止点をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c74f6d892c49c2668a95727ec8e071b8a6def016.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/5d2940a27bead89d4249e48ac558dfc8e502999e.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "c_mission_13.9",
+      "defaultvalue": 0,
+      "displayName": "列車の物語",
+      "hidden": 0,
+      "description": "常設イベント縦軸歪曲をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/809bfe4322d1314f2611bd48b8be0106afd195f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/28dde64f7c0bff1cfe620ab7b62f6f5cf08633f2.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "c_mission_13.95",
+      "defaultvalue": 0,
+      "displayName": "太陽と月",
+      "hidden": 0,
+      "description": "常設イベントエクリプス・サロスをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a3caa29b67a95d4c54a086a3c7841ab80723794c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/6b6d12174d281efa679ef570218fe4a2abd6c8d0.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "c_mission_14",
+      "defaultvalue": 0,
+      "displayName": "アンナ",
+      "hidden": 0,
+      "description": "常設イベント慢性虚脱をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c6524772ab26e233756935076863181413fb66ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/86c39f6fbd1baf6326ab296bc3991b5c7bf566c6.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "c_mission_15.1",
+      "defaultvalue": 0,
+      "displayName": "一番かわいい人形",
+      "hidden": 0,
+      "description": "常設イベント虚記憶の箱庭をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/1621531184c04de9f44b2b7e051ccc798827b0a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/6585d9c051c1f9eba6044e3dbc9a47e1009a4f67.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "c_mission_15.2",
+      "defaultvalue": 0,
+      "displayName": "目覚め",
+      "hidden": 0,
+      "description": "常設イベント22のジレンマをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/22d41a5de5b5d146e0c089a48abe3b446ef82e91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c7ad291be58633fa656962b35878b1fafe3f6c2f.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "c_mission_15.3",
+      "defaultvalue": 0,
+      "displayName": "雪と血",
+      "hidden": 0,
+      "description": "常設イベント零電荷をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/6af1adb17382d9f175812d85621f7985c609dad6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/c20977a91cef276c7bf7b1cf044250b2005cdf89.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "c_mission_15.4",
+      "defaultvalue": 0,
+      "displayName": "再会と別れ",
+      "hidden": 0,
+      "description": "常設イベント銀染現像をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/f583df664f8d0975788a93386e09494d94250128.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/18479cfc2a9368532af425dafb1b7b6021047d65.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "c_mission_15.5",
+      "defaultvalue": 0,
+      "displayName": "ラプラスの死",
+      "hidden": 0,
+      "description": "常設イベント孤立の森をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/776c4d64cd81d6c77ce389a23287d249ec51b09f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/d67b0546f7860af6bd50627edfb1857ab4bf1078.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "c_mission_15.75",
+      "defaultvalue": 0,
+      "displayName": "勇気ある者",
+      "hidden": 0,
+      "description": "常設イベント巻積核をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/fe8594ba14b1e8d56d2653cb99e919f44ccf295e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/595e8f206471953cf29a6a12aee34a062d049f3a.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "c_mission_15.7",
+      "defaultvalue": 0,
+      "displayName": "無言のさよなら",
+      "hidden": 0,
+      "description": "常設イベント遡源残響をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/f65ee03ee9fe8f7bb21941685599540876636c11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/054f2f782365a129762de105a8599d5e5f222877.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "c_mission_15.8",
+      "defaultvalue": 0,
+      "displayName": "新世界への扉",
+      "hidden": 0,
+      "description": "常設イベント仮想粒子対をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/4a82bdf147b9ffd83a6b827f5eaa0d44d8680d62.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/397eae0db40bc65e7fcb5f5bf5dd87dc5ae37091.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "c_mission_15.9",
+      "defaultvalue": 0,
+      "displayName": "理由など要らない",
+      "hidden": 0,
+      "description": "常設イベント零点潮汐をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/0e358215e8253da55d55bb0bcd9476b57c520e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/9e6f514afd4df75d603646188f53c4114daf8945.jpg",
+      "percent": "7.0"
+    }
+  ]
+}

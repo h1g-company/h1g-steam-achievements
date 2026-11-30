@@ -1,0 +1,183 @@
+{
+  "appid": 2184590,
+  "wiki": "memories_off_yubikiri",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH00",
+      "defaultvalue": 0,
+      "displayName": "メモリーズオフ ゆびきりの記憶",
+      "hidden": 0,
+      "description": "ゆびきりの記憶 Platinum Trophy",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/5427f3a43e8ab7f86a8711671d05c46230a8c749.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/796a26852ba917b3fd80e3c6e1e5caa2bd37e30d.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "ACH01",
+      "defaultvalue": 0,
+      "displayName": "記憶のロック解除",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/cf1a658baee390db5840218a6bd8f760d5eff358.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/fbd5dff856e042536c362df9297f4a59e9e04e45.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "ACH02",
+      "defaultvalue": 0,
+      "displayName": "はじまりの記憶",
+      "hidden": 0,
+      "description": "オープニングムービーを鑑賞",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/caaaacf6ce3a859781da67d3bb1fd1484e3fe92b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/b77e95dbce6e34b9ff1803cf217e63b82e2ac344.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "ACH03",
+      "defaultvalue": 0,
+      "displayName": "新たなる記憶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/3c73332f0511cf942a4a14671f0ea373145465ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/63c4db74baa06a018bfb7cd25e81bc83577be1dc.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "ACH04",
+      "defaultvalue": 0,
+      "displayName": "はじめてのゆびきり",
+      "hidden": 0,
+      "description": "ゆびきりをした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/fd2eb7f8d6a584727912aaf7f8236383c872a112.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/5a157a65b64d21fb7e7f50e759b3629632c29ce2.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "ACH05",
+      "defaultvalue": 0,
+      "displayName": "記念のゆびきり",
+      "hidden": 0,
+      "description": "ゆびきりを5回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/73bf9fccdba439fe2633be97eeb0d71ee378848d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/a8645e061606c3babb45e1d8a481c292f49a98f0.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "ACH06",
+      "defaultvalue": 0,
+      "displayName": "甘美なるゆびきり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/5023b4b8a6a85530d478dde41bd4c917f4d33f72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/d4d660e4317332fa69ab2b3278aa3a950a4a9c6c.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "ACH07",
+      "defaultvalue": 0,
+      "displayName": "背徳のゆびきり",
+      "hidden": 0,
+      "description": "ゆびきりを全箇所で行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/7b5897b9a9f006d3626680ba10d36147183cc8ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/71a057d4be68c7f00b9395962b6282953566e18b.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "ACH08",
+      "defaultvalue": 0,
+      "displayName": "約束のゆびきり",
+      "hidden": 0,
+      "description": "ちなつルートのハッピーエンドをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/eec11bda207fe3a6c40780949a18cae6f9641732.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/9cafc067dc9cd3acdd638fd6c8379be0e400b225.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "ACH09",
+      "defaultvalue": 0,
+      "displayName": "永遠のゆびきり",
+      "hidden": 0,
+      "description": "霞ルートのハッピーエンドをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/c54dc12dbe151e63b20d1afa2a80f1eba26a0aef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/b7f30350b54f3f15fd5fc29dfde5d337b2a153b1.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "ACH10",
+      "defaultvalue": 0,
+      "displayName": "禁断のゆびきり",
+      "hidden": 0,
+      "description": "織姫ルートのハッピーエンドをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/a068b2b75ba37d6724663ff9f54c8486977acd9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/0b4a5845e7e2dfb9becad73282d3c224dd30c33e.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "ACH11",
+      "defaultvalue": 0,
+      "displayName": "再会のゆびきり",
+      "hidden": 0,
+      "description": "リサルートのハッピーエンドをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/53564c8a899ab2d64d2daf8e6c6ce374084c7f80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/87c6a14525d6aca10839224303b83b7014a919e9.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "ACH12",
+      "defaultvalue": 0,
+      "displayName": "勇気のゆびきり",
+      "hidden": 0,
+      "description": "詩名ルートのハッピーエンドをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/a9ec60e9c61d74a9f2c780af613441716f576a71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/14bac9db9cb7ccad4c4fbbcb874e65f47b11ae3c.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "ACH13",
+      "defaultvalue": 0,
+      "displayName": "秘密の記憶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/4116dd7b7d24f7ec4f94d4e6c1e63c5ec8c955be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/60cd71cec45da9b9443df446830df8d2491aeb1f.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "ACH14",
+      "defaultvalue": 0,
+      "displayName": "ゆびきりの末路",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/c38f0b739a6e2563a75dfd216d29e4f070c95168.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/8937a55cb1961bbbe4e70a34523e07812e2bd57b.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACH15",
+      "defaultvalue": 0,
+      "displayName": "ゆびきりの約束",
+      "hidden": 0,
+      "description": "Album Complete",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/56e33a449cb34a671cb18a301cc849c3e0e8a185.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/bead1e2823df362359eed4af7df37dbc48489c84.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "ACH16",
+      "defaultvalue": 0,
+      "displayName": "音色の記憶",
+      "hidden": 0,
+      "description": "Music Complete",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/6bb36267e58c41590ac8c6a806cba8586e0b2f8e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/de2c1be43d79ca6e97da7800bc76fa58a29ae606.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "ACH17",
+      "defaultvalue": 0,
+      "displayName": "ゆびきりの記憶",
+      "hidden": 0,
+      "description": "Ending Complete",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/b09e238328853dfc1b43f93fc9e708ec1ca0bfe1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2184590/efa1b1c891570f207c4506c568c13f5b972cb44c.jpg",
+      "percent": "16.6"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "appid": 893850,
+  "wiki": "the-longing",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_LICE_PICTURES",
+      "defaultvalue": 0,
+      "displayName": "お気に入りの絵",
+      "hidden": 0,
+      "description": "壁に飾る絵がもっと欲しいな。特に…",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/3f51e5d499ce9e7d851ecf82466063bc90e3634e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/628f90dcfd1b8d612438e89146b7f68f54c557ff.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "ACH_BIRTHDAY",
+      "defaultvalue": 0,
+      "displayName": "誕生日",
+      "hidden": 0,
+      "description": "もうすぐ誕生日のはずだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/d76d1a15021ee8c90f26486e6d8af586158a482c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/00d6e7e4e6297a1657e33e9af2bc0a82532b795d.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACH_WAAH",
+      "defaultvalue": 0,
+      "displayName": "ワーワーワーワァァァア",
+      "hidden": 0,
+      "description": "孤独の痛みを癒やすために楽器を使って好きな曲を演奏できたらいいな。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/48a5ad9ff0d25c1f692ce5fa32331659773e73c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/45049134dc3defc5623b2b1cca3d718bfe346274.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "ACH_ETERNITY",
+      "defaultvalue": 0,
+      "displayName": "悠久の大広間",
+      "hidden": 0,
+      "description": "時間が停止する場所だという悠久の大広間について読んで知った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/b8fe42c2e4ad9c64075476346aacac434a80163b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/d74cbc32f90a2d5ece509340d4518c640aa6e721.jpg",
+      "percent": "53.4"
+    },
+    {
+      "name": "ACH_MAP",
+      "defaultvalue": 0,
+      "displayName": "地図",
+      "hidden": 0,
+      "description": "王国の地図が本当に欲しい。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/fc12edb4413936db0e6359e75c05393e8afaf2db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/dd8a1b38e6d81e5c181b04e0162e895ca24b86cf.jpg",
+      "percent": "42.5"
+    },
+    {
+      "name": "ACH_ENDING",
+      "defaultvalue": 0,
+      "displayName": "切望の日々の終わり",
+      "hidden": 0,
+      "description": "切望の日々はいつ終わるのだろう？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/8e6f9a99ad21e1034a463a6ab5d35175888f3b40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/143f75e274fef9eb229579ae45185bfa16e67b8d.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "ACH_TOWER",
+      "defaultvalue": 0,
+      "displayName": "秘密の塔",
+      "hidden": 0,
+      "description": "洞窟はたぶん隠された場所でいっぱいだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/02d4b72c31deeb07cb2e1ea02f07685025515e97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/cfb61d72de3b91b65f61af33f3dfbcf6f6c75c7f.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "ACH_LIBRARY",
+      "defaultvalue": 0,
+      "displayName": "図書館",
+      "hidden": 0,
+      "description": "秘密の図書館が王国のどこかに存在している。もっと本が欲しいからその場所を探してみたい。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/83c542668dac2cbd0c59c9bbbd780e372401db7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/0736960c835ca83b81d0351f00699f80eda3f83f.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "ACH_FACE",
+      "defaultvalue": 0,
+      "displayName": "フェイス",
+      "hidden": 0,
+      "description": "誰かと話がしたい。誰でもいいから…",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/37a5c69508c3231c8a43078c688915c4e4f4d4c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/362bdd2b85350a1efa0586f85ee623375e2adcea.jpg",
+      "percent": "39.9"
+    },
+    {
+      "name": "ACH_WATER",
+      "defaultvalue": 0,
+      "displayName": "流れる水",
+      "hidden": 0,
+      "description": "部屋の中で流れる水が欲しいな。この体に水分は必要無い、ただ音を聞きたいだけだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/c46042ae035d2095474b9035e395e737d0a3120b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/af2777181e4a5c26f6558ba6dab4fd6c8d2444d0.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "ACH_HORSE",
+      "defaultvalue": 0,
+      "displayName": "馬の頭",
+      "hidden": 0,
+      "description": "ここにいるのはとても孤独で寂しい。だから私以外の２つ目の持ち主を時々見たくなる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/c8f0e8e0521771d208b74168163a6b7771689d52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/99aada2f54a87b7c881df2684f5275ec45b5420b.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "ACH_COLORS",
+      "defaultvalue": 0,
+      "displayName": "カラフルな石",
+      "hidden": 0,
+      "description": "絵の勉強のためにもっと使える色があればいいが。洞窟の中で違う色の石を見つけられるだろう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/e91eb8a35da076838adda2f23a74ba898849b4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/8c178ecdba35fb43e67b797c02c81b89e70a42d8.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACH_EYES",
+      "defaultvalue": 0,
+      "displayName": "闇と化する",
+      "hidden": 0,
+      "description": "この暗闇はどこにいるんだ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/1989b25b24f6df09d8e10837c24c514e58b58a45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/09e144187cf4adedd2fd61ed1dbb07a349bacef1.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "ACH_DREAM",
+      "defaultvalue": 0,
+      "displayName": "夢",
+      "hidden": 0,
+      "description": "もう一つの場所の夢を見れたらいいな。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/0665959a6ef0300b8057082aae655dee50c55225.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/a74ab0a2b8473847db03c5faf67a91df122261ea.jpg",
+      "percent": "41.8"
+    },
+    {
+      "name": "ACH_BED",
+      "defaultvalue": 0,
+      "displayName": "ベッド",
+      "hidden": 0,
+      "description": "ベッドがあれば家具の足しにもなるな。材料があれば作れるかもしれない。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/d6a65b3faf0482d94c5033419c4ccac54c5bd851.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/837c4623a6a3564e41cfaa49d29ab69df7d75864.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "ACH_MATTOCK",
+      "defaultvalue": 0,
+      "displayName": "つるはし",
+      "hidden": 0,
+      "description": "つるはしはここでは結構便利な道具だ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/8b9b582d3f51e5f2e7bdc05a43e6f346211904e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/b75ee70297728837931a5fe8f8fc4365e774e161.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "ACH_DARKNESS",
+      "defaultvalue": 0,
+      "displayName": "暗闇からの脱出",
+      "hidden": 0,
+      "description": "この暗闇に打ち勝てるのだろうか？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/93a6fb23299c4e1a8de7e036156e8e9e4093686c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/5a1510b82b26987691a60375a494084149897da1.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "ACH_DISAPPOINTMENT",
+      "defaultvalue": 0,
+      "displayName": "がっかりの達成",
+      "hidden": 0,
+      "description": "私の今までの失敗をリスト化しておくべきだろう。たぶん少なくとも何か小さな達成になるはずだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/9e650fdab785ebc43ee005e199d8c43c5577df91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/504d72bfd9814b2eecf743d3d322f30075140a7a.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "ACH_CRYSTALS",
+      "defaultvalue": 0,
+      "displayName": "水晶の威光",
+      "hidden": 0,
+      "description": "水晶には様々な色がある。そのいくつかを持ち帰って部屋に飾ってもいいかもしれない。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/5ca2a4bd927598413ac0e58677db67afa8d4a08b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/2a1205b758e9f936ffaf2d768fd30b643333a27e.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "ACH_WALLS",
+      "defaultvalue": 0,
+      "displayName": "部屋の改善",
+      "hidden": 0,
+      "description": "壁を打ち破って部屋を広げてみようか。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/40d0223e13ab63abeb5f1bc2d1b881377ad71cc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/5be67d590f43ac8d6c85c4191731e0c4b1f895b5.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "ACH_BOOKSREAD",
+      "defaultvalue": 0,
+      "displayName": "熱心な読書家",
+      "hidden": 0,
+      "description": "もっと本を読まないと…",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/8a019646d9f77935179ab3533ebb39bb2b289ad1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/959473d4e26870624107687d39ed4ed28a9a43d2.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "ACH_NOTEBOOK",
+      "defaultvalue": 0,
+      "displayName": "終わり無きノート",
+      "hidden": 0,
+      "description": "私の夢は終わりのない本を見つけ出すことだろう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/25bf6109bbb1e36664ed45e8299ea65fac88be7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/da92698c6f00b71107d64c2c2ff039d2be914aae.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "ACH_HOMESWEETHOME",
+      "defaultvalue": 0,
+      "displayName": "愛しの我が家",
+      "hidden": 0,
+      "description": "長い時間を待つのに私の部屋はいささか不便だ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/e539c7bc18a376402dfc48dc9655666eb3d03722.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/2bbae8cf4688fff8a0ba736a678d1cfb90f6b49d.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "ACH_MUSHROOMS",
+      "defaultvalue": 0,
+      "displayName": "キノコ園",
+      "hidden": 0,
+      "description": "幸運にも私の体は食事を必要としない。しかしかわいらしいキノコを育てるのは楽しい。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/7de33c4fe1e4b765bd4e42b57b1138b61be918b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/bea2143085231f9f644d906eedfa6f21de1ad5d8.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACH_CAVE",
+      "defaultvalue": 0,
+      "displayName": "洞窟",
+      "hidden": 0,
+      "description": "いつになれば洞窟の全ての場所を探索し終えるのだろうか？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/9f425213a626dcae4b57f48a5cba0e5fa5b2806d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/120f40cdfc0e8281cf7b7972674e63959d28886e.jpg",
+      "percent": "14.0"
+    }
+  ]
+}

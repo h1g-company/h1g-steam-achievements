@@ -1,0 +1,258 @@
+{
+  "appid": 710470,
+  "wiki": "littlewitchacademia",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "ケロっ子アッコたん",
+      "hidden": 0,
+      "description": "アッコ・ザ・エピソードを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/b317e567a3af10fbc24a9ce3253431d37b614124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/a777947b3ad6bf76227b96293f05f289344d5b09.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "ザ・普通",
+      "hidden": 0,
+      "description": "ロッテ・ザ・エピソードを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/b317e567a3af10fbc24a9ce3253431d37b614124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/a777947b3ad6bf76227b96293f05f289344d5b09.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "マッシュルームポイズンクイーン",
+      "hidden": 0,
+      "description": "スーシィ・ザ・エピソードを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/b317e567a3af10fbc24a9ce3253431d37b614124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/a777947b3ad6bf76227b96293f05f289344d5b09.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "ダークホースのじゃじゃ馬娘",
+      "hidden": 0,
+      "description": "アマンダ・ザ・エピソードを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/b317e567a3af10fbc24a9ce3253431d37b614124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ba176d53ac5aa66da63e575a35c49ab155743640.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "音速のメカオタク",
+      "hidden": 0,
+      "description": "コンスタンツェ・ザ・エピソードを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/b317e567a3af10fbc24a9ce3253431d37b614124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/a777947b3ad6bf76227b96293f05f289344d5b09.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "魔女界のフードファイター",
+      "hidden": 0,
+      "description": "ヤスミンカ・ザ・エピソードを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/b317e567a3af10fbc24a9ce3253431d37b614124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ba176d53ac5aa66da63e575a35c49ab155743640.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "信頼と実績のクールビューティー",
+      "hidden": 0,
+      "description": "ダイアナ・ザ・エピソードを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/b317e567a3af10fbc24a9ce3253431d37b614124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/a777947b3ad6bf76227b96293f05f289344d5b09.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "信じる心があなたの魔法",
+      "hidden": 0,
+      "description": "シャリオカードを１8枚集め直した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "ナイトフォール・コレクター",
+      "hidden": 0,
+      "description": "ナイトフォールを全巻集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "二つの不思議",
+      "hidden": 0,
+      "description": "『冥界の番犬と壊れたペンデュラム』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "三つの不思議",
+      "hidden": 0,
+      "description": "『熱くて冷たい魔法のアワーグラス』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "一つの不思議",
+      "hidden": 0,
+      "description": "『時の魔神と監獄ラビリンス』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "最後の不思議",
+      "hidden": 0,
+      "description": "『死霊の魔女と最後のナイトメア』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "天才魔女",
+      "hidden": 0,
+      "description": "すべてのバトルの魔法を覚えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/629ee397d7c828ea19d89897f8002258968c5879.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "インテリア王",
+      "hidden": 0,
+      "description": "すべてのインテリアを集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "洗濯王",
+      "hidden": 0,
+      "description": "洗濯王選手権で優勝し洗濯王になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/c5a8faf49a06385b41b03ce2886fe91ffdefe852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/ce489196eb21b74e430cf557abee62492b705aeb.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "ミモザの森踏破",
+      "hidden": 0,
+      "description": "ミモザの鍵を入手し、ミモザの森を踏破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/f35a83ee333cefc84c831cbaba4b161c741a0b2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "レグルス鉱山踏破",
+      "hidden": 0,
+      "description": "レグルスの鍵を入手し、レグルスの森を踏破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "アンカ火山踏破",
+      "hidden": 0,
+      "description": "アンカの鍵を入手し、アンカ火山を踏破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "シャウラ砂漠踏破",
+      "hidden": 0,
+      "description": "シャウラの鍵を入手し、シャウラ砂漠を踏破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "ギエナ雪原踏破",
+      "hidden": 0,
+      "description": "ギエナの鍵を入手し、ギエナ雪原を踏破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "ポルックス迷宮踏破",
+      "hidden": 0,
+      "description": "ポルックスの鍵を入手し、ポルックス迷宮を踏破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "激辛王",
+      "hidden": 0,
+      "description": "激辛対決に勝利し激辛王になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "伝説のホウキ",
+      "hidden": 0,
+      "description": "流星丸レプリカモデルを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "ＬＮＮ記者の魂",
+      "hidden": 0,
+      "description": "報道部のマイクを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/fa559ef5f04adecf0f2693784e25e1724582142b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710470/2c8d4091f10d2e0f870eb6e6dc4d02dda320b890.jpg",
+      "percent": "6.6"
+    }
+  ]
+}

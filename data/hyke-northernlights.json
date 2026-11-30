@@ -1,0 +1,456 @@
+{
+  "appid": 2680380,
+  "wiki": "hyke-northernlights",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Area1Clear",
+      "defaultvalue": 0,
+      "displayName": "追憶",
+      "hidden": 0,
+      "description": "チュートリアルをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/9a33b22ec67f745a1c00dab03da68b59efc92c94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/fd5735b028b8e41fb939df36c8ac09c3b67fe60c.jpg",
+      "percent": "96.7"
+    },
+    {
+      "name": "Area2Clear",
+      "defaultvalue": 0,
+      "displayName": "母の足跡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/bc4a444cb765763482a38dbdc9bfedc2a8acef1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/8e3ef2997a17747c9addfa5f6fd03817f6ee5a84.jpg",
+      "percent": "53.8"
+    },
+    {
+      "name": "Area3Clear",
+      "defaultvalue": 0,
+      "displayName": "魔石の手がかり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/6baf159f0090b3b8874a76bfb115cf3377765e22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/5af000a623a48a9932dad2d69e850cb8b955291c.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "Area4Clear",
+      "defaultvalue": 0,
+      "displayName": "特性の発現",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/ebc551cf506bafa558d717817b31bf0379a72c3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/c25bc77cc7bde7b4f0dc32e3d074f0fccf0f2523.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "Area5Clear",
+      "defaultvalue": 0,
+      "displayName": "魔力の継承者たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/ea9c1fcfee72410ca2161e5e6089f923fb2ba1f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/ba87c9fb2d4bda3caa5afd7b7db3c1644ea473b9.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "Area6Clear",
+      "defaultvalue": 0,
+      "displayName": "母の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/fd799262d76fcc112c5b8e5a83efafe445a6762b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/dc796c08b23298e91904cdda86d745c25a5a8dfd.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "Area7Clear",
+      "defaultvalue": 0,
+      "displayName": "リコの正体",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/7443f65f7265f7051c9d6c81a77812233ba27a32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/13a2a76d6a520ed21be64eb33709fb84d05c6752.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "Area8Clear",
+      "defaultvalue": 0,
+      "displayName": "代償の勝利者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/4baece251169167b2189626761418f2e98d3509d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/432d365477b32186e92e03de6da890b9414eb87c.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "Area9Clear",
+      "defaultvalue": 0,
+      "displayName": "巣立ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/a9eff116bf14ea032c8b3ed0716ca716c20102ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/cab11c1fc931e553ba468ebaf012f6e1cdaffe59.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "HykeStatusMax",
+      "defaultvalue": 0,
+      "displayName": "月白の勇士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/8f1b67dbfc13efa2da2c99dbfa491c17336c47f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/ce4aee4cd1d3c28252b555d0b987e35d76fa00e5.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "RicoStatusMax",
+      "defaultvalue": 0,
+      "displayName": "桜色の勇士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/3a093239d2a6a9f51be90070159a58642f51b3be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/2824645573fa656803f5d3b58464c41377621cb4.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "FallOutStatusMax",
+      "defaultvalue": 0,
+      "displayName": "緋色の勇士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/5a7684ac4b9c608756f29b2ec593fb1ef9cc0844.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/def0b7197467fb4600cf880140787b7e5936d9f6.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "HoleKeeperStatusMax",
+      "defaultvalue": 0,
+      "displayName": "琥珀の勇士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/930e805e43a9117eb80ba96292e9c030a9c00839.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/8658acb9472bb8659fa204cd8850e9600552d4ad.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "MotherBrainStatusMax",
+      "defaultvalue": 0,
+      "displayName": "紺碧の勇士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/9753902b7d6e68c0f8bf6f73fe9028b413ce4081.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/42c5797875ede451232df7f2009e4b8162279c9c.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "ExtraStatusMax",
+      "defaultvalue": 0,
+      "displayName": "翡翠の勇士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/f5b8d4b21af02c9733778398239c31bfd24e5e5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/8be6a7990596cc3d03a94128b2b8936ba34e262d.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "WorldEndStatusMax",
+      "defaultvalue": 0,
+      "displayName": "漆黒の勇士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/0d249bf0f805423d70551c47438bb293eb92622e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/e374c6278d7af1f739fff0e88c992a83b9c1632e.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "HykeMagicAllRelease",
+      "defaultvalue": 0,
+      "displayName": "月白の魔法使い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/09cce8f8f2b6176dfba70524e580cc2aaa6bb269.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/f80aaf3a5689d195fdedcd8c66aa23e6343d674e.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "RicoMagicAllRelease",
+      "defaultvalue": 0,
+      "displayName": "桜色の魔法使い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/f566defe5a1700c7c9a890a814a44126eba4a042.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/830caddf8572df8991a48988eb9803062363ea07.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "FallOutMagicAllRelease",
+      "defaultvalue": 0,
+      "displayName": "緋色の魔法使い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/114a982648c0b9e9b209d4d5eabe4ee720b93b90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/4c4d8fc6fa2bf85e0b6df3346e2a756da8a863d4.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "HoleKeeperMagicAllRelease",
+      "defaultvalue": 0,
+      "displayName": "琥珀の魔法使い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/fb9d43460c4eb966601d6f3ec4b360210fb60b44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/2cbf32497226416d35416fd3045c6f8208920c71.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "MotherBrainMagicAllRelease",
+      "defaultvalue": 0,
+      "displayName": "紺碧の魔法使い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/ca004c8baaf1edad7b3cb9da968be429c047a727.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/c1a99756885cc7f2e170d51b0eeb804db1bff847.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ExtraMagicAllRelease",
+      "defaultvalue": 0,
+      "displayName": "翡翠の魔法使い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/b92c79b20350ced2ea8252b8a884c265b49cb6cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/5814c2d30a03ecdb9da37439effa1b457cc4df8b.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "WorldEndMagicAllRelease",
+      "defaultvalue": 0,
+      "displayName": "漆黒の魔法使い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/80369b6b2a808b956a5507d7d50ec782895803dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/74ae8294b0d2d505e129613618eff7cb088b9cbb.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "HykeMagicMax",
+      "defaultvalue": 0,
+      "displayName": "月白の大魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/15d743b4b7a8dac008de021a9f2df6c6e5c22fe6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/4a434d2248b382fb08c201c298e2b3a13c057546.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "RicoMagicMax",
+      "defaultvalue": 0,
+      "displayName": "桜色の大魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/48d6c54f47c2df66c61e984f75aad056958bc7d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/8a9a9c4f4a7a38f334fe9da99a36d46197db6e2c.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "FallOutSkillLevelMax",
+      "defaultvalue": 0,
+      "displayName": "緋色の大魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/77365fc33da5b3105d43f931beabd34785b380fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/cb7085e5f4aba55edf567e80b693d33eee5bdb68.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "HoleKeeperSkillLevelMax",
+      "defaultvalue": 0,
+      "displayName": "琥珀の大魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/f954269db7748ad3cfb4733f0f91f0f633b83628.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/f1c1a7a2c8fe5d489d72cbe4d710b4aa7f4ef7b5.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "MotherBrainSkillLevelMax",
+      "defaultvalue": 0,
+      "displayName": "紺碧の大魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/b5170744b71d38971f29c35e621b4ce3da92f367.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/83edfda8e6c29a83bd23fc1fb1a39df3a5bf124c.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ExtraSkillLevelMax",
+      "defaultvalue": 0,
+      "displayName": "翡翠の大魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/3ea59dd9a26d4630950d3ee0ae51405071637cd6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/740665ef40ced525e9b888ff0753f729d4bdbd5e.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "WorldEndSkillLevelMax",
+      "defaultvalue": 0,
+      "displayName": "漆黒の大魔女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/514cc61d54f6a8d7078f499f14dbd77cc2e2c236.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/0e80696fe4462c90f51c28f527fdba1ffc852f8e.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "CampGearSetUp_1",
+      "defaultvalue": 0,
+      "displayName": "キャンプへの一歩",
+      "hidden": 0,
+      "description": "キャンプギアを１つ配置する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/9e82da23c0902d0d28da83cd0b62665277661600.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/cbe40e1808674453c656654b7a8f32188a0fc732.jpg",
+      "percent": "78.0"
+    },
+    {
+      "name": "CampGearSetUp_10",
+      "defaultvalue": 0,
+      "displayName": "おしゃれレイアウト",
+      "hidden": 0,
+      "description": "キャンプギアを１０回配置する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/418a4e9fe80531b0d7daa262a33ee5d0c93758b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/12edcc73d6e9c0d58e64a3afe7d22625519f58ef.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "CampGearGet_10",
+      "defaultvalue": 0,
+      "displayName": "ギアコレクター",
+      "hidden": 0,
+      "description": "キャンプギアを１０種手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/3f8ce3da0a4ccd7e6d5c61a6083cfe6f53cc2abc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/b04c9036faa4a0b0a51be480e86c50ee21ca8f00.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "CampGearGet_30",
+      "defaultvalue": 0,
+      "displayName": "ギアマニア",
+      "hidden": 0,
+      "description": "キャンプギアを３０種手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/c1edfb9a350c85dbfb91c46ae4b22e4a053d39b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/597db6ec9ba50a32a7303c2f3f01766a555955b9.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "CampGearGet_50",
+      "defaultvalue": 0,
+      "displayName": "ギアマスター",
+      "hidden": 0,
+      "description": "キャンプギアを全て手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/5ef7cae5704674ea054557a4f6d4f4d19f3b66ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/0c416372455610e191530a6169c97b06b28169ae.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "CampDayWatch",
+      "defaultvalue": 0,
+      "displayName": "キャンプ初心者",
+      "hidden": 0,
+      "description": "一度のキャンプで３０分経過する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/663bbaa2f1255124a8c330964d94c80b7e39038d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/f7e58a5e10cdfd208b58f824ba018f9244d4d7c8.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "CampEventView_1",
+      "defaultvalue": 0,
+      "displayName": "一般キャンパー",
+      "hidden": 0,
+      "description": "キャンプイベントを１個見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/73a6facda698c86d47ae5a3a08252fc19c55145c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/3a31d596729045fc2cffe02c57379a461c066536.jpg",
+      "percent": "65.7"
+    },
+    {
+      "name": "CampEventView_5",
+      "defaultvalue": 0,
+      "displayName": "中級キャンパー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/faabf24134840c59ea267435255be8eb1a2b3d00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/d27a7c1de9301b98f302197f7dfb8f0004948860.jpg",
+      "percent": "32.2"
+    },
+    {
+      "name": "CampEventView_10",
+      "defaultvalue": 0,
+      "displayName": "熟練キャンパー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/329b50b3ef305aad20c41cea8ab349afeba75400.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/1004b647cad838b15e62919ea441ea4779563fbc.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "CampEventView_All",
+      "defaultvalue": 0,
+      "displayName": "伝説のキャンパー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/4b69f1b4cd00b8d03a09e5fe58bff99b987ccae5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/c0d49d9c65d3f4acda9d5c4e91e2c1867ba667f1.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "Cooking_1",
+      "defaultvalue": 0,
+      "displayName": "料理初心者",
+      "hidden": 0,
+      "description": "料理を１つ作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/2930a47ee8b1ba181c46eaed78aab63f9b482389.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/bc826cf17565c3b571c879703cec55ddc283e142.jpg",
+      "percent": "62.8"
+    },
+    {
+      "name": "Cooking_10",
+      "defaultvalue": 0,
+      "displayName": "料理中級者",
+      "hidden": 0,
+      "description": "料理を１０種作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/7a2f61cd04cb2d665dcad1d88daa29930b4b9648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/de71571cbb862c73494352e1f570088ea8c39596.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "Cooking_20",
+      "defaultvalue": 0,
+      "displayName": "料理上級者",
+      "hidden": 0,
+      "description": "料理を２０種作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/b91ee84d37a89bea3b818656b5fad2bf5a4d3ca0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/6862b12a65990738fde63019f4ce3566bb0a46ad.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "Cooking_30",
+      "defaultvalue": 0,
+      "displayName": "キャンプ料理のプロ",
+      "hidden": 0,
+      "description": "料理を３０種作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/7bf85d9876bfc47e5e82d3f9f39e2efd2d93f4ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/b73ca7363d157ac1a8dd0ad0c5de645e72ae80f9.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "Cooking_All",
+      "defaultvalue": 0,
+      "displayName": "キャンプ料理の鉄人",
+      "hidden": 0,
+      "description": "料理を全て作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/2cc903cce9f55a74745e02e733278fa64569ab20.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/2774860f97e9ee9072816307c1cf9a85631a9de1.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "SubquestClear_1",
+      "defaultvalue": 0,
+      "displayName": "便利屋見習い",
+      "hidden": 0,
+      "description": "サブクエストを初めてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/ef6784fa13e7a13b5803316f8532db31d05f02ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/527efe04078a069c174a474f0d1ee375be148097.jpg",
+      "percent": "67.0"
+    },
+    {
+      "name": "SubquestClear_30",
+      "defaultvalue": 0,
+      "displayName": "凄腕の請負人",
+      "hidden": 0,
+      "description": "サブクエストを30個クリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/65731aff63749a906d50bc52a447531c4f7dadfb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/0f9a459e79d2bc00f6274cc8ce297d7f2cec97e2.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "SubquestClear_All",
+      "defaultvalue": 0,
+      "displayName": "試練を極めし者",
+      "hidden": 0,
+      "description": "サブクエストを全てクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/32b76adf964dd4ce42a165896c4984af33de29a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2680380/4ea7e286d42f3eed483fafda0b5867e678ef75a0.jpg",
+      "percent": "10.2"
+    }
+  ]
+}

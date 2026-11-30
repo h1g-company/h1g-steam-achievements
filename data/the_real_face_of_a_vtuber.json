@@ -1,0 +1,179 @@
+{
+  "appid": 2871140,
+  "wiki": "the_real_face_of_a_vtuber",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Ach01",
+      "defaultvalue": 0,
+      "displayName": "捜査開始",
+      "hidden": 0,
+      "description": "初めてロビーに入る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/88a0cf35878b1fa85750ca9f2153fd8f384bc674.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/c313514956f2e437008c8bed9536116e1a58f224.jpg",
+      "percent": "87.1"
+    },
+    {
+      "name": "Ach02",
+      "defaultvalue": 0,
+      "displayName": "事件の概要",
+      "hidden": 0,
+      "description": "第1章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/5c9f283fe789186bbfc3cc5cb800f633123173ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/0315f9b0389798b28aa3ecc91c1e8b610de52555.jpg",
+      "percent": "79.0"
+    },
+    {
+      "name": "Ach03",
+      "defaultvalue": 0,
+      "displayName": "異議あり！",
+      "hidden": 0,
+      "description": "すべての法廷チュートリアルを完了",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/384169a4d55b40bc16b08ebd7e53dd5b5a21d646.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/88190515219c0595892bb18568ffa9fd100f4182.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "Ach04",
+      "defaultvalue": 0,
+      "displayName": "陽動作戦",
+      "hidden": 0,
+      "description": "第2章で林サナとイチャイチャする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/95ced22865e4f4ce798845a8f60069594da0192b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/44b2c3b59e00001b3b8df67aed15b927136a932d.jpg",
+      "percent": "73.7"
+    },
+    {
+      "name": "Ach05",
+      "defaultvalue": 0,
+      "displayName": "大切なお知らせ",
+      "hidden": 0,
+      "description": "第2章でくりぃぱの配信を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/e50a204cb14a97a6d6fbb3de11254e96798ed460.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/7eb8514ee9b9362aa9be92806b842528c365f014.jpg",
+      "percent": "71.7"
+    },
+    {
+      "name": "Ach06",
+      "defaultvalue": 0,
+      "displayName": "ママ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/7d6da8301a2543239cfa0140b1e814fcd8dc5866.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/4f41ab06630f2c5aafb38a89bebcc8ea6e1490f3.jpg",
+      "percent": "51.5"
+    },
+    {
+      "name": "Ach07",
+      "defaultvalue": 0,
+      "displayName": "マネージャー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/69d54b4d9a1f4e1b76b1c5021bfc2d010efbb387.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/4786512f9eab0d73c41a817bf6fa055ee0ebb00a.jpg",
+      "percent": "61.2"
+    },
+    {
+      "name": "Ach08",
+      "defaultvalue": 0,
+      "displayName": "パパ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/b733e46989eef6d0ef538219f43970bb23f05cff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/34e6f822f68044e82661f70733715184da96d8d2.jpg",
+      "percent": "45.1"
+    },
+    {
+      "name": "Ach09",
+      "defaultvalue": 0,
+      "displayName": "かくれんぼ",
+      "hidden": 0,
+      "description": "第4章でくりぃぱの配信を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/76730eac352f6b285cc892f2d1f9582d9c43706c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/c4c128971add70fcb19bc280b00402ab7c9e85bb.jpg",
+      "percent": "59.4"
+    },
+    {
+      "name": "Ach10",
+      "defaultvalue": 0,
+      "displayName": "疑問点",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/e359bdf7de522e74b0a3377841cd47246fd6a25c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/42e73bc7f930068e5c227cc422a4a546caaf3143.jpg",
+      "percent": "53.6"
+    },
+    {
+      "name": "Ach11",
+      "defaultvalue": 0,
+      "displayName": "卒業",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/45456e8cdcfe8e2b1f83fe89d7dea4fa09468ecc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/e741efceeb45b389602a351a18d96fc32f245a26.jpg",
+      "percent": "56.5"
+    },
+    {
+      "name": "Ach12",
+      "defaultvalue": 0,
+      "displayName": "金銭目的の殺人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/7fe1ac026ce6a962580da385304c7cba4acfcfcf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/b03628e2bd40d8f93b934021f9787c6fb12a6487.jpg",
+      "percent": "54.0"
+    },
+    {
+      "name": "Ach13",
+      "defaultvalue": 0,
+      "displayName": "真相への道",
+      "hidden": 0,
+      "description": "真相ルートに入る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/0933fa0bf0fcb3c2b85b69710b831fb42a45ff51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/171b8eeee2a500e34b16ea2083ca7cf8a6ac37b8.jpg",
+      "percent": "53.1"
+    },
+    {
+      "name": "Ach14",
+      "defaultvalue": 0,
+      "displayName": "統合",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/d2f6c26185f7524d5c2672856686190e257ff0c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/940e0cbc7fde3377816e027149bf7e64b3fe54ca.jpg",
+      "percent": "46.0"
+    },
+    {
+      "name": "Ach15",
+      "defaultvalue": 0,
+      "displayName": "贖罪",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/cd7a37096dd8263eebe2a6b95658d3103fb715c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/5ad042ea3c37572f61e528010fe956ba4d1f1d75.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "Ach16",
+      "defaultvalue": 0,
+      "displayName": "今を大切に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/43912e9ce29e59e4fc008438d95e2a2626aef7ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/acdfa142d71408b0832cc57046957f42389a2c97.jpg",
+      "percent": "52.2"
+    },
+    {
+      "name": "Ach17",
+      "defaultvalue": 0,
+      "displayName": "別れ",
+      "hidden": 0,
+      "description": "次の再会のために",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/f6894db915e632ee091a74be79ee950f554ec4aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/8bc4190d4a8acb9e61c1d9161e6050e6f403b8cc.jpg",
+      "percent": "51.4"
+    },
+    {
+      "name": "Ach18",
+      "defaultvalue": 0,
+      "displayName": "チキン",
+      "hidden": 0,
+      "description": "冷めたら美味しくない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/1a6d672901be4ddaff57863f5a24f40466070440.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2871140/a0e5ff9293461aac92be787c25acc2f842c73c7d.jpg",
+      "percent": "40.5"
+    }
+  ]
+}

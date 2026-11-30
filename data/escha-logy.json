@@ -1,0 +1,538 @@
+{
+  "appid": 1152310,
+  "wiki": "escha-logy",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_PLT_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "全実績取得",
+      "hidden": 0,
+      "description": "全実績取得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/9d03cd73fb056c44eb2ae9e5415587e1bf9dbf74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "TROPHY_SYSTEM_001",
+      "defaultvalue": 0,
+      "displayName": "エスカの旅立ち",
+      "hidden": 0,
+      "description": "エスカの物語を選んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "70.1"
+    },
+    {
+      "name": "TROPHY_SYSTEM_002",
+      "defaultvalue": 0,
+      "displayName": "ロジーの旅立ち",
+      "hidden": 0,
+      "description": "ロジーの物語を選んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/6cb8437234a0acf0427402724058f6c07e6c3c12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/73da5e1f2144a24dd5aa273577bf7baa93264655.jpg",
+      "percent": "49.2"
+    },
+    {
+      "name": "TROPHY_SYSTEM_003",
+      "defaultvalue": 0,
+      "displayName": "エスカの休息",
+      "hidden": 0,
+      "description": "エスカの物語を最後まで見届けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/c51852168a561eaa59ffb230c9dde0e70e614965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "TROPHY_SYSTEM_004",
+      "defaultvalue": 0,
+      "displayName": "ロジーの休息",
+      "hidden": 0,
+      "description": "ロジーの物語を最後まで見届けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/c51852168a561eaa59ffb230c9dde0e70e614965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "TROPHY_SUBJECT_001",
+      "defaultvalue": 0,
+      "displayName": "第１期完了",
+      "hidden": 0,
+      "description": "１期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "70.8"
+    },
+    {
+      "name": "TROPHY_SUBJECT_002",
+      "defaultvalue": 0,
+      "displayName": "第２期完了",
+      "hidden": 0,
+      "description": "２期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "62.9"
+    },
+    {
+      "name": "TROPHY_SUBJECT_003",
+      "defaultvalue": 0,
+      "displayName": "第３期完了",
+      "hidden": 0,
+      "description": "３期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "58.9"
+    },
+    {
+      "name": "TROPHY_SUBJECT_004",
+      "defaultvalue": 0,
+      "displayName": "第４期完了",
+      "hidden": 0,
+      "description": "４期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "55.8"
+    },
+    {
+      "name": "TROPHY_SUBJECT_005",
+      "defaultvalue": 0,
+      "displayName": "第５期完了",
+      "hidden": 0,
+      "description": "５期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "TROPHY_SUBJECT_006",
+      "defaultvalue": 0,
+      "displayName": "第６期完了",
+      "hidden": 0,
+      "description": "６期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "50.4"
+    },
+    {
+      "name": "TROPHY_SUBJECT_007",
+      "defaultvalue": 0,
+      "displayName": "第７期完了",
+      "hidden": 0,
+      "description": "７期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "48.4"
+    },
+    {
+      "name": "TROPHY_SUBJECT_008",
+      "defaultvalue": 0,
+      "displayName": "第８期完了",
+      "hidden": 0,
+      "description": "８期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "TROPHY_SUBJECT_009",
+      "defaultvalue": 0,
+      "displayName": "第９期完了",
+      "hidden": 0,
+      "description": "９期目の課題を達成し、班長に報告した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "44.9"
+    },
+    {
+      "name": "TROPHY_EVENT_001",
+      "defaultvalue": 0,
+      "displayName": "食いしん坊",
+      "hidden": 0,
+      "description": "エスカに備わった、黄昏を生き抜くために必要な本能を垣間見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "46.8"
+    },
+    {
+      "name": "TROPHY_EVENT_002",
+      "defaultvalue": 0,
+      "displayName": "過去の傷",
+      "hidden": 0,
+      "description": "ロジーが過去に事故で大ケガをしたことを知った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "31.5"
+    },
+    {
+      "name": "TROPHY_EVENT_003",
+      "defaultvalue": 0,
+      "displayName": "世界の果て",
+      "hidden": 0,
+      "description": "アウィンと共に、遠征調査隊が辿り着いた「世界の果て」を見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "TROPHY_EVENT_004",
+      "defaultvalue": 0,
+      "displayName": "悲しき女子会",
+      "hidden": 0,
+      "description": "スレイアとマリオンの、意外な一面を見てしまった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "TROPHY_EVENT_005",
+      "defaultvalue": 0,
+      "displayName": "遺跡のお約束",
+      "hidden": 0,
+      "description": "レイファーと一緒に遺跡の古典的なトラップにかかった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "TROPHY_EVENT_006",
+      "defaultvalue": 0,
+      "displayName": "落ちこぼれ奮闘記",
+      "hidden": 0,
+      "description": "ルシルと一緒に、頑張って難しい参考書を読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "TROPHY_EVENT_007",
+      "defaultvalue": 0,
+      "displayName": "仲良くしようよ",
+      "hidden": 0,
+      "description": "リンカとリンカの団らんを見守った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "TROPHY_EVENT_008",
+      "defaultvalue": 0,
+      "displayName": "私が魔法使い",
+      "hidden": 0,
+      "description": "ウィルベルが本物の魔法使いであることが分かった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "68.3"
+    },
+    {
+      "name": "TROPHY_EVENT_009",
+      "defaultvalue": 0,
+      "displayName": "大人っぽく頼みます",
+      "hidden": 0,
+      "description": "ミーチェの大人っぽい買い物を見守った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "TROPHY_EVENT_010",
+      "defaultvalue": 0,
+      "displayName": "ドキドキお宝同盟",
+      "hidden": 0,
+      "description": "カトラとハリーが、運命の出会いをした場面に遭遇してしまった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/6cb8437234a0acf0427402724058f6c07e6c3c12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "TROPHY_EVENT_011",
+      "defaultvalue": 0,
+      "displayName": "収穫祭",
+      "hidden": 0,
+      "description": "ニオやクローネと一緒に、リンゴを頑張って収穫した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "42.8"
+    },
+    {
+      "name": "TROPHY_EVENT_012",
+      "defaultvalue": 0,
+      "displayName": "似たもの親子",
+      "hidden": 0,
+      "description": "ソールとコルランドの、息苦しい食事に遭遇してしまった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "TROPHY_EVENT_013",
+      "defaultvalue": 0,
+      "displayName": "怪獣大戦争",
+      "hidden": 0,
+      "description": "デュークとコルランドの、男同士の死闘を見守った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "TROPHY_EVENT_014",
+      "defaultvalue": 0,
+      "displayName": "大食い大会",
+      "hidden": 0,
+      "description": "デュークの主催する大食い大会に参加して頑張った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "TROPHY_EVENT_015",
+      "defaultvalue": 0,
+      "displayName": "二人のアトリエ",
+      "hidden": 0,
+      "description": "エスカ、ロジーの新しい生活が始まった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "81.4"
+    },
+    {
+      "name": "TROPHY_EVENT_016",
+      "defaultvalue": 0,
+      "displayName": "パワーアップ会議",
+      "hidden": 0,
+      "description": "開発班のみんなで、これからの計画を考えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "55.9"
+    },
+    {
+      "name": "TROPHY_EVENT_017",
+      "defaultvalue": 0,
+      "displayName": "これからの夢",
+      "hidden": 0,
+      "description": "エスカの説得で、ロジーが夢を取り戻した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "TROPHY_EVENT_018",
+      "defaultvalue": 0,
+      "displayName": "黄昏の語り部",
+      "hidden": 0,
+      "description": "少女の操る巨大な装置を破壊することに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/c51852168a561eaa59ffb230c9dde0e70e614965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "TROPHY_ENDING_001",
+      "defaultvalue": 0,
+      "displayName": "笑顔の別れ",
+      "hidden": 0,
+      "description": "旅立つロジーを、エスカたちが笑顔で見送った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "TROPHY_ENDING_002",
+      "defaultvalue": 0,
+      "displayName": "ただいま",
+      "hidden": 0,
+      "description": "二人のとても大切な約束が果たされた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/17764476aa05deaf9d1fc71a549da96ab7709496.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "TROPHY_ENDING_003",
+      "defaultvalue": 0,
+      "displayName": "あの丘を越えて",
+      "hidden": 0,
+      "description": "アウィンと一緒に、世界の果てを目指して旅立った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "TROPHY_ENDING_004",
+      "defaultvalue": 0,
+      "displayName": "締め切りが追ってくる！",
+      "hidden": 0,
+      "description": "スレイアと一緒に、研究活動に打ち込むことになった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "TROPHY_ENDING_005",
+      "defaultvalue": 0,
+      "displayName": "お宝探しは命がけ",
+      "hidden": 0,
+      "description": "レイファーとハリーと一緒に、お宝を求めて旅することになった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/6cb8437234a0acf0427402724058f6c07e6c3c12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "16.8"
+    },
+    {
+      "name": "TROPHY_ENDING_006",
+      "defaultvalue": 0,
+      "displayName": "みんなで助け合えば",
+      "hidden": 0,
+      "description": "ルシルと一緒に、辺境の人々を救う活動を始めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "TROPHY_ENDING_007",
+      "defaultvalue": 0,
+      "displayName": "得意分野は人それぞれ",
+      "hidden": 0,
+      "description": "リンカやマリオンと一緒に、開発班で頑張っていくことにした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "TROPHY_ENDING_008",
+      "defaultvalue": 0,
+      "displayName": "女子会",
+      "hidden": 0,
+      "description": "充実した女子会を見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/c51852168a561eaa59ffb230c9dde0e70e614965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "TROPHY_ENDING_009",
+      "defaultvalue": 0,
+      "displayName": "男子会",
+      "hidden": 0,
+      "description": "充実した男子会を見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/c51852168a561eaa59ffb230c9dde0e70e614965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "TROPHY_SYSTEM_005",
+      "defaultvalue": 0,
+      "displayName": "空の旅へ",
+      "hidden": 0,
+      "description": "ボロボロな気球を手に入れた。空の錬金術士になれた…かも？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "62.6"
+    },
+    {
+      "name": "TROPHY_SYSTEM_006",
+      "defaultvalue": 0,
+      "displayName": "さらに遠くへ",
+      "hidden": 0,
+      "description": "飛行船の雛形を作ることに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/6cb8437234a0acf0427402724058f6c07e6c3c12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "TROPHY_SYSTEM_007",
+      "defaultvalue": 0,
+      "displayName": "黄昏の空へ",
+      "hidden": 0,
+      "description": "念願の飛行船を完成させることに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "TROPHY_SYSTEM_008",
+      "defaultvalue": 0,
+      "displayName": "石版の真実",
+      "hidden": 0,
+      "description": "石版の欠片を集め、古代の物語の謎を紐解いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "43.6"
+    },
+    {
+      "name": "TROPHY_SYSTEM_009",
+      "defaultvalue": 0,
+      "displayName": "戦いは任せろ",
+      "hidden": 0,
+      "description": "戦闘レベルが９９になった。まだまだ強敵は残っているか？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "TROPHY_SYSTEM_010",
+      "defaultvalue": 0,
+      "displayName": "これで一人前！",
+      "hidden": 0,
+      "description": "調合レベルが５０になった。これでやっと一人前の錬金術士だ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "TROPHY_BATTLE_001",
+      "defaultvalue": 0,
+      "displayName": "巨獣墜つ",
+      "hidden": 0,
+      "description": "水源に棲みついていた巨獣を退治することに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "55.9"
+    },
+    {
+      "name": "TROPHY_BATTLE_002",
+      "defaultvalue": 0,
+      "displayName": "要塞撃破",
+      "hidden": 0,
+      "description": "遺跡の奥地を守っていたスラグを破壊した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/a151497d80e8ccd225a8916ad3ff3463be20b581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "TROPHY_BATTLE_003",
+      "defaultvalue": 0,
+      "displayName": "眠れ、竜王",
+      "hidden": 0,
+      "description": "竜の眷属たちの王に戦いを挑み、人間の尊厳と勝利を掴み取った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/c51852168a561eaa59ffb230c9dde0e70e614965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "TROPHY_BATTLE_004",
+      "defaultvalue": 0,
+      "displayName": "未踏遺跡の守護者",
+      "hidden": 0,
+      "description": "未踏遺跡を護る巨大な錬金生物を退け、遺跡の秘密に迫った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/c51852168a561eaa59ffb230c9dde0e70e614965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "TROPHY_BATTLE_005",
+      "defaultvalue": 0,
+      "displayName": "救済",
+      "hidden": 0,
+      "description": "ジェオシスに縛られていた少女の魂を救済した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/ebccd2634824ee461b4bc4e6dd146c5d657ba2cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "TROPHY_BATTLE_006",
+      "defaultvalue": 0,
+      "displayName": "大いなる勝利",
+      "hidden": 0,
+      "description": "真の力を解放したフラメウを止めることに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/17764476aa05deaf9d1fc71a549da96ab7709496.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1152310/8b591d2e2c07aa74fbdf7777f587b31583d9ce72.jpg",
+      "percent": "15.8"
+    }
+  ]
+}

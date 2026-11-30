@@ -1,0 +1,441 @@
+{
+  "appid": 1621310,
+  "wiki": "sophie2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PLT_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "不思議な夢の錬金術士",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/7eeb0a0e9ab6b28c8d3ac90aca7b7b847720319c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "EVENT_001",
+      "defaultvalue": 0,
+      "displayName": "夢の世界へようこそ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "93.2"
+    },
+    {
+      "name": "EVENT_002",
+      "defaultvalue": 0,
+      "displayName": "奇跡の出会い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "62.9"
+    },
+    {
+      "name": "EVENT_003",
+      "defaultvalue": 0,
+      "displayName": "夢見る創世神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "54.6"
+    },
+    {
+      "name": "EVENT_004",
+      "defaultvalue": 0,
+      "displayName": "おかえりっ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "48.7"
+    },
+    {
+      "name": "EVENT_005",
+      "defaultvalue": 0,
+      "displayName": "私は町長！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "EVENT_006",
+      "defaultvalue": 0,
+      "displayName": "黒き脅威",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "43.8"
+    },
+    {
+      "name": "EVENT_007",
+      "defaultvalue": 0,
+      "displayName": "因縁に決着を",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "EVENT_008",
+      "defaultvalue": 0,
+      "displayName": "災厄の前触れ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "EVENT_009",
+      "defaultvalue": 0,
+      "displayName": "思い出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "30.2"
+    },
+    {
+      "name": "EVENT_010",
+      "defaultvalue": 0,
+      "displayName": "悪夢からの目覚め",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "29.9"
+    },
+    {
+      "name": "EVENT_011",
+      "defaultvalue": 0,
+      "displayName": "夢の先へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/b7744fe9f6889cb95dd77b063986bcd51b4a44be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "29.2"
+    },
+    {
+      "name": "EVENT_012",
+      "defaultvalue": 0,
+      "displayName": "未熟なる未完の賢者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "EVENT_013",
+      "defaultvalue": 0,
+      "displayName": "幸福を願う錬金術士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "EVENT_014",
+      "defaultvalue": 0,
+      "displayName": "お金では買えないもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "EVENT_015",
+      "defaultvalue": 0,
+      "displayName": "夢と現の架け橋",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "EVENT_016",
+      "defaultvalue": 0,
+      "displayName": "伝説の旅出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "EVENT_017",
+      "defaultvalue": 0,
+      "displayName": "睡魔退治！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "EVENT_018",
+      "defaultvalue": 0,
+      "displayName": "意外な才能",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "EVENT_019",
+      "defaultvalue": 0,
+      "displayName": "有能な怠け者？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "34.1"
+    },
+    {
+      "name": "SYSTEM_001",
+      "defaultvalue": 0,
+      "displayName": "歴戦練磨",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "SYSTEM_002",
+      "defaultvalue": 0,
+      "displayName": "二人寄れば百人力！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "SYSTEM_003",
+      "defaultvalue": 0,
+      "displayName": "全身全霊全力全開！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "49.7"
+    },
+    {
+      "name": "SYSTEM_004",
+      "defaultvalue": 0,
+      "displayName": "クロス、カウンター！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "55.8"
+    },
+    {
+      "name": "SYSTEM_005",
+      "defaultvalue": 0,
+      "displayName": "夢じゃない…よね？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "SYSTEM_006",
+      "defaultvalue": 0,
+      "displayName": "やってみよう！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "82.7"
+    },
+    {
+      "name": "SYSTEM_007",
+      "defaultvalue": 0,
+      "displayName": "会心の出来！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "64.9"
+    },
+    {
+      "name": "SYSTEM_008",
+      "defaultvalue": 0,
+      "displayName": "これくらい当然です",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "70.5"
+    },
+    {
+      "name": "SYSTEM_009",
+      "defaultvalue": 0,
+      "displayName": "名案の予感！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "75.1"
+    },
+    {
+      "name": "SYSTEM_010",
+      "defaultvalue": 0,
+      "displayName": "冴え渡る閃き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/4fa94f2b5e47b5dc6401677fdaa540ef0d288f08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "SYSTEM_011",
+      "defaultvalue": 0,
+      "displayName": "みんながいれば大丈夫",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "SYSTEM_012",
+      "defaultvalue": 0,
+      "displayName": "ミックスマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "SYSTEM_013",
+      "defaultvalue": 0,
+      "displayName": "至高の逸品",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "SYSTEM_014",
+      "defaultvalue": 0,
+      "displayName": "知識の頂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/edc5f5b069c644db68083f3071249451c23ce640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "SYSTEM_015",
+      "defaultvalue": 0,
+      "displayName": "錬金術士はお得意様！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "SYSTEM_016",
+      "defaultvalue": 0,
+      "displayName": "お天気コーディネーター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "68.6"
+    },
+    {
+      "name": "SYSTEM_017",
+      "defaultvalue": 0,
+      "displayName": "天気の申し子",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "SYSTEM_018",
+      "defaultvalue": 0,
+      "displayName": "たーる！！！！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "SYSTEM_019",
+      "defaultvalue": 0,
+      "displayName": "はじめての大採取",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "70.5"
+    },
+    {
+      "name": "SYSTEM_020",
+      "defaultvalue": 0,
+      "displayName": "大採取のエキスパート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/b7744fe9f6889cb95dd77b063986bcd51b4a44be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "SYSTEM_021",
+      "defaultvalue": 0,
+      "displayName": "もっと頼っても、いいよ？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "SYSTEM_022",
+      "defaultvalue": 0,
+      "displayName": "お悩みは全部任せて！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/b7744fe9f6889cb95dd77b063986bcd51b4a44be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "SYSTEM_023",
+      "defaultvalue": 0,
+      "displayName": "器用なあたし！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "SYSTEM_024",
+      "defaultvalue": 0,
+      "displayName": "家庭菜園は日々上々！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f984c489af79504d374a560162a8f5d49b817bb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "BATTLE_001",
+      "defaultvalue": 0,
+      "displayName": "夢幻に君臨せしもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/4fa94f2b5e47b5dc6401677fdaa540ef0d288f08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/080f535c147aca67dfa11e8a2f87c00bcae5bece.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "BATTLE_002",
+      "defaultvalue": 0,
+      "displayName": "忌々しき悪夢のしもべ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/b7744fe9f6889cb95dd77b063986bcd51b4a44be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "BATTLE_003",
+      "defaultvalue": 0,
+      "displayName": "夢の大地を掌るもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/f28112ae0925008c07eb6b879ea1e835c2cfda78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "61.9"
+    },
+    {
+      "name": "BATTLE_004",
+      "defaultvalue": 0,
+      "displayName": "果てなき挑戦心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/b7744fe9f6889cb95dd77b063986bcd51b4a44be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1621310/38610da850373dba544ab824b44f8d6b5751ef5f.jpg",
+      "percent": "10.9"
+    }
+  ]
+}

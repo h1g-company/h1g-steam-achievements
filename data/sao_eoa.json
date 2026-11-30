@@ -1,0 +1,649 @@
+{
+  "appid": 2244210,
+  "wiki": "sao_eoa",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Trophy_999999",
+      "defaultvalue": 0,
+      "displayName": "名もなき英雄",
+      "hidden": 0,
+      "description": "全ての実績を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/28e73c8e5a1a0ab966e7c815542650607a2843a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "Trophy_010001",
+      "defaultvalue": 0,
+      "displayName": "Welcome to Sword Art Online！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "96.3"
+    },
+    {
+      "name": "Trophy_010002",
+      "defaultvalue": 0,
+      "displayName": "平原の先に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "64.9"
+    },
+    {
+      "name": "Trophy_010003",
+      "defaultvalue": 0,
+      "displayName": "湖の街",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "Trophy_010004",
+      "defaultvalue": 0,
+      "displayName": "二層の主街区",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "28.5"
+    },
+    {
+      "name": "Trophy_010005",
+      "defaultvalue": 0,
+      "displayName": "いざ、情報集め！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "Trophy_010006",
+      "defaultvalue": 0,
+      "displayName": "聖域を目指して",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "Trophy_010007",
+      "defaultvalue": 0,
+      "displayName": "桜花騎士団、結成",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f52a59a5f3735c2b2330e8796cb0179db1ecf7b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "Trophy_020001",
+      "defaultvalue": 0,
+      "displayName": "アインクラッドの導き手",
+      "hidden": 0,
+      "description": "数多のサブクエストをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/750ee3aab600b2c03c51418ab9ce07df0fa8653d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "Trophy_020002",
+      "defaultvalue": 0,
+      "displayName": "《黒の剣士》、参戦",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "Trophy_020003",
+      "defaultvalue": 0,
+      "displayName": "《閃光》と共に駆ける",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "Trophy_020004",
+      "defaultvalue": 0,
+      "displayName": "ビジネスパートナー？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "Trophy_020005",
+      "defaultvalue": 0,
+      "displayName": "独りじゃないよ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "Trophy_020006",
+      "defaultvalue": 0,
+      "displayName": "棍の扱いならお任せ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "Trophy_020007",
+      "defaultvalue": 0,
+      "displayName": "頼れることクラインの如く",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "Trophy_030001",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "総獲得コルを1000000Col以上にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "Trophy_030002",
+      "defaultvalue": 0,
+      "displayName": "十色の核石",
+      "hidden": 0,
+      "description": "全てのキーストーンを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "Trophy_040001",
+      "defaultvalue": 0,
+      "displayName": "片手剣コレクター",
+      "hidden": 0,
+      "description": "数多の種類の『片手剣』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "Trophy_040002",
+      "defaultvalue": 0,
+      "displayName": "細剣コレクター",
+      "hidden": 0,
+      "description": "数多の種類の『細剣』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "Trophy_040003",
+      "defaultvalue": 0,
+      "displayName": "短剣コレクター",
+      "hidden": 0,
+      "description": "数多の種類の『短剣』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "Trophy_040004",
+      "defaultvalue": 0,
+      "displayName": "片手棍コレクター",
+      "hidden": 0,
+      "description": "数多の種類の『片手棍』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "Trophy_040005",
+      "defaultvalue": 0,
+      "displayName": "両手剣コレクター",
+      "hidden": 0,
+      "description": "数多の種類の『両手剣』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "Trophy_040006",
+      "defaultvalue": 0,
+      "displayName": "両手斧コレクター",
+      "hidden": 0,
+      "description": "数多の種類の『両手斧』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "Trophy_040007",
+      "defaultvalue": 0,
+      "displayName": "トップスコレクター",
+      "hidden": 0,
+      "description": "数多の種類の『トップス』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "Trophy_040008",
+      "defaultvalue": 0,
+      "displayName": "グローブコレクター",
+      "hidden": 0,
+      "description": "数多の種類の『グローブ』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "Trophy_040009",
+      "defaultvalue": 0,
+      "displayName": "ボトムスコレクター",
+      "hidden": 0,
+      "description": "数多の種類の『ボトムス』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "Trophy_040010",
+      "defaultvalue": 0,
+      "displayName": "盾コレクター",
+      "hidden": 0,
+      "description": "数多の種類の『盾』を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "Trophy_050001",
+      "defaultvalue": 0,
+      "displayName": "染物体験",
+      "hidden": 0,
+      "description": "コスチュームの色変更機能を初めて使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "Trophy_050002",
+      "defaultvalue": 0,
+      "displayName": "鍛冶屋のお得意様",
+      "hidden": 0,
+      "description": "いずれかの生産レシピで装備品を生産する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "83.8"
+    },
+    {
+      "name": "Trophy_050003",
+      "defaultvalue": 0,
+      "displayName": "名工",
+      "hidden": 0,
+      "description": "いずれかの武器を最終段階まで強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "Trophy_050004",
+      "defaultvalue": 0,
+      "displayName": "道具屋のお得意様",
+      "hidden": 0,
+      "description": "いずれかの生産レシピで消費アイテムを生産する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7685201c5da09b68de8dfe957e2b6defb507183e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/f112a3ff86dbe4deb8f23adc9b742b1c0107dab0.jpg",
+      "percent": "66.8"
+    },
+    {
+      "name": "Trophy_050005",
+      "defaultvalue": 0,
+      "displayName": "冒険者協会員",
+      "hidden": 0,
+      "description": "『世界観』のデータベースを10個集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "Trophy_050006",
+      "defaultvalue": 0,
+      "displayName": "アインクラッド博士",
+      "hidden": 0,
+      "description": "数多の『世界観』のデータベースを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "Trophy_050007",
+      "defaultvalue": 0,
+      "displayName": "アイテムコレクター",
+      "hidden": 0,
+      "description": "数多の『アイテム』のデータベースを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "Trophy_050008",
+      "defaultvalue": 0,
+      "displayName": "装備品コレクター",
+      "hidden": 0,
+      "description": "数多の『装備品』のデータベースを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "Trophy_050009",
+      "defaultvalue": 0,
+      "displayName": "モンスターマニア",
+      "hidden": 0,
+      "description": "数多の『モンスター』のデータベースを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "Trophy_050010",
+      "defaultvalue": 0,
+      "displayName": "歩く人物名鑑",
+      "hidden": 0,
+      "description": "数多の『人物』のデータベースを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "Trophy_060001",
+      "defaultvalue": 0,
+      "displayName": "伝説のボスキラー",
+      "hidden": 0,
+      "description": "ボスを累計100体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "Trophy_060002",
+      "defaultvalue": 0,
+      "displayName": "解封者",
+      "hidden": 0,
+      "description": "数多のアークのボスを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "Trophy_060003",
+      "defaultvalue": 0,
+      "displayName": "死を超えた者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/caddd2fb57c2fefb0f9888015903d9fe3bc8fb77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "Trophy_070001",
+      "defaultvalue": 0,
+      "displayName": "熟練プレイヤー",
+      "hidden": 0,
+      "description": "プレイヤーをLv100にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "Trophy_070002",
+      "defaultvalue": 0,
+      "displayName": "心強い生命線",
+      "hidden": 0,
+      "description": "回復結晶数を最大にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "Trophy_080001",
+      "defaultvalue": 0,
+      "displayName": "片手剣マスター",
+      "hidden": 0,
+      "description": "『片手剣』のソードスキルを全て習得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "Trophy_080002",
+      "defaultvalue": 0,
+      "displayName": "細剣マスター",
+      "hidden": 0,
+      "description": "『細剣』のソードスキルを全て習得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "Trophy_080003",
+      "defaultvalue": 0,
+      "displayName": "短剣マスター",
+      "hidden": 0,
+      "description": "『短剣』のソードスキルを全て習得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "Trophy_080004",
+      "defaultvalue": 0,
+      "displayName": "片手棍マスター",
+      "hidden": 0,
+      "description": "『片手棍』のソードスキルを全て習得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "Trophy_080005",
+      "defaultvalue": 0,
+      "displayName": "両手剣マスター",
+      "hidden": 0,
+      "description": "『両手剣』のソードスキルを全て習得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "Trophy_080006",
+      "defaultvalue": 0,
+      "displayName": "両手斧マスター",
+      "hidden": 0,
+      "description": "『両手斧』のソードスキルを全て習得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/17bd2978b65e9daefca03508b5b4c48af4cd1a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "Trophy_080007",
+      "defaultvalue": 0,
+      "displayName": "武芸百般",
+      "hidden": 0,
+      "description": "いずれかのソードスキルのレベルを最大まで上げる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "Trophy_090001",
+      "defaultvalue": 0,
+      "displayName": "一層開拓者",
+      "hidden": 0,
+      "description": "第一層の数多のマップを開放する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Trophy_090002",
+      "defaultvalue": 0,
+      "displayName": "二層開拓者",
+      "hidden": 0,
+      "description": "第二層の数多のマップを開放する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "Trophy_090003",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "数多のフィールド宝箱からアイテムを入手する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/7a632ba82058b1734a3c9969a33dbe576cb93648.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "Trophy_2100003",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_2100004",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1990001",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1020008",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1020009",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1040011",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1040012",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1040013",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1050011",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1060004",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1060005",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1060006",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1080008",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1100001",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "Trophy_1100002",
+      "defaultvalue": 0,
+      "displayName": "Upcoming",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244210/feee667c424d1f4c74fb478d7b7cfcb50b3eed2e.jpg",
+      "percent": "0.0"
+    }
+  ]
+}

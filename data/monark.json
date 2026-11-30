@@ -1,0 +1,465 @@
+{
+  "appid": 1539620,
+  "wiki": "monark",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "モナーク／Monark",
+      "hidden": 0,
+      "description": "全ての実績を取得した。ギギ。そのエゴ。その虚飾を誇って生きるがイイ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/ee4ec97d1fa18a76526afac435b9956e50c7318c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHIVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "愚者盲目ノ救世主",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/f122faa6eb44eed7dc8cd20cf523d21bdc20baad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/bb235523d6d75913ec7c3a7ae7ea9ecaa7fe8eff.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "ACHIVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "因果粛正病理",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/0e86b98d611d9bb68c10590ddbad3ea1af2a9eb2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "ACHIVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "被虐報復ノ亡者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/6c324be9e2b1dac23f653e25d6f7459d26343cc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "ACHIVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "不可逆性比翼連理",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/4f5816a82bcec72f58c400685530b082c5a3984c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "ACHIVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "環状ノ黄昏",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/d337ed37d7d6934a5b22ce17df4f837b40102198.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "ACHIVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "黒キ豊穣",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/348c0b4dceee01bc53c236500f156c3da7299db4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/bb235523d6d75913ec7c3a7ae7ea9ecaa7fe8eff.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "ACHIVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "狂気産ム黒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/68afaf8f4548e0defb1060af9512b3e5c6dc47e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "ACHIVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "憂鬱刑戮審問",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/72493d8ddae8b6e4fe814947d22efc0b23788d67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "ACHIVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "新世界懐胎",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/b822c45782657f982a72cb257c01d22f9f6600a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "ACHIVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "門",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/69b2ed83f308457d274b31be5c5bd3e4aade6e02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "ACHIVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "空虚飾ル自我",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/beb228ac41099c87f5bdc744e5aff35baa079305.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/bb235523d6d75913ec7c3a7ae7ea9ecaa7fe8eff.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "ACHIVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "遺言",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/50415eb032cb6a9e9f537a505d418b28acb93b63.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACHIVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "初発狂",
+      "hidden": 0,
+      "description": "はじめて発狂した。ギギ。理不尽を打ち壊すのは狂気ダ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/5a71098ba55c745f7a85cb7b3093d29734417a9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "ACHIVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "初覚醒",
+      "hidden": 0,
+      "description": "はじめて覚醒した。ギギ。狂気を支配するのは意思のちからダ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/2efba033a65568c658d0700732fed42cf94ed1e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "56.1"
+    },
+    {
+      "name": "ACHIVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "初発狂覚醒",
+      "hidden": 0,
+      "description": "はじめて発狂覚醒した。ギギ。狂気を律してコソ――。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/6546999adfe90f31d93a3f60123f3e404186bfc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/bb235523d6d75913ec7c3a7ae7ea9ecaa7fe8eff.jpg",
+      "percent": "25.7"
+    },
+    {
+      "name": "ACHIVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "初共感",
+      "hidden": 0,
+      "description": "はじめて共感した。ギギ。魂の結びつきがちからにナル。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/14a276ecf5b496d7d3e54d7051f8781bd81fb9a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/bb235523d6d75913ec7c3a7ae7ea9ecaa7fe8eff.jpg",
+      "percent": "59.7"
+    },
+    {
+      "name": "ACHIVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "二つ名",
+      "hidden": 0,
+      "description": "はじめてスキル付き眷属器を一式装備した。ギギ。名は体を表ス。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/abce9975213a155abfd5fc3ecbabd14e9806e6d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "55.8"
+    },
+    {
+      "name": "ACHIVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "コーディネート",
+      "hidden": 0,
+      "description": "はじめて眷属の素体をカスタマイズした。ギギ。オマエのエゴのままニ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/c43aacf1e12b8fa55415f42f609a062a22fc534e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "69.5"
+    },
+    {
+      "name": "ACHIVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "名付",
+      "hidden": 0,
+      "description": "はじめて眷属の名前をかえた。ギギギ。良い名をつけてやれヨ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/eef3ad1e40112bf3317755e04ab2a0cce2ca4e9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "ACHIVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "オルタエゴ",
+      "hidden": 0,
+      "description": "はじめてオルタエゴを入手した。ギギ。ひとのエゴに触れて、己のエゴも成長スル。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/20ce39a243f5843cebdf605846279c3247e11bf9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "ACHIVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "心理クイズ",
+      "hidden": 0,
+      "description": "はじめて生徒から心理クイズをうけた。ギギ。己を知り、己を定義するがイイ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/cf4398fd3b65fb9ac95cee155ccb02c37372ed52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "69.9"
+    },
+    {
+      "name": "ACHIVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "発信",
+      "hidden": 0,
+      "description": "はじめて発信をして異界に行った。ギギ。深淵を恐れるナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/ac5840baf44dd1f00d6658543cccdad2e9e89b17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/bb235523d6d75913ec7c3a7ae7ea9ecaa7fe8eff.jpg",
+      "percent": "63.6"
+    },
+    {
+      "name": "ACHIVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "カタルシス",
+      "hidden": 0,
+      "description": "ロッカーを開錠した。ギギ。探しものはみつかったカ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/cc50da2a88d2ced53160623bebd418d54c4c86e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "63.4"
+    },
+    {
+      "name": "ACHIVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "バニタス生成",
+      "hidden": 0,
+      "description": "バニタスにアイテムを生成してもらった。ギギ。ちょっとした手助けダ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/3f2e54ea686f275c8888654b082319bb7e73e203.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "58.4"
+    },
+    {
+      "name": "ACHIVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "音楽鑑賞",
+      "hidden": 0,
+      "description": "はじめてサウンドメニューでBGMを聴いた。ギギ。一息つくのも重要ダゾ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/0e2d603986549b412e172e79b7783285ee9a7933.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "46.0"
+    },
+    {
+      "name": "ACHIVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "通院者",
+      "hidden": 0,
+      "description": "保健室で20回治療を受けた。ギギ。無茶はほどほどにナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/69beca7037f52b8330406d4b712732ef5124f5d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "ACHIVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "サインコレクター",
+      "hidden": 0,
+      "description": "アドレス帳に20回登録した。ギギ。良い狩庭はみつかったカ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/7e551f20ee0ba0de67f6c3438e825f1e231490ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "ACHIVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "心理カウンセラー",
+      "hidden": 0,
+      "description": "心理クイズを半分以上受けた。ギギ。すこしは自分を知れたカ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/1d098a9a415033b1287677246ba8604d3db3e879.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "ACHIVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "異界有識者 ",
+      "hidden": 0,
+      "description": "クロムウェルの書記を半分以上収集した。ギギ。知識はちからダ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/ff2c6d387317441ef586cab2abc1795b9749af96.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "ACHIVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "プロフィールコレクター",
+      "hidden": 0,
+      "description": "プロフィールを半分以上登録した。ギギ。他我を知って得られるものもアル。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/c216c35c282dc9227a1a06d3729e10731abb9ea6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "ACHIVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "バトルマスター",
+      "hidden": 0,
+      "description": "30回戦闘をした。ギギ。闘争もまた生物の本質ダ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/0f6e124b9df7867036d3853cd3acff6317920387.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "ACHIVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "ナイスアシスト",
+      "hidden": 0,
+      "description": "50回アシストをした。ギギ。連携が勝利の鍵ダナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a89d8d97162b6bf9327b35fafb1b339206ae6897.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "ACHIVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "ブラックオーダー",
+      "hidden": 0,
+      "description": "30回リオーダーをした。ギギ。適材適所ダナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/dd27b3c8358efb5421e1fa9c8e6ef514e9196563.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "36.3"
+    },
+    {
+      "name": "ACHIVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "SPIRITマスター",
+      "hidden": 0,
+      "description": "SPIRITの総取得数が2000000をこえた。ギギ。ちからは十分に得られたカ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/74f05d965cb1fe522ecd695c70eed088e31264a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "ACHIVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "ベストドレッサー",
+      "hidden": 0,
+      "description": "EXランクの眷属器を一式装備した。ギギ。理想の眷属はできたカ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/34cbc9b31e806e01a8e311b301a0318c64044125.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "ACHIVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "覚醒技網羅",
+      "hidden": 0,
+      "description": "全員の覚醒技をみた。ギギ。意思が抗うちからとナル。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/af19103d5510b89d77be65833d04c943fc2c9ead.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACHIVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "発狂覚醒技網羅",
+      "hidden": 0,
+      "description": "全員の発狂覚醒技をみた。ギギ。狂気は律してコソ、エゴを叶えるちからとナル。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/40dec6bed39679e5fd4a2a455162015943825e20.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACHIVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "能力完全解放",
+      "hidden": 0,
+      "description": "誰かひとりの能力をすべて解放した。ギギ。あとは使い方次第ダナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/ad56b7b04055e4180ed8fd7d3eababde50df0ff8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "ACHIVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "能力解放フルコンプ",
+      "hidden": 0,
+      "description": "全員の能力をすべて解放した。ギギ。やりとげたナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a59c24f2d72ea9648be918f6e6a3f56a4af40aa3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACHIVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "学園の七不思議",
+      "hidden": 0,
+      "description": "七不思議の情報を全て入手した。ギギ。気になった話はあったカ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/3476fd7e4fbb4b7896c21f1e1a371fa9c90b4f0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ACHIVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "優等生",
+      "hidden": 0,
+      "description": "リザルトでSランクを取得した。ギギ。やるじゃないカ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/1e142f0331e4640d24d4e969515e9561b95e2991.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/bb235523d6d75913ec7c3a7ae7ea9ecaa7fe8eff.jpg",
+      "percent": "51.1"
+    },
+    {
+      "name": "ACHIVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "策士",
+      "hidden": 0,
+      "description": "ギミックのダメージで敵を倒した。ギギ。マトモじゃないナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/4f03616b6d44602301b20dd2fdd84c441150307b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "ACHIVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "カルテット",
+      "hidden": 0,
+      "description": "4名でアシストをした。ギギ。ボコボコだナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/ca97c7691dc3e8f1239e6d078fd5f1292555ed6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ACHIVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "クインテット",
+      "hidden": 0,
+      "description": "5名でアシストをした。ギギ。戦いは数ダナ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/751b798ca584a8b7190de35f2bab883c214ebef1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "ACHIVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "最高火力",
+      "hidden": 0,
+      "description": "1ターンで10000ダメージ以上を与えた。ギギ。研鑽を重ねるがイイ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/45991aa93f9d4ae16eb1d2122ab5612f2fc10af0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACHIVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "ハッピーエンド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/9d30821a9f6abb15a03ce7beb250c1694e2227c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1539620/a6a69a93d752819fc6e70d7d6676a9c0f3eefe39.jpg",
+      "percent": "5.1"
+    }
+  ]
+}

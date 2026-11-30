@@ -1,0 +1,447 @@
+{
+  "appid": 2452080,
+  "wiki": "sf2r",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "DefeatedEgg",
+      "defaultvalue": 0,
+      "displayName": "悪夢の終わり",
+      "hidden": 0,
+      "description": "エッグを撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/c411941efdc3c85ddc7f30ab17ce879db282cda4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/4e3aec0b85fae01b5b3a0a9f6070896e5c70d30e.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "DavidWin",
+      "defaultvalue": 0,
+      "displayName": "新時代の幕開け",
+      "hidden": 0,
+      "description": "『サウスマウンドトップの戦い』でデーヴィドが勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/c411941efdc3c85ddc7f30ab17ce879db282cda4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/4e3aec0b85fae01b5b3a0a9f6070896e5c70d30e.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "DefeatedLich",
+      "defaultvalue": 0,
+      "displayName": "賢者を鎮めし者",
+      "hidden": 0,
+      "description": "死せる賢者を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "OverArtsSkill30",
+      "defaultvalue": 0,
+      "displayName": "達人！",
+      "hidden": 0,
+      "description": "いずれかの技・術のスキルレベルが30に達した ※成長能力継承は含まない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "LearnAllArts",
+      "defaultvalue": 0,
+      "displayName": "華麗なる武芸家",
+      "hidden": 0,
+      "description": "全ての技を覚えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "LearnAllFusionArts",
+      "defaultvalue": 0,
+      "displayName": "偉大なる術士",
+      "hidden": 0,
+      "description": "全ての合成術を覚えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "ToolMeister",
+      "defaultvalue": 0,
+      "displayName": "ツールマイスター",
+      "hidden": 0,
+      "description": "ツール製作屋でアイテムを全種類製作した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "ChipMeister",
+      "defaultvalue": 0,
+      "displayName": "チップマイスター",
+      "hidden": 0,
+      "description": "チップ流通量が15,000を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "Renkei4",
+      "defaultvalue": 0,
+      "displayName": "鮮やかな連携",
+      "hidden": 0,
+      "description": "4連携を発生させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "46.9"
+    },
+    {
+      "name": "JoinAllChar",
+      "defaultvalue": 0,
+      "displayName": "時代を彩る人々",
+      "hidden": 0,
+      "description": "パーティ加入キャラクターを全員仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "34.1"
+    },
+    {
+      "name": "JoinAllDigger",
+      "defaultvalue": 0,
+      "displayName": "ディガー一行！",
+      "hidden": 0,
+      "description": "DIG!DIG!ディガーのディガーを全員仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "ClearGoldMine",
+      "defaultvalue": 0,
+      "displayName": "安全確認！",
+      "hidden": 0,
+      "description": "崩壊する鉱山から鉱員を全員助けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "ValHeart",
+      "defaultvalue": 0,
+      "displayName": "ペッグハンター",
+      "hidden": 0,
+      "description": "ヴァレリアハートを敵から入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "GoldAxe",
+      "defaultvalue": 0,
+      "displayName": "フロッグキラー",
+      "hidden": 0,
+      "description": "ゴールデンアクスを敵から入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "FirstSkillInDuel",
+      "defaultvalue": 0,
+      "displayName": "決闘初心者",
+      "hidden": 0,
+      "description": "初めてデュエルで新しい技もしくは合成術を生み出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "79.6"
+    },
+    {
+      "name": "FirstLearnTech",
+      "defaultvalue": 0,
+      "displayName": "閃き初心者",
+      "hidden": 0,
+      "description": "初めて技を閃いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "89.8"
+    },
+    {
+      "name": "FirstLearnSpell",
+      "defaultvalue": 0,
+      "displayName": "学習初心者",
+      "hidden": 0,
+      "description": "初めて合成術を学習した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "84.8"
+    },
+    {
+      "name": "FirstRenkei",
+      "defaultvalue": 0,
+      "displayName": "連携初心者",
+      "hidden": 0,
+      "description": "初めて連携を発生させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "85.4"
+    },
+    {
+      "name": "FirstCombatWin",
+      "defaultvalue": 0,
+      "displayName": "初陣",
+      "hidden": 0,
+      "description": "初めてコンバットで勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "59.8"
+    },
+    {
+      "name": "FirstRollChange",
+      "defaultvalue": 0,
+      "displayName": "ロール初心者",
+      "hidden": 0,
+      "description": "初めてロールの変更を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "57.5"
+    },
+    {
+      "name": "FirstInheritance",
+      "defaultvalue": 0,
+      "displayName": "受け継がれる力",
+      "hidden": 0,
+      "description": "初めて成長能力継承を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "65.3"
+    },
+    {
+      "name": "FirstItemDisposal",
+      "defaultvalue": 0,
+      "displayName": "リサイクル",
+      "hidden": 0,
+      "description": "初めてアイテムを壊してチップ化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "70.5"
+    },
+    {
+      "name": "FirstItemRepair",
+      "defaultvalue": 0,
+      "displayName": "大事に使ってね",
+      "hidden": 0,
+      "description": "初めてアイテムを修理した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "59.8"
+    },
+    {
+      "name": "FirstItemCreate",
+      "defaultvalue": 0,
+      "displayName": "できたてのツールをどうぞ！",
+      "hidden": 0,
+      "description": "初めてツール製作屋でアイテムを製作した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "FirstGetDigItem",
+      "defaultvalue": 0,
+      "displayName": "発掘デビュー",
+      "hidden": 0,
+      "description": "初めてDIG!DIG!ディガーで発掘品を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "71.3"
+    },
+    {
+      "name": "WillvsEgg",
+      "defaultvalue": 0,
+      "displayName": "こいつは一大事！",
+      "hidden": 0,
+      "description": "『ウィル対エッグ』で海賊の手からエッグを叩き落とした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "FullItem",
+      "defaultvalue": 0,
+      "displayName": "鞄がパンパンだ！",
+      "hidden": 0,
+      "description": "敵からアイテムを入手してアイテム所持数がいっぱいになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "50.4"
+    },
+    {
+      "name": "Over100000CR",
+      "defaultvalue": 0,
+      "displayName": "リッチなヤツ",
+      "hidden": 0,
+      "description": "所持CRが10万CRを超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "RecoverHPWithLP",
+      "defaultvalue": 0,
+      "displayName": "まだ戦える！",
+      "hidden": 0,
+      "description": "バトルでLPを消費して回復した ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "87.3"
+    },
+    {
+      "name": "UseArtsWithLP",
+      "defaultvalue": 0,
+      "displayName": "命を燃やして",
+      "hidden": 0,
+      "description": "バトルでLPを消費して技・術を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "56.2"
+    },
+    {
+      "name": "CombatArcher",
+      "defaultvalue": 0,
+      "displayName": "援護射撃！",
+      "hidden": 0,
+      "description": "コンバットで弓兵の支援を受けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "59.0"
+    },
+    {
+      "name": "GustavWinBandit",
+      "defaultvalue": 0,
+      "displayName": "英雄への道のり",
+      "hidden": 0,
+      "description": "『ギュスターヴ１５才』で野盗をデュエルで倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "82.1"
+    },
+    {
+      "name": "WillGetQuel",
+      "defaultvalue": 0,
+      "displayName": "これで一人前のディガー！",
+      "hidden": 0,
+      "description": "『ウィルの旅立ち』でクヴェルを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "74.6"
+    },
+    {
+      "name": "GustavEscape",
+      "defaultvalue": 0,
+      "displayName": "真の歴史を知る者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "RichHesitate",
+      "defaultvalue": 0,
+      "displayName": "女には手を出せん！",
+      "hidden": 0,
+      "description": "リッチがミスティに止めを刺すのをためらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "FindRemains",
+      "defaultvalue": 0,
+      "displayName": "パパが遺したもの",
+      "hidden": 0,
+      "description": "遺品を発見した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "DefeatedGryphon",
+      "defaultvalue": 0,
+      "displayName": "グリフォン討伐",
+      "hidden": 0,
+      "description": "グリフォンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "DefeatedPursuer",
+      "defaultvalue": 0,
+      "displayName": "窮鼠、将を噛む",
+      "hidden": 0,
+      "description": "『ギュスターヴの陣営へ』で追っ手を全て倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "DefeatedSlime",
+      "defaultvalue": 0,
+      "displayName": "スライムの掃除屋",
+      "hidden": 0,
+      "description": "スライムの大群を全て倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "PickupLostItem",
+      "defaultvalue": 0,
+      "displayName": "探索にぬかりなし",
+      "hidden": 0,
+      "description": "夜の町で落とし物を全て拾った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "BuyHotStone",
+      "defaultvalue": 0,
+      "displayName": "ホッとするひと時",
+      "hidden": 0,
+      "description": "ホットストーンを購入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "RedLightDistrict",
+      "defaultvalue": 0,
+      "displayName": "歓楽街の帝王",
+      "hidden": 0,
+      "description": "ハン・ノヴァを全て歓楽街にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "FullCourse",
+      "defaultvalue": 0,
+      "displayName": "ヴェスティアフルコース",
+      "hidden": 0,
+      "description": "ヴェスティアのランチメニューを全て見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "JohanPosion",
+      "defaultvalue": 0,
+      "displayName": "暗殺者の矜持",
+      "hidden": 0,
+      "description": "ヨハンがサソリの毒で倒れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
+      "percent": "42.3"
+    }
+  ]
+}

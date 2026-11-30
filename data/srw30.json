@@ -1,0 +1,384 @@
+{
+  "appid": 898750,
+  "wiki": "srw30",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_P4SR4_00",
+      "defaultvalue": 0,
+      "displayName": "３０マスター",
+      "hidden": 0,
+      "description": "全ての実績を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/ff991fdae17075d75d34c7160cb7ef82fcf2ae9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/074e9927bdbf9ff026d08c112c576e3307f54c04.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "TROPHY_P4SR4_01",
+      "defaultvalue": 0,
+      "displayName": "２つの物語を見届けし者",
+      "hidden": 0,
+      "description": "男主人公と女主人公の両方でエンディングを迎える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/2ec556cb80e709d83e45b4bff0df438a76c598c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "TROPHY_P4SR4_02",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア",
+      "hidden": 0,
+      "description": "ゲームをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/9b6d85bcccf877dd0ac962c1653f78e9810ec121.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_03",
+      "defaultvalue": 0,
+      "displayName": "神を超えし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/9b6d85bcccf877dd0ac962c1653f78e9810ec121.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_04",
+      "defaultvalue": 0,
+      "displayName": "全てを超えし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/2ec556cb80e709d83e45b4bff0df438a76c598c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_05",
+      "defaultvalue": 0,
+      "displayName": "ネクストワールド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/b6cced37cdb83045d25ead58aba2f088e2ba650c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/074e9927bdbf9ff026d08c112c576e3307f54c04.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "TROPHY_P4SR4_06",
+      "defaultvalue": 0,
+      "displayName": "グレートエース",
+      "hidden": 0,
+      "description": "いずれかのパイロットをグレートエースにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "56.7"
+    },
+    {
+      "name": "TROPHY_P4SR4_07",
+      "defaultvalue": 0,
+      "displayName": "パイロットブリーダー",
+      "hidden": 0,
+      "description": "２０人以上のパイロットをエースパイロットにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "TROPHY_P4SR4_08",
+      "defaultvalue": 0,
+      "displayName": "カスタムキング",
+      "hidden": 0,
+      "description": "２０機以上の機体にカスタムボーナスを獲得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/b6cced37cdb83045d25ead58aba2f088e2ba650c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_09",
+      "defaultvalue": 0,
+      "displayName": "オンリーワンクラッシュ",
+      "hidden": 0,
+      "description": "１度の戦闘で敵１機に５万以上のダメージを与える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "TROPHY_P4SR4_10",
+      "defaultvalue": 0,
+      "displayName": "マネーガイザー",
+      "hidden": 0,
+      "description": "１度の戦闘で資金を１０万以上獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/b6cced37cdb83045d25ead58aba2f088e2ba650c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/074e9927bdbf9ff026d08c112c576e3307f54c04.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "TROPHY_P4SR4_11",
+      "defaultvalue": 0,
+      "displayName": "スキルマスター",
+      "hidden": 0,
+      "description": "いずれかのパイロットが特殊スキルを２０種以上修得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_12",
+      "defaultvalue": 0,
+      "displayName": "スキルコレクター",
+      "hidden": 0,
+      "description": "すべてのスキルプログラムを生産する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "TROPHY_P4SR4_13",
+      "defaultvalue": 0,
+      "displayName": "サポートマイスター",
+      "hidden": 0,
+      "description": "１ステージでサポーターコマンドを５回以上、使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/b6cced37cdb83045d25ead58aba2f088e2ba650c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/074e9927bdbf9ff026d08c112c576e3307f54c04.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_14",
+      "defaultvalue": 0,
+      "displayName": "アップデートコンプリート",
+      "hidden": 0,
+      "description": "ＡＯＳアップデートのいずれかの項目を全段階アップデートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "57.0"
+    },
+    {
+      "name": "TROPHY_P4SR4_15",
+      "defaultvalue": 0,
+      "displayName": "３重の輪",
+      "hidden": 0,
+      "description": "エリアミッションクリア数３０回、艦内ミッションクリア数３０回、ＡＯＳアップデート合計３０段階解放を達成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "49.0"
+    },
+    {
+      "name": "TROPHY_P4SR4_16",
+      "defaultvalue": 0,
+      "displayName": "一機闘千",
+      "hidden": 0,
+      "description": "いずれかの味方パイロットが１ステージに敵を１０機以上、撃墜する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/074e9927bdbf9ff026d08c112c576e3307f54c04.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "TROPHY_P4SR4_17",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "マップ攻撃で同時に敵を５機以上、撃墜する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/760f948993835ee0393473908357f76a1e0dc7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "TROPHY_P4SR4_18",
+      "defaultvalue": 0,
+      "displayName": "始まりの日",
+      "hidden": 0,
+      "description": "エリアミッションを１つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "93.1"
+    },
+    {
+      "name": "TROPHY_P4SR4_19",
+      "defaultvalue": 0,
+      "displayName": "サイドストーリーズ",
+      "hidden": 0,
+      "description": "艦内ミッションを１つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "73.7"
+    },
+    {
+      "name": "TROPHY_P4SR4_20",
+      "defaultvalue": 0,
+      "displayName": "宝探し",
+      "hidden": 0,
+      "description": "トレジャーミッションを１つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "TROPHY_P4SR4_21",
+      "defaultvalue": 0,
+      "displayName": "アップデート",
+      "hidden": 0,
+      "description": "ＡＯＳアップデートを１回行う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/074e9927bdbf9ff026d08c112c576e3307f54c04.jpg",
+      "percent": "82.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_22",
+      "defaultvalue": 0,
+      "displayName": "限界突破",
+      "hidden": 0,
+      "description": "ＡＯＳアップデートの段階の解放を１回行う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "67.6"
+    },
+    {
+      "name": "TROPHY_P4SR4_23",
+      "defaultvalue": 0,
+      "displayName": "エースの誕生",
+      "hidden": 0,
+      "description": "いずれかのパイロットをエースパイロットにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "60.3"
+    },
+    {
+      "name": "TROPHY_P4SR4_24",
+      "defaultvalue": 0,
+      "displayName": "力の解放",
+      "hidden": 0,
+      "description": "いずれかの機体にカスタムボーナスを獲得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/baa06ef2611df21e8c17580ac2799bc680543031.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "68.9"
+    },
+    {
+      "name": "TROPHY_P4SR4_25",
+      "defaultvalue": 0,
+      "displayName": "休息の時",
+      "hidden": 0,
+      "description": "中断メッセージを見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "85.8"
+    },
+    {
+      "name": "TROPHY_P4SR4_26",
+      "defaultvalue": 0,
+      "displayName": "精神統一",
+      "hidden": 0,
+      "description": "マップ上に出撃した味方ユニットで、全体コマンド「検索」の精神コマンドリストを全て揃える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/baa06ef2611df21e8c17580ac2799bc680543031.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "TROPHY_P4SR4_27",
+      "defaultvalue": 0,
+      "displayName": "ＤＢＤ観測中",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "TROPHY_P4SR4_28",
+      "defaultvalue": 0,
+      "displayName": "エクストラカウントＭＡＸ",
+      "hidden": 0,
+      "description": "いずれかのパイロットのＥｘＣをＭＡＸにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/074e9927bdbf9ff026d08c112c576e3307f54c04.jpg",
+      "percent": "72.4"
+    },
+    {
+      "name": "TROPHY_P4SR4_29",
+      "defaultvalue": 0,
+      "displayName": "ようこそスキルプログラムへ",
+      "hidden": 0,
+      "description": "いずれかのパイロットにスキルプログラムを修得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "76.2"
+    },
+    {
+      "name": "TROPHY_P4SR4_30",
+      "defaultvalue": 0,
+      "displayName": "本領発揮",
+      "hidden": 0,
+      "description": "精神コマンドを使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "90.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_31",
+      "defaultvalue": 0,
+      "displayName": "規格外の力",
+      "hidden": 0,
+      "description": "Ｅｘアクションを使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "74.2"
+    },
+    {
+      "name": "TROPHY_P4SR4_32",
+      "defaultvalue": 0,
+      "displayName": "エールを力に",
+      "hidden": 0,
+      "description": "サポーターコマンドを使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "74.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_33",
+      "defaultvalue": 0,
+      "displayName": "疾風迅雷",
+      "hidden": 0,
+      "description": "１度に１５マス以上移動する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "46.0"
+    },
+    {
+      "name": "TROPHY_P4SR4_34",
+      "defaultvalue": 0,
+      "displayName": "紫電一閃",
+      "hidden": 0,
+      "description": "１ステージ中に敵を５機以上、「カウンター」で撃墜する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/baa06ef2611df21e8c17580ac2799bc680543031.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "TROPHY_P4SR4_35",
+      "defaultvalue": 0,
+      "displayName": "獅子奮迅",
+      "hidden": 0,
+      "description": "１ターンでいずれかの味方ユニットに５回行動させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "TROPHY_P4SR4_36",
+      "defaultvalue": 0,
+      "displayName": "戦意喪失",
+      "hidden": 0,
+      "description": "いずれかの敵パイロットの気力を５０にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/63fcd252a81585fe09350fb5e49e9859eb05db5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "TROPHY_P4SR4_37",
+      "defaultvalue": 0,
+      "displayName": "熱血必中",
+      "hidden": 0,
+      "description": "いずれかの味方パイロットに精神コマンド「熱血」と「必中」が同時にかかった状態にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/baa06ef2611df21e8c17580ac2799bc680543031.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/898750/a19e2b69d4decde90f53117d22b74851a9faf448.jpg",
+      "percent": "46.6"
+    }
+  ]
+}

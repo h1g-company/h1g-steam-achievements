@@ -1,0 +1,388 @@
+{
+  "appid": 911220,
+  "wiki": "duskdiver",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_QUEST_W02",
+      "defaultvalue": 0,
+      "displayName": "だからチンピラじゃないんだが",
+      "hidden": 0,
+      "description": "西門町の守り神リーオウと出会ったユモ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/2994add498ef39f010a8f2afb314de4275421be6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/b756e3b713b8e7a5ad045e8a5efd33c290fbac21.jpg",
+      "percent": "64.5"
+    },
+    {
+      "name": "ACH_QUEST_B04",
+      "defaultvalue": 0,
+      "displayName": "俺と一緒にロックしよう",
+      "hidden": 0,
+      "description": "コウモリ一族の若き主バッヘと出会ったユモ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/c7d787f8e3ed6352bce7748d2b4b659fa0d7abf9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/f6a40deb9478e8e67d6c70b61e8d88f7c3d80df4.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "ACH_QUEST_B06",
+      "defaultvalue": 0,
+      "displayName": "お姉さんが可愛がってあげる",
+      "hidden": 0,
+      "description": "淡水河の主リ・ヴェーダと出会ったユモ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/4a359bc4f3629e146cf13011688fa35ccb91d59d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/d937fed937f93dd10a73cd819e7cbd01473b1370.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "ACH_QUEST_W09",
+      "defaultvalue": 0,
+      "displayName": "メアと一緒に遊ぼ？",
+      "hidden": 0,
+      "description": "謎の少女ネメアと出会ったユモ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/68a416a2877ecfb0f09914cab92e4090faaa93d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/b3356a655302c5e93f94e4e927f685b26c9c1f45.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ACH_QUEST_W13",
+      "defaultvalue": 0,
+      "displayName": "自由の旅の始まり",
+      "hidden": 0,
+      "description": "メインクエストクリア、遊んでくれてありがとう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/b435752ce186b275c9fe8d56928e14440cc2674f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/521e58963d08404c3205c322bf4802d63a156cf5.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "ACH_ALL_DRAGONSTONE",
+      "defaultvalue": 0,
+      "displayName": "エコロジー・ライフ",
+      "hidden": 0,
+      "description": "全ての龍脈石を入手した。長い道のりだった…",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/d8ef0db62dcc0974d49b0abd6b1a6c83da12781c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/6383ea6a8acdd02bd6758d7d091c5b5ad3e0cf56.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACH_ALL",
+      "defaultvalue": 0,
+      "displayName": "酉閃町の覇者",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得、遊んでくれてありがとう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/4207a26d290d65ffc97d53f114e2cdfc857d3957.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/810c47f70b7ecba2ec9855d3d139896495fd7e93.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACH_ALL_SRANK",
+      "defaultvalue": 0,
+      "displayName": "西門町の守護者",
+      "hidden": 0,
+      "description": "全てのクエストでSランクを取得した。崑崙から感謝状…出るかな？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/61b068090e43b06d69d8413f323021905c2543cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/2cae9b5ac8d7a2d433fe942f171f027df378fce3.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACH_5_STORE_FRIENDFULL",
+      "defaultvalue": 0,
+      "displayName": "ご近所付き合いは大切",
+      "hidden": 0,
+      "description": "５軒の店の友好度を最高まで上げた。Tumazでご飯を食べられるなんてらくちん。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/53b0c6b941603409e9df19f088afd28a70ca8ffb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/46d83388c3d3aa726acdf5fb7c9a40891d91e0e7.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "ACH_10_STORE_FRIENDFULL",
+      "defaultvalue": 0,
+      "displayName": "ご当地アイドル",
+      "hidden": 0,
+      "description": "１０軒の店の友好度を最高まで上げた。大変、種類が多くて目移りしちゃう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/b385e4a3107eaeebaede07d142a26f4b25d0849e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/05f596be4a73d8e449fea68d14745f4c7221480d.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACH_15_STORE_FRIENDFULL",
+      "defaultvalue": 0,
+      "displayName": "マイタウンのニュースタァ",
+      "hidden": 0,
+      "description": "１５軒の店の友好度を最高まで上げた。今日のご注文はどっちにする？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/c460e15c3f0e028b2b0f6fa6a8cb3c54e57bd172.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/e66fb4912f4170bc07b53fb30941047b64759462.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACH_ALL_STORE_FRIENDFULL",
+      "defaultvalue": 0,
+      "displayName": "西門町観光大使",
+      "hidden": 0,
+      "description": "西門町の全ての店の友好度を最高まで上げた。少し体重が心配…",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/d49915cc28c3450e15a2d46509626fcba75ca07c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/d44c3cd5508f8d1f4d9b98a442431c0faacd6d7a.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ACH_QUEST_W01",
+      "defaultvalue": 0,
+      "displayName": "ボクの日常の始まり",
+      "hidden": 0,
+      "description": "本編スタート。ごく普通の女子高生の日常あどべんちゃーが今、始まる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/356521661bdb0bf189c1f68f354064f135963bcc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/367250d56c5c8c990092d68021edafa226c02cf0.jpg",
+      "percent": "72.5"
+    },
+    {
+      "name": "ACH_PALYER_SKILL",
+      "defaultvalue": 0,
+      "displayName": "てやっ！一対十でも余裕だよ！",
+      "hidden": 0,
+      "description": "スキルメニューでユモの強化項目を全部最大値にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/d8be471db459746baae84cb36ed38372f85cdcaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/5b3fd9574a2acea6dcaeda53095e933235484943.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "ACH_GD1_SKILL",
+      "defaultvalue": 0,
+      "displayName": "これで１２０％パワーだ！",
+      "hidden": 0,
+      "description": "スキルメニューでリーオウの強化項目を全部最大値にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/fe3442efadbca2a96866e3d663d3cd886705a0cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/a677908a2c1d7a4fe8c170da5798e12ef02aee7d.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACH_GD2_SKILL",
+      "defaultvalue": 0,
+      "displayName": "このリズムについてこれるか？",
+      "hidden": 0,
+      "description": "スキルメニューでバッへの強化項目を全部最大値にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/1b30c6a57210694f1867a5b83b2a98128294d316.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/af15d2e3a7f1d2e32e9d52248f725eff0f5ab21f.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACH_GD3_SKILL",
+      "defaultvalue": 0,
+      "displayName": "星さえも射られる気分よ",
+      "hidden": 0,
+      "description": "スキルメニューでリ・ヴェーダの強化項目を全部最大値にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/02066e0cac776e62ed2fb15055eb746ecc4a4e59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/765e00542e3afbddcdbf2e08da42fb37adc32542.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACH_FULL_POETRY",
+      "defaultvalue": 0,
+      "displayName": "誠意あらば叶えられん",
+      "hidden": 0,
+      "description": "全てのくじを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/084a9923216a9a09c66455adc4f11a44c8d2cea9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/97e4268a12d174767ca4f48a34104920254e15d1.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACH_GACHA_1",
+      "defaultvalue": 0,
+      "displayName": "あと一回だけ…",
+      "hidden": 0,
+      "description": "6番出口広場にあるガチャガチャの中身を全て手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/251157c2de7b0c866eeab17e41cb2b430c7b22f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/4ae85d4dc38b09810690fdd62a59014d25fed1a5.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "ACH_GACHA_2",
+      "defaultvalue": 0,
+      "displayName": "収集欲が止まらない",
+      "hidden": 0,
+      "description": "天后宮そばのガチャガチャの中身を全て手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/842f68638072b9ba32eca47a86320955362bed46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/65034bcbb4c2e7f8988d037df907aea241e651a6.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "ACH_GACHA_3",
+      "defaultvalue": 0,
+      "displayName": "小銭の楽しい使い方",
+      "hidden": 0,
+      "description": "刺青街のガチャガチャの中身を全て手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/cbfaf5ee2748940794728259e632735971812b73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/c893a57345ac219239cb7d3976d5379038e116ea.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "ACH_GACHA_4",
+      "defaultvalue": 0,
+      "displayName": "コンプしないと気が済まない",
+      "hidden": 0,
+      "description": "Tumaz Martそばのガチャガチャの中身を全て手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/75fe17546c96b587e0494c1c3441f0b37108e3f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/0d288182a966e1e7edf30ea970f1ec82c781d476.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "ACH_GACHA_5",
+      "defaultvalue": 0,
+      "displayName": "もしかして、回しすぎ？",
+      "hidden": 0,
+      "description": "鴨肉扁そばのガチャガチャの中身を全て手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/4971b9daf1721fecc30d4b0445a1030da8ce2fc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/f05c0fc94c1553172edc564379a6d2e8b04aae6d.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "ACH_GACHA_ALL",
+      "defaultvalue": 0,
+      "displayName": "ガチャガチャマスター",
+      "hidden": 0,
+      "description": "全てのガチャガチャの中身を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/7be85a66802b37e895d3e400220bdcc6d609db22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/3dcc2629f4d5602466a91497a1078b99970ab8b6.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ACH_LINK_LV1",
+      "defaultvalue": 0,
+      "displayName": "人と人",
+      "hidden": 0,
+      "description": "リンククエストが解放された。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/212a487059348d88d63346e132dae90813135ee5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/0e8fe62c87413f040aef4556e7398b57119b4f61.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "ACH_LINK_LV2",
+      "defaultvalue": 0,
+      "displayName": "使いっぱしりユモ",
+      "hidden": 0,
+      "description": "リンククエストを５個クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/99cba3ccd5c529bd5bc581fd5a8c874a4f1482ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/2ee456b28a099c3a8a121a7007130843a3178e9b.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "ACH_LINK_LV3",
+      "defaultvalue": 0,
+      "displayName": "お手伝いさんユモ",
+      "hidden": 0,
+      "description": "リンククエストを10個クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/dad93aea3ebe292a537f1fa6889a68e68f9f5589.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/7ee10f50116237022e8f9ed541201b87a99b31d5.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "ACH_LINK_LV4",
+      "defaultvalue": 0,
+      "displayName": "便利屋ユモ",
+      "hidden": 0,
+      "description": "リンククエストを15個クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/c0e9aa0e2482236e6f48579ede7d0d52ca459605.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/b4b180b4509f75473d5ce024c0d8457dd9eec093.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "ACH_LINK_LV5",
+      "defaultvalue": 0,
+      "displayName": "何でも屋ユモ",
+      "hidden": 0,
+      "description": "リンククエストを20個クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/dfb4dcb50470fb62495fe0afd9dc6f63438cd8ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/620af74b9a8e7bbabe8c03478ff77cbce3fdc9e5.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "ACH_LINK_LV6",
+      "defaultvalue": 0,
+      "displayName": "ユモにお任せ！",
+      "hidden": 0,
+      "description": "リンククエストを25個クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/3b372cc53731b9c9a296a2e0e630dfd99c6f1dd2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/ee6db1617b7db84628a1347125cda2504c7f7a67.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ACH_LINK_FULL",
+      "defaultvalue": 0,
+      "displayName": "西門町の良い人代表",
+      "hidden": 0,
+      "description": "全てのリンククエストをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/9fab2237b6c6ae0aadef0fb21f01061e74a8328b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/f0c198b7f9df71c5faececf18eade9b35717cf83.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_QUEST_ITEMS6",
+      "defaultvalue": 0,
+      "displayName": "熟するときを待つ",
+      "hidden": 0,
+      "description": "Tumaz Martの裏庭の木の花を咲かせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/313f9d62c90744f4843d85344c1cc3ec15b181f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/e00091adba903236ad6c8afdbe1798fb9121f45e.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACH_QUEST_A5",
+      "defaultvalue": 0,
+      "displayName": "店長の思いやり",
+      "hidden": 0,
+      "description": "「置物くまさんのワガママなお願い」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/80fc5763a37dc181ecd0b74d97660c2f9a7dec61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/1908387f279c46bd7608bf8b0c65ee40048cf50d.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACH_QUEST_QD14",
+      "defaultvalue": 0,
+      "displayName": "双星獅吼烈震撃",
+      "hidden": 0,
+      "description": "「リーオウおじさんと最後のトレーニング」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/076a75138b372f73b9fb25ce5a55668aa704c2c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/7e75eeb7aa2ab6e8792ed2aebc9aea679761bb88.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "ACH_QUEST_QD24",
+      "defaultvalue": 0,
+      "displayName": "ブレイク・コード",
+      "hidden": 0,
+      "description": "「バッへと最後のトレーニング」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/4bc07a5cf7ed36c034779bdf96179fb4f380ba7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/0807ddf01cf73f63e3ad1db17c7565d13e0887ab.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACH_QUEST_QD34",
+      "defaultvalue": 0,
+      "displayName": "エイム・フォー・ザ・スター",
+      "hidden": 0,
+      "description": "「ヴェーダ姉と最後のトレーニング」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/599c203cce5ce1b96745474b480005256fdae149.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/6a806c3c01293a31c20f1d34d76f7ad074e4da74.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACH_GALLERY_FULL",
+      "defaultvalue": 0,
+      "displayName": "武闘派少女の全て",
+      "hidden": 0,
+      "description": "ギャラリー内の全項目を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/7661c3723dd4b54391e594a8837c70796305dc3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/13e7328d0ffc2ec6eeed2b0e77e174d7924c231e.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACH_ITEM_BUY_50K",
+      "defaultvalue": 0,
+      "displayName": "今月、ピンチかも",
+      "hidden": 0,
+      "description": "Tumaz Mart内でアイテム購入に使ったお金が、合計で一定金額以上になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/5bcd77e48a8a3e9fa961c24ac4d7d4a22e045826.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/911220/b01d37e41fe8c91c169a7e2c367910f7a8d6a700.jpg",
+      "percent": "8.3"
+    }
+  ]
+}

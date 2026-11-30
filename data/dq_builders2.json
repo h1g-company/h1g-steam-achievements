@@ -1,0 +1,307 @@
+{
+  "appid": 1072420,
+  "wiki": "dq_builders2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TRP0",
+      "defaultvalue": 0,
+      "displayName": "新たな伝説のビルダー",
+      "hidden": 0,
+      "description": "すべての実績を　アンロック",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/47b62c6cbddec0bbd55fc24a4eb3c0da7947316a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "TRP1",
+      "defaultvalue": 0,
+      "displayName": "見習いビルダー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/f8336adb9cdfe36831330c412e04694db7d1d0a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "91.5"
+    },
+    {
+      "name": "TRP2",
+      "defaultvalue": 0,
+      "displayName": "はじまりの島",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/3cef6d1c25a741c371e509b67b5b76c56cf391e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "80.6"
+    },
+    {
+      "name": "TRP3",
+      "defaultvalue": 0,
+      "displayName": "よみがえる大農園",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/0ccd7d28ef39302017d002f3d6709f876299e0fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "TRP4",
+      "defaultvalue": 0,
+      "displayName": "川と森の豊かな大地",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/50a727e1c15c3fc194dd6858fcb9d880cdcb989f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "TRP5",
+      "defaultvalue": 0,
+      "displayName": "ゴールドラッシュの再来",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/62c7c150f7fd1477a0f8710ba3e0a400ab2fb5d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "45.6"
+    },
+    {
+      "name": "TRP6",
+      "defaultvalue": 0,
+      "displayName": "大脱走",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/1777ea98a90cb5bb7d0dc5726bd5d31fb3325ffe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "TRP7",
+      "defaultvalue": 0,
+      "displayName": "遺跡とオアシスのロマン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/737c3578e825ead9ba83a9763017d6955f1b275a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "TRP8",
+      "defaultvalue": 0,
+      "displayName": "平和の訪れ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/20ec10b7ad34257a3aeb9b6057935482eaed8d96.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "TRP9",
+      "defaultvalue": 0,
+      "displayName": "建国！ビルダー王国",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/0c00c2c1942fc6cd5291bd9305a94b0ea0345bd1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "TRP10",
+      "defaultvalue": 0,
+      "displayName": "さいこうの相棒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/80341dd2a8253afd172ebf211816dbdc428a321e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "TRP11",
+      "defaultvalue": 0,
+      "displayName": "世界をビルドせし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/0aff9c6cd157a2984c6654a77f6f28a50601a035.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "TRP12",
+      "defaultvalue": 0,
+      "displayName": "ビルダーへの第１歩",
+      "hidden": 0,
+      "description": "はじめて部屋をつくった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/612062c929c503dc0fcc90a24a5e047e4a0145d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "88.0"
+    },
+    {
+      "name": "TRP13",
+      "defaultvalue": 0,
+      "displayName": "ルームコーディネーターへの道",
+      "hidden": 0,
+      "description": "はじめて部屋レシピをつくった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/fee0d5cfd72a37181e0c87a7f5158383e724fc2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "76.1"
+    },
+    {
+      "name": "TRP14",
+      "defaultvalue": 0,
+      "displayName": "めざせ　ベストドレッサー",
+      "hidden": 0,
+      "description": "はじめてドレッサーで見た目を変えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/f2d0aa53d46af3bfb81aafb1e47a0092d04774e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "33.8"
+    },
+    {
+      "name": "TRP15",
+      "defaultvalue": 0,
+      "displayName": "おきのどくですが……",
+      "hidden": 0,
+      "description": "はじめてのろい装備を装備した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/3f9e47f0303560400aef160d384e8d9f1501eb5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "TRP16",
+      "defaultvalue": 0,
+      "displayName": "かれいなスピンアタック",
+      "hidden": 0,
+      "description": "風のマント中に落下攻撃をして敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/c8ee2133592353e27c35463f16cefa803dd1328c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/0fdb1aa16a53e11c7ac6c16ad3eb22ea9c2eed8a.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "TRP17",
+      "defaultvalue": 0,
+      "displayName": "ぶくぶくぶく",
+      "hidden": 0,
+      "description": "海の中に１２０秒以上とどまった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/8ad8f5ae02a7a2b7eb3603683e3ce2751c70b261.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "TRP18",
+      "defaultvalue": 0,
+      "displayName": "フロンティアスピリット",
+      "hidden": 0,
+      "description": "かいたくレシピを３０個達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/61f4ff46adf5e1d220edd0ae4a773f9eac530047.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "TRP19",
+      "defaultvalue": 0,
+      "displayName": "ベテランビルダー",
+      "hidden": 0,
+      "description": "レシピ図鑑を６５％達成した。もしくは、達成した状態でレシピ図鑑を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/bc087241e4ed2b7b87d932f725b834b6db6747c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "TRP20",
+      "defaultvalue": 0,
+      "displayName": "アイテムコレクター",
+      "hidden": 0,
+      "description": "アイテム図鑑を５０％達成した。もしくは、達成した状態でアイテム図鑑を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/2703235aeeceb51975f584cda50c311406c70705.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "TRP21",
+      "defaultvalue": 0,
+      "displayName": "まものハンター",
+      "hidden": 0,
+      "description": "モンスター図鑑を６０％達成した。もしくは、達成した状態でモンスター図鑑を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/6b328430b2041188d0105b2bf688ec6c1e87497c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "33.8"
+    },
+    {
+      "name": "TRP22",
+      "defaultvalue": 0,
+      "displayName": "カリスマルームコーディネーター",
+      "hidden": 0,
+      "description": "へやレシピ図鑑３５％達成した。もしくは、達成した状態でへやレシピ図鑑を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/803cdfb9c7ab056479725a350b5521c8d2c2abb7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "TRP23",
+      "defaultvalue": 0,
+      "displayName": "いやー　さがしましたよ",
+      "hidden": 0,
+      "description": "みちびきのたまを１２個起動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/cf5462846641633a75af16631d4fa66354c996d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "TRP24",
+      "defaultvalue": 0,
+      "displayName": "はい　チーズ！",
+      "hidden": 0,
+      "description": "さつえいモードで１０枚以上撮影した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/593e6e82b13eac5e021bed020a2a1666727508dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "TRP25",
+      "defaultvalue": 0,
+      "displayName": "海の王者",
+      "hidden": 0,
+      "description": "すべてのそざい島に行けるようになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/598afe378fe7ddfe22d465612559d4a2a185ec02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "TRP26",
+      "defaultvalue": 0,
+      "displayName": "愛されビルダー",
+      "hidden": 0,
+      "description": "からっぽ島で、ビルダーハートを累計３０００ポイント獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/6ed8bae2211f6d9a15aabd8deaa074993c4d673e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "TRP27",
+      "defaultvalue": 0,
+      "displayName": "銀色の誘惑",
+      "hidden": 0,
+      "description": "メタル系モンスターを５体以上倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/92050f5f96509c0ddfa3164847256fb6816bacef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "TRP28",
+      "defaultvalue": 0,
+      "displayName": "伝説のまものハンター",
+      "hidden": 0,
+      "description": "強敵を２０体以上倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/9ba3b6a958dc2258688d22d8739099bc1afcded7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "TRP29",
+      "defaultvalue": 0,
+      "displayName": "パズルマニア",
+      "hidden": 0,
+      "description": "ビルダーパズルを１５個をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/3a69c137be462cae5fa915980a7ca88487a1b57b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "TRP30",
+      "defaultvalue": 0,
+      "displayName": "スーパーペットブリーダー",
+      "hidden": 0,
+      "description": "最もめずらしい柄のペットを住人にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/b7fa5f7fda6e00c5de873636b156c5d66ba98ccf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1072420/036322f68637cbc5ef7df1e949f9d4a8ae5df7d1.jpg",
+      "percent": "3.9"
+    }
+  ]
+}

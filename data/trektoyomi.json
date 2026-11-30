@@ -1,0 +1,277 @@
+{
+  "appid": 1370050,
+  "wiki": "trektoyomi",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_FINISH_FIRST_CHAPTER",
+      "defaultvalue": 0,
+      "displayName": "幼き日々の終わり",
+      "hidden": 0,
+      "description": "第一章を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/1288190d27dbc9a7423d0320a4877f369ea51806.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "66.5"
+    },
+    {
+      "name": "ACH_FINISH_SECOND_CHAPTER",
+      "defaultvalue": 0,
+      "displayName": "嵐の後",
+      "hidden": 0,
+      "description": "第二章を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/5523bf308195f2c66fde0dde724df9f4f955afc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "43.0"
+    },
+    {
+      "name": "ACH_FINISH_THIRD_CHAPTER",
+      "defaultvalue": 0,
+      "displayName": "塵と灰",
+      "hidden": 0,
+      "description": "第三章を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/66d5cbc9afb9e103bd168e7d998e461ca72a9674.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACH_FINISH_FOURTH_CHAPTER",
+      "defaultvalue": 0,
+      "displayName": "儚い運命",
+      "hidden": 0,
+      "description": "第四章を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/dce711377cf096612778d62c451c4ca13e67b0e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACH_FINISH_FIFTH_CHAPTER",
+      "defaultvalue": 0,
+      "displayName": "あの世の旅人",
+      "hidden": 0,
+      "description": "第五章を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/a30b2b813818d07fcad6de45168ddf3fc3337aaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "ACH_FINISH_SIXTH_CHAPTER",
+      "defaultvalue": 0,
+      "displayName": "途の終わりか",
+      "hidden": 0,
+      "description": "第六章を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/5a6671ad812bc4c1a275f9021cd332da1f5fafb3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ACH_FINISH_GAME",
+      "defaultvalue": 0,
+      "displayName": "侍は二度死ぬ",
+      "hidden": 0,
+      "description": "任意のモードで旅を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c406b2b1b5bbafaeaa254c74f755ba06fb95e1eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "ACH_COLLECT_FIRST_UPGRADE",
+      "defaultvalue": 0,
+      "displayName": "役に立つ拾い物",
+      "hidden": 0,
+      "description": "最初の強化値を手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/4fbce8de515768b2fe51014be41fef233c5a30cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "71.1"
+    },
+    {
+      "name": "ACH_COLLECT_ALL_UPGRADES",
+      "defaultvalue": 0,
+      "displayName": "熱心な収集家",
+      "hidden": 0,
+      "description": "強化値をすべて手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/bb83a3eca25a458300ac3cd905c0eac245401462.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACH_FIND_ALL_LORE_COLLECTIBLES",
+      "defaultvalue": 0,
+      "displayName": "くまなく探す",
+      "hidden": 0,
+      "description": "伝承の収集物をすべて見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/e072cc02a2a6ace7e978876a1d41414a7dce6af2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACH_COMPLETE_GAME_HARD_MODE",
+      "defaultvalue": 0,
+      "displayName": "折れぬ、枉げぬ、まつろわぬ",
+      "hidden": 0,
+      "description": "「浪人」でで旅を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/761cfed19c270e4cd9563825f51df25deb01155f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "ACH_COMPLETE_GAME_LOVE_PATH",
+      "defaultvalue": 0,
+      "displayName": "愛を胸に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/466d10b1f299ff4aafbb20e04a3e283ef4a6a161.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACH_COMPLETE_GAME_FURY_PATH",
+      "defaultvalue": 0,
+      "displayName": "誓いを胸に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/293d39146aaec035e2309376469bd5fcc54fe844.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACH_COMPLETE_GAME_DUTY_PATH",
+      "defaultvalue": 0,
+      "displayName": "復讐を胸に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/0ad9034bc2c94d25fb7e7723487d6e57f2703316.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ACH_FIFTY_COUNTERS",
+      "defaultvalue": 0,
+      "displayName": "面返し胴",
+      "hidden": 0,
+      "description": "受け流しを50回成功させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/9be27fc6b42c0548a7bac62541253c599f7994eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "46.8"
+    },
+    {
+      "name": "ACH_FIFTY_FINISHERS",
+      "defaultvalue": 0,
+      "displayName": "血への渇き",
+      "hidden": 0,
+      "description": "とどめの一撃を50回繰り出す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/52b3300de0a8a03ebc6e6c9e6149859d438875aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "ACH_KILL_THREE_OZUTSU",
+      "defaultvalue": 0,
+      "displayName": "一石三鳥",
+      "hidden": 0,
+      "description": "大筒で一度に敵を3人倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/ddf9f14b7dd7ce87d9085c3671846bc91caed1e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACH_BOSS_KILL_CHAPTER_THREE",
+      "defaultvalue": 0,
+      "displayName": "強者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/3e1ef5d169412200934ae979b3212f0582baca3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACH_FIRST_KILL_ENEMY",
+      "defaultvalue": 0,
+      "displayName": "栴檀は双葉より芳し",
+      "hidden": 0,
+      "description": "最初に現れた敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/aa87ea24f83c7392a0542e4627d1529c9e336237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "75.4"
+    },
+    {
+      "name": "ACH_KILL_SADATAME_WITHOUT_HIT",
+      "defaultvalue": 0,
+      "displayName": "敵は本能寺にあり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/d8b4f54794515d746661f1dbed6170af7e604c39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ACH_KILL_SHOGUN_WITHOUT_HIT",
+      "defaultvalue": 0,
+      "displayName": "柔能く剛を制す",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/69244b1c6e590d9bd4163b8327ad7b5032907446.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACH_KILL_AIKO_WITHOUT_HIT",
+      "defaultvalue": 0,
+      "displayName": "鬼と化した女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/6b474cd29932d7b1c0e63b4b86dc46fa70df089a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACH_KILL_SANJURO_WITHOUT_HIT",
+      "defaultvalue": 0,
+      "displayName": "お許しください、先生",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/ea9cbf21aab51945861d1649051d36663f5dba8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACH_KILL_HIROKI_WITHOUT_HIT",
+      "defaultvalue": 0,
+      "displayName": "写し鏡との闘い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/e0bbd83c8c9389e9539bf349c4f487bd3caa101f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACH_KILL_KAGEROU_WITHOUT_HIT",
+      "defaultvalue": 0,
+      "displayName": "最恐の鬼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/36329cc2302d402ceff9450fc5602262b80c1d8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACH_COMPLETE_GAME_ONEHIT_MODE",
+      "defaultvalue": 0,
+      "displayName": "破竹之勢",
+      "hidden": 0,
+      "description": "「剣聖」で旅を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7ea360fc7c95b91a0b9b6c1f64db7e04bc08fc54.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACH_COMPLETE_GAME_WITHOUTDIE_SHRINE",
+      "defaultvalue": 0,
+      "displayName": "無敵",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/99e2f5f35ae55076c0457cf5062c595ee3decbd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/7dc259c21af9f470de44dc56abdaa40f32d4ea0c.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ACH_KILL_10_ENEMY_WITHOUTWEAPON",
+      "defaultvalue": 0,
+      "displayName": "濡れ手で粟",
+      "hidden": 0,
+      "description": "武器を一つも使わず、敵を10体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/b4952c70140e0b000f5e2f8a3e1527e7ae0ca347.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1370050/c5e1851760b13d86089dff5d008d0eb6b81d9d7f.jpg",
+      "percent": "21.7"
+    }
+  ]
+}

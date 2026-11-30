@@ -1,0 +1,508 @@
+{
+  "appid": 1502990,
+  "wiki": "lydie",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "不思議な絵画の錬金術士",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/74f55dc7b11b2ccf658957a095cea05739670c9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "『不思議な絵』",
+      "hidden": 0,
+      "description": "『不思議な絵』の調査に旅立った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/d26e678c27ad21cdac29cc89630a6bcc4ef93db8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "68.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "二人で一人",
+      "hidden": 0,
+      "description": "姉妹の絆を再確認した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/d45c9e6afc693ed14880b8c55d5c59c400116d24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "国一番のアトリエ",
+      "hidden": 0,
+      "description": "Ｓランクに昇格した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/81c4bfc6003e1ea78cf68b795c4b2d1e21962b35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "たとえ忙しくても",
+      "hidden": 0,
+      "description": "ノーマルエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/00a7171ec557930c176c25143758df2fa7641fb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "31.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "目指すは世界一！",
+      "hidden": 0,
+      "description": "グッドエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/c414763509630ca02087a67aa1982ba39639182d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "今日も大繁盛",
+      "hidden": 0,
+      "description": "お店エンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/058ecfe75a45f0e2167496a25e90aa3746ca529d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "うさちゃん大行進！",
+      "hidden": 0,
+      "description": "不思議な画家エンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/574d59d29c75bea16b58e40fd41a2757c372cea7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "ひとつの時代",
+      "hidden": 0,
+      "description": "トゥルーエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/6ed9cbf4675aa85da830e95d2540e577c8f1a2c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "双子の日常",
+      "hidden": 0,
+      "description": "アトリエで調合に失敗した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/6a95201c64f578dd946a7320b4751ef9fef6382f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "82.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "守られていた君は",
+      "hidden": 0,
+      "description": "成長した『彼女』に助けられた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/c1043e50656db0ab3413d17573392897df2f0f81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "奇跡",
+      "hidden": 0,
+      "description": "夢にまで願った再会を果たした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/7d299db13a50c616fa3b4dd16c86a62095fcccd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "レッツバカンス！",
+      "hidden": 0,
+      "description": "バカンスを楽しんだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/58f2b2895524ca1da394cfa31bf383752066af74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "34.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "お、覚えててください！",
+      "hidden": 0,
+      "description": "ルーシャを策にはめた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/56a358e4e94b725ac2f0620a4d0d2105795a70d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "表裏の王",
+      "hidden": 0,
+      "description": "戴冠式を見届けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/75acfe3c55fbd2bc31afb52158ebf69188e665bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "40.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "お肉大好き！",
+      "hidden": 0,
+      "description": "嬉しそうなフィリスを目撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/4a7bf18c7551040f11926dd8e0e261aae08ac0ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/4071349bd747c9919695ee3b7eee554ae629ecdd.jpg",
+      "percent": "52.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "同じ美味しさ",
+      "hidden": 0,
+      "description": "土芋のシチューをごちそうになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/0c95b7141b0f54acbe9ef97da6b2d36687e44696.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "天にも昇る心地よさ",
+      "hidden": 0,
+      "description": "プラフタのことをマッサージした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/b11ded4fe122cdbc6374335a41ad722eb8853fc3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "嗚呼、情熱のシスター慕情",
+      "hidden": 0,
+      "description": "ハゲルとパメラのとんでもないところを目撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/9840aa5a47b6b7c835438f4e2e9c43d814bc9e49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "がおー…です？",
+      "hidden": 0,
+      "description": "コルネリアが大きくなってしまった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/851d1de103be356c80143b7f9f4a1e185ffe5893.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "44.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "ねー、聞いてるのー？",
+      "hidden": 0,
+      "description": "酒豪な人たちを目撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/486f1eb6f0e92040dfeb73d5564749064c8e5df4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "37.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "きゅう…",
+      "hidden": 0,
+      "description": "お酒に弱い人たちを目撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/f5064c02d86d29e602509ef768fd422839d744de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "彼と彼女の抱いた夢",
+      "hidden": 0,
+      "description": "旧友との和解を見届けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/80836d713d02fd406f9bebbe459965d4b71dde8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "不思議な不思議な物語",
+      "hidden": 0,
+      "description": "最高の人形劇を見せてもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/0411fbd82b8158e911b897560580d7b4dfbce4e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "任せた×任せて",
+      "hidden": 0,
+      "description": "はじめてキャラチェンジを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/d581969b5ff2d37e29b9927c320e7b8e184ab17e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "71.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "たーる！！！",
+      "hidden": 0,
+      "description": "たるをものすごくたくさん調べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/591b7d0725ebc9490e1ee8443032b50ef58cfa22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "カスタムウェポン",
+      "hidden": 0,
+      "description": "はじめて武器カスタマイズを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/3d6f399b0306c883c45346574d83d35db2b2b763.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "55.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "鍛冶の神といっしょ",
+      "hidden": 0,
+      "description": "すべての武器・防具を作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/46caec08c7cdee648f95eddfbfd144a1512b7e41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "コルさんご満悦",
+      "hidden": 0,
+      "description": "コルネリアの店でたくさんお金を使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/a450394f5c84d99e2595a04b04deb1fe7bf30cbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "どうしてこんなことをぉ！！",
+      "hidden": 0,
+      "description": "虫系の材料をすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/d9ef86eb302df9f7b5b2d4a0afe3c0700de850f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "煮てもよし、焼いてもよし",
+      "hidden": 0,
+      "description": "魚系の材料をすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/8e994be17cf656181335601ec900e84187659b0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "私たちの戦い方",
+      "hidden": 0,
+      "description": "はじめてバトルミックスを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/2284c2588804166e1c31925994c4f3870de3c9e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "56.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "調合を制する者は戦いを制す",
+      "hidden": 0,
+      "description": "すべてのバトルミックスを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/0b65a603f9f1eb26af8eca1b2f8a897f0dba70fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "なになに、何事！？",
+      "hidden": 0,
+      "description": "絵の世界での戦闘中に不思議な出来事が起きた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/8fc03a591bcc8544c98fc194ea0177644262c88c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "59.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "世界を塗り換えて",
+      "hidden": 0,
+      "description": "戦闘中に周囲の環境を描き換えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/152bd24d48180fdb9769fe930f8405fcca4fcb75.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "合体奥義・真・滅殺秘剣神竜…",
+      "hidden": 0,
+      "description": "すべてのコンビネーションアーツを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/6046d01c3b5fc079aaeb468651912dc312f310be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "アルティメットミックス",
+      "hidden": 0,
+      "description": "エクストラミックスでとてつもない道具を作り出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/7c1ba45c84974f8cce07651c80aedce08a5172bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "国一番の何でも屋",
+      "hidden": 0,
+      "description": "クエストをたくさん達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/c0690eaee21fde5f85fbc9197d0084f2b9691b34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_6",
+      "defaultvalue": 0,
+      "displayName": "果てなき野望",
+      "hidden": 0,
+      "description": "すべての野望を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/ff07ebf35ec25e628d54cf7a471283a6da4ce914.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_7",
+      "defaultvalue": 0,
+      "displayName": "発想は調合の母",
+      "hidden": 0,
+      "description": "すべてのレシピを思いついた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/03761f9fcf754bf44846a4ad3432962214d2ac53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_8",
+      "defaultvalue": 0,
+      "displayName": "マスターアルケミスト",
+      "hidden": 0,
+      "description": "すべてのアイテムを調合した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/19edd8ce17b0295e3faecafcdfd49a2932447bf8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_9",
+      "defaultvalue": 0,
+      "displayName": "豪腕シスターズ",
+      "hidden": 0,
+      "description": "戦闘レベルが最大に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/7579343530c89a891b27998cbdfb4a21cab93cfb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_10",
+      "defaultvalue": 0,
+      "displayName": "師匠のお墨付き",
+      "hidden": 0,
+      "description": "錬金術レベルが最大に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/f27c36f9f9b0725cf69a53d8e12acbf9789a2ddb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_11",
+      "defaultvalue": 0,
+      "displayName": "ボクの火竜",
+      "hidden": 0,
+      "description": "火竜と遊んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e292e3ea2607869649e1810c98bf4f8aa7d39058.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_12",
+      "defaultvalue": 0,
+      "displayName": "伝承よ、過去へ",
+      "hidden": 0,
+      "description": "いにしえの雷神を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/bcc3ffae5b8ab9feea67cbd4b6c3feb6070497e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "52.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_13",
+      "defaultvalue": 0,
+      "displayName": "わたしが敗れるとは…",
+      "hidden": 0,
+      "description": "天真爛漫な公認錬金術士に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/03b46369df03c63f53ba7a6234f15ee548a15a1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "43.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_14",
+      "defaultvalue": 0,
+      "displayName": "黒の絵の具",
+      "hidden": 0,
+      "description": "レンプライアの核を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/59ebc03b26c1fdb831587ec2da22533a0dfd9222.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_15",
+      "defaultvalue": 0,
+      "displayName": "ありゃ、負けちゃった…",
+      "hidden": 0,
+      "description": "明るく元気な創世神を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/0c6752f894351388756c8ea33450f23e1beee95c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_16",
+      "defaultvalue": 0,
+      "displayName": "次こそ地獄を見せてやる！",
+      "hidden": 0,
+      "description": "赤く昏い世界に住まう少女を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/4eebdd302e53d81271ed5ae7f3af11a4d62bb639.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "31.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_17",
+      "defaultvalue": 0,
+      "displayName": "根源と終焉",
+      "hidden": 0,
+      "description": "全力を発揮した二人の女神に打ち勝った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/778237d01612e44bd6358b61a34c02cfabcc6e03.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1502990/e711f86233476d4d281fa3482b65b5b786843c74.jpg",
+      "percent": "14.3"
+    }
+  ]
+}

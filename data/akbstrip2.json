@@ -1,0 +1,449 @@
+{
+  "appid": 333980,
+  "wiki": "akbstrip2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "eTROPHY_PLUTINUM",
+      "defaultvalue": 0,
+      "displayName": "アキバ神降臨！",
+      "hidden": 0,
+      "description": "全てのトロフィーを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/86b2ecf18b894b340b7ca5e65fd1d957f8ebc8f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/d7ab14b5b5bbf59e1c2f01d505846072577f1ee2.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_010",
+      "defaultvalue": 0,
+      "displayName": "盛り上がりすぎたファン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_020",
+      "defaultvalue": 0,
+      "displayName": "勝てたのはキミのおかげ……",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_030",
+      "defaultvalue": 0,
+      "displayName": "戒斗と共闘？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_040",
+      "defaultvalue": 0,
+      "displayName": "禅夜との決戦",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_YOUMA_A_TRUE_END",
+      "defaultvalue": 0,
+      "displayName": "……私の太陽……",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/7a3e5f7cbf29d71f6c628172224839720bcf3cd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/4cd362c53b2a1a978bc06c72b25037f78e067082.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_YOUMA_B_TRUE_END",
+      "defaultvalue": 0,
+      "displayName": "貴方だけのアイドルに！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/254bf377a294492a2e657be2e8746f4f86d43680.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/03da5b36322b7709d392b2a4e0838c8b9a179ef7.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_JIKEIDAN_A_TRUE_END",
+      "defaultvalue": 0,
+      "displayName": "ぬくもりで繋がって",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/c001b200ecd8b157807f7a2b6d46aab5c18e27a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/b5d46ba96bacb1098d0f6b75b71734fbe41b1f22.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_KIGYOU_A_TRUE_END",
+      "defaultvalue": 0,
+      "displayName": "「次」の舞台へ……！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/a602533984c52604e318398dd96fc0c3281dbcbe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/d4ad3980404e5058affca5ece3b679347a241d2f.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_SISTER_TRUE_END",
+      "defaultvalue": 0,
+      "displayName": "私だけのにぃに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/3437e8e9b664363dd184ddb27a49dea2e85a0022.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/cd5adbd7b66b99b0aead54b54d79ffe2d7b3a5dc.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_ALL_TRUE_END",
+      "defaultvalue": 0,
+      "displayName": "閉幕のお知らせ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/49a3a458b50b9c0e09526503a44129349d58d026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/724cff8b06d886525647c3918542f56cb6bd5930.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_GAME_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "完走記念",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/abe0f7e2fe6d4e719a09743c4f4cf1f398b84578.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/ce15e07c2abd4d3d45bf479e6d5392fb6a903be7.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_GAME_CLEAR_HARD",
+      "defaultvalue": 0,
+      "displayName": "ゲーマー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/273dca41c4f27f8cf9b85463b0414323b23ee633.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/62f37eec3549b37239cb6a44473b1fabb4da828f.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "eTROPHY_MAIN_MISSION_GAME_CLEAR_WOTAKU",
+      "defaultvalue": 0,
+      "displayName": "ヲタクゲーマー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/45ec7b5be15f356d1bdbf9b27d1b45d90dda6bbd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/92d1a3d979a232e82e3ecc68442ad52143a2ddc1.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "eTROPHY_WEAR_STRIP_NUM_1ST",
+      "defaultvalue": 0,
+      "displayName": "ストリップ・ビギナー",
+      "hidden": 0,
+      "description": "服を50枚脱がした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/7bc7de8b17dff76112c6217c8fd82d27e7a9782f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/cbec13ef1c9590909020685dbed6f8dd820996d2.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "eTROPHY_WEAR_STRIP_NUM_2ND",
+      "defaultvalue": 0,
+      "displayName": "ストリップ・スペシャリスト",
+      "hidden": 0,
+      "description": "服を300枚脱がした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/d564ed96788100d6178a08b30e1584d1a1e5638c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/0262a3992f7e6b83c34cb21dc705f3f1ab86dfb7.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "eTROPHY_WEAR_TEAR_NUM",
+      "defaultvalue": 0,
+      "displayName": "アンチエコサイクル",
+      "hidden": 0,
+      "description": "服を300枚破いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/14578fe6a3ae9e529f40ca17a1b6e6f8a8de1ebd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/d1e6bc6da69f3db54dc2180740da3d3c206e0bdc.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "eTROPHY_COLLECT_INNER_NUM",
+      "defaultvalue": 0,
+      "displayName": "インナースイーパー",
+      "hidden": 0,
+      "description": "インナーを100枚あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/7892dda145fd4d2e4f8a41ddd97f697ea2ea8c57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/54000cf7e92e2443bb6b50a02f60965c484a135b.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "eTROPHY_BATTLE_COUNTER_ATTACK",
+      "defaultvalue": 0,
+      "displayName": "これでもくらえ！",
+      "hidden": 0,
+      "description": "カウンターアタックを100回ヒットさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "eTROPHY_BATTLE_COUNTER_STRIP",
+      "defaultvalue": 0,
+      "displayName": "攻守逆転",
+      "hidden": 0,
+      "description": "カウンターストリップを30回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "eTROPHY_BATTLE_FULL_STRIP",
+      "defaultvalue": 0,
+      "displayName": "光のむこうに……！",
+      "hidden": 0,
+      "description": "とどめストリップを20回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "eTROPHY_BATTLE_CHAIN_STRIP",
+      "defaultvalue": 0,
+      "displayName": "触れるものみな脱ぎ捨てた",
+      "hidden": 0,
+      "description": "12連ストリップを行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/713255dfda35e48b62725492bffde15d6eaec3e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/cb32108546c8f00f3bbf102c3cf94dc37cffde9b.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "eTROPHY_BATTLE_CHAIN_HIT_1ST",
+      "defaultvalue": 0,
+      "displayName": "ボッコボコにしてやんよ",
+      "hidden": 0,
+      "description": "攻撃が50チェインを突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "66.5"
+    },
+    {
+      "name": "eTROPHY_BATTLE_CHAIN_HIT_2ND",
+      "defaultvalue": 0,
+      "displayName": "君が脱げるまで殴るのをやめない",
+      "hidden": 0,
+      "description": "攻撃が200チェインを突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/713255dfda35e48b62725492bffde15d6eaec3e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/cb32108546c8f00f3bbf102c3cf94dc37cffde9b.jpg",
+      "percent": "25.6"
+    },
+    {
+      "name": "eTROPHY_BATTLE_UNISON_STRIP_ALL",
+      "defaultvalue": 0,
+      "displayName": "あなたモテモテですね",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "eTROPHY_FLAG_TRANSVESTISM",
+      "defaultvalue": 0,
+      "displayName": "目覚め",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "eTROPHY_EQUIP_PARTS_ALL",
+      "defaultvalue": 0,
+      "displayName": "とっかえひっかえ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "eTROPHY_SHOPPING_SHOP_ALL",
+      "defaultvalue": 0,
+      "displayName": "うきうきショッピング",
+      "hidden": 0,
+      "description": "全ての店で買い物をした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "eTROPHY_ARENA_S",
+      "defaultvalue": 0,
+      "displayName": "脱衣の覇王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/713255dfda35e48b62725492bffde15d6eaec3e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/cb32108546c8f00f3bbf102c3cf94dc37cffde9b.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "eTROPHY_SUBMISSION_CLEAR_1ST",
+      "defaultvalue": 0,
+      "displayName": "駆け出し自警団員",
+      "hidden": 0,
+      "description": "サブミッションを10種類クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "eTROPHY_SUBMISSION_CLEAR_2ND",
+      "defaultvalue": 0,
+      "displayName": "ベテラン自警団員",
+      "hidden": 0,
+      "description": "サブミッションを30種類クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "eTROPHY_COLLECT_WEAPON_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "武器マニア",
+      "hidden": 0,
+      "description": "武器を25種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "eTROPHY_COLLECT_WEAPON_TYPE_2ND",
+      "defaultvalue": 0,
+      "displayName": "武器の権威",
+      "hidden": 0,
+      "description": "武器を50種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "eTROPHY_COLLECT_WEAR_UPEER_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "かぶりもの上級者",
+      "hidden": 0,
+      "description": "頭装備を25種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "eTROPHY_COLLECT_WEAR_MIDDLE_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "おしゃれ初心者",
+      "hidden": 0,
+      "description": "上服を25種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "eTROPHY_COLLECT_WEAR_MIDDLE_TYPE_2ND",
+      "defaultvalue": 0,
+      "displayName": "おしゃれマスター",
+      "hidden": 0,
+      "description": "上服を75種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "eTROPHY_COLLECT_WEAR_LOWER_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "ファッション初心者",
+      "hidden": 0,
+      "description": "下服を25種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "eTROPHY_COLLECT_WEAR_LOWER_TYPE_2ND",
+      "defaultvalue": 0,
+      "displayName": "ファッショニスタ",
+      "hidden": 0,
+      "description": "下服を75種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "eTROPHY_COLLECT_SHOES_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "靴フェチ",
+      "hidden": 0,
+      "description": "靴を25種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "eTROPHY_COLLECT_INNER_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "趣味「インナー集め」",
+      "hidden": 0,
+      "description": "インナーを25種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "eTROPHY_COLLECT_ACCESORY_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "アクセサリーコレクター",
+      "hidden": 0,
+      "description": "アクセサリーを25種類あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "eTROPHY_COLLECT_CHIRASHI_TYPE_1ST",
+      "defaultvalue": 0,
+      "displayName": "アキバのことならオレにまかせろ！",
+      "hidden": 0,
+      "description": "チラシを100枚あつめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "eTROPHY_LEVEL_UP",
+      "defaultvalue": 0,
+      "displayName": "レベルアッパー",
+      "hidden": 0,
+      "description": "レベルが30になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "eTROPHY_COLLECT_GOLD",
+      "defaultvalue": 0,
+      "displayName": "金の亡者",
+      "hidden": 0,
+      "description": "金を1000000円貯めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "eTROPHY_ALCHEMY_FIRST",
+      "defaultvalue": 0,
+      "displayName": "妹とはじめての合成",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/70cdaa65f85505a3cdf45677cae4a3c6513d4e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/98a5adee8c6700437adc941efbf3b101489271d6.jpg",
+      "percent": "43.6"
+    },
+    {
+      "name": "eTROPHY_ALCHEMY_LEVEL_MAX",
+      "defaultvalue": 0,
+      "displayName": "妹と究極の一品をつくった",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/18631d9c888fc106e478f79551434e594bd9bf4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/333980/ff1221375dbdbe8be939db61eecbec53108e7aef.jpg",
+      "percent": "12.4"
+    }
+  ]
+}

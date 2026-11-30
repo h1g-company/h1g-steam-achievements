@@ -1,0 +1,265 @@
+{
+  "appid": 2052410,
+  "wiki": "mahoyo",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "お話は、このあたりで",
+      "hidden": 0,
+      "description": "全てのトロフィーを取得しました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/ccb1bf6283b6a7b7c6bcabcdf1f98787c1ca51cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "TROPHY_1",
+      "defaultvalue": 0,
+      "displayName": "普通じゃなくても",
+      "hidden": 0,
+      "description": "１章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "68.6"
+    },
+    {
+      "name": "TROPHY_2",
+      "defaultvalue": 0,
+      "displayName": "毎日、そんなものでしょう",
+      "hidden": 0,
+      "description": "２章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "59.3"
+    },
+    {
+      "name": "TROPHY_3",
+      "defaultvalue": 0,
+      "displayName": "この夜",
+      "hidden": 0,
+      "description": "３章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "57.3"
+    },
+    {
+      "name": "TROPHY_4",
+      "defaultvalue": 0,
+      "displayName": "彼女の現在",
+      "hidden": 0,
+      "description": "４章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "54.2"
+    },
+    {
+      "name": "TROPHY_5",
+      "defaultvalue": 0,
+      "displayName": "ミラーハウスの冒険",
+      "hidden": 0,
+      "description": "５章前半の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "51.4"
+    },
+    {
+      "name": "TROPHY_6",
+      "defaultvalue": 0,
+      "displayName": "さよならキッツィーランド",
+      "hidden": 0,
+      "description": "５章後半の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/5a4ff1637b28db10af22ca0e1ca50b422ac40ebf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "TROPHY_7",
+      "defaultvalue": 0,
+      "displayName": "これからよろしく",
+      "hidden": 0,
+      "description": "６章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "44.5"
+    },
+    {
+      "name": "TROPHY_8",
+      "defaultvalue": 0,
+      "displayName": "１年目の久遠寺邸（前）",
+      "hidden": 0,
+      "description": "７章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "TROPHY_9",
+      "defaultvalue": 0,
+      "displayName": "１年目の久遠寺邸（後）",
+      "hidden": 0,
+      "description": "８章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "TROPHY_10",
+      "defaultvalue": 0,
+      "displayName": "姉帰る",
+      "hidden": 0,
+      "description": "９章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "38.8"
+    },
+    {
+      "name": "TROPHY_11",
+      "defaultvalue": 0,
+      "displayName": "雪は等しく",
+      "hidden": 0,
+      "description": "１０章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "TROPHY_12",
+      "defaultvalue": 0,
+      "displayName": "分岐路",
+      "hidden": 0,
+      "description": "１１章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "TROPHY_13",
+      "defaultvalue": 0,
+      "displayName": "宇宙大迷惑",
+      "hidden": 0,
+      "description": "１２章の全てのシナリオを読み終えました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "TROPHY_14",
+      "defaultvalue": 0,
+      "displayName": "ニュー・イヤー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/5a4ff1637b28db10af22ca0e1ca50b422ac40ebf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "36.1"
+    },
+    {
+      "name": "TROPHY_15",
+      "defaultvalue": 0,
+      "displayName": "犯人はこの中に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/5a4ff1637b28db10af22ca0e1ca50b422ac40ebf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "TROPHY_16",
+      "defaultvalue": 0,
+      "displayName": "名探偵クマリちゃん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "TROPHY_17",
+      "defaultvalue": 0,
+      "displayName": "ハニー・ディップ、ミート・イート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "TROPHY_18",
+      "defaultvalue": 0,
+      "displayName": "なぞめく有珠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/8c7d031cceac480df4ef84a3b9377da33426d210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "TROPHY_19",
+      "defaultvalue": 0,
+      "displayName": "すべりる有珠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/8c7d031cceac480df4ef84a3b9377da33426d210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "TROPHY_20",
+      "defaultvalue": 0,
+      "displayName": "いただく有珠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/8c7d031cceac480df4ef84a3b9377da33426d210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "24.1"
+    },
+    {
+      "name": "TROPHY_21",
+      "defaultvalue": 0,
+      "displayName": "はたらく有珠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/8c7d031cceac480df4ef84a3b9377da33426d210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "TROPHY_22",
+      "defaultvalue": 0,
+      "displayName": "やまびこ有珠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/8c7d031cceac480df4ef84a3b9377da33426d210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "TROPHY_23",
+      "defaultvalue": 0,
+      "displayName": "ロマンス有珠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/8c7d031cceac480df4ef84a3b9377da33426d210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "TROPHY_24",
+      "defaultvalue": 0,
+      "displayName": "全話視聴",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/5a4ff1637b28db10af22ca0e1ca50b422ac40ebf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "TROPHY_25",
+      "defaultvalue": 0,
+      "displayName": "まちのはなし",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/5a4ff1637b28db10af22ca0e1ca50b422ac40ebf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "TROPHY_26",
+      "defaultvalue": 0,
+      "displayName": "会長、事件です",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/675f57fa1639ffde5110df8daa57874c3f3ff4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2052410/b085e344149efef26d486b1cfc2981c3b618a1ed.jpg",
+      "percent": "29.0"
+    }
+  ]
+}

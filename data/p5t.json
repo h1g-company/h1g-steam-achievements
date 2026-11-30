@@ -1,0 +1,401 @@
+{
+  "appid": 2254740,
+  "wiki": "p5t",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "語り継がれる大怪盗",
+      "hidden": 0,
+      "description": "すべての実績を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/d8be5560c0819e9eb289730a9508f0a1c079818c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/f05616f30f42a734bf3a0c774339235b0a49b750.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "革命の物語",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/074b314be46a83bd1a601322146124c8219adecd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/927ce88f2d57f3bfe0ffa3fe942e819e08ce0077.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "知恵の結晶",
+      "hidden": 0,
+      "description": "ペルソナ全書の登録率を１００％にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/0ceaad943f24d1d79b70900d68c0a2c7a96923b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/467fab93c45591b032c1aa60cd36e4737bcc608d.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "崇高な頂き",
+      "hidden": 0,
+      "description": "アワードをすべて取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/ef5739aa5da8cb143e5227d95d9a7867a2d211a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/5f1f1c1e895e4aa793b502e1500e604bdc698587.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "憩いのルブラン",
+      "hidden": 0,
+      "description": "アジトの会話をすべて見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/bf3d8471f6dc181829fb8933e2c05ecbf206bfdb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/949203556c581fdd19be8071f96f96ad10a859b7.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "極まれし成長",
+      "hidden": 0,
+      "description": "レベルをMAXにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/d215bd82792a24ba68979f2bb67ee3d6a6609bc2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/3a861b365f15bf0815fab5ec6bac30ad227ee898.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "異世界の大金持ち",
+      "hidden": 0,
+      "description": "６６６６６６円を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/d971b389947d6a76e801f72b01f923fe13143802.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/e4ed95ccfca2d3b404252fd29d9e59f0f8d3cc09.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "究極の仮面",
+      "hidden": 0,
+      "description": "サタナエルを作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/212f24989b3cc0f2406bc835bc167c1ccc6aae68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/fcf0c1aeca005e46134abb3733e38c8aefe3133e.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "天下無双",
+      "hidden": 0,
+      "description": "クエストをすべて達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/4ea987932fcb074399cf1940d49053c6187d0d33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/f42b46d21cd96da2cbe2c74cb7c6aaba7a23cfd1.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "ウェポンマスター",
+      "hidden": 0,
+      "description": "武器を５０種購入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/aeb8ede1390d5354860b83b0200be546c0c54165.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/d3ec09431ea4159e1f7c354db84be328d0c98729.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "戦場のウォーカー",
+      "hidden": 0,
+      "description": "１００００マスを歩いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/79f644e3f80cc11ebe0b331b79791034acc08756.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/95e209bdaffdf0cadcc41f887ee9dfd1c515729e.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "新たな戦い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/6dfe77de79239002d9a883314c9739e363bf16b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/09418af09d513d677605f2f5ed0fb4f19d57d00c.jpg",
+      "percent": "52.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "限界の一撃",
+      "hidden": 0,
+      "description": "一度の攻撃で合計２０００のダメージを出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/47b5bda42a029403d5647cb6dd0ab921f0af6004.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/52b802f86b5560827a89686c7a84c9590c49ddfe.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "果てしなき旅",
+      "hidden": 0,
+      "description": "５００ターンを経験した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/81ff8afd8a0cca274bed84e2e29c8bc7bc07b763.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/9b9691f9b4cea52c7a3d4aabea1a5577682992dc.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "隙だらけだぜ！",
+      "hidden": 0,
+      "description": "１MOREを２００回取った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/e684785944e452181ad45d524c769dbc093e1f62.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/915d929eadd3d3fb00c290a107e58f452cf1a682.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "百発百中",
+      "hidden": 0,
+      "description": "射撃を１００回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/d44ca8ff6317f58d8d0755b6bd63e63dd708ca2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/6e3e62b9a87e55f7d81bb84dcbe1cae6a09b434a.jpg",
+      "percent": "54.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "ゼロ距離の猛攻",
+      "hidden": 0,
+      "description": "近接攻撃を１００回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/6c2f4d1df79ee943b0b55b8e6bb1ec00918df70a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/520b55203cc9ec095e6f8c5eea215942f272df40.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "信念を貫く者",
+      "hidden": 0,
+      "description": "ペルソナスキルを１００回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/1f23e602191418630e1b7c8e3bad89d793e8a68c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/0a0f05c630069189ef34486a716f1922964a3d16.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "己の道をゆく",
+      "hidden": 0,
+      "description": "ユニークスキルを５０回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/1dcde8c743c6939efe3ec2b57f144d9e1f5b413b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/ba92c364d28784693229289c0250802197a4a34d.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "華麗なる連携",
+      "hidden": 0,
+      "description": "総攻撃を５０回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/90954cba728483bafdbd325d2f48307354a6b791.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/3f3d942af49f59f788a09b02f830aa31e0b15fb1.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "かけがえのない絆",
+      "hidden": 0,
+      "description": "バトンタッチを１０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/f5cf27a5badf05a7f5b9f20769508bf8e11c0b93.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/375d8ad3d6f98fca2bc39450a31090e0ae9c3407.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "未知なる力",
+      "hidden": 0,
+      "description": "最強スキルを習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/9dc517020676202674f1f47c52ff4f2c9d7a8e9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/5d789b87b69b0451c750d1a7a7da3fb393700cc8.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "人生に事故は付き物",
+      "hidden": 0,
+      "description": "合体事故が起きた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/b5ad17ca68e31c1588794cb476056ae28f987110.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/9e7c9f9b26dfd29b535602b03b3ae0d53bb57133.jpg",
+      "percent": "47.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "お買い物好き",
+      "hidden": 0,
+      "description": "武器を１０種購入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/1dad7ac2728339d7256ef8935b22d940468e05ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/a449afb57be3b5113f99e86bb4558ebde74652a0.jpg",
+      "percent": "26.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "ラヴェンツァの協力",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/6c5edeced56c51df51ecd0528049ea1e28632f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/11c00f65e36227307599ede3881a8245905ffd33.jpg",
+      "percent": "66.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "青き解体屋",
+      "hidden": 0,
+      "description": "武器の分解を１０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/7c2615b224fb5bc7d065dd3fdcff16d522f79007.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/7605a6fd9e5a429d534977ec6a08f6f41a00b42b.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "青き鍛冶屋",
+      "hidden": 0,
+      "description": "武器の合成を１０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/6e8a7fc7dd095d9f1b24d13f93eb56668beb7bba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/af6d9ef2716b0cd05fa09ee13fd15d8de0f32446.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "救国の英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/eb94f69f9f8c5351017c32464a80413030b8d9ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/da3380a233a1bad52224db36810e39671187d0da.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "輝く未来の訪れ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/25f6e54e444d3e6711171eb9632308b8dd7bb8d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/042f32eb1288ac594f106a9e78e4629063a03c21.jpg",
+      "percent": "29.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "過去を乗り越えし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/0ef79012ddddb6b40e18acdee8dc1c800b9d94a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/92e3bc7e6fafa1083aa0eb51975a7290692b1dea.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "変革の意志",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/add081cedefc437f634b325f8e2c3e6ae902cde6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/96cbe01dda3e43b06ec0a7e23fcbc797dff95225.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "眠りに誘う賢人",
+      "hidden": 0,
+      "description": "合成武器で敵に２０回睡眠を付与した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/e6379dac7f1f3b856672a6646effee91cc282e7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/bb14be060053637513f5c4f2851bf61cf065429e.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "来い！アルセーヌ！",
+      "hidden": 0,
+      "description": "主人公が敵に２０回絶望を付与した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/63036a4e6281ad0532324fa63a04d3a38fa037b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/30cbf76b797b94ed58c3b0aa37f56d95f8f7975f.jpg",
+      "percent": "51.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "奪え！キッドォ！",
+      "hidden": 0,
+      "description": "竜司が敵に２０回感電を付与した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/c1fe1c00264c506e4bfd4136d28b68065edbfc54.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/0d6cc7b979aeeacc16cca637ac5b0a56e93faded.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "威を示せゾロ！",
+      "hidden": 0,
+      "description": "モルガナが敵を２０回吹き飛ばした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/d7042733dc06920e14f6047f3c3c22e2ca991f6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/a6d1d5dea8ec376364e47a4e1eb92a0295485549.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "踊れカルメン！",
+      "hidden": 0,
+      "description": "杏が敵に２０回炎上を付与した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/5b380cab8d2c1d9221faeacbad1889ff1304b94c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/51c15a0517b4731400942649076ded567735d371.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "蹴散らせ！ゴエモン！",
+      "hidden": 0,
+      "description": "祐介が敵に２０回凍結を付与した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/11806589ddd4c8b906f452ba26699c77f0472acb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/d2f0bb3f1749d54ac15b9833804ea328782d9a7f.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "駆けろ！ヨハンナ！",
+      "hidden": 0,
+      "description": "真が敵を２０回引っ張った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/2fd54a81ad6456211d0985cf8d7cd9f98cff52cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/05d441de1aa8315af15427b13a71c7729b6871b0.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_6",
+      "defaultvalue": 0,
+      "displayName": "惑わせミラディ！",
+      "hidden": 0,
+      "description": "春が敵を２０回引き寄せた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/35fe188695f13c050c2120363703dd2e38060b2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/286371f13afa9ad8e40a6f0817c918745105b9bf.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_7",
+      "defaultvalue": 0,
+      "displayName": "容赦はしない！",
+      "hidden": 0,
+      "description": "エルが敵に２０回忘却を付与した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/174f443f6acb58f9f722e5ed899c13b76ee90aea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2254740/787b43d180eb388e2373b9060570d0b8cca9e8d8.jpg",
+      "percent": "42.7"
+    }
+  ]
+}

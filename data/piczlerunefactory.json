@@ -1,0 +1,428 @@
+{
+  "appid": 3134280,
+  "wiki": "piczlerunefactory",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "badge_1",
+      "defaultvalue": 0,
+      "displayName": "情報屋",
+      "hidden": 0,
+      "description": "チュートリアルをすべて見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/4621464fd4ce93bc08a99814280efd17a16e4322.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/f50248cc87d03e69c476e2080bdf3bc181305e03.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "badge_2",
+      "defaultvalue": 0,
+      "displayName": "誰が誰？",
+      "hidden": 0,
+      "description": "クレジットをチェックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/c8e35903b5d4db287623cdad9e20954fab5ea56f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/9e2a3a0df972d065a197e0538bbb57e09e19a02e.jpg",
+      "percent": "39.0"
+    },
+    {
+      "name": "badge_3",
+      "defaultvalue": 0,
+      "displayName": "ファーストステップ",
+      "hidden": 0,
+      "description": "初めてパズルをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/941a75daa4edac22f9587695a22f0725814fb847.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/733681e022168a408ba15e8459fe24b4b3dfc241.jpg",
+      "percent": "97.4"
+    },
+    {
+      "name": "badge_4",
+      "defaultvalue": 0,
+      "displayName": "キミ",
+      "hidden": 0,
+      "description": "パズルを5問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/a3869f04f6776d392f40b5a7a17e6b3c52fb14ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/8e78ce750735374f7e21696daca5458016c4c1ab.jpg",
+      "percent": "92.4"
+    },
+    {
+      "name": "badge_5",
+      "defaultvalue": 0,
+      "displayName": "パトロール",
+      "hidden": 0,
+      "description": "パズルを25問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/f7dc0ce4f0936b7302ee2501201af7ceb43c6f1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/4c64918a6a4f16508baf6b7acec546002e73681c.jpg",
+      "percent": "73.5"
+    },
+    {
+      "name": "badge_6",
+      "defaultvalue": 0,
+      "displayName": "えらそうな兵士",
+      "hidden": 0,
+      "description": "パズルを50問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/a29ee86741ca99c045c8d312fc07738bda547d30.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/f135912d171b97ddc27758006bdd7a0f65030745.jpg",
+      "percent": "58.3"
+    },
+    {
+      "name": "badge_7",
+      "defaultvalue": 0,
+      "displayName": "ますたー",
+      "hidden": 0,
+      "description": "パズルを150問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/3251b5358a6fc76c907108679b4a01c07627cc92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/73ae394296601ef3c6307fe63e8945eadee5666e.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "badge_8",
+      "defaultvalue": 0,
+      "displayName": "司令官",
+      "hidden": 0,
+      "description": "パズルを250問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/6b9ee6e1944448e5b7c814e4d809e9a7c9ce7c5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/60f61c43f80cd73541e959bb24ff29d584662850.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "badge_9",
+      "defaultvalue": 0,
+      "displayName": "先生",
+      "hidden": 0,
+      "description": "パズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/20b8832b3c8cb892f7c3cd8bc7bd2271bd88d8a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/2994d2cbfe4612bba545a85170229ced1b4dbb3d.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "badge_10",
+      "defaultvalue": 0,
+      "displayName": "チャレンジャー",
+      "hidden": 0,
+      "description": "チャレンジモードでパズルを1問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/057c146d3296d40f3aee056b31e3e254f5e3a31b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/a07f3e02fb0ddcc33909a57ac4e85f13842d6962.jpg",
+      "percent": "85.9"
+    },
+    {
+      "name": "badge_11",
+      "defaultvalue": 0,
+      "displayName": "勇敢",
+      "hidden": 0,
+      "description": "チャレンジモードでパズルを5問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/976ce98c64f7204229e7ddf0ae12b291c3a55f91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/edb5ec6f8ac6eb85baadb033a9c215ee51d02f66.jpg",
+      "percent": "76.4"
+    },
+    {
+      "name": "badge_12",
+      "defaultvalue": 0,
+      "displayName": "大胆",
+      "hidden": 0,
+      "description": "チャレンジモードでパズルを25問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/c5012515cfadad2a477730e321d53df5eba743b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/5bcc6e991760d51af8c27294db9df1273e62c4cf.jpg",
+      "percent": "57.0"
+    },
+    {
+      "name": "badge_13",
+      "defaultvalue": 0,
+      "displayName": "恐れ知らず",
+      "hidden": 0,
+      "description": "チャレンジモードでパズルを50問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/56023db0470be5cc95f6be688b937e48e09edc5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/973e27ea76d95cb14a2c4e73f37c9fef68327629.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "badge_14",
+      "defaultvalue": 0,
+      "displayName": "ダブルアップ",
+      "hidden": 0,
+      "description": "両方のお絵かきパズルモードでパズルを1問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/326a8eb5d7895f0aaa3c5fe9cfcd34f5bc8f52e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/fa931b8d721353bf454bc66a5bb2dd734de6794b.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "badge_15",
+      "defaultvalue": 0,
+      "displayName": "白黒とカラー",
+      "hidden": 0,
+      "description": "両方のお絵かきパズルモードでパズルを5問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/84e2c609cf5a43874451886e2705882abda3e030.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/69507ee04db9d2382d98f50fd6c7a3a275ad274b.jpg",
+      "percent": "43.3"
+    },
+    {
+      "name": "badge_16",
+      "defaultvalue": 0,
+      "displayName": "レインボー",
+      "hidden": 0,
+      "description": "両方のお絵かきパズルモードでパズルを25問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/cae3e827b3364717956bc73c5ed2dfa55b28fc85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/81f9969fb38ee288b6fb7703760523d6ee603fb7.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "badge_17",
+      "defaultvalue": 0,
+      "displayName": "大きなダブルレインボー",
+      "hidden": 0,
+      "description": "両方のお絵かきパズルモードでパズルを50問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/5108cad5354bf4ca8af7201f443db45c322eebf0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/777e52e697d974ea0655f60cddfcb6857852b177.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "badge_18",
+      "defaultvalue": 0,
+      "displayName": "憧れの",
+      "hidden": 0,
+      "description": "モンスターを1体つかまえる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/b039d977ba490fe4d67f2cf62d359b8a066405b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/77e5c4e5532bdbe192a6faccda13d35d8bab65fb.jpg",
+      "percent": "87.8"
+    },
+    {
+      "name": "badge_19",
+      "defaultvalue": 0,
+      "displayName": "モンスターの調教師",
+      "hidden": 0,
+      "description": "モンスターを10体つかまえる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/ba043aaa9a56beca310bf7d659b92aed8e3cf8ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/ca941d1ac10bde08b97359b73a08cdc9fb098eff.jpg",
+      "percent": "46.6"
+    },
+    {
+      "name": "badge_20",
+      "defaultvalue": 0,
+      "displayName": "モンスターの世話係",
+      "hidden": 0,
+      "description": "モンスターを25体つかまえる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/7fd1b1332f6705847a90378f9373a9e2fd108753.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/300ab16e0d9d177551b2ff95ed5ae6fb8863fca9.jpg",
+      "percent": "30.7"
+    },
+    {
+      "name": "badge_21",
+      "defaultvalue": 0,
+      "displayName": "モンスターの天災",
+      "hidden": 0,
+      "description": "モンスターをすべてつかまえる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/ca92b7b367f8d8e4cee8927485b2a9dfe1302d6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/8d612839d9463539fe3a972f2d656a2f7e324857.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "badge_22",
+      "defaultvalue": 0,
+      "displayName": "ボスの調教師",
+      "hidden": 0,
+      "description": "ボスを1体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/73f136b79bdfd0f8afbbc8398c27e5fa6d5a2766.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/0eacfe756ce80e6b469d13ffe422f1c297626727.jpg",
+      "percent": "76.3"
+    },
+    {
+      "name": "badge_23",
+      "defaultvalue": 0,
+      "displayName": "ボスの世話係",
+      "hidden": 0,
+      "description": "ボスを5体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/27146e068c54fa57cc7b3a9f029ed9a1688772e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/cf2da01dd5ff2cf694acb0134e26fd8984427d03.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "badge_24",
+      "defaultvalue": 0,
+      "displayName": "ボスの天災",
+      "hidden": 0,
+      "description": "ボスを10体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/54c47b372ba46958066f2e029ab26d56638fa7a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/b76ab5c743371b70c8b0553e743e8bc25d3a6a83.jpg",
+      "percent": "36.3"
+    },
+    {
+      "name": "badge_25",
+      "defaultvalue": 0,
+      "displayName": "ボスマスター",
+      "hidden": 0,
+      "description": "ボスをすべて倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/ff1991bc96365c8d9bbfd6ebe6906893235498a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/10aaea104896622d3b5a5f965dbb286524fd68cc.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "badge_26",
+      "defaultvalue": 0,
+      "displayName": "確かな手つき、鋭い思考",
+      "hidden": 0,
+      "description": "チャレンジモードで15x15以上の大きさのパズルを1回も間違わずにクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/5ea00cc45fa806d31ad4eca6c1f048db610bb670.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/ad0c25c224655c55f3ccbd91386902aa06319eb3.jpg",
+      "percent": "72.6"
+    },
+    {
+      "name": "badge_27",
+      "defaultvalue": 0,
+      "displayName": "農家",
+      "hidden": 0,
+      "description": "作物を育てる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/fc543af37c51497a0a9613e640ff6ae5977712fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/042516c8cb4d16f523fe52c2c5f071e8b0aaf22b.jpg",
+      "percent": "75.0"
+    },
+    {
+      "name": "badge_28",
+      "defaultvalue": 0,
+      "displayName": "自分流",
+      "hidden": 0,
+      "description": "牧場をカスタマイズする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/3bf6ac0f6bd7a6ce662680d7f6a7f765db256270.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/05809eea312ca61327a0349c21808c15b1002ef1.jpg",
+      "percent": "49.2"
+    },
+    {
+      "name": "badge_29",
+      "defaultvalue": 0,
+      "displayName": "準備万端",
+      "hidden": 0,
+      "description": "武器を装備する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/8c561fcd133e5e623ae04f48284f6216fef4a2ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/6a3ed9ce906863513699acd892fd35f5d422f308.jpg",
+      "percent": "80.7"
+    },
+    {
+      "name": "badge_30",
+      "defaultvalue": 0,
+      "displayName": "真の愛",
+      "hidden": 0,
+      "description": "結婚相手を選ぶ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/95baa3b5ace51dd6b038760e610eb8bbe2f49256.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/7ddf5a7f7aad76f1fd5fc9e762b7edea58df7226.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "badge_31",
+      "defaultvalue": 0,
+      "displayName": "小さな手助け",
+      "hidden": 0,
+      "description": "つかまえたモンスターを選択して助けてもらう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/cd7ee5a9922d678302211d38a6827095b930a2fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/4474043d861cac257fe9ce752a0b89ad83fb7e6b.jpg",
+      "percent": "70.2"
+    },
+    {
+      "name": "badge_32",
+      "defaultvalue": 0,
+      "displayName": "大きな手助け",
+      "hidden": 0,
+      "description": "つかまえたボスを選択して助けてもらう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/85c537461ada5dff0ead74b722ba560336bca954.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/2b1355f67706fe67fb3380b6948027a81040a757.jpg",
+      "percent": "64.0"
+    },
+    {
+      "name": "badge_33",
+      "defaultvalue": 0,
+      "displayName": "シアレンスの救世主",
+      "hidden": 0,
+      "description": "ルーンファクトリー3スペシャルのキャラクターパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/b7ae46d06316bcb073ae63884b4fd2584a7a3af3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/d529ca548f3fd41460b682337083c9389d6b7111.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "badge_34",
+      "defaultvalue": 0,
+      "displayName": "セルフィアの友達",
+      "hidden": 0,
+      "description": "ルーンファクトリー4スペシャルのキャラクターパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/1ac47aad0422d43ad5446af95fd4e26c73dfaeae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/7b507bdf677e4c0c9582b27a791994f26e9c2bc5.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "badge_35",
+      "defaultvalue": 0,
+      "displayName": "リグバースのこどもたち",
+      "hidden": 0,
+      "description": "ルーンファクトリー5のキャラクターパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/be9d7e2a0304e3e9f9ce5daff06d71e175cfd88b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/e2eb6ed8b50dd700537c6e3e80eefbc1c04073fa.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "badge_36",
+      "defaultvalue": 0,
+      "displayName": "鍛冶屋",
+      "hidden": 0,
+      "description": "「武器庫」カテゴリーのパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/0d54d86dd80f4f5de911b728351762946aa80eea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/160bdc630559d6ab12faa20cffed52dfe90b1cde.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "badge_37",
+      "defaultvalue": 0,
+      "displayName": "グルメ",
+      "hidden": 0,
+      "description": "「食べ物」カテゴリーのパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/0d8112d5378ebf40fcc5ffe91284958701b1aa8a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/7ca33a94e227264acd3bfe3ed79610f26a56510f.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "badge_38",
+      "defaultvalue": 0,
+      "displayName": "園芸上手",
+      "hidden": 0,
+      "description": "「作物」カテゴリーのパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/fe82b1120f8037668a0218ba9b436902d7be4c94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/4f34af03cd11543ce0b5cdf55457812b4bfb807f.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "badge_39",
+      "defaultvalue": 0,
+      "displayName": "釣り人",
+      "hidden": 0,
+      "description": "「魚」カテゴリーのパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/db77e0af33f3ae9216927d1ccacc18894a1334ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/f466e794bb67b48be2aa9e99f627bfcdf72307f0.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "badge_40",
+      "defaultvalue": 0,
+      "displayName": "ルーンマスター",
+      "hidden": 0,
+      "description": "「魔法」カテゴリーのパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/f6ca6a1350d92a7ca5dda06609eafff4fa73566f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/479cb2b1acc187dc577870ff41c28e9f4c7f2c9d.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "badge_41",
+      "defaultvalue": 0,
+      "displayName": "溜め込み屋",
+      "hidden": 0,
+      "description": "「アイテム」カテゴリーのパズルを全問クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/587513cf2b2d05d9543c7cd644e14dc21eecf620.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/77e67caa4c502cb8ecdf5ed2fc72c1656a16bede.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "badge_42",
+      "defaultvalue": 0,
+      "displayName": "パーフェクトＳｅｅｄ",
+      "hidden": 0,
+      "description": "他のバッジをすべて手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/54b105cd5e3a21ffdd3b3e230a43fde8590e82d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3134280/3bdc68bc8df358a17f832ab1ad5fd0a7bfa5c9c2.jpg",
+      "percent": "17.3"
+    }
+  ]
+}

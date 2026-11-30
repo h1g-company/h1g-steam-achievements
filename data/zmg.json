@@ -1,0 +1,365 @@
+{
+  "appid": 3696410,
+  "wiki": "zmg",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Trophy000",
+      "defaultvalue": 0,
+      "displayName": "全コンプリート",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/f9809a6e30c14974c14394a096b80ec18af797a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/8b1b4be4d3fbd7b1e3204cb8fe5639d543c3fc14.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "Trophy001",
+      "defaultvalue": 0,
+      "displayName": "カチコミ！",
+      "hidden": 0,
+      "description": "メターナルジョブズ社に突撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/b60dc259a5e1d0cf0516af01ba470609d5feaeb2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/67d3fdc8312e02e76a0ead87a0b0403cf5d21f44.jpg",
+      "percent": "79.0"
+    },
+    {
+      "name": "Trophy002",
+      "defaultvalue": 0,
+      "displayName": "油臭い・・・",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/27710705b44c002a75838264b7dc1bb965ad2702.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/47db096949b1e584959235982cb34df3df415832.jpg",
+      "percent": "54.7"
+    },
+    {
+      "name": "Trophy003",
+      "defaultvalue": 0,
+      "displayName": "生臭い・・・",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/5c6a0a9de10dc857b0a1bf727decf8a286a3eaa1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/e067a1d7e55e7b29e8f05cc638bc60930c23a9c0.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "Trophy004",
+      "defaultvalue": 0,
+      "displayName": "薬臭い・・・",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/51617472abe3456585d93af7f6cfb304d56d2351.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/a1760a849774a33c87ae10b01a7de4fffe9232da.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "Trophy005",
+      "defaultvalue": 0,
+      "displayName": "カビ臭い・・・",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/d15cf7ec61fa050c6be86f64a907e307399d606f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/1ceaf900533619241bd4737b7aeffa838d71f108.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "Trophy006",
+      "defaultvalue": 0,
+      "displayName": "←逆十字トモヨ、撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/b03a3e794b1d7a8db0ee9bb521fd471d5cb22e0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/e80bff549a342d32292e769b284df1deb0264908.jpg",
+      "percent": "62.3"
+    },
+    {
+      "name": "Trophy007",
+      "defaultvalue": 0,
+      "displayName": "威韋駄X次郎、撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/5a13772d0116350cb021b5e59ae424aa5e512123.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/222f231102615c314ba5e1b602543b41cf5af67f.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "Trophy008",
+      "defaultvalue": 0,
+      "displayName": "姫奈・ババ♥ロア・神楽坂、撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/9035d52f466ae0b0b7e29e48f9933dde0c93f4fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/21303f94ea7601438856ea93b74af52fd6e8824c.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "Trophy009",
+      "defaultvalue": 0,
+      "displayName": "罵詈lll本ラヂオ、撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/bb0ce9851f7be4ff2db6ce522b3d727683e5ebe5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/98d5d0139acac9f55289b542eb70db3f2d262d46.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "Trophy010",
+      "defaultvalue": 0,
+      "displayName": "富国キョウヘイ、成敗！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/bafdbab3821d1fd90bca7f98914e75e884433e1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/7282399fb70a67f871e92f0a174dbc23bed58f31.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "Trophy011",
+      "defaultvalue": 0,
+      "displayName": "初めての改造・・・",
+      "hidden": 0,
+      "description": "強化改造を初めて行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/c5035b21f339de8359fe5587e64e67b7054f9075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/cf22ef1851eb25280b4f941d5f0d2c1acbae736b.jpg",
+      "percent": "84.5"
+    },
+    {
+      "name": "Trophy012",
+      "defaultvalue": 0,
+      "displayName": "この体にも慣れてきた！",
+      "hidden": 0,
+      "description": "何れかの改造可能な部位を最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/23c7d90784f9bec9b89110bd0d7e8a806ea0089c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/92e9b47d806d2c2b87f3af9932810684aa3f06c4.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "Trophy013",
+      "defaultvalue": 0,
+      "displayName": "パーフェクト・ボディ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/af2f2f4ebfcb2283253c6cd364f70801a34aff4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/07a6df3243cac498202991987a89fdfba7dab5d8.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "Trophy014",
+      "defaultvalue": 0,
+      "displayName": "これもいいな～",
+      "hidden": 0,
+      "description": "MJPを使いアイテムボックスを合計10回開錠した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/1a97b3a751a0dce7a5240fc87f911b3f96fe7035.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/6df931c4dc2dd74a03f19fce256e4cd1067f483f.jpg",
+      "percent": "51.4"
+    },
+    {
+      "name": "Trophy015",
+      "defaultvalue": 0,
+      "displayName": "準備万端！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/631b54adb8ee367fcdc16e5f44a23aed2a7d2d04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/97e42d3702c88d975e1c79fd14e2645a79c9febe.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "Trophy016",
+      "defaultvalue": 0,
+      "displayName": "貴重なものカモ！？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/6a7283c89ce98405c32f255f5409c02a38c0eeb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/a0acff499a5cacb189ef5548c82f7b2e778ef0e8.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "Trophy017",
+      "defaultvalue": 0,
+      "displayName": "満足した？",
+      "hidden": 0,
+      "description": "リクエストをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/363baf9b611797e238f9b0d1ab10dcf871cf2897.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/28cb5278c4f8556c21963fa44f92566f159a5573.jpg",
+      "percent": "77.3"
+    },
+    {
+      "name": "Trophy018",
+      "defaultvalue": 0,
+      "displayName": "テンション上がってきた～！",
+      "hidden": 0,
+      "description": "ボルテージが最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/b1a66b22c4f5d19786f7f3a0a376e7d8926a5823.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/692c7e1672c89ed817920b309717968a14fa5279.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "Trophy019",
+      "defaultvalue": 0,
+      "displayName": "ちょっと失礼しますね～",
+      "hidden": 0,
+      "description": "エレベーターキーを使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/113d439370b302ba5f152192839bd8f8474195f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/4d4e131fbcfd7d03790ac7555b7761e6eac62863.jpg",
+      "percent": "50.0"
+    },
+    {
+      "name": "Trophy020",
+      "defaultvalue": 0,
+      "displayName": "狭い！",
+      "hidden": 0,
+      "description": "ダクトを使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/4b79b79381ca4ea61a30ace10e938702142c50fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/00df35a1875199e9e03b231da0dd1019e0e8a065.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "Trophy021",
+      "defaultvalue": 0,
+      "displayName": "これが全力！",
+      "hidden": 0,
+      "description": "成敗ムーブを使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/466818e3be50854e5ff3c8a62a7fa571dfaaa307.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/abb180977f82f72f7b13358e9a33e512e5b816c0.jpg",
+      "percent": "88.2"
+    },
+    {
+      "name": "Trophy022",
+      "defaultvalue": 0,
+      "displayName": "これが私の「世界」！",
+      "hidden": 0,
+      "description": "オーバークロックの累計使用時間が1分を越えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/2dcee8d732ac3b68c6f08d8baa8959f4a376299d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/9752b57124b5ca4b60590fb352c6fd6f89285a05.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "Trophy023",
+      "defaultvalue": 0,
+      "displayName": "遅いよ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/ed08bdfc9be9e4ecf4beac5068f6d0330593ac6c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/18725094a14e04432d1791e0082612188589f6fb.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "Trophy024",
+      "defaultvalue": 0,
+      "displayName": "言うこと聞きなさい！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/db497d62369a80439169075db9f82f546b294ad5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/098c5d4274f7fba103318bb8e89908a229eab9ca.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "Trophy025",
+      "defaultvalue": 0,
+      "displayName": "それ、ちょーだい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/cd59743b3e66351280ead5cdb9e0b14c914d1b21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/f58f7d6e819d99ebf21dcea932f26611838d2a10.jpg",
+      "percent": "67.1"
+    },
+    {
+      "name": "Trophy026",
+      "defaultvalue": 0,
+      "displayName": "盛り上がってまいりました！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/50d47e3d8d72525918bc6dac53fcf25fcf4a6aa1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/247b3cc11111b3179200e33abf117f9333d97df2.jpg",
+      "percent": "35.9"
+    },
+    {
+      "name": "Trophy027",
+      "defaultvalue": 0,
+      "displayName": "人多杉！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/e7c19989629c0666e7a1659d505c287e63972d83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/de2c1bf930d9dcffdacaa128322b7e44202e40f7.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "Trophy028",
+      "defaultvalue": 0,
+      "displayName": "カ・イ・カ・ン！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/fc43fa155b5082c1d8c08a75b23766047d42a124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/d6a1447bba0007edc6f814f0ed1f512297800d71.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "Trophy029",
+      "defaultvalue": 0,
+      "displayName": "ムゲンループって怖くね？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/9ee7551e45e9919219fc8d1968b0ed1f10b32465.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/3ebb0bb126ecce393924a489107c62770cbbc4e2.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "Trophy030",
+      "defaultvalue": 0,
+      "displayName": "何に使おうかな？",
+      "hidden": 0,
+      "description": "500,000円以上のナゲチャを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/40ee7baefe1922307651fc2cc353a3402f985208.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/4df2f1ec70e476bd99bb03f154c111b9eb9d9d1b.jpg",
+      "percent": "60.5"
+    },
+    {
+      "name": "Trophy031",
+      "defaultvalue": 0,
+      "displayName": "現金がいいな～・・・",
+      "hidden": 0,
+      "description": "10,000以上のMJPを所持した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/16ef8ea2193372aef22fb6a97c2ca8ca6f0eaea5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/112a13f651514646803705d42f5fa13984172c2d.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "Trophy032",
+      "defaultvalue": 0,
+      "displayName": "配信設定は・・・合ってる？",
+      "hidden": 0,
+      "description": "ライバーランクがFになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/17752c332492a241990fe1d445d82288e86cc3cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/6cb59dff8f5cab47a4fe4ecad060a175009e0ffe.jpg",
+      "percent": "58.8"
+    },
+    {
+      "name": "Trophy033",
+      "defaultvalue": 0,
+      "displayName": "明日もカチコミ！",
+      "hidden": 0,
+      "description": "ライバーランクがCになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/9d6caea360a7a12bdb0b3067e30a3660cd60ebad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/51686d5206254e78861cf1d3089a05b823e87578.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "Trophy034",
+      "defaultvalue": 0,
+      "displayName": "めたつべマスター！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/352b4cc4e9e0076af97832d3899b79b34a443251.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/924c3123bf65fd9d5e17e79d3f4558b6081d403b.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "Trophy035",
+      "defaultvalue": 0,
+      "displayName": "何体でもかかってこい！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/f220e297e5daf71fca00e8342861a8e09838535c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/db8acc250e432beeda544739f8f3b684904cebac.jpg",
+      "percent": "48.9"
+    },
+    {
+      "name": "Trophy036",
+      "defaultvalue": 0,
+      "displayName": "やりすぎちゃったかな？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/566f613b5ac62eabd42e2bf20b1045f8ff8dfd71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/c2c18240a86e54f1c5913e77fee32d2cb37a868a.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "Trophy037",
+      "defaultvalue": 0,
+      "displayName": "垢BANされちゃうってば！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/62c5dd60ee2f4821ce50baa87c219b65b7d6e018.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3696410/27392879524045b461f0652386e128d9e44e40b9.jpg",
+      "percent": "70.2"
+    }
+  ]
+}

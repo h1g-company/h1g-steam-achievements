@@ -1,0 +1,128 @@
+{
+  "appid": 1102130,
+  "wiki": "florence",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NotNow",
+      "defaultvalue": 0,
+      "displayName": "あとで",
+      "hidden": 0,
+      "description": "5回母さんからの電話を切る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/1549507aa8ddc049a2391c59e54e70900cef0fcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/fe9a09550c412d55cf454ab6f261722850b31e4f.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "Influencer",
+      "defaultvalue": 0,
+      "displayName": "インフルエンサー",
+      "hidden": 0,
+      "description": "「成人期」でSNSの投稿すべてに「いいね」する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/d9dbc108ad847ce6f2843d21fa6ccedaa8bdf70a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/ec13aaf6aeefd7796904ef3cb62ad69deb992b12.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "Indecisive",
+      "defaultvalue": 0,
+      "displayName": "優柔不断",
+      "hidden": 0,
+      "description": "アート作品の色を5回変更する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/2c11afe6b6a3265ff771e6c1bc64799e2874924d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/133ed1deb365e7f5fdc180c5f7ca2bfed8f17062.jpg",
+      "percent": "70.2"
+    },
+    {
+      "name": "Necessities",
+      "defaultvalue": 0,
+      "displayName": "必需品",
+      "hidden": 0,
+      "description": "マーマイト/ベジマイトの瓶を両方残す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/d17e0bf840fcb7837e993a2874afb1f15e270c2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/5ea41c52287f24397cc8de5670b40f25522531f2.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "Oops",
+      "defaultvalue": 0,
+      "displayName": "間違えちゃった",
+      "hidden": 0,
+      "description": "数学の問題すべてを間違う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/06263a89adfbef5e2cee2179522ada9268f46d5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/438d9954fa0fc6027c786afb838f5f6764ba222a.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "BadAccountant",
+      "defaultvalue": 0,
+      "displayName": "ダメな経理",
+      "hidden": 0,
+      "description": "3つの番号の組み合わせを間違う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/d308a4dd8b5b46c77956a326079f8b7c4309ee28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/2e4117ea18db74aab90c54ad94b6dd2257388f1e.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "FamilyPhoto",
+      "defaultvalue": 0,
+      "displayName": "家族写真",
+      "hidden": 0,
+      "description": "荷物を片付け、両方の家族写真を棚に置く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/f2465ee072e6ef7d89774ca32686abc304320fcb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/07eff432fb00e94ede5cd9a88788477999c74dbf.jpg",
+      "percent": "68.0"
+    },
+    {
+      "name": "Heart",
+      "defaultvalue": 0,
+      "displayName": "♡",
+      "hidden": 0,
+      "description": "ハートの絵文字のみで返信する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/a43fe4690a9b698833fabe93bea8de545c578320.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/954509e8c2669a99de647fe71022a5e9646bd36b.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "QuickCleaner",
+      "defaultvalue": 0,
+      "displayName": "急いで片付け",
+      "hidden": 0,
+      "description": "クリシュの部屋を15秒以内に片付ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/dceb7c45e82d8d0681df727b2552f77ea45946be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/91150b686a05e1a7b20e73beee3c87b930f103dc.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "Overruled",
+      "defaultvalue": 0,
+      "displayName": "言い負かされる",
+      "hidden": 0,
+      "description": "スーパーでクリシュとの喧嘩で負ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/f4d29fb16e229e2b3629cdce2806a3f49041c748.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/7695b22cbd8bc45d839abeb154c7972ff3f2d968.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "Acceptance",
+      "defaultvalue": 0,
+      "displayName": "受け入れ",
+      "hidden": 0,
+      "description": "「手放す」を中断せずにすべてプレイする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/d43cdb32f23c0a15b2fe23c26e512d11fdd34698.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/93eb92a00493dc394770742dcaa9d424e08906e4.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "Complete",
+      "defaultvalue": 0,
+      "displayName": "コンプリート",
+      "hidden": 0,
+      "description": "ゲームをコンプリートする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/3237e22219cc1f12f9d16368f94f57a8871d9695.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1102130/4f43b5c792a9c4726bd275e3b048740376e5c06a.jpg",
+      "percent": "83.0"
+    }
+  ]
+}

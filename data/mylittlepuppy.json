@@ -1,0 +1,218 @@
+{
+  "appid": 2102040,
+  "wiki": "mylittlepuppy",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_PUPPY_CLEARCH00",
+      "defaultvalue": 0,
+      "displayName": "ふたたび わたる にじの はし",
+      "hidden": 0,
+      "description": "いぬの てんごくから でて また にじの はしを わたりましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/a53f50212fe681c9e78cd208ce440ded446fbf35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/33189d5290bb0ca1ab6e564eb4d2b42e0b8e135f.jpg",
+      "percent": "90.6"
+    },
+    {
+      "name": "ACH_PUPPY_AGILITYCHAMP",
+      "defaultvalue": 0,
+      "displayName": "アジリティチャンピオン",
+      "hidden": 0,
+      "description": "アジリティの さいこうきろくを こうしんしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/6e07771d1d48702a93b026b2451da86d0781ce83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/6223c5ee77701a2aa96ea40af9538314934316fa.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "ACH_PUPPY_WATERFALLDIVE",
+      "defaultvalue": 0,
+      "displayName": "チャポン！",
+      "hidden": 0,
+      "description": "いけの かくしつうろを とおって たきから ダイビングを しましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/3bdd14521802efa7f776e3e995423ddd09ddeba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/41382f0337c67cc24d8816bda3789a88da0d122b.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACH_PUPPY_HIDEDOGHOUSE",
+      "defaultvalue": 0,
+      "displayName": "ボクには ちいさすぎる いぬごや",
+      "hidden": 0,
+      "description": "ちいさな いぬごやに かくれましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/14e9cf76418b19529bbeede062bdf5693b2e5b25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/f1d56012f2f3239eca18e83f79d644a4bdee4dfa.jpg",
+      "percent": "43.8"
+    },
+    {
+      "name": "ACH_PUPPY_CLEARCH01",
+      "defaultvalue": 0,
+      "displayName": "さびしい のはらを ぬけて…",
+      "hidden": 0,
+      "description": "さびしい のはらでの たびを クリアしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/40a4d8dc7a3731d06788a5a0d6977be1d49c097c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/3d257a64c775529fa9bf12df690a1dffb72507bc.jpg",
+      "percent": "79.7"
+    },
+    {
+      "name": "ACH_PUPPY_SECRETSLIDE",
+      "defaultvalue": 0,
+      "displayName": "ヤッホー！",
+      "hidden": 0,
+      "description": "もりのみちの かくしつうろから もういちど スライドしてみましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/298503d71db0bd7b08b2dc566eb4c28c8cc04ad7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/2b7406ab15519549547cba06a181486680d838b3.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_PUPPY_CLEARCH02",
+      "defaultvalue": 0,
+      "displayName": "うみを こえて…",
+      "hidden": 0,
+      "description": "うみでの たびを クリアしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/c83f9e281584d7b0ca90a13f9c1540e27028b293.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/1e122bb37cdbc1de972ad5f87804f6afefe1603c.jpg",
+      "percent": "68.3"
+    },
+    {
+      "name": "ACH_PUPPY_CAVEMARKING5",
+      "defaultvalue": 0,
+      "displayName": "しつれいします…",
+      "hidden": 0,
+      "description": "どうくつで 5かい マーキングしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/ed345ba7af3f33e5f04b5e174233ca38a499dd00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/c69cec8daa89b73d900c363379054e9c79e0a601.jpg",
+      "percent": "62.6"
+    },
+    {
+      "name": "ACH_PUPPY_FIREFLYMASTER",
+      "defaultvalue": 0,
+      "displayName": "ボクは じぶんのことを ほしだと おもっていました",
+      "hidden": 0,
+      "description": "どうくつの なかの ホタルを すべて あつめましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/9aae0b44a40894cfecc156ee20c902e813757027.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/3d162a46ab5ebe85bb173f7e495465f6cfb82467.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "ACH_PUPPY_DUCKBOATRIDER",
+      "defaultvalue": 0,
+      "displayName": "おもいがけない ぼうけん",
+      "hidden": 0,
+      "description": "うみべで アヒルボートに のりましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/1561b650145db1bed4ca58812777892ad5791bef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/d7c63136256c2ac55d3ef9086b33f3df068cee07.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "ACH_PUPPY_CLEARCH03",
+      "defaultvalue": 0,
+      "displayName": "ゆきやまを のぼって…",
+      "hidden": 0,
+      "description": "ゆきやまでの たびを クリアしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/b0d1ed0aac7809be06e70e46cdc1d94d76fb46dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/b130a401e431f21e22d37986b69ba50006c79d47.jpg",
+      "percent": "59.6"
+    },
+    {
+      "name": "ACH_PUPPY_WINDSTAND",
+      "defaultvalue": 0,
+      "displayName": "だいじなのは くじけない ココロ",
+      "hidden": 0,
+      "description": "ゆきやまの のぼりみちで 5びょういじょう ふぶきに たえてみましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/4652bf65999c5fe47a6887cfc74e97a004a7cc1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/be3f786bae42e02a47b9a6a855f72280c49d4100.jpg",
+      "percent": "63.3"
+    },
+    {
+      "name": "ACH_PUPPY_CLEARCH04",
+      "defaultvalue": 0,
+      "displayName": "さばくを わたって…",
+      "hidden": 0,
+      "description": "さばくでの たびを クリアしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/93b1ddd8eddbf2040e1fc477fe62864acbaecfc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/1b92b9d69ffda062a28f23f226516839eafa3470.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "ACH_PUPPY_CACTUSHIT",
+      "defaultvalue": 0,
+      "displayName": "いたっ！",
+      "hidden": 0,
+      "description": "サボテンに ふれて さされてみましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/e07aae7dca1186c8e4228b61b89df41aebc95c8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/821618a5ad21ae6bd1fc7aa0a8f8b42c0add2d61.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "ACH_PUPPY_PUNCH20COMBO",
+      "defaultvalue": 0,
+      "displayName": "カラクリにんぎょう",
+      "hidden": 0,
+      "description": "ドーベルマンいちみとの たたかいで 20コンボを たっせいしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/b6e5de3a254274d79aa2e441702864bef174dcb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/e8fd026560b0bf80b4b09a8c27ae0877c81b64ad.jpg",
+      "percent": "54.1"
+    },
+    {
+      "name": "ACH_PUPPY_RIVERCLEANRUN",
+      "defaultvalue": 0,
+      "displayName": "かんぺきな うみのたび",
+      "hidden": 0,
+      "description": "しょうがいぶつに ぶつからず かわくだりを クリアしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/6c64a798040f1a30a5d80b5227d72dd010b7290c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/564bcedbca1176fc187fff18e4894894d00744fb.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "ACH_PUPPY_CLEARCH05",
+      "defaultvalue": 0,
+      "displayName": "ふかい たにを こえて…",
+      "hidden": 0,
+      "description": "ふかい たにでの たびを クリアしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/a551a6d9fa412f54400ca72124d00a7f125256a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/71422d370eccd7b857fb06b12c8a26d44b8f1c6e.jpg",
+      "percent": "51.8"
+    },
+    {
+      "name": "ACH_PUPPY_ENDING",
+      "defaultvalue": 0,
+      "displayName": "ついに ふたたび あうことが できた",
+      "hidden": 0,
+      "description": "たびの おわりに パパと さいかいしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/e87ba483751259d003a54196297cfb04462987be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/915071c02244ed810556bbce2ebb0515e053a08a.jpg",
+      "percent": "51.8"
+    },
+    {
+      "name": "ACH_PUPPY_FIRSTELIXIR",
+      "defaultvalue": 0,
+      "displayName": "このあじは！？",
+      "hidden": 0,
+      "description": "いぬのひやくを ゲットしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/2856a4fc5d3a3d8956c8be21627106793706811e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/967086327948a68d75e92001e6b711cbfe6e09bf.jpg",
+      "percent": "76.1"
+    },
+    {
+      "name": "ACH_PUPPY_ALLELIXIRS",
+      "defaultvalue": 0,
+      "displayName": "つよくて たのもしい ワンちゃん",
+      "hidden": 0,
+      "description": "すべての いぬのひやくを ゲットしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/b1ae57b2ad93e4a2824bb2c1f25497cc53ceffb3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/de16cef5cbd5ec1c0359978baa56ebae8c1c6915.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACH_PUPPY_ALLACHIEVEMENTS",
+      "defaultvalue": 0,
+      "displayName": "すべてを なしとげた ワンちゃん",
+      "hidden": 0,
+      "description": "すべての じっせきを クリアしましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/11678b4150ab41fb35b590d67deca914c315d2cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2102040/4a4568c1e29296ed2e50e9beca825deafaf8718e.jpg",
+      "percent": "6.5"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "appid": 3211430,
+  "wiki": "brigandine-abyss",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Achievement_39",
+      "defaultvalue": 0,
+      "displayName": "深淵を超えし者",
+      "hidden": 0,
+      "description": "全ての実績を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/287a61bf3daf4c3d13e077e459022819d4847fee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/9eb8853bb9f94b0d1b57ac9f41b1d47b444a610c.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "Achievement_01",
+      "defaultvalue": 0,
+      "displayName": "人とドラゴン",
+      "hidden": 0,
+      "description": "ストーリーモードでグラン・ドラグニカをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/eaf4a9321f86e403a25da08898495e46002182f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/49d70d276a5bc5a4e9654ef89cbee2b00ef42c77.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "Achievement_02",
+      "defaultvalue": 0,
+      "displayName": "緋色の陽光",
+      "hidden": 0,
+      "description": "ストーリーモードでスカーレットウィルをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/a530569afd10f4711c2973f17857963f502f78b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/19ad85c0f67a19b9c2934a9a4e3f05bbeaa57960.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "Achievement_03",
+      "defaultvalue": 0,
+      "displayName": "大陸の守護者",
+      "hidden": 0,
+      "description": "ストーリーモードでミスティアインをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/f76e6c160c5f7bcab910c3603836333220de7a70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/8abef6708ed0d2b183a1070869b2723f8e456cf3.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "Achievement_04",
+      "defaultvalue": 0,
+      "displayName": "妖精郷のアリスベル",
+      "hidden": 0,
+      "description": "ストーリーモードでピュリファーノをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/d8cfb369c97bfa123aa7c4a933b199ef684cd585.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ebf3911e41944f158df14dbea0145b32e235dc60.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Achievement_05",
+      "defaultvalue": 0,
+      "displayName": "託されたサムラ魂",
+      "hidden": 0,
+      "description": "ストーリーモードでサムラ族をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/547545c926641ee51de874397119db77168ba6ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/300d6b0885a3242dcdb5d396b9c066290abd7f31.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "Achievement_06",
+      "defaultvalue": 0,
+      "displayName": "聖女と禁忌の獣",
+      "hidden": 0,
+      "description": "ストーリーモードでパンデミュオンをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/3dd188cda71c86f7954f01c824155639c42649d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/33bb99b93155b09aad1eba1f38ff9701491f3fcb.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "Achievement_07",
+      "defaultvalue": 0,
+      "displayName": "まだまだこれから！ がんばろ～♪",
+      "hidden": 0,
+      "description": "ミッションモードで3か国をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/593e9b2f1a48c3d6e8492a7ddfe6ea15d9695fa4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/a2c1ec2552d0d05d97893432cd8cd928244e3f56.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "Achievement_08",
+      "defaultvalue": 0,
+      "displayName": "三分の一といったところか…",
+      "hidden": 0,
+      "description": "ミッションモードで8か国をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/37fe766f6961ff64a62a2b72f4b4c187f0cff017.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/bd09a668629e88bcf4e024dd8e389ea4dbc4d229.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "Achievement_09",
+      "defaultvalue": 0,
+      "displayName": "残り九つ！ 油断はするな…ッ‼",
+      "hidden": 0,
+      "description": "ミッションモードで15か国をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/1a73c8cb020093c8f7108b71d7871d0784b34f25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/459f11250a55f862f78d7dc1e219327e17fecadf.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "Achievement_10",
+      "defaultvalue": 0,
+      "displayName": "がんばりましたね、当代の者たちよ…",
+      "hidden": 0,
+      "description": "ミッションモードですべての国をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/77b2cd09f885c0edf581f6ec183442cb085f6b1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/6f9234bbe1fd15939dcf496dae4e8aaa647e1665.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "Achievement_11",
+      "defaultvalue": 0,
+      "displayName": "初動捜査はお任せを！",
+      "hidden": 0,
+      "description": "初めて探索を行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/b627cc4a947483325c9727d1e4063f3afe8205d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/802e15a289f26ce9fbc175bda81f34efb8016cdf.jpg",
+      "percent": "72.7"
+    },
+    {
+      "name": "Achievement_12",
+      "defaultvalue": 0,
+      "displayName": "魔物を愛してやってくれ…",
+      "hidden": 0,
+      "description": "初めてモンスター契約を行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/245f9ab6ccb61fc1eda79ce99a76c72c42ebb4cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/9d01a24a664aba193d3afa22177dfdb8e96a7de5.jpg",
+      "percent": "75.6"
+    },
+    {
+      "name": "Achievement_13",
+      "defaultvalue": 0,
+      "displayName": "私たちと一緒に行こう！",
+      "hidden": 0,
+      "description": "初めてリーダー契約を行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/425da874f8a6c3179bf8bbcd28a6104afba3fbc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/64311780382105e0b35d6d648f155a320de9a5d8.jpg",
+      "percent": "71.1"
+    },
+    {
+      "name": "Achievement_14",
+      "defaultvalue": 0,
+      "displayName": "目覚めよ、我が深淵の焔…ッ‼",
+      "hidden": 0,
+      "description": "初めてクラスチェンジをする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/3d1600fe2227ca2f4889356268f1c1e7545e9c0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ff5038aed3049a27ed9cdcec567f6bd297ac13fa.jpg",
+      "percent": "57.0"
+    },
+    {
+      "name": "Achievement_15",
+      "defaultvalue": 0,
+      "displayName": "か…かかか勝てちゃったぁ⁉",
+      "hidden": 0,
+      "description": "初めて敵のリーダーを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/dd79986f1e2e9849d888331ff66c829d77da048b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/e1556cef38306ffab057989c1125034040a30b1a.jpg",
+      "percent": "91.0"
+    },
+    {
+      "name": "Achievement_16",
+      "defaultvalue": 0,
+      "displayName": "みなの力を合わせるのだ！",
+      "hidden": 0,
+      "description": "初めて支援を行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/1468d31ebf1839cf2b1dd18305770f7a0eafb29b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/1172e88e89835bfe02034783f60d647fe0291f56.jpg",
+      "percent": "82.5"
+    },
+    {
+      "name": "Achievement_17",
+      "defaultvalue": 0,
+      "displayName": "これが僕たちの、初勝利…",
+      "hidden": 0,
+      "description": "初めてバトルに勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/92498becdee186cef96324bca76fb8ad84d37dc3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/07d645c204003a61e32b4214941e3d97205ebf38.jpg",
+      "percent": "91.0"
+    },
+    {
+      "name": "Achievement_18",
+      "defaultvalue": 0,
+      "displayName": "めっちゃ凄いのみっけたぁーっ‼",
+      "hidden": 0,
+      "description": "初めて★★★の装備品を入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/f4a255eb936baf827d99559d5622717a23c0acb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/c2182da140449924268e13c6bea0865f93239c82.jpg",
+      "percent": "30.7"
+    },
+    {
+      "name": "Achievement_19",
+      "defaultvalue": 0,
+      "displayName": "士官はいつでも歓迎じゃよ",
+      "hidden": 0,
+      "description": "初めて探索でリーダーが仕官する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/70638e4fad38231963c669a77adffe2d396093ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/da9d2d2c26db74eb35ca8e463ae43aec4d87a768.jpg",
+      "percent": "50.9"
+    },
+    {
+      "name": "Achievement_20",
+      "defaultvalue": 0,
+      "displayName": "汝は歴史の全てを観た…",
+      "hidden": 0,
+      "description": "ギャラリーの国事典を完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/4474008ffad22bc8c5e9ad8c0ef7c2faef47cbcf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/84029fc51afa524875d2a3a41c551aa5a034b85c.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "Achievement_21",
+      "defaultvalue": 0,
+      "displayName": "命がよりどりみどりです…ふふ♪",
+      "hidden": 0,
+      "description": "ギャラリーの人物事典を完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/61ee8fd0c530ff21dfb895d28a53823afa1e2279.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/254f897bb3b334966192a8e9c5df8f49a0186a73.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "Achievement_22",
+      "defaultvalue": 0,
+      "displayName": "戦場の事ならボクにお任せ！",
+      "hidden": 0,
+      "description": "ギャラリーの戦場事典を完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/759f5b733a381009c5a1c884e9af9f3bdeaaa70f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/d0739c80197a8b0211e2e606eab85f6408751260.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "Achievement_23",
+      "defaultvalue": 0,
+      "displayName": "みんなの想いが、こんなにたくさん…",
+      "hidden": 0,
+      "description": "ギャラリーの相関図を完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/678ef1f0880cb520c70589008d271dd75d2e678f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/eaab9123b93a9960057caf89e10a0cd3873e8754.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "Achievement_24",
+      "defaultvalue": 0,
+      "displayName": "全てを配下に…悪くない気分だね！",
+      "hidden": 0,
+      "description": "ギャラリーの傭兵/モンスター事典を完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/83cc982fbae7b770704ae89b2565060f3953d34c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/7995f0e55cba8fac18c17f6f5f823a985e9f66b6.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "Achievement_25",
+      "defaultvalue": 0,
+      "displayName": "どんな武器でも運んでやるぜ！",
+      "hidden": 0,
+      "description": "すべての武器を入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/0533db80e471ba54c128f01ee1f4984e169180e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/db2439780164a8453068b4244a43632cc4d7a346.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "Achievement_26",
+      "defaultvalue": 0,
+      "displayName": "我こそが真の皇帝なり…‼",
+      "hidden": 0,
+      "description": "すべての拠点を配下に置く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/67d341af8050f4f7c807a1fef1fb2235df914d5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/e092a537053ca5c3aa5bd99d596353e6c2bd2755.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "Achievement_27",
+      "defaultvalue": 0,
+      "displayName": "これぞ究極の強さじゃああッ!!",
+      "hidden": 0,
+      "description": "いずれかのユニットのレベルを最大にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/a5cd610ee2fceb9d839157ec5dc13cb6dd91c713.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/47822807a09ab73bfde7c1c51df3c34f6b963134.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "Achievement_28",
+      "defaultvalue": 0,
+      "displayName": "技量…頂点、到達",
+      "hidden": 0,
+      "description": "いずれかのスキルレベルを最大にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/1c4eb399672bc12d237e4a3f5e86c53d4d987ba2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/99f618b57b7905a1bffefd4e575d1d647d9aca4b.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "Achievement_29",
+      "defaultvalue": 0,
+      "displayName": "理想の都市の完成よ…！",
+      "hidden": 0,
+      "description": "いずれかの拠点のレベルを最大にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/014353bb1362515141acf56272bcebf7b64de603.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/59f567e1dbee4a0372e733f88ab1605e3ca4b7fd.jpg",
+      "percent": "30.2"
+    },
+    {
+      "name": "Achievement_30",
+      "defaultvalue": 0,
+      "displayName": "金に糸目は付けないよ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/694f1e9e27c524ce281c3a435e3e5a89225c08f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ae71b780db0d44fa685ebad36e9123660ff512a0.jpg",
+      "percent": "67.1"
+    },
+    {
+      "name": "Achievement_31",
+      "defaultvalue": 0,
+      "displayName": "遠いとこまで来ちゃったわねぇ…",
+      "hidden": 0,
+      "description": "1度のプレイで10拠点以上を配下に置く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/9845f7c63cf57852b7ea0fad5d006a39577d2408.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/17281dc75c9760a042d37e58e57b70f6c345d1db.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "Achievement_32",
+      "defaultvalue": 0,
+      "displayName": "ワレも見習わなくてはな…！",
+      "hidden": 0,
+      "description": "100回探索を行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/cc1a75f583c2c404d69e7191a1e00d46ed86ac4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/9a7e79a536c61c0ed200506981c4f96e825f7b84.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "Achievement_33",
+      "defaultvalue": 0,
+      "displayName": "この貯蓄ぶり…お見事デス",
+      "hidden": 0,
+      "description": "所持金を1000000メルにする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ae1194741419e8bd4cedd56bb2eae1140a958ee8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/7b674a730e3047487209a79ebef34648c45e5bc3.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "Achievement_34",
+      "defaultvalue": 0,
+      "displayName": "何人いても問題ない…ぶい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/2a411055837770af02c97200124a4d513bf8feae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/2541b210f93fd566a679b5bd5070db09a9a301b4.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "Achievement_35",
+      "defaultvalue": 0,
+      "displayName": "あたいらの勝利だな！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/4b59830b28e4b1e3de2363310cf29d05c8ada7cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ae805c4035edd7752e51ffb96ce8776e41216646.jpg",
+      "percent": "68.3"
+    },
+    {
+      "name": "Achievement_36",
+      "defaultvalue": 0,
+      "displayName": "絆比べなら負けやしねえッ‼",
+      "hidden": 0,
+      "description": "支援状態の敵のリーダーを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/b774144f68474e736638bffd9a3183fdbd757be1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/52c2930f93df694b1054fa584889aecb0465d280.jpg",
+      "percent": "78.0"
+    },
+    {
+      "name": "Achievement_37",
+      "defaultvalue": 0,
+      "displayName": "誰も失わずにすんだ…！",
+      "hidden": 0,
+      "description": "自軍ユニットが戦闘不能にならずにバトルに勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ee16fa0e751ab083acc62e39e5b2e555770baa97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/748fff8f31283b11f0351f8e4649f4bc1ad00445.jpg",
+      "percent": "87.3"
+    },
+    {
+      "name": "Achievement_38",
+      "defaultvalue": 0,
+      "displayName": "からくり防備のなせるワザよ！",
+      "hidden": 0,
+      "description": "1度のプレイで他国からの侵攻を3度以上防衛する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/aff6e3cb29180316dbdf404fea29efbae05334d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/d79d5c5d64bc6750006a3befec0902a4b5906b43.jpg",
+      "percent": "38.9"
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "appid": 2456420,
+  "wiki": "hunterhunter_ni",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TP_TROPHY_COMP",
+      "defaultvalue": 0,
+      "displayName": "念を極めし者",
+      "hidden": 0,
+      "description": "他の全ての実績を解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/63fc11830248c63b67d6e962fbc54ad98d553b88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/21eb668951c0e278d558198b30f7cce8dc8a1392.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "TP_TUTORIAL_CLEAR_ALL",
+      "defaultvalue": 0,
+      "displayName": "ハンターのイロハ",
+      "hidden": 0,
+      "description": "チュートリアルステージを全てクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/616b30e0e8258c8fa470225fafea366a1fd98b10.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/2034be43d14c7f4dedb09c8e33af643ea6d9d35c.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "TP_STORY_CLEAR_ONE",
+      "defaultvalue": 0,
+      "displayName": "旅立ち",
+      "hidden": 0,
+      "description": "ストーリーを1ステージクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/1f516062ef98eb70da871e4351de65a8a63991e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/006d528e305dce3b3116e04bda7923ee83d3b1fc.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "TP_STORY_CLEAR_FIVE",
+      "defaultvalue": 0,
+      "displayName": "旅の途中",
+      "hidden": 0,
+      "description": "ストーリーを5ステージクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d21ba32f7f678b974c1072bfdb61787b295c3045.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/66842577afd24f8f463e853083379a2a2eabf779.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "TP_STORY_CLEAR_ALL",
+      "defaultvalue": 0,
+      "displayName": "最期の時まで…",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/0c6da43c15af85f23bfc19aef9a71ec72775d968.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/45e47ee3a1a59db016b3c8220ee3bb3288911f9e.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "TP_STORY_MISSION_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "これまでの全てに感謝",
+      "hidden": 0,
+      "description": "ストーリーのミッションを全て達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/36eadd3e6e20d0f6179a239da6229b039ed6f54d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d093bdf4734c3746be7c922d01d3c30333e2bb09.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "TP_ONLINE_WIN",
+      "defaultvalue": 0,
+      "displayName": "まずは1勝",
+      "hidden": 0,
+      "description": "オンラインモードで1勝",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/54cd1c38dcf108f883e35df4de2db0d648812aeb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/909c19d180518c5d0c47ed9449669b345874a6fa.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "TP_ONLINE_BATTLE_100",
+      "defaultvalue": 0,
+      "displayName": "「ようやく勘が戻ってきたわい」",
+      "hidden": 0,
+      "description": "オンラインモードで100回対戦",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a67ce67bd124c6375619047f3fd4d69de9448a1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/f6c0c835b98055a3e349d174ab25a8fa77dfb9cc.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "TP_ONLINE_BATTLE_300",
+      "defaultvalue": 0,
+      "displayName": "歴戦の猛者",
+      "hidden": 0,
+      "description": "オンラインモードで300回対戦",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4aa72e2b6b0c980b68e4a480ce7adc3f3e06c035.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5a10aaff15e4463d51bad4ad19c38b8342aa11ae.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "TP_PLAYERMATCH_ENTRY",
+      "defaultvalue": 0,
+      "displayName": "初入場",
+      "hidden": 0,
+      "description": "初めてプレイヤーマッチルームに参加した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9ab7bba11d6b846fe5d5541ffe5cf2c65599214b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d95162d847ce7894510abaaa9650faf9774759dc.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "TP_PLAYERMATCH_BATTLE",
+      "defaultvalue": 0,
+      "displayName": "えげつねェな…",
+      "hidden": 0,
+      "description": "初めてプレイヤーマッチで１戦を終えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/8c391f3d6f7046e5b6161f381b38d3548862c2fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5874cd97a8ad1e12d2694f0fb8a44d11e6894289.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "TP_TITLE_100",
+      "defaultvalue": 0,
+      "displayName": "称号収集家",
+      "hidden": 0,
+      "description": "称号を100種類解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/61b64995fdcc6c18dee2b0ab8489394811f7efef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/f4f5bdb8272fa49f022ef876a817c55d8578cfd0.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "TP_ICON_50",
+      "defaultvalue": 0,
+      "displayName": "アイコン収集家",
+      "hidden": 0,
+      "description": "アイコンを50種類解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d8fb23ace762fc17cb637625ef008d5b556e418a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/b38fdb3c82b760b1d1fbcfa30af3a4448b08908b.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "TP_GI_30",
+      "defaultvalue": 0,
+      "displayName": "G.I.攻略中！",
+      "hidden": 0,
+      "description": "G.I.カードを30種類保持",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9cbec4204f0ad0f954de54ab5a03f3e4a83dd97c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9a94411679c5271c9a55c755dcb988a7376a979e.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "TP_GI_60",
+      "defaultvalue": 0,
+      "displayName": "まだ見ぬ1枚を求めて…！",
+      "hidden": 0,
+      "description": "G.I.カードを60種類保持",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c77e7fe955e071756e5d791563a16fb4270db5e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d83621a265d680307de23fa8c662c50c64c6a346.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "TP_GI_100",
+      "defaultvalue": 0,
+      "displayName": "G.I.完全制覇！！",
+      "hidden": 0,
+      "description": "G.I.カードを100種類保持",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/2e119ebcf149e9aa54bc312ac89bf4c9d680fe67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/ce58a8cb9d400ffdc440f5fcf47ddd92e8a12f38.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "TP_ARCADE_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "強さを確かめる為に",
+      "hidden": 0,
+      "description": "アーケードモードをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c4dae920b163f3ba3445fa9aadac0cfbde3ba427.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/311259bea89f01dcdc0ef2b877cb24aad1768448.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "TP_ARCADE_CLEAR_HARD",
+      "defaultvalue": 0,
+      "displayName": "惜しみ無き賞讃",
+      "hidden": 0,
+      "description": "アーケードモードの「Hard」をSランクでクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/46852345064eebffde07a31e4b6d7fe4b8f046a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c74c732e9afe96494b65f0e586a77b2b4ba49036.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "TP_ARENA_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "フロアマスター",
+      "hidden": 0,
+      "description": "天空闘技場をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/cccf356f567a6882bb0d37f541a7d908ca2cd0b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/513df815bd450c68bcdfb51aa4389e61945bb78b.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "TP_ARENA_CLEAR_S",
+      "defaultvalue": 0,
+      "displayName": "さらなる高みへ",
+      "hidden": 0,
+      "description": "天空闘技場をSランクでクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/893fe8e9f128d64ecaefb5ac3bf7da52c2428b72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a1694991e36de115c4a21013e33f6edf0a6bcf30.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "TP_OLYMPIA_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "バトルオリンピア優勝",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/35554497463653893a90cec70397952e54891965.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c036cca03216f242397d6b9bc4107b36e5b37cec.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "TP_TIMEATTACK_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "迫りくる時間との戦い",
+      "hidden": 0,
+      "description": "タイムアタックのコースを1つ踏破",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/186617360fb9fdf1657d8d520a978813592ee91b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/6a0ac5ef068738664acc063bb1d2adb70d4e5b51.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "TP_TIMEATTACK_COMP",
+      "defaultvalue": 0,
+      "displayName": "スピードキング",
+      "hidden": 0,
+      "description": "タイムアタックのコースを3つ踏破",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/0620fa585dc18a6e48665e98cbe755ef2690c410.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/f385f55c023994080f38f5b9448946b21c8bdc8b.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "TP_COMBO_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "論理の究極を目指して",
+      "hidden": 0,
+      "description": "コンボトライアルを1つクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/1c761c9f812e604094778298825277acf316a9a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/86afdf56f332d9a6111db872d5674cf54a889041.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "TP_COMBO_CLEAR_5",
+      "defaultvalue": 0,
+      "displayName": "素晴らしい手が次々と",
+      "hidden": 0,
+      "description": "コンボトライアルを5つクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/83534b960d10c459f90b2332da7e213ae2cd5210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/96029e991fb14c3575d1aa63e3018c92ec0eb4e9.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "TP_REPLAY_PLAY",
+      "defaultvalue": 0,
+      "displayName": "記憶弾",
+      "hidden": 0,
+      "description": "初めてリプレイを再生",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/91dc2e38edaa2ad6b36f0b131134b8bc9fa37498.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4ad0f8cff847a7cb87664c4e7ec6a946877b47e1.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "TP_TRAINING_60",
+      "defaultvalue": 0,
+      "displayName": "まずは上下50キロの重りから",
+      "hidden": 0,
+      "description": "トレーニングモードを総計1時間プレイ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/09043d6b53a1f50c0786d5bc303d555c7c0d0b8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c300a39731b8d0f32659a27c4c69c70c0d6b8578.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "TP_TRAINING_RECORDING_1",
+      "defaultvalue": 0,
+      "displayName": "自動操作モード",
+      "hidden": 0,
+      "description": "トレーニングモードでレコードを設定した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/6e96df07f1147c4ef864a17fdd18dccffb7e3963.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/2628b3ec73560b1fb112f7bba9cd18cefd0b6ab5.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "TP_p01a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "オーラを…全て拳へ！！",
+      "hidden": 0,
+      "description": "ストーリー以外で、ゴンをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5241d56fdfffaf733ee25ecad546b3f59284a4b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/3821db5f4c97584bc93f58e97bb652d11a5d439e.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "TP_p02a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "充電完了",
+      "hidden": 0,
+      "description": "ストーリー以外で、キルアをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c021fa8c118a9b1f9bca2adc7c1351b3b96c5833.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c274cf98f766f7df0d53eeebff406d9434fd2ed3.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "TP_p03a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "匿名希望の手品師♦",
+      "hidden": 0,
+      "description": "ストーリー以外で、ヒソカをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/abcd161db62d10c06503662c7928186ded5383f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/ded07f9fdda96e4f98d30fb56b24789bf1c0df23.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "TP_p04a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "生き残ったクルタ族",
+      "hidden": 0,
+      "description": "ストーリー以外で、クラピカをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/204727d75304239405fd2e7bfd498907a84636f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4d6fbd4a279b81d82a8fb8cb75c5dcec831d4608.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "TP_p05a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "医者を目指す者",
+      "hidden": 0,
+      "description": "ストーリー以外で、レオリオをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a1a1664139fbf707577e5d7ab24f6897f1684219.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/8b2dde48024de6d442b1ae0061034f7e6d279b6a.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "TP_p06a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "幻影旅団の団長",
+      "hidden": 0,
+      "description": "ストーリー以外で、クロロをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5990e6c6d2ed790c404f770be188946488f855f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4cf934f9d2c26c88cbe102812d4896ace257bed4.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "TP_p07a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "首から上が動けば十分だ",
+      "hidden": 0,
+      "description": "ストーリー以外で、ウボォーギンをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/489bb15361195af54aa42c431ecfe541283effde.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a9591ec619854c70a220961fd951c99c38a21d7e.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "TP_p08a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "仕事開始よ",
+      "hidden": 0,
+      "description": "ストーリー以外で、フェイタンをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/0de848067fc8bd4516eb2a08a7f7d269ef4b15c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/7609b7c3726025228a84405be00929b338a8e5da.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "TP_p09a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "念糸縫合",
+      "hidden": 0,
+      "description": "ストーリー以外で、マチをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/7df55454cc49dcfd96bf88079ddb2303fd58865a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9d6cd3a21a17d95c1aeb5b4968b5d565a2c6e83b.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "TP_p10a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "ゴツイったらありゃしない",
+      "hidden": 0,
+      "description": "ストーリー以外で、ビスケをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4dcd6bbff66e4ef07a924ee8c4475f2c369cdc02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/8dc2062e1b83144e3b0c0abd0cb0ff49bee7450d.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "TP_p11a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "爆弾魔（ボマー）",
+      "hidden": 0,
+      "description": "ストーリー以外で、ゲンスルーをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/bc70898bbecc1b95c6463fda856d8468603ad365.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9278460f07a310dc536cf2e28e425644994c3cd8.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "TP_p12a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "G.I.ゲームマスター",
+      "hidden": 0,
+      "description": "ストーリー以外で、レイザーをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/894c757ed2fdc80555b317a5c7ce8fb56bceb0d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a494cc3cf8592e2b6151d0dee91e53124281562b.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "TP_p13a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "食べるほど強くなる！！",
+      "hidden": 0,
+      "description": "ストーリー以外で、メルエムをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5916858ef5aecbccf13b37df65cff71d5ace8a42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/194661d3ae2486737ed94b85663d98875cb5e1e3.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "TP_p14a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "全くもってうっとうしい",
+      "hidden": 0,
+      "description": "ストーリー以外で、カイトをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/939a6c2de0e38b4283347efc361345e2af309219.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d37c307322cc2ce1692cc7eb563fe892507c007c.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "TP_p15a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "祈りとは心の所作",
+      "hidden": 0,
+      "description": "ストーリー以外で、ネテロをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/19601cefeaaf5df607fb3df90fddc90c0efd0d6c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/f45e8e9485228fd4361b0621f60c34aa0d62bde2.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "TP_p16a_WIN_10",
+      "defaultvalue": 0,
+      "displayName": "ピリピリ来るね",
+      "hidden": 0,
+      "description": "ストーリー以外で、モラウをチームに入れて10戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4cf87c9f8b59cdd0b61c2985710fbf3b5f046b18.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/1bea244b5c01efd260883dbf21343f62afb17d6c.jpg",
+      "percent": "22.9"
+    }
+  ]
+}

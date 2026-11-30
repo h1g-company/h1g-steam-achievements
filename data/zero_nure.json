@@ -1,0 +1,376 @@
+{
+  "appid": 1732190,
+  "wiki": "zero_nure",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "そして零に戻る",
+      "hidden": 0,
+      "description": "「零 ～濡鴉ノ巫女～」のすべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/ca21c2c125f110fae3a18d6541381560ec1f908d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "最恐ノ相棒",
+      "hidden": 0,
+      "description": "射影機とレンズを最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/156405808baecabb9bb15de954e266f4f21f03a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "祭",
+      "hidden": 0,
+      "description": "すべてのミッションを最高評価でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/156405808baecabb9bb15de954e266f4f21f03a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "無",
+      "hidden": 0,
+      "description": "すべてのミッションの達成率を100％にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/81ee4875c1462334e788df48f686b1b0cc0d09d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "聲",
+      "hidden": 0,
+      "description": "すべてのファイルを収集した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "看",
+      "hidden": 0,
+      "description": "すべての者を看取った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "天眼通",
+      "hidden": 0,
+      "description": "すべての浮遊霊を撮影した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "千里眼",
+      "hidden": 0,
+      "description": "すべての残影を撮影した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "〇七式マスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "夜泉帰り",
+      "hidden": 0,
+      "description": "夜泉濡状態で霊を30体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "シャッターチャンスは逃さない",
+      "hidden": 0,
+      "description": "シャッターチャンスで撮影を100回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "致命的な100枚",
+      "hidden": 0,
+      "description": "フェイタルフレームを100回発生させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "27.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "夜泉ノ花嫁",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "死後ノ恋",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/c5f9feff7314f5b299ba7feda36cf15e7af53597.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "華ノ追憶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "親不知・子不知",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "影の遂行者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/a6e89879854f94933cdc72ffb3a19a2d90979d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "水籠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "88.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "残影",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "73.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "日上山",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "55.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "弔写真",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "神隠シ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/e3b5b9f2a3e81cca1509e7c173e6c2652aa0c29e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "マヨイガ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "永久花",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "逢世",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "28.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "大禍刻",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/e3b5b9f2a3e81cca1509e7c173e6c2652aa0c29e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "27.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "柩籠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "幽婚",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "夜泉子",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "彼岸舟",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "禍津陽",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "百から零へ",
+      "hidden": 0,
+      "description": "一撃で霊を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "42.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "激写",
+      "hidden": 0,
+      "description": "同じ人物を連続で10回撮影した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/e3b5b9f2a3e81cca1509e7c173e6c2652aa0c29e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "贅沢な使い道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/823b5cdffd7e2b1e712c1843c3bd75b4e79627e7.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "触らぬ霊に祟りなし",
+      "hidden": 0,
+      "description": "ゴーストハンドを５回よけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/e3b5b9f2a3e81cca1509e7c173e6c2652aa0c29e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "食いしん坊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/e3b5b9f2a3e81cca1509e7c173e6c2652aa0c29e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "人を呪わば穴二つ",
+      "hidden": 0,
+      "description": "複数の霊を同時に倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/71f6ed312959d7c922fcbd4daaecf647dca66718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "目指せコンテストマスター",
+      "hidden": 0,
+      "description": "初めてフォトモードを起動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/e3b5b9f2a3e81cca1509e7c173e6c2652aa0c29e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "59.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_6",
+      "defaultvalue": 0,
+      "displayName": "除霊のはじまり",
+      "hidden": 0,
+      "description": "初めて霊を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/e3b5b9f2a3e81cca1509e7c173e6c2652aa0c29e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732190/bb994a0766ac71b27be4a4457c9ca9feac7be6d4.jpg",
+      "percent": "74.9"
+    }
+  ]
+}

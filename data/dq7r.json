@@ -1,0 +1,567 @@
+{
+  "appid": 2499860,
+  "wiki": "dq7r",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_All",
+      "defaultvalue": 0,
+      "displayName": "エデンの伝説",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/d4240cdef40c8a384ecdc7fe82863b895c79092e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/b3eb6aa038d400809e1a659dff327337512f556a.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ACH_01_MainStory",
+      "defaultvalue": 0,
+      "displayName": "冒険の旅へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "93.1"
+    },
+    {
+      "name": "ACH_02_MainStory",
+      "defaultvalue": 0,
+      "displayName": "イカリをあげて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "89.3"
+    },
+    {
+      "name": "ACH_03_MainStory",
+      "defaultvalue": 0,
+      "displayName": "エンゴウの救世主",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "85.4"
+    },
+    {
+      "name": "ACH_04_MainStory",
+      "defaultvalue": 0,
+      "displayName": "町の命をつなぐ者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "77.8"
+    },
+    {
+      "name": "ACH_05_MainStory",
+      "defaultvalue": 0,
+      "displayName": "動物の友達",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "82.2"
+    },
+    {
+      "name": "ACH_06_MainStory",
+      "defaultvalue": 0,
+      "displayName": "機械じかけの心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "78.3"
+    },
+    {
+      "name": "ACH_07_MainStory",
+      "defaultvalue": 0,
+      "displayName": "新たなる旅路",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "75.7"
+    },
+    {
+      "name": "ACH_08_MainStory",
+      "defaultvalue": 0,
+      "displayName": "時をかける旅人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "73.6"
+    },
+    {
+      "name": "ACH_09_MainStory",
+      "defaultvalue": 0,
+      "displayName": "砂漠の救い主",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "72.0"
+    },
+    {
+      "name": "ACH_10_MainStory",
+      "defaultvalue": 0,
+      "displayName": "おもかげを胸に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "71.8"
+    },
+    {
+      "name": "ACH_11_MainStory",
+      "defaultvalue": 0,
+      "displayName": "ハーメリアの伝承",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "69.5"
+    },
+    {
+      "name": "ACH_12_MainStory",
+      "defaultvalue": 0,
+      "displayName": "あの愛をもう一度",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "61.1"
+    },
+    {
+      "name": "ACH_13_MainStory",
+      "defaultvalue": 0,
+      "displayName": "まことの冒険者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "69.9"
+    },
+    {
+      "name": "ACH_14_MainStory",
+      "defaultvalue": 0,
+      "displayName": "英雄の主",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "69.2"
+    },
+    {
+      "name": "ACH_15_MainStory",
+      "defaultvalue": 0,
+      "displayName": "究極魔法の使い手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "66.5"
+    },
+    {
+      "name": "ACH_16_MainStory",
+      "defaultvalue": 0,
+      "displayName": "いつも一緒に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "66.1"
+    },
+    {
+      "name": "ACH_17_MainStory",
+      "defaultvalue": 0,
+      "displayName": "レブレサックの旅人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "ACH_18_MainStory",
+      "defaultvalue": 0,
+      "displayName": "聖風の守護者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "63.9"
+    },
+    {
+      "name": "ACH_19_MainStory",
+      "defaultvalue": 0,
+      "displayName": "コスタールの灯",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "ACH_20_MainStory",
+      "defaultvalue": 0,
+      "displayName": "祈りを空へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "ACH_21_MainStory",
+      "defaultvalue": 0,
+      "displayName": "断末魔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "60.7"
+    },
+    {
+      "name": "ACH_22_MainStory",
+      "defaultvalue": 0,
+      "displayName": "復活の時",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "60.0"
+    },
+    {
+      "name": "ACH_23_MainStory",
+      "defaultvalue": 0,
+      "displayName": "目覚めし火炎",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "58.6"
+    },
+    {
+      "name": "ACH_24_MainStory",
+      "defaultvalue": 0,
+      "displayName": "目覚めし大地",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "56.9"
+    },
+    {
+      "name": "ACH_25_MainStory",
+      "defaultvalue": 0,
+      "displayName": "目覚めし聖風",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "ACH_26_MainStory",
+      "defaultvalue": 0,
+      "displayName": "クリスタルパレスにて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "56.4"
+    },
+    {
+      "name": "ACH_27_MainStory",
+      "defaultvalue": 0,
+      "displayName": "もう一度！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "55.6"
+    },
+    {
+      "name": "ACH_28_MainStory",
+      "defaultvalue": 0,
+      "displayName": "とある町の運命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "ACH_29_MainStory",
+      "defaultvalue": 0,
+      "displayName": "決着",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "ACH_30_MainStory",
+      "defaultvalue": 0,
+      "displayName": "エデンの戦士たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/84e04de62894a223c3a4afdaca811360216137b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/092d416cb1a95fd72e5851925710b2ec6d03f8e6.jpg",
+      "percent": "53.0"
+    },
+    {
+      "name": "ACH_31_MainStory",
+      "defaultvalue": 0,
+      "displayName": "たくされた未来",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "ACH_32_MainStory",
+      "defaultvalue": 0,
+      "displayName": "栄光を胸に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/bc161eb14368ae9ec23c2aa4c2a4d6148a714710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0deb469ce0e3c5af7a805d4a36f05c71704dd289.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "ACH_01_System",
+      "defaultvalue": 0,
+      "displayName": "やりくり上手",
+      "hidden": 0,
+      "description": "合計で３０００００ゴールド以上　獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/1e01cbe42488cfef0865dcd0d8379d5675b88f27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/e344fd54f796bd4d259f580baf3e58c12f3b5a1c.jpg",
+      "percent": "55.9"
+    },
+    {
+      "name": "ACH_02_System",
+      "defaultvalue": 0,
+      "displayName": "伝説のメダリスト",
+      "hidden": 0,
+      "description": "ちいさなメダルを　すべて発見した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/4b7c51bfb447b50410ec9f91ab8608da2f4c523e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/70248a7fb623feef65cdc2172646d1fc70c84899.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "ACH_03_System",
+      "defaultvalue": 0,
+      "displayName": "アイテムコレクター",
+      "hidden": 0,
+      "description": "収集アイテムリストを　コンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/a24d09113804784b6d7e71ebad8656c2f44748a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/ed1ea10b23c9a96bfe78147d929f17203fba85fc.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "ACH_04_System",
+      "defaultvalue": 0,
+      "displayName": "ストーンマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/1d600f48df7c009b348b2220bc5d2a8083953399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/b69de6de6cea6edc42203f0c715903771c160467.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "ACH_01_Battle",
+      "defaultvalue": 0,
+      "displayName": "アタック職人",
+      "hidden": 0,
+      "description": "フィールドアタックを５００回以上　行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/a3e56641c4804e4b49b7f4282115e8d7267b8f34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/ef49734fa589c56ca66dc1f9a169996fc6b68321.jpg",
+      "percent": "64.1"
+    },
+    {
+      "name": "ACH_02_Battle",
+      "defaultvalue": 0,
+      "displayName": "そうじ屋アタッカー",
+      "hidden": 0,
+      "description": "いきなり勝利を１００回以上　成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/037c4e5d193f7e0c96207b80603b85b2c0f94a8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/521b972e0f1df70eabad2b6d09bebb4be187cf15.jpg",
+      "percent": "73.8"
+    },
+    {
+      "name": "ACH_03_Battle",
+      "defaultvalue": 0,
+      "displayName": "バトルマシーン",
+      "hidden": 0,
+      "description": "バトルで１０００回以上　勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/eff144c12c82d9e28e72a30c107cdb7a0267c885.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/6366e513328059b6379efb25584c4dbcd75c1206.jpg",
+      "percent": "25.7"
+    },
+    {
+      "name": "ACH_04_Battle",
+      "defaultvalue": 0,
+      "displayName": "バーストを極めし者",
+      "hidden": 0,
+      "description": "バーストを１００回以上　発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/f16795c7daa04772644750619b073f89251a88c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/85f84a7440cf6d5f05e72a0b9b3a73b983f4fa1c.jpg",
+      "percent": "65.0"
+    },
+    {
+      "name": "ACH_05_Battle",
+      "defaultvalue": 0,
+      "displayName": "モンスターバスター",
+      "hidden": 0,
+      "description": "モンスターを２０００匹　討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/25335f3923b05a7ec76413cdf7c9ab7ce2b3eb43.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/b2d76f74732ecd2af1757ff0e652707396063df0.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "ACH_06_Battle",
+      "defaultvalue": 0,
+      "displayName": "モンスター博士",
+      "hidden": 0,
+      "description": "討伐モンスターリストを　コンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/11a0caf758c52defdf802aa94379c182318e738a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/b2b781061cbdd19a675063b6b5734221ecdcc0a9.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACH_07_Battle",
+      "defaultvalue": 0,
+      "displayName": "強敵ハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0e342e464efb0011de39b36ef33e1baec93eddc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/6aa9fd577732bdafd007ea58a5674260cd061266.jpg",
+      "percent": "50.4"
+    },
+    {
+      "name": "ACH_08_Battle",
+      "defaultvalue": 0,
+      "displayName": "メタルハンター",
+      "hidden": 0,
+      "description": "メタル系モンスターを３０匹以上　討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/d249f985a15a1b1675ac70fd36f17654be91f03e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/b6ed4a3a584eaed8f5d91f0e98286555d52496bd.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "ACH_01_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "ブロンズ闘士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/8d8da1a71486d2e41cf610d45afb528ae7d894dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/b9867ec56583a8df81488302d81107a7e242c3aa.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "ACH_02_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "シルバー闘士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/612601a4d1bf1ecb5b9995dd290cf5bd212d6711.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/8634d2df111dc33b4b9c7743ffe1bac6ad81fcf2.jpg",
+      "percent": "49.1"
+    },
+    {
+      "name": "ACH_03_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "ゴールド闘士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/f582b7c993be0cbfebfe0f8a614fe6c168b75b31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/e7e0d0bace710388ea7c5130902945e9309cd576.jpg",
+      "percent": "43.3"
+    },
+    {
+      "name": "ACH_04_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "修羅の入門者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/beac020432e66dcebd5931b22c964141d340ae36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/18ccff72e28bf9b469e23e8e140f14737d055b3c.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "ACH_05_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "修羅の有段者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/55eb9165fdcb1c7a3034acb78e3f39922f40f35c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/dac72adf2685e9f4c3450f6e553f0442de32a543.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "ACH_06_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "修羅の伝道師",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/e357619e4c8e12fbbc5c69425697f2a08e5194ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/47dae047c52d21b8e8d6049e6885fe76c6547305.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "ACH_07_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "修羅そのもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/2cba82ecdfecbcaaf3d2d6f1412cce633b63886d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/e744d920f2be40b63a54b6eeebcdd0ff42af5d8d.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "ACH_08_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "いっぱしパネラー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/f5e854a20754e01d6488d790a583bec11e6ee707.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/87987b2ad7d5d695b52206f447ef8d522cbc87fb.jpg",
+      "percent": "56.0"
+    },
+    {
+      "name": "ACH_09_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "カリスマパネラー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/45e43352bf23cfa38e247464499cf7947d8982f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/7c4ef26344aad730fa00d7352298b1807eac78e4.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "ACH_10_MiniGame",
+      "defaultvalue": 0,
+      "displayName": "メタルパネラー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/d0c21c7aaa401adf09757a6845677cb6e73277b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/679e6f39116aaff14fcacd7e88fd046e3f5fec3f.jpg",
+      "percent": "47.4"
+    },
+    {
+      "name": "ACH_01_Job",
+      "defaultvalue": 0,
+      "displayName": "かけだし転職者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/50f079d723ba84f14fe45ee09d14ac7a71292af9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/49ef80ad0cb4a90043040e06d04acb7eac022658.jpg",
+      "percent": "74.2"
+    },
+    {
+      "name": "ACH_02_Job",
+      "defaultvalue": 0,
+      "displayName": "ベテラン転職者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/31bbb188e33d642984e9890cb7e1df98582f30a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/97fdd15bd941cdcf82f724e656d69a91f189ac2b.jpg",
+      "percent": "72.1"
+    },
+    {
+      "name": "ACH_03_Job",
+      "defaultvalue": 0,
+      "displayName": "一流転職者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/95c5aed9c40660c32bec78d863108fc2d58841b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/ede7887a3659f8fea0dae84e4f59c74be151ea91.jpg",
+      "percent": "67.3"
+    },
+    {
+      "name": "ACH_04_Job",
+      "defaultvalue": 0,
+      "displayName": "転職エキスパート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/a27135b3eff5bf8b2c4cfb7cd318cdf83d8628ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/3de04062aefa7822c45198b7fd48a3768732927f.jpg",
+      "percent": "60.7"
+    },
+    {
+      "name": "ACH_05_Job",
+      "defaultvalue": 0,
+      "displayName": "転職を極めし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/96bea0c828801385eb5929f7e6b5abe6194a4e58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/0a5382f55c9592e52943b2076832f0c57f4426a6.jpg",
+      "percent": "46.8"
+    },
+    {
+      "name": "ACH_06_Job",
+      "defaultvalue": 0,
+      "displayName": "ダブルワーカー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/876270bb21e6f347a17217d0399b00c6dbfd3ae2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2499860/8d9507674069271e19e21008812ab11b8968a593.jpg",
+      "percent": "71.2"
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "appid": 2187220,
+  "wiki": "gyakutensaiban4",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "AllComplete",
+      "defaultvalue": 0,
+      "displayName": "王泥喜セレクション",
+      "hidden": 0,
+      "description": "すべての勲章を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/741e88d08dbf3e44712ec22bab2b8e4bfcfe41ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/491b9d39401b2afc3a7c09b5d8473c10449fb84b.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "GS4_1_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転の切り札",
+      "hidden": 0,
+      "description": "逆転裁判４　１話 「はじめから」または「エピソード選択：法廷前半・開廷」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/32198917432642284ce843ae709e961851b9f731.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/d3608b2ae0709bccac6b75055ec7408292be8c69.jpg",
+      "percent": "72.8"
+    },
+    {
+      "name": "GS4_2_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転連鎖の街角",
+      "hidden": 0,
+      "description": "逆転裁判４　２話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/9f380847d2c75f0d63c52bb02bfa751bd8dbc962.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/d7ee5a4831c3ef0172187332f7bf32ed44a82895.jpg",
+      "percent": "60.5"
+    },
+    {
+      "name": "GS4_3_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転のセレナード",
+      "hidden": 0,
+      "description": "逆転裁判４　３話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/29d847e6e3f3fe2743031ffc065f286b84ad31e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/1288d4bbee54a2755312514fecaa76fe63d30e6f.jpg",
+      "percent": "54.1"
+    },
+    {
+      "name": "GS4_4_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転を継ぐ者",
+      "hidden": 0,
+      "description": "逆転裁判４　４話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/c11468ed35fb70bf74a436eae98b417a5e3fb34c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/ce421146f8e5b16a9980581cf880685adb87ed13.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "GS5_1_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転のカウントダウン",
+      "hidden": 0,
+      "description": "逆転裁判５　１話 「はじめから」または「エピソード選択：法廷１日目・開廷」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/8ad058682fe981a4a7d84a5efcc7c11cac03010e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/b94bc53168b0551f706d91bab8cbb1f0a70c44bf.jpg",
+      "percent": "50.6"
+    },
+    {
+      "name": "GS5_2_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転の百鬼夜行",
+      "hidden": 0,
+      "description": "逆転裁判５　２話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/eddca76a989903ab62bf9b8550b93ef3b460f3c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/97ce6fa5701c618a32da5f41ce828a71ef9280fb.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "GS5_3_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転学園",
+      "hidden": 0,
+      "description": "逆転裁判５　３話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/793556040e162df1e088450aa20e0b073fb9c491.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/2dc60ccab14e0cb72b98a70083d68f75789e562a.jpg",
+      "percent": "39.6"
+    },
+    {
+      "name": "GS5_4_Clear",
+      "defaultvalue": 0,
+      "displayName": "星になった逆転",
+      "hidden": 0,
+      "description": "逆転裁判５　４話 「はじめから」または「エピソード選択：法廷１日目・開廷」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/78ca647108e4c3180867d33c62ca33c9a2cd4470.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/8954e4b8a436e2714045c82b2068ead010ab1286.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "GS5_5_Clear",
+      "defaultvalue": 0,
+      "displayName": "未来への逆転",
+      "hidden": 0,
+      "description": "逆転裁判５　５話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/df3513bd359340f8bd76efff155147808107f490.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/f50720357a1f8ee920aecd801597175100c1a05d.jpg",
+      "percent": "36.5"
+    },
+    {
+      "name": "GS5_S_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転の帰還",
+      "hidden": 0,
+      "description": "逆転裁判５　特別編「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/8dd036d25a6512625414e52af2b02323a214abe9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/3128063e034dfb5d5ac3048d980ba7b344a443de.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "GS6_1_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転の異邦人",
+      "hidden": 0,
+      "description": "逆転裁判６　１話 「はじめから」または「エピソード選択：プロローグ」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/69e46c207734f8a27764090b20df295b5bdb11d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/ce0b4ddc83a61def101ea12f49ff161cf3cc4240.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "GS6_2_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転マジックショー",
+      "hidden": 0,
+      "description": "逆転裁判６　２話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/f6a4c5e9545eecc9b08b68bed14b42ab116d5336.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/d2a4ef7c075e7fcfb499b467441d54e214214300.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "GS6_3_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転の儀式",
+      "hidden": 0,
+      "description": "逆転裁判６　３話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/77fdc9a68bd78aa49e28088bceb3f024f37158f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/a273e77e8b19c18edfd500680307c8d534a821ce.jpg",
+      "percent": "28.9"
+    },
+    {
+      "name": "GS6_4_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転寄席",
+      "hidden": 0,
+      "description": "逆転裁判６　４話 「はじめから」または「エピソード選択：法廷１日目・開廷」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/e6d491dd3f781ed14d640e9306f41e9c835ab32d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/fd6a5239257569e408cf201eca2ecfef784ff3a9.jpg",
+      "percent": "28.4"
+    },
+    {
+      "name": "GS6_5_Clear",
+      "defaultvalue": 0,
+      "displayName": "逆転への大革命",
+      "hidden": 0,
+      "description": "逆転裁判６　５話 「はじめから」または「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/01859fb10364303ed9b24eac2d9aa4ff95af1bab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/611c87b1b7bc9cf62e1effa86c3860656f37e282.jpg",
+      "percent": "25.7"
+    },
+    {
+      "name": "GS6_S_Clear",
+      "defaultvalue": 0,
+      "displayName": "時を越える逆転",
+      "hidden": 0,
+      "description": "逆転裁判６　特別編「エピソード選択：探偵１日目・開始」からプレイしてクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/6eef2f856353720e52fcc51b52c20980fb2b352f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/24bb2a936f14cf4501673ca9393571cacb2ce187.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "ChangeCostume",
+      "defaultvalue": 0,
+      "displayName": "おしゃれ弁護士",
+      "hidden": 0,
+      "description": "衣装を変更してゲームをプレイする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/ac43127dae3d005527d17130b9d682562c51578b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/6d9950e07fc2f507c2bb26f0c29fa93df5931959.jpg",
+      "percent": "29.8"
+    },
+    {
+      "name": "FirstObjection",
+      "defaultvalue": 0,
+      "displayName": "異議あり、第一声！",
+      "hidden": 0,
+      "description": "はじめて尋問にて、「つきつける」をおこなう\r(失敗時も含む)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/86d73380454f6c8c30ebce269a0f51273f043b4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/b3445ffe01ed61ed01cf48e52e2ea8eec03199ae.jpg",
+      "percent": "86.5"
+    },
+    {
+      "name": "MasterScience",
+      "defaultvalue": 0,
+      "displayName": "カガク捜査マスター",
+      "hidden": 0,
+      "description": "逆転裁判４、逆転裁判５、逆転裁判６で\rすべてのカガク捜査を１度以上おこなう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/b277a0bbba558263a6be11e70418a25c19b913c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/3dfdf2a3a9beacee76ccd13c2563e5462e66af50.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "MinukisPocketMoney",
+      "defaultvalue": 0,
+      "displayName": "みぬきの懐事情",
+      "hidden": 0,
+      "description": "みぬきのおこづかいの話をすべて聞く\r（逆転裁判４　３話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/2dddecda6436b7ae25ad3e3848c48cb2531179a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/b79e5ec053f1255fc472db7e06ffefb93e4338d0.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "GuiltyByJury",
+      "defaultvalue": 0,
+      "displayName": "裁判員の判決は",
+      "hidden": 0,
+      "description": "裁判員の判決で「有罪」を選ぶ\r（逆転裁判４　４話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/82fc38049baa10986d77050a30d80ddf32caa07b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/0afa86d67fa555f278c67290a116c601c08dcc73.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "NaruhodosStudentDays",
+      "defaultvalue": 0,
+      "displayName": "学生時代は",
+      "hidden": 0,
+      "description": "成歩堂に学校新聞を突き付ける\r（逆転裁判５　３話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/b7983d02d5d3c5bacec471d9c99be75c6d0788a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/4835ea1fb3778896468af66e132046366c649952.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "LoveTroubles",
+      "defaultvalue": 0,
+      "displayName": "コイの悩み",
+      "hidden": 0,
+      "description": "番刑事のサイコロック解除時に「恋愛」を選ぶ\r（逆転裁判５　４話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/50a8f8860344ca702982911871041abb5c4b75e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/531ffebb43d938878f357de264c6e3f83b29f126.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "AquariumAttention",
+      "defaultvalue": 0,
+      "displayName": "水族館の目玉",
+      "hidden": 0,
+      "description": "浦鳥の尋問をゆさぶって夕神から水族館の目玉を聞き出す\r（逆転裁判５　特別編）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/768f299c7fd05659135ce7a52f4655848d4e27e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/e425e7e50197a9be011435bcfa322cd4cf6485ae.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "MimisLife",
+      "defaultvalue": 0,
+      "displayName": "ミミの人生",
+      "hidden": 0,
+      "description": "カンガエルートで「人生」を選ぶ\r（逆転裁判６　２話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/d925bdbd7ef63e7a6564324a79f3633c6cca5cbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/56730252fa2fa877e97494127a232ef7c537aed0.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "CurryRecipes",
+      "defaultvalue": 0,
+      "displayName": "異国のレシピ",
+      "hidden": 0,
+      "description": "革命派の隠し部屋でドゥルクの指令書を2回調べる\r（逆転裁判６　３話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/fe039e9730e6f9c39439b59fc84f1a8aabdcbf9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/dfed44b7b450e7861f8d4f44bb575013c360f924.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "KokonesMistake",
+      "defaultvalue": 0,
+      "displayName": "やっちまったな",
+      "hidden": 0,
+      "description": "みぬきに返す前に心音にみぬきの手帳をつきつける\r（逆転裁判６　２話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/d9d1f53777d00fd6ad5dd1567473c40741e9a999.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/a5dce326bc7da46195730f71e1e29e0760e553b4.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "KokonesCareless",
+      "defaultvalue": 0,
+      "displayName": "普段の心がけ",
+      "hidden": 0,
+      "description": "王泥喜と心音で大臣の家の前の倒れたツボを調べる\r（逆転裁判６　５話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/c0be0c2c475c9ad15219f60431e02ff9474745b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/ffe66db17d2baf9d91e8243af52764524e3e8939.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "LaddersOrCaters",
+      "defaultvalue": 0,
+      "displayName": "ハシゴとキャタツ",
+      "hidden": 0,
+      "description": "ハシゴとキャタツの話をすべて聞く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/5944ba5834ef0d1312da24289816c750eb8d9783.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/47c100b6ec626ab93fded3705d543e7806937b42.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "CharliePaisen",
+      "defaultvalue": 0,
+      "displayName": "チャーリー先輩",
+      "hidden": 0,
+      "description": "観葉植物チャーリーをすべて調べる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/60cf5619f38c857907cbcdef1cdd745d6c9b451e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/5f52e49ee0b2d1fbdda7f9a70d4ab5a9b01e948e.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "OdorokisSituation",
+      "defaultvalue": 0,
+      "displayName": "新米はつらいよ",
+      "hidden": 0,
+      "description": "王泥喜の事務所での境遇の話をすべて聞く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/c9266d9016d132add09bb3b3dfda3acba0eb5add.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/93adc936c38068e30e4c907b7c22adc19774cbeb.jpg",
+      "percent": "8.2"
+    }
+  ]
+}

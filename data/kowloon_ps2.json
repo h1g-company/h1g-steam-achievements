@@ -1,0 +1,273 @@
+{
+  "appid": 1053390,
+  "wiki": "kowloon_ps2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "eHazimeteno",
+      "defaultvalue": 0,
+      "displayName": "Piri Reis map",
+      "hidden": 0,
+      "description": "最初の秘宝を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/6f4c904d8686adfc6256e6e467da1eeed7a5b414.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/10564e4b68a5d05bc302602485681a118cc697d9.jpg",
+      "percent": "83.4"
+    },
+    {
+      "name": "eNigerugakati",
+      "defaultvalue": 0,
+      "displayName": "Baghdad Battery",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/f2e145a42013a8340b636d71ddcea5fdf211e997.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/90e131bfc118c6a7727b2f0ad75266d339443d85.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "eGoodeimu",
+      "defaultvalue": 0,
+      "displayName": "Dorchester Pot",
+      "hidden": 0,
+      "description": "初めて敵の弱点を攻撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/decef593cbe77e806101a204c3fb259c6c1be80a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/f494feee5f76fca6ce5f31bd418d15233007f128.jpg",
+      "percent": "68.4"
+    },
+    {
+      "name": "eShinzin",
+      "defaultvalue": 0,
+      "displayName": "Kensington Runestone",
+      "hidden": 0,
+      "description": "初めてクエストクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/a6a480fc9b6e2039e2d757081a0464d2562722da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/45ff602ffeabb07ca57da1f8a76d1a71b8592e02.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "ehazimeteboss",
+      "defaultvalue": 0,
+      "displayName": "Lake Winnipesaukee mystery stone",
+      "hidden": 0,
+      "description": "初めてボスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/1d7520bfbea35ed19514e987a6df439dd965a2ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/4f1c7ce19878958eed6ccf2782a95114783d1b10.jpg",
+      "percent": "73.4"
+    },
+    {
+      "name": "eLover",
+      "defaultvalue": 0,
+      "displayName": "Tecaxic-Calixtlahuaca head",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/0f3d9450854c7d9846a3e34ae775f0ae00461c21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/7709c07f8a48cb7d403fb8a38d68db46868bb0d1.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "eHanta11",
+      "defaultvalue": 0,
+      "displayName": "Mechanismos ton Antikythiron",
+      "hidden": 0,
+      "description": "１１人からバディプリントシートをもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/433a49f0678b1d250425980f43e7c8b6bb64466e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/646508dc9432aecbdc334f9e0955d8f35ec3c679.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "eMoubakudan",
+      "defaultvalue": 0,
+      "displayName": "Iron pillar of Delhi",
+      "hidden": 0,
+      "description": "小型削岩機を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/22b8e640168f67f5878b214d1718dcccc8158be1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/1dd2376861cc0c6c642c0f19835427e82c0b43d5.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "eNioigasugoi",
+      "defaultvalue": 0,
+      "displayName": "London Hammer",
+      "hidden": 0,
+      "description": "貧相なモップを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/c21b4dfbc8b17a8e68cb8dfd3a0763c1ae8e8107.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/8e0c0b369f197ab6dd77a3889670c3643749c2cd.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "eShituinooresuko",
+      "defaultvalue": 0,
+      "displayName": "Nimrud lens",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/846b8b5b1eba447d8c66dbd6e997325c2c6abc95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/e277cc990d31d15548fa17bae10e0cde61c2f1ac.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "eSekimen",
+      "defaultvalue": 0,
+      "displayName": "Ica stones",
+      "hidden": 0,
+      "description": "黒髪の未亡人からガーターベルトをもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/fa17dd529045b6749abe79fa36fb12b813557d9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/5b14bc02ee331249cbca08340d5bfc5c737c1919.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "eItigekihissatu",
+      "defaultvalue": 0,
+      "displayName": "Klerksdorp sphere",
+      "hidden": 0,
+      "description": "初めて黄金銃を撃った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/ab55affe7bc3b5b58c9f6748faa81f3964171c1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/79969ad063269237d49a1dc81b0823b22aa8296f.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "eDanjonwokar",
+      "defaultvalue": 0,
+      "displayName": "Los Lunas Decalogue Stone",
+      "hidden": 0,
+      "description": "１００００ブロック歩いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/ee61a3abcf56724ec3a69bcb20b64644f57d7290.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/2baa47db59885859870c3c4811cfe2ec1c66c99b.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "eHihoukorekuta",
+      "defaultvalue": 0,
+      "displayName": "Dropa stones",
+      "hidden": 0,
+      "description": "全ての秘宝を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/fed8c4fb3f3e359a6ba007cf21d250ed9fe24f15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/2c1dcf859963fdc9c66568b0c19b90074a278d1e.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "eKunrenkaishi",
+      "defaultvalue": 0,
+      "displayName": "Newark Holy Stone",
+      "hidden": 0,
+      "description": "エクストラダンジョンに入った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/afa792429720117b13988f8cfa8893264507d130.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/ce8257e0e950758dd3d782beee4b0eb418f5f0d0.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "eTamashii",
+      "defaultvalue": 0,
+      "displayName": "Quimbaya airplane",
+      "hidden": 0,
+      "description": "食神の魂　和魂剣　荒魂剣　を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/bc2c3b4898a64f27445bb96a336b6179ac9d43a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/3114a49a7752661253ff06f26d4cde690fca0dba.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "eSeisekiyuushuu",
+      "defaultvalue": 0,
+      "displayName": "Saqqara Bird",
+      "hidden": 0,
+      "description": "成績を全てSSにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/eb7cc13021f0b28a2e51fecc139c960cc755bd71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/2203059b7037af631958a505fd525e0dcdd0785d.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "eKouryuu",
+      "defaultvalue": 0,
+      "displayName": "Stone sphere of Costa Rica",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/fa2bdc4223cef0eb562e8288b0dae2509af98c26.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/97835140d089685c0bbfca0b796720f909bebec9.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "eReaItemkorekuta",
+      "defaultvalue": 0,
+      "displayName": "Coso artifact",
+      "hidden": 0,
+      "description": "コレクションを全て揃え、確認した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/96111ff55bee31ff7bc0d8c0eed5cbb4549440de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/1889dabbdddbff4a05e27c6202f4d8b53a251465.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "eHappoubizin",
+      "defaultvalue": 0,
+      "displayName": "Wolfsegg Iron",
+      "hidden": 0,
+      "description": "全ての依頼人の好感度を最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/9ca129644139bbc7dae4be86e61c049c47d1b362.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/aaa71bfd4bb0460fdc13ebddd377d98582ff286f.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "eTopRunker",
+      "defaultvalue": 0,
+      "displayName": "Acambaro figure",
+      "hidden": 0,
+      "description": "ハンターランク１位を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/81b625ff5e9e4f36cb8e7172a2cc2b743e16e390.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/0f925f3b57ae7882190a1a1dcd94ab193d71e8f5.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "eRokufootnohimitu",
+      "defaultvalue": 0,
+      "displayName": "Crystal skull",
+      "hidden": 0,
+      "description": "ロックフォードをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/bfc52a16730f48ebbc07dcf1ddd703ba6e96933a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/1fec933494ca4bdc5e23ee49aa2f43ccd8847c7f.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "eInteria",
+      "defaultvalue": 0,
+      "displayName": "Calaveras Skull",
+      "hidden": 0,
+      "description": "全てのインテリアを取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/cb4a094d3dd90008222104397b6e8ac8b42db7d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/64c49477ba6fc4f0efe6d6995bb66fce7a015f2d.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "eTyakumero",
+      "defaultvalue": 0,
+      "displayName": "Nebra sky disk",
+      "hidden": 0,
+      "description": "全ての着メロを取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/e58f62da05fa13d95472b1589fbb307e984e0f35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/fcca2be5a98b65f8e588242fc1854cd2fca2f54a.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "eSaikyou",
+      "defaultvalue": 0,
+      "displayName": "Voynich Manuscript",
+      "hidden": 0,
+      "description": "全てのバディのスキルレベルをMAXにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/a09a6405c81088e8102e3a0fe72640579e2f555e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/454b18cf43ededd14d55aa18ef0f7402460a3a93.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "eGameMaster",
+      "defaultvalue": 0,
+      "displayName": "Death Mask of Pakal the Great",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/0ea1f576cc4946265ccdbfe9518714e85c286c0b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/1f5c66db6f417a300dc07093625d3145782956fc.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "eKwlnwokiwameshimono",
+      "defaultvalue": 0,
+      "displayName": "Shakokidogu",
+      "hidden": 0,
+      "description": "全ての実績を解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/020b0b3cb2e3c7e95e3659a4e3ebbb471ac5181a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1053390/3f9c4ca483b9d2e5eda04e8d5f2454ba4bbcc62b.jpg",
+      "percent": "1.1"
+    }
+  ]
+}

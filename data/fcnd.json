@@ -1,0 +1,508 @@
+{
+  "appid": 939960,
+  "wiki": "fcnd",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "FCNewDawn_Ach_1",
+      "defaultvalue": 0,
+      "displayName": "プロスペリティの意味",
+      "hidden": 0,
+      "description": "カルミナがプロスペリティの母の元へ帰る手助けをする。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/7d4b8d94e672998f59d1250b11f2bdf3c2a709c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/816bf80453149c5e8d4e317f08c333b8d3f73e21.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "FCNewDawn_Ach_2",
+      "defaultvalue": 0,
+      "displayName": "繁栄",
+      "hidden": 0,
+      "description": "プロスペリティをアップグレードして安全を確保する。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d43619c7904f79e3512e9255850f7f6463c1cdd4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/f1059d533cb90bcc55870c7154ff8228a0940188.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "FCNewDawn_Ach_3",
+      "defaultvalue": 0,
+      "displayName": "エデンへの帰還",
+      "hidden": 0,
+      "description": "ファーザーをニュー・エデンまで連れ戻す。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/5d13e38753b430e7f7a365da6ea8acac9320ff97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/47dbe94cff6ffcca5597b836a2fe37b188eb1351.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "FCNewDawn_Ach_4",
+      "defaultvalue": 0,
+      "displayName": "問題解決人",
+      "hidden": 0,
+      "description": "双子を倒し、ホープカウンティの最大の問題を解決する。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/f6f5722eecf5f2c852ddc62be78d7bbb15c5dd9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/7baf870c40ca01499a39b3b079498cd63d991dfd.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_5",
+      "defaultvalue": 0,
+      "displayName": "エデンの終わり",
+      "hidden": 0,
+      "description": "ファーザーの運命を決める。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/a21dd3a0f8a03dabbf4d2c2cdc8b1775fa94dcd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/37ed887a73132ed925e65a7162522ea5913c2941.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "FCNewDawn_Ach_6",
+      "defaultvalue": 0,
+      "displayName": "優雅な帰還",
+      "hidden": 0,
+      "description": "グレースの試作の銃を取り戻し、彼女がプロスペリティに戻るようにする。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/c5778715f836f6cc7001d8003d0d4d46039d2098.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/1705c4f6e1ff11df44eafd90e70dff0d6a9c02b2.jpg",
+      "percent": "16.8"
+    },
+    {
+      "name": "FCNewDawn_Ach_7",
+      "defaultvalue": 0,
+      "displayName": "グッズと共にあれ",
+      "hidden": 0,
+      "description": "セレニーの貴重品を回収する。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6f09624316142149c13e874572fd6da110dbfec1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/fe671c3663b6e857605f3904164ce72f06edc508.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "FCNewDawn_Ach_8",
+      "defaultvalue": 0,
+      "displayName": "ウィキビーニア開業",
+      "hidden": 0,
+      "description": "ビーンがプロスペリティに情報ネットワークを設立できるように、彼のビジネス計画書を取り戻す。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d6908289c3d3664c066c2aaaeb300a85510e8e29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/9a0dbd7ad15758dc2d1c6c68de30e73588b5ab98.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "FCNewDawn_Ach_9",
+      "defaultvalue": 0,
+      "displayName": "ライ家の再会",
+      "hidden": 0,
+      "description": "ニック・ライとカルミナ、キムを再会させる。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/b518b6a7ac99051172aa6a1a7003f52fc10a2369.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/469aa3d3b7667b6077b810db57aa9fc4cc79a0cd.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "FCNewDawn_Ach_10",
+      "defaultvalue": 0,
+      "displayName": "迅速な撤退",
+      "hidden": 0,
+      "description": "初めて探検をクリアし、ハイウェイマンを要塞から追い払う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6908489304e59e02dac6cb0292598f1392a19a64.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/b8e731a7eb0cbcb750a13d03454b190f794b0f60.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "FCNewDawn_Ach_11",
+      "defaultvalue": 0,
+      "displayName": "名誉偵察員",
+      "hidden": 0,
+      "description": "ウィキビーニアの偵察に話しかけて、情報を10回入手する。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/c98e55f7d013bbd8e7c361e041fe885ac3aa9fe2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d40e09f42e585e773e13fff35f34be0b2b48ca1a.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "FCNewDawn_Ach_12",
+      "defaultvalue": 0,
+      "displayName": "ササッと",
+      "hidden": 0,
+      "description": "ハイウェイマンの補給物資を横取りする。ただし、厳重に守られているので注意すること",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/efbef0aa478e109d57736847a0f8d24fcb1830de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/5078a1882900499a082eebebe352791449fe2b9d.jpg",
+      "percent": "20.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_13",
+      "defaultvalue": 0,
+      "displayName": "植物採集家",
+      "hidden": 0,
+      "description": "ホープカウンティに生えている植物を15個集める。現代における薬局のようなものだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/a30e0ede2be1ceae44f7059f7b1f1378bcdf2681.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/10420a4e5c21427f41b31b9bf74598632654ac79.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "FCNewDawn_Ach_14",
+      "defaultvalue": 0,
+      "displayName": "削減、再利用、リサイクル",
+      "hidden": 0,
+      "description": "基地で資材回収する。基地はいつでも取り戻すことができる。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/8b22d021a7ca44490e29f50a058a01d22b3985b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d6f9a2e0687984d3deb2e877a86c39dc5dc75943.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "FCNewDawn_Ach_15",
+      "defaultvalue": 0,
+      "displayName": "パーツのあるべき場所",
+      "hidden": 0,
+      "description": "パーツを集めて、初めてプロスペリティの設備をアップグレードする。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/41ac110b631203f60a30cd6208e0fbc52a44c732.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/97101bb36b35b8552f4d42f958e1cc32045438c7.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_16",
+      "defaultvalue": 0,
+      "displayName": "サイドカーの相棒",
+      "hidden": 0,
+      "description": "ティンバーを乗せて5分走る。獣医には連れて行かないように",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/87adb80b52d72c92cfd4eb695cda91aded299eee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/c07d0011070ab14c30ae575ee63dddfc9a78b2ac.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "FCNewDawn_Ach_17",
+      "defaultvalue": 0,
+      "displayName": "ホワイトゴールド",
+      "hidden": 0,
+      "description": "エタノールを積載したタンクローリーを奪い、味方の基地まで運ぶ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6b50e7d187c05b9e6fbe68176a373ecf1ee2ee56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/c62c4a3f10630cfc2a27595aac3b35cf05049cce.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "FCNewDawn_Ach_18",
+      "defaultvalue": 0,
+      "displayName": "発見者の権利",
+      "hidden": 0,
+      "description": "トレジャーハントを3回クリアする。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/c4fabf1aed11308007809f8615bf870a80f3715d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/45d7c48bf619c89bb9c39f1f5425bc7c8eb1537f.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "FCNewDawn_Ach_19",
+      "defaultvalue": 0,
+      "displayName": "資産の保護",
+      "hidden": 0,
+      "description": "金庫を5回ピッキングする。もはや銀行もないこの世界では、最も銀行強盗に近い行為だろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/dd7da00b06cbc4aa8f29a667d93b34031f890fd1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/e913f6dd37241535f0ef3d34a502ed9690ceca60.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "FCNewDawn_Ach_20",
+      "defaultvalue": 0,
+      "displayName": "申し込み終了",
+      "hidden": 0,
+      "description": "ガンフォーハイヤー全員を雇う。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/2dc7bc7d21d25d5a438b37909626a5f8523cd4ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d98acaeaddcd9d55c1a8b83fa34e19ac17883771.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "FCNewDawn_Ach_21",
+      "defaultvalue": 0,
+      "displayName": "どうですか、先生？",
+      "hidden": 0,
+      "description": "医療キットを10個クラフトする。きっと役に立つ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/2ab1a85beafe0c7aa0d44b5497e84da0f773b83d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/54de040ae31b2aa7d36db32ecf3564ceef9bc588.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_22",
+      "defaultvalue": 0,
+      "displayName": "やるかやられるか",
+      "hidden": 0,
+      "description": "怪異動物を倒す。相手だってチャンスさえあれば、同じことをしてくるだろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/a0c41618fea0d9ee8616ea45c3907e0f61628475.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/43a4e26e1faff560ca1656243d2fab7f4d7a1624.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "FCNewDawn_Ach_23",
+      "defaultvalue": 0,
+      "displayName": "パラディンの秘密",
+      "hidden": 0,
+      "description": "政府専用機墜落現場の探検でサム・フィッシャーのコスチュームを見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/bb58afeb5333ce790bcf9b7bc2130e414ec489fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6673995affcb35adfa1d296c33b2bb3523588689.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "FCNewDawn_Ach_24",
+      "defaultvalue": 0,
+      "displayName": "以前は…",
+      "hidden": 0,
+      "description": "大切な写真の場所を全て見つけ、ホープカウンティのかつての姿を見る。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/821ee3a699fd3638f42abcc4418df91c57e2f9cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/e53070252d4ff9e2fab707f701532c6550f1239e.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_25",
+      "defaultvalue": 0,
+      "displayName": "オーディオマニア",
+      "hidden": 0,
+      "description": "新世界のためにイカした音楽を再発見しよう。MP3プレイヤーを全て見つける。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/219495f8835333af30834801fcc394809d5af183.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/0c084c8b5ef141b8c3823876ed33fc7333905f46.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_26",
+      "defaultvalue": 0,
+      "displayName": "マイ・リトル・フォートレス",
+      "hidden": 0,
+      "description": "プロスペリティをこれまでで最高の状態にしよう！ 全ての設備をアップグレードする。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/8a9300ebd282274117a150a75034b63182857ea5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/ab6a039b32c7565e779bc75d2d93788362ce1a55.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "FCNewDawn_Ach_27",
+      "defaultvalue": 0,
+      "displayName": "皮マニア",
+      "hidden": 0,
+      "description": "ホープカウンティの動物の皮を全種類入手する。怖がらなくても大丈夫",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/17120b8ab5e4a36bcd50447fef80fcd9145b5398.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/4acf52bd8403f046cbec2cd9c9078c63fddaeabd.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "FCNewDawn_Ach_28",
+      "defaultvalue": 0,
+      "displayName": "出発",
+      "hidden": 0,
+      "description": "難易度IIIで7つの探検をそれぞれクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/008d2074007fd2cc9e22094bca71b82b02dbcb7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/1095b0059d311a4115d994e5b3406a788aecf002.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "FCNewDawn_Ach_29",
+      "defaultvalue": 0,
+      "displayName": "伝説のニンジャ",
+      "hidden": 0,
+      "description": "探知されることなく難易度IIIの基地を解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d2d1bb47a5aba1425cc4f7fea2e8624c2a4c278e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d19141e3e497492b9dad68fe8be3cf6b254019ba.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "FCNewDawn_Ach_30",
+      "defaultvalue": 0,
+      "displayName": "基地はいただいた",
+      "hidden": 0,
+      "description": "難易度IIIで全ての基地を最低でも1回は解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/0e84ab6894d3963fc0ebbf15ae12f5f339f603cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/f72077ce5e6c8efb29853ea0b824bfd16c5854ee.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "FCNewDawn_Ach_31",
+      "defaultvalue": 0,
+      "displayName": "武器職人",
+      "hidden": 0,
+      "description": "武器を3個クラフトする。見た目はともかく、使えればそれでいい！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/aa79fcc6da8969c49c295164120751179337c4d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/56acfe84840f130b1837a4beb555959966e0774a.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_32",
+      "defaultvalue": 0,
+      "displayName": "釣ったぞー",
+      "hidden": 0,
+      "description": "ホープカウンティで全種類の魚を釣る。オメガ3脂肪酸を摂取しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/55da3317098be6c88d3fef9a8f25db8a9dc3988b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/333466c97732da8e6f9b1de49f91ee6540145b69.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_33",
+      "defaultvalue": 0,
+      "displayName": "ベーコンを守れ",
+      "hidden": 0,
+      "description": "ホレーショーを雇う。機嫌が悪い時もあるが、それもご愛嬌。ホストのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/3166701078b999544f2b3c6eb6f4fa5f77efb8cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/66518012425ae0390f0e280ce9be7183b5a61907.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_34",
+      "defaultvalue": 0,
+      "displayName": "フッ！",
+      "hidden": 0,
+      "description": "スモークグレネードを3回使う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/c41b411b7daee9b88232ad2e77b9e61b5cac0c44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/25de3318d10feab055feeea25ebd0948d2015572.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "FCNewDawn_Ach_35",
+      "defaultvalue": 0,
+      "displayName": "効果抜群！",
+      "hidden": 0,
+      "description": "徹甲弾を使用して、ヘッドショットで処刑人を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/1d0b732ebaada9905380714f883e862a70914859.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/82d4243523fcd460121a1449ba1a1e9df3f8ef71.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "FCNewDawn_Ach_36",
+      "defaultvalue": 0,
+      "displayName": "旅は道連れ",
+      "hidden": 0,
+      "description": "CO-OPパートナーととも探検を3回クリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/d54a640aa4eebbb164fbd717ff3cc8ffc928f45f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/019f37a3a4bea653455398b06da91a6487ad7b83.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "FCNewDawn_Ach_37",
+      "defaultvalue": 0,
+      "displayName": "ナイフで銃に挑む",
+      "hidden": 0,
+      "description": "いずれかのテイクダウンで敵を25人倒す。今こそ線路のスパイクが役立つときだ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/61878b957019737de0fe229456729521797d7c14.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6dc46e5382db5c227fcfb9cb6561fc819ec9ac98.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "FCNewDawn_Ach_38",
+      "defaultvalue": 0,
+      "displayName": "キャプテンの勇気",
+      "hidden": 0,
+      "description": "初めて処刑人を倒す。ハイウェイマンへのメッセージになるだろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/579dffad6059573afd163822a0965672866b50d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/cd9fdb6e5a3b01fad3d4247f6f8ddc1934cf7521.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "FCNewDawn_Ach_39",
+      "defaultvalue": 0,
+      "displayName": "やったなキャップ",
+      "hidden": 0,
+      "description": "シールドを投げつけて敵を5人倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/271b22972df9522ba4b3c4904fbca0a05d57417d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/bf9b26fcdb4eace7b83f9d2cfd2181734812f823.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "FCNewDawn_Ach_40",
+      "defaultvalue": 0,
+      "displayName": "積み重ねろ",
+      "hidden": 0,
+      "description": "アップグレード可能なPERKを5番目のレベルまで上げる。あればあるだけ良い",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/9a5917fe941ff6822abf54298eb2ae8573a6f9e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/4e8f4970c11f158057a63e6af2130c95e0c7a40a.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "FCNewDawn_Ach_41",
+      "defaultvalue": 0,
+      "displayName": "飛べ、飛べったら！",
+      "hidden": 0,
+      "description": "翼がなければ空気抵抗も少ないはず！ 翼のない飛行機で短いフライトを楽しむ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/404d970209911f44c776225dfab6d2de9434ff5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/5aaaf5c1c8a64f4cff22d903b2ee0dff395d3f40.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "FCNewDawn_Ach_42",
+      "defaultvalue": 0,
+      "displayName": "バズキル",
+      "hidden": 0,
+      "description": "ブレードランチャーでブロウラーを10人倒す。さぞびっくりするだろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/43441c820a8af3666cead0fcab8830430bc5cf79.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/ceabc0e8fdaaae49f140912da4a71c130fd8be51.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "FCNewDawn_Ach_43",
+      "defaultvalue": 0,
+      "displayName": "伝説によると",
+      "hidden": 0,
+      "description": "初めて最高の武器、または最高のビークルをクラフトする。それが伝説の始まりだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/f1c58e5d2c1f5f0e1c82ca5c4385278a3a24da73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/44bfd804b6c593d4df690ce83cc968afea87194a.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "FCNewDawn_Ach_44",
+      "defaultvalue": 0,
+      "displayName": "脱帽",
+      "hidden": 0,
+      "description": "近接武器のチャージ攻撃で敵のヘルメットを吹き飛ばす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/3ad03f1c215a14c70b43da57ff3d35ab02a2efb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/95c42f0350757d73fa49a5227d12801d91b262e6.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "FCNewDawn_Ach_45",
+      "defaultvalue": 0,
+      "displayName": "短気は損気",
+      "hidden": 0,
+      "description": "1回の憤怒中に敵を10人倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/f0937cc2b29248e4bd801a3d49b6adac2557962b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/a0b2f006e4576eaa701505280b4ecfe875998596.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "FCNewDawn_Ach_46",
+      "defaultvalue": 0,
+      "displayName": "なあファーザー、コイツを見てくれ",
+      "hidden": 0,
+      "description": "盲信を使用して、エアリアルテイクダウンを決める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/32e9da5758a9ff61a6e26e87315f53ab8d097ae2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/5afe74a1f865a0623b521b5b145b073cf6f568de.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "FCNewDawn_Ach_47",
+      "defaultvalue": 0,
+      "displayName": "PERKマニア",
+      "hidden": 0,
+      "description": "全てのPERKのレベル1を解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/3e54ff2dd5d949bde8146802ea2d0ffa961fb247.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/1e08bdb1c424b36c5b997662465eff1c826dc51e.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "FCNewDawn_Ach_48",
+      "defaultvalue": 0,
+      "displayName": "アーチェリー・エキスパート",
+      "hidden": 0,
+      "description": "ベーシックな弓を使って、100メートル以上離れた敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/122fb14d9642cda1475bb8053ef3100078271e08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/67539397d0ccd38c9b225e9c3769395c4550771a.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "FCNewDawn_Ach_49",
+      "defaultvalue": 0,
+      "displayName": "目標まで一直線",
+      "hidden": 0,
+      "description": "銃剣で処刑人にとどめを刺す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/90520e13b9d7564a03b6d477a04ea9644a8d0ebe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/1c371b853dfde3bcc56e1320a62ef7a720b15f90.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "FCNewDawn_Ach_50",
+      "defaultvalue": 0,
+      "displayName": "踏切板",
+      "hidden": 0,
+      "description": "30メートルの高さから飛び降り、盲信で着地の衝撃を和らげて生き残る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/726507d9efe3edc502d7c070782263332e50ab30.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/85096c84aedc8862cc3d1fc3da93230b8579b70a.jpg",
+      "percent": "2.0"
+    }
+  ]
+}

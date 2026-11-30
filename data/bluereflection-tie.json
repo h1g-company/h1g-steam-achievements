@@ -1,0 +1,498 @@
+{
+  "appid": 1423600,
+  "wiki": "bluereflection-tie",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PLT_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "特別な少女",
+      "hidden": 0,
+      "description": "すべての実績を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/081c1423cafe3b92a2c0debaf1d52cf4a8757d67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "EVENT_001",
+      "defaultvalue": 0,
+      "displayName": "一件落着",
+      "hidden": 0,
+      "description": "学校の雨漏りを解決した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "70.1"
+    },
+    {
+      "name": "EVENT_002",
+      "defaultvalue": 0,
+      "displayName": "どれだけ離れても",
+      "hidden": 0,
+      "description": "こころの記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c648491146f483f98fd064c13f54188447d223d9.jpg",
+      "percent": "63.4"
+    },
+    {
+      "name": "EVENT_003",
+      "defaultvalue": 0,
+      "displayName": "一日限りの冒険",
+      "hidden": 0,
+      "description": "詩帆の記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "52.6"
+    },
+    {
+      "name": "EVENT_004",
+      "defaultvalue": 0,
+      "displayName": "また会えるから",
+      "hidden": 0,
+      "description": "日菜子の記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "EVENT_005",
+      "defaultvalue": 0,
+      "displayName": "私が治してやる",
+      "hidden": 0,
+      "description": "伶那の記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "EVENT_006",
+      "defaultvalue": 0,
+      "displayName": "守るべきもの",
+      "hidden": 0,
+      "description": "きららの記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "EVENT_007",
+      "defaultvalue": 0,
+      "displayName": "ごめんじゃなくて",
+      "hidden": 0,
+      "description": "平原姉妹の記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "EVENT_008",
+      "defaultvalue": 0,
+      "displayName": "約束の星空",
+      "hidden": 0,
+      "description": "勇希の記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "EVENT_009",
+      "defaultvalue": 0,
+      "displayName": "ただいま",
+      "hidden": 0,
+      "description": "ユズとライムの記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c648491146f483f98fd064c13f54188447d223d9.jpg",
+      "percent": "29.9"
+    },
+    {
+      "name": "EVENT_010",
+      "defaultvalue": 0,
+      "displayName": "あなたは私",
+      "hidden": 0,
+      "description": "詩の記憶を取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "EVENT_011",
+      "defaultvalue": 0,
+      "displayName": "覚悟を決めて",
+      "hidden": 0,
+      "description": "「”オリジン”ゲート」を作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "SYSTEM_001",
+      "defaultvalue": 0,
+      "displayName": "特別な存在",
+      "hidden": 0,
+      "description": "愛央のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "SYSTEM_002",
+      "defaultvalue": 0,
+      "displayName": "本当の強さ",
+      "hidden": 0,
+      "description": "こころのタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "SYSTEM_003",
+      "defaultvalue": 0,
+      "displayName": "気高い精神",
+      "hidden": 0,
+      "description": "伶那のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "SYSTEM_004",
+      "defaultvalue": 0,
+      "displayName": "全力の決意",
+      "hidden": 0,
+      "description": "勇希のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "SYSTEM_005",
+      "defaultvalue": 0,
+      "displayName": "恵みの心",
+      "hidden": 0,
+      "description": "詩帆のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "SYSTEM_006",
+      "defaultvalue": 0,
+      "displayName": "揺るぎない意志",
+      "hidden": 0,
+      "description": "日菜子のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "SYSTEM_007",
+      "defaultvalue": 0,
+      "displayName": "自分自身の力",
+      "hidden": 0,
+      "description": "きららのタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "SYSTEM_008",
+      "defaultvalue": 0,
+      "displayName": "迷いなき光",
+      "hidden": 0,
+      "description": "陽桜莉のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "SYSTEM_009",
+      "defaultvalue": 0,
+      "displayName": "研ぎ澄まされた信念",
+      "hidden": 0,
+      "description": "美弦のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "SYSTEM_010",
+      "defaultvalue": 0,
+      "displayName": "向き合う覚悟",
+      "hidden": 0,
+      "description": "詩のタレントレベルを最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "SYSTEM_011",
+      "defaultvalue": 0,
+      "displayName": "うまくできるかな？",
+      "hidden": 0,
+      "description": "初めて工作を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "81.8"
+    },
+    {
+      "name": "SYSTEM_012",
+      "defaultvalue": 0,
+      "displayName": "真心込めて、作ります",
+      "hidden": 0,
+      "description": "工作で２５種類のアイテムを作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "SYSTEM_013",
+      "defaultvalue": 0,
+      "displayName": "ネットショップ開けそう",
+      "hidden": 0,
+      "description": "工作で５０種類のアイテムを作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c7e61e28210a8be6c5bd7d4eca59df2b958c6b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "SYSTEM_014",
+      "defaultvalue": 0,
+      "displayName": "私たちの秘密基地",
+      "hidden": 0,
+      "description": "初めて学校開発を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "SYSTEM_015",
+      "defaultvalue": 0,
+      "displayName": "賑わう中庭",
+      "hidden": 0,
+      "description": "学校開発で１５種類の施設を開発した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "SYSTEM_016",
+      "defaultvalue": 0,
+      "displayName": "学校魔改造完了！",
+      "hidden": 0,
+      "description": "学校開発で３０種類の施設を開発した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c7e61e28210a8be6c5bd7d4eca59df2b958c6b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "30.8"
+    },
+    {
+      "name": "SYSTEM_017",
+      "defaultvalue": 0,
+      "displayName": "はじめてのおねがい",
+      "hidden": 0,
+      "description": "初めてお願いを叶えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "75.5"
+    },
+    {
+      "name": "SYSTEM_018",
+      "defaultvalue": 0,
+      "displayName": "何でも屋愛央",
+      "hidden": 0,
+      "description": "お願いを２５種類叶えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c648491146f483f98fd064c13f54188447d223d9.jpg",
+      "percent": "39.9"
+    },
+    {
+      "name": "SYSTEM_019",
+      "defaultvalue": 0,
+      "displayName": "頼れるリーダー",
+      "hidden": 0,
+      "description": "お願いを５０種類叶えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c7e61e28210a8be6c5bd7d4eca59df2b958c6b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "SYSTEM_020",
+      "defaultvalue": 0,
+      "displayName": "ふたりきりの時間",
+      "hidden": 0,
+      "description": "初めてデートを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "SYSTEM_021",
+      "defaultvalue": 0,
+      "displayName": "付き合い上手",
+      "hidden": 0,
+      "description": "デートを２５回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "SYSTEM_022",
+      "defaultvalue": 0,
+      "displayName": "みんなとの時間",
+      "hidden": 0,
+      "description": "デートを５０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c7e61e28210a8be6c5bd7d4eca59df2b958c6b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c648491146f483f98fd064c13f54188447d223d9.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "SYSTEM_023",
+      "defaultvalue": 0,
+      "displayName": "百戦錬磨のデート師",
+      "hidden": 0,
+      "description": "デートを１００回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/be033052e6c51fc5577cb42cacca28f700f7e485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "SYSTEM_024",
+      "defaultvalue": 0,
+      "displayName": "必殺技！！",
+      "hidden": 0,
+      "description": "初めてエーテルタイドを発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "SYSTEM_025",
+      "defaultvalue": 0,
+      "displayName": "コンボの達人",
+      "hidden": 0,
+      "description": "全員のエーテルタイドを発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c7e61e28210a8be6c5bd7d4eca59df2b958c6b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "SYSTEM_026",
+      "defaultvalue": 0,
+      "displayName": "トドメの一撃",
+      "hidden": 0,
+      "description": "初めてインファイトフィニッシュを発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "51.2"
+    },
+    {
+      "name": "SYSTEM_027",
+      "defaultvalue": 0,
+      "displayName": "邪魔物は吹き飛ばせ！",
+      "hidden": 0,
+      "description": "初めて封鎖してある道をアイテムで切り開いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "SYSTEM_028",
+      "defaultvalue": 0,
+      "displayName": "大きなお風呂でリラックス",
+      "hidden": 0,
+      "description": "「プール風呂」を開発した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "SYSTEM_029",
+      "defaultvalue": 0,
+      "displayName": "ココロトープ探検隊",
+      "hidden": 0,
+      "description": "すべてのロケーションを確認した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "SYSTEM_030",
+      "defaultvalue": 0,
+      "displayName": "思い出がいっぱい",
+      "hidden": 0,
+      "description": "すべての記憶の欠片を回収した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "SYSTEM_031",
+      "defaultvalue": 0,
+      "displayName": "リフレクターの神髄",
+      "hidden": 0,
+      "description": "愛央のレベルを５０にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c7e61e28210a8be6c5bd7d4eca59df2b958c6b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "SYSTEM_032",
+      "defaultvalue": 0,
+      "displayName": "戦う少女たち",
+      "hidden": 0,
+      "description": "全員のレベルを５０にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/be033052e6c51fc5577cb42cacca28f700f7e485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "SYSTEM_033",
+      "defaultvalue": 0,
+      "displayName": "芝刈り少女",
+      "hidden": 0,
+      "description": "草を５０回刈った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "SYSTEM_034",
+      "defaultvalue": 0,
+      "displayName": "施設の常連客",
+      "hidden": 0,
+      "description": "学校開発施設に10種類アクセスした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "BATTLE_001",
+      "defaultvalue": 0,
+      "displayName": "空からの侵略者",
+      "hidden": 0,
+      "description": "“空より降りしもの”を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "BATTLE_002",
+      "defaultvalue": 0,
+      "displayName": "崩れゆく世界",
+      "hidden": 0,
+      "description": "“虚無より出でしもの”を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "BATTLE_003",
+      "defaultvalue": 0,
+      "displayName": "夏の終わり",
+      "hidden": 0,
+      "description": "“せかい”に打ち勝った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c7e61e28210a8be6c5bd7d4eca59df2b958c6b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
+      "percent": "27.2"
+    }
+  ]
+}

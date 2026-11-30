@@ -1,0 +1,226 @@
+{
+  "appid": 2334330,
+  "wiki": "cassetteboy",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "achieve0",
+      "defaultvalue": 0,
+      "displayName": "冒険の心得",
+      "hidden": 0,
+      "description": "レベル５になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/0cdb39d1bdcd657660ca5745c313185759449bff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/448449e4ba70bc68ea4c8a7eb440fc11fb50bd4e.jpg",
+      "percent": "33.4"
+    },
+    {
+      "name": "achieve1",
+      "defaultvalue": 0,
+      "displayName": "弱くなんてないさ",
+      "hidden": 0,
+      "description": "レベル１０になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/c6898523659aa158d769e74dff8b274c0aa05d16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/a49cf0de1c106ea877e92918b07193db9fe72705.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "achieve2",
+      "defaultvalue": 0,
+      "displayName": "負ける気がしない",
+      "hidden": 0,
+      "description": "レベル２０になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/030e76cd525c419ddb9f7d29a2a6b08c5c6105d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/2dd006c5c2b35099221c280014afe96140075191.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "achieve3",
+      "defaultvalue": 0,
+      "displayName": "初心者コレクター",
+      "hidden": 0,
+      "description": "古代の金貨を１０枚あつめた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/82a5e5211f39c24ff7b5905d6fdecaabba76bd70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/d38e89cfa7c1f563d2b8fdf6e1f30b87e9b46eaf.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "achieve4",
+      "defaultvalue": 0,
+      "displayName": "いっぱしコレクター",
+      "hidden": 0,
+      "description": "古代の金貨を２０枚あつめた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/dbf0b95bf241dbd609d8ba98d9db6ae95322d7e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/07b63691f74844826b5d1cc0388c011a6cad983c.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "achieve5",
+      "defaultvalue": 0,
+      "displayName": "達人コレクター",
+      "hidden": 0,
+      "description": "古代の金貨を３０枚あつめた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/54e4aaeb3d0775ee03aeda39508b98e2f22e297c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/b56baffe33f85612d9aa5fb3016f03a726cf71c1.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "achieve6",
+      "defaultvalue": 0,
+      "displayName": "カエルの王",
+      "hidden": 0,
+      "description": "Super Froppingで500点達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/ece8c529fad6f91570a4e006800401032d72e473.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/a2f073abf13b434246654a13d9b07b9d3adebe0f.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "achieve7",
+      "defaultvalue": 0,
+      "displayName": "オメガマスター",
+      "hidden": 0,
+      "description": "Omega Breakerで200点達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/69cc36b66f15eb7e60661c1f791ebeab513f2d5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/bc5068b639636fc5dbe3d0c28c63f176e9e44b3d.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "achieve8",
+      "defaultvalue": 0,
+      "displayName": "歩くの大好き",
+      "hidden": 0,
+      "description": "世界を10000歩あるいた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/0963a99a4bf010b43a5d09f29cd98050e4990c57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/63b79649f4e89ec715c17855cb0e557c2d8b1ca7.jpg",
+      "percent": "29.2"
+    },
+    {
+      "name": "achieve9",
+      "defaultvalue": 0,
+      "displayName": "夢のマイストア",
+      "hidden": 0,
+      "description": "テッサのお店がオープン",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/890ea3e99751a7defe16e012a128c1c46f5434ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/96178ba3c04cf5159f90b84dbce7e757e88774a8.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "achieve10",
+      "defaultvalue": 0,
+      "displayName": "新装開店",
+      "hidden": 0,
+      "description": "テッサのお店がリニューアル",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/17eac282ac49444c3598392c3cb8f2130381adc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/e9319d04addd4b820abb6f3e3a0e4443a8607771.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "achieve11",
+      "defaultvalue": 0,
+      "displayName": "ネコを追いかけて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/f9cf48054b407531d8e5c1c09bcc6bd120f725af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/23eb83aa2cb4611f20a6a80a95406d7ef2cdacd2.jpg",
+      "percent": "67.7"
+    },
+    {
+      "name": "achieve12",
+      "defaultvalue": 0,
+      "displayName": "花の秘密",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/9f0795d80cd5dd687509eb804067397647401cfb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/4c2be83064f9155c0b976d28e40bc8a629950c69.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "achieve13",
+      "defaultvalue": 0,
+      "displayName": "ミルク工場",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/72012e0201f6aa607a47e19ac15cf67f250a5688.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/f8d904fb44dbcece03994b696bd78cbd4d51fbff.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "achieve14",
+      "defaultvalue": 0,
+      "displayName": "穴ぐらの奥",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/3fa31b6226b9759aa3b4def2283841d16938ea9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/7e8feadc1bae5ba0f7ceabe2653ea42de97f80d7.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "achieve15",
+      "defaultvalue": 0,
+      "displayName": "スライムハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/64d1f00895f9f818eb28ee6ef1f82ee8fdc6d420.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/05bc7dd3c8e8c7157d37f7e3a621c1c9b3749939.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "achieve16",
+      "defaultvalue": 0,
+      "displayName": "倉庫整理",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/cb4d6c025e8954ed1d25a2fc8f157f19b4310213.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/2c3b285c1d3b03f11edcd2ab5e287e9a93a0a2ca.jpg",
+      "percent": "16.8"
+    },
+    {
+      "name": "achieve17",
+      "defaultvalue": 0,
+      "displayName": "海賊の秘密",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/d3ccc0a198998bf5099b320a74430e0e68ffd796.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/399e79b11827435532734e592f4c1c5ce6d9d753.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "achieve18",
+      "defaultvalue": 0,
+      "displayName": "雲の向こう",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/904fdbf368ef2dab06983ed83c02aec2445db540.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/1ec0b42e011f16b5457ecee7548318f6da2c1ba2.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "achieve19",
+      "defaultvalue": 0,
+      "displayName": "世界は救われた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/0dbd6cc2c6784422fc0549f4f76456f0e2f48025.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/3a626bd26f88832e52ac46b543fa24217d6fc7ac.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "achieve20",
+      "defaultvalue": 0,
+      "displayName": "世界の秘密",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/e0e38400d5f77e9f28d8116659de6970778221cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/b94e61b0d21ca9073e1eae53b552d412af0ed0b8.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "achieve21",
+      "defaultvalue": 0,
+      "displayName": "ママは最高",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/05ff63d8f0ec1d54aa92df1d7d20b629b13acedd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/45b3807de35dfea3282ce66660202f77893efa10.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "achieve22",
+      "defaultvalue": 0,
+      "displayName": "おしゃれマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/036580f8f6fa9515eb94261b83f73e3d457a5bdb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2334330/267910377c633b26eff9d2bdcd434f9ad044f21f.jpg",
+      "percent": "14.2"
+    }
+  ]
+}

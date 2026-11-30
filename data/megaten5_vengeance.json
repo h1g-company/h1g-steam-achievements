@@ -1,0 +1,472 @@
+{
+  "appid": 1875830,
+  "wiki": "megaten5_vengeance",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_FLAG_000",
+      "defaultvalue": 0,
+      "displayName": "真なる王",
+      "hidden": 0,
+      "description": "全ての実績を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/65257db5cf3881d5b9868d27148e59387ec1e231.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/4e351ef7f41ce22bd52c7c8705c617bb9c27dbf1.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACH_FLAG_001",
+      "defaultvalue": 0,
+      "displayName": "禁は破られた",
+      "hidden": 0,
+      "description": "神造魔人 アオガミと合一を果たした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7b3649efd286698a255010bc6e3dea0ac20ca5a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/34f93151d0bb7aff5ca70ec5b6664d74f1bda222.jpg",
+      "percent": "91.7"
+    },
+    {
+      "name": "ACH_FLAG_002",
+      "defaultvalue": 0,
+      "displayName": "いつまでも法の下で",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/c1e79424596505daf605860d499838cf7a64ac34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/b18b42a1a8bf93e956b71ad9afc9c9fc23877b8b.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACH_FLAG_003",
+      "defaultvalue": 0,
+      "displayName": "神等去出八百万界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/5d7675fd3db6af54c309204c473389e9d1b18ad4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7cd15b5aa898a33a6c93b1b1996acb7771c8f0be.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ACH_FLAG_004",
+      "defaultvalue": 0,
+      "displayName": "人間は考える葦である",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/13329ec20e95e083c605ffb812c03800c49e5fe9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/a887ce1bbdab16f63418f0093424c6a255c31e19.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACH_FLAG_005",
+      "defaultvalue": 0,
+      "displayName": "さらば、友よ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7807f773fc4890a01fc4ed557f2aaccaf316bf8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/098fe5e4a4d2210f5672689018a40946dba4fc8e.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "ACH_FLAG_006",
+      "defaultvalue": 0,
+      "displayName": "黙示の創世",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/339a9cce13b5a2f252315f82f26a1f243c23f790.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/a817215049cef881c64a6ba9ebf8ea856f5aa3eb.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "ACH_FLAG_007",
+      "defaultvalue": 0,
+      "displayName": "原初の混沌",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/8d68e002b1cb8a84ac00df79a0f8f29e8bdadd7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/2f55a49475ad98f2782919d2284cdedf5c619881.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ACH_FLAG_008",
+      "defaultvalue": 0,
+      "displayName": "創生神の決断",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/c2338d19f77f72c84d26632e23a8232949d54faf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7cb8bb420dcc3179787574834fb286a2465bd177.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACH_FLAG_009",
+      "defaultvalue": 0,
+      "displayName": "人を呪わば穴二つ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/669ee3b55ec85222d14ebedc871d015331c5e168.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7b370c056e8348114e6104bbce80f87d33f4934a.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "ACH_FLAG_010",
+      "defaultvalue": 0,
+      "displayName": "特壊 いきはぎ７枚 冥府行き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/91e31943762d32ef53f6380956a96b5ea9187d74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/227337b3784a4477f43f974d296692707a82ee95.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACH_FLAG_011",
+      "defaultvalue": 0,
+      "displayName": "王の器",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/358cf58818cf1ff463cd5a9ee61726c676ddf3a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/d00315af17ccfd9e1269f6252c1e428a6d7cf89e.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "ACH_FLAG_012",
+      "defaultvalue": 0,
+      "displayName": "日はまた昇る",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/9e4e288c2fcb78d73e1a7e7dc05d3c84942d71de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7d59a16556e73c1c96398f291ac4e69a414b9a7e.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "ACH_FLAG_013",
+      "defaultvalue": 0,
+      "displayName": "プララヤは創世の後で",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/c6894bd370438e08aa33bf73b1f1be796d4f0413.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/278036bd2c5df759ac19e3bb609fd00f4b3e32d6.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "ACH_FLAG_014",
+      "defaultvalue": 0,
+      "displayName": "人修羅を超え",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/c96b8a212d140c040585634e2564381053aaf6e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/8112cc988671b9127a8f8575c32da48a59a179e2.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "ACH_FLAG_015",
+      "defaultvalue": 0,
+      "displayName": "君と守りたい東京がここにある",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/4e4eac1213a8e6ec4a68384412c5e40a9784c76e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/30c0d8f6b4f50a3936538a61ae558c7ded1d314e.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACH_FLAG_016",
+      "defaultvalue": 0,
+      "displayName": "創生神の資格",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/c6d438203fdaa8a8a3b75d4c910b56e8dcc7ecd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/5050dfd702186341b4bfafea2d0de965a686a51e.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ACH_FLAG_017",
+      "defaultvalue": 0,
+      "displayName": "百戦錬磨の戦神",
+      "hidden": 0,
+      "description": "増援が４回発生した戦闘に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/6ad21ac4c32abf9dd35f8707491a94a756c42cce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7a0d5824616c57a67bc2b8d103f4b766da6b4e31.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "ACH_FLAG_018",
+      "defaultvalue": 0,
+      "displayName": "神がかりの交渉術",
+      "hidden": 0,
+      "description": "戦闘中の会話で３０体の悪魔を仲魔にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/e773fc444220f084876eb2058b6b462057cb29d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/d1d1e163ea214cac7ea1df86c4d5e2195d043972.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "ACH_FLAG_019",
+      "defaultvalue": 0,
+      "displayName": "マッカビーム",
+      "hidden": 0,
+      "description": "戦闘中の会話で累計１０万マッカ支払った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/e2495d613cb5a39116cea349c2f6351ccb829b11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/e9fdd6312efb4d2277e72093f810f65f60a54c1f.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "ACH_FLAG_020",
+      "defaultvalue": 0,
+      "displayName": "必殺の一撃",
+      "hidden": 0,
+      "description": "一度の攻撃で９９９９ダメージオーバー",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/23fd0530792275977e0a192f666dd2648218348b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/816006267c2e70daf658e68e0b3983d4a8cbe464.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACH_FLAG_021",
+      "defaultvalue": 0,
+      "displayName": "プレスターンの王",
+      "hidden": 0,
+      "description": "戦闘で弱点を１００回突いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/de48af4e2fa4f9a69d66ec62cc90bc408c2bee02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/f1f13fe6f6e9cd55ec81dc5e110034646ca49849.jpg",
+      "percent": "69.1"
+    },
+    {
+      "name": "ACH_FLAG_022",
+      "defaultvalue": 0,
+      "displayName": "プレスターンの簒奪者",
+      "hidden": 0,
+      "description": "攻撃を回避/無効/反射/吸収のいずれかで５０回防いだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/fbd40a913dcd755de53c57319da1d35b8461b9c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/e1781734a718a0377bdecc97979747758e53393f.jpg",
+      "percent": "48.8"
+    },
+    {
+      "name": "ACH_FLAG_023",
+      "defaultvalue": 0,
+      "displayName": "覚悟しろ！",
+      "hidden": 0,
+      "description": "戦闘でマガツヒスキルを２０回使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/f4fbb8cea1301aeea2c260d0d4689d71eb18fdbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/347cd64bd921c5c6b50a957bbf5cf39cf2fb332e.jpg",
+      "percent": "53.4"
+    },
+    {
+      "name": "ACH_FLAG_024",
+      "defaultvalue": 0,
+      "displayName": "護符コレクター",
+      "hidden": 0,
+      "description": "護符を３６種類集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/2409a8c02711b24e67dc15619787fa4d62b1e0c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/f2e1661c7a5e88ef02d3ecdb9ac691f3197f5e5c.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "ACH_FLAG_025",
+      "defaultvalue": 0,
+      "displayName": "霊符コレクター",
+      "hidden": 0,
+      "description": "霊符を２１種類集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/e4bd4a81208b4a39cb818323c89c92b07af49028.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/40a4fdbc94c9c7a7790e994fae0f191912dd39f2.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "ACH_FLAG_026",
+      "defaultvalue": 0,
+      "displayName": "喰うか喰われるか",
+      "hidden": 0,
+      "description": "マガツヒ悪魔を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/9bb0e515fb1c45f72fdd1726aa8a86c77127a05e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/e8e0369dc0439f17e8f645918028e8626a600a38.jpg",
+      "percent": "69.9"
+    },
+    {
+      "name": "ACH_FLAG_027",
+      "defaultvalue": 0,
+      "displayName": "万里の看破眼",
+      "hidden": 0,
+      "description": "種族 御魂 の悪魔を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/1b7986850d141caf36ebc75e87b4c9c11f171a8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/1c630de43cdbd9c7994bf8721e190068ff5c8d66.jpg",
+      "percent": "74.4"
+    },
+    {
+      "name": "ACH_FLAG_028",
+      "defaultvalue": 0,
+      "displayName": "悪魔全書の書記神",
+      "hidden": 0,
+      "description": "悪魔全書登録率が７５％を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/c72ac993b8d41d2d1ecc1841db7f3c67419d9173.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/1a9afb542837b95e85e0c7bb3127ab5810578927.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "ACH_FLAG_029",
+      "defaultvalue": 0,
+      "displayName": "悪魔全書の装丁神",
+      "hidden": 0,
+      "description": "悪魔全書登録率が１００％になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/7da74fcadf73aa115bc4f6ec43eabe6d52dc8abb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/74fff5b1de778413771aebf8eae3ac68fe7c3cc8.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACH_FLAG_030",
+      "defaultvalue": 0,
+      "displayName": "邂逅相遇",
+      "hidden": 0,
+      "description": "合体事故に遭遇した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/563796b14e076c8dca96e7a69b04ec1b846a3667.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/4f95f461a86006d3159ef564649268bf8bbf3409.jpg",
+      "percent": "42.5"
+    },
+    {
+      "name": "ACH_FLAG_031",
+      "defaultvalue": 0,
+      "displayName": "千変万化の写し神",
+      "hidden": 0,
+      "description": "写せ身合体を２０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/255a8a25216a83cefb01b180f6cc5cf24235c906.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/8e6014f3b922d17eaf110a30273585ad9d494894.jpg",
+      "percent": "34.3"
+    },
+    {
+      "name": "ACH_FLAG_032",
+      "defaultvalue": 0,
+      "displayName": "摂理の編集神",
+      "hidden": 0,
+      "description": "神意を５種類習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/22bea12460c17f32e9bc65a66d4ce5dcd86f09c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/f1494f58d1578814e4cbd52658cbaec6b6d15505.jpg",
+      "percent": "74.7"
+    },
+    {
+      "name": "ACH_FLAG_033",
+      "defaultvalue": 0,
+      "displayName": "摂理の創造神",
+      "hidden": 0,
+      "description": "神意を１２０種類習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/fb831d159c15c3f9846b26b390db67527c430b82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/5df075b40c346f4b9b630e42b2c96a24d5e8fd72.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "ACH_FLAG_034",
+      "defaultvalue": 0,
+      "displayName": "迷子探しの観察眼",
+      "hidden": 0,
+      "description": "ミマンを１００体見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/31b382a7be262d0a038810ba145023a44e6d171f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/d108b446739d813239748e3193468d4d4566d8ac.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "ACH_FLAG_035",
+      "defaultvalue": 0,
+      "displayName": "迷子探しの神眼",
+      "hidden": 0,
+      "description": "ミマンを２００体見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/55bd8bec94b5b7d5b9c129d2388f750d336bca0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/0074ae4ae72dfa7ea1f92e36411e2016aefa9caa.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "ACH_FLAG_036",
+      "defaultvalue": 0,
+      "displayName": "アオガミ回収班",
+      "hidden": 0,
+      "description": "アオガミの骸を２０回調べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/0da63aaadc5f18b0533332045eeb884718d5406c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/9bfd0a5768f5c2730d1b9e196e0e86e5196d6525.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "ACH_FLAG_037",
+      "defaultvalue": 0,
+      "displayName": "遺物マニアクス",
+      "hidden": 0,
+      "description": "遺物ポイントを調査し、遺物を４００回取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/a1ffedf11dbf964561e0fe7bb6d9563399bc7bbe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/fd0abcbfb5ebd233e7bfb68e3d070a8d277adf0e.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "ACH_FLAG_038",
+      "defaultvalue": 0,
+      "displayName": "石像クロニクル",
+      "hidden": 0,
+      "description": "悪魔の石像を１９種類調べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/fba9a1764c657c429bb62b585c0b3bbb70947d6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/b72fb0a4394093780b85ccf5234780aab6fb1ea0.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "ACH_FLAG_039",
+      "defaultvalue": 0,
+      "displayName": "塚荒らし",
+      "hidden": 0,
+      "description": "マガツカを２４個破壊した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/bace5bc2b9b80c11d2e8cd60f0488e5f3c14784f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/815215d317f8445f3a6cbd8164173eb0f7930be6.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "ACH_FLAG_040",
+      "defaultvalue": 0,
+      "displayName": "御厳の貯蔵神",
+      "hidden": 0,
+      "description": "イツヅカを５０個回収した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/d802d8fcc7355d6d55859a535d5706b51d1beeca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/0900bbc52d6befe31f157571fa0b2ffffa4e7bcf.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "ACH_FLAG_041",
+      "defaultvalue": 0,
+      "displayName": "あくまで探求神",
+      "hidden": 0,
+      "description": "調査ポイントを１００回調べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/3ef3580e15c68ad393550cb205b6b32d0e127462.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/0c63c4e983e136ba18683ed3d98ac398504643f9.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "ACH_FLAG_042",
+      "defaultvalue": 0,
+      "displayName": "心ばかりのものですが",
+      "hidden": 0,
+      "description": "悪魔の裏庭で仲魔に２０回貢ぎ物をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/dc11c49686cd56fa9495071042e61e8bb95fadcc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/08730b8a58dfff75bcf1c14ab98a75a0f1606a57.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACH_FLAG_043",
+      "defaultvalue": 0,
+      "displayName": "莫逆の友",
+      "hidden": 0,
+      "description": "悪魔の裏庭で１０体以上の仲魔から実力を認められた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/b0ffdbca7c4eb03068a415d8603e391717bb000c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/4158541bff6fcf8c1b43589e305f77d0e188fab6.jpg",
+      "percent": "34.1"
+    },
+    {
+      "name": "ACH_FLAG_044",
+      "defaultvalue": 0,
+      "displayName": "魔界の便利屋",
+      "hidden": 0,
+      "description": "サブクエストを５種類達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/0659c29a61152b5abda4e8ffdfcba7b1f7c2c1ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/b8e1a904bd873bac2afcb67a97b58fe079ad0714.jpg",
+      "percent": "68.2"
+    },
+    {
+      "name": "ACH_FLAG_045",
+      "defaultvalue": 0,
+      "displayName": "お悩み解決神",
+      "hidden": 0,
+      "description": "サブクエストを９０種類以上達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/5017330c1bf252c5dd2b17a171190c27354b14b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/4f87810ea8f26ffb24837e29c202380657b871f9.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "ACH_FLAG_046",
+      "defaultvalue": 0,
+      "displayName": "追想の粛清神",
+      "hidden": 0,
+      "description": "バーチャルトレーナーの連続戦闘をオリジナルモードで全種類体験した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/c4e15b3a61d7f97be5d075879c83c8748f5e73f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/8ea19817446c74f445ef670576d7b5a64e727167.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACH_FLAG_047",
+      "defaultvalue": 0,
+      "displayName": "戦狂の挑戦神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/1c9a7b4a0a26d39a45cf6b11b113ea91d9d83cdf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875830/8c4ad2a8de918a75ae2e19c1e9ecfeb89435135c.jpg",
+      "percent": "2.1"
+    }
+  ]
+}

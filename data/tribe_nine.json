@@ -1,0 +1,140 @@
+{
+  "appid": 2376580,
+  "wiki": "tribe_nine",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "steam.achievement.0001",
+      "defaultvalue": 0,
+      "displayName": "もう、勇者したくない。",
+      "hidden": 0,
+      "description": "『もう、勇者したくない。』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/48f34676d444244ffb89efd58a42887689cc9998.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "39.8"
+    },
+    {
+      "name": "steam.achievement.0002",
+      "defaultvalue": 0,
+      "displayName": "労働環境があぶない。",
+      "hidden": 0,
+      "description": "『労働環境があぶない。』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/843ae9221c35831f9578ef648970b35f5735a050.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "steam.achievement.0003",
+      "defaultvalue": 0,
+      "displayName": "彼の中のケダモノ",
+      "hidden": 0,
+      "description": "『彼の中のケダモノ』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/52f348d2eb519efcadaae7668eff51f878ee97fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "steam.achievement.0004",
+      "defaultvalue": 0,
+      "displayName": "ハイテンションボーイ",
+      "hidden": 0,
+      "description": "テンションカード５枚をレベル５０まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/e0f3ad3db44a89a4ad896cbf39bab13933903b15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "steam.achievement.0005",
+      "defaultvalue": 0,
+      "displayName": "ワンランク上のチカラ",
+      "hidden": 0,
+      "description": "キャラクター３人をランクＥｘまで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/5e4cb68240cbd2a08fcd2e7b43c60065aea8f641.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "steam.achievement.0006",
+      "defaultvalue": 0,
+      "displayName": "冒険は終わらせない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/e42a5dd67a4c775859a7e07eeef44148be7590d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "steam.achievement.0007",
+      "defaultvalue": 0,
+      "displayName": "最後のジャッジメント",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/dcda68302efceee3927c64aa0f42864a01c5a249.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "steam.achievement.0008",
+      "defaultvalue": 0,
+      "displayName": "破壊的イノベーション",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/1f06df159b2b5750d427503e6cea612997d4afa1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "steam.achievement.0009",
+      "defaultvalue": 0,
+      "displayName": "ニンゲンの逆襲",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/6b8e39b6c5f867b4bd7592298927c7c03bf5f73a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "steam.achievement.0010",
+      "defaultvalue": 0,
+      "displayName": "勇気だけがトモダチさ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/b89da319f16af2c1a20f4a2d55b7aada4ad6c017.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "steam.achievement.0011",
+      "defaultvalue": 0,
+      "displayName": "死んだ過去が、復讐に来る",
+      "hidden": 0,
+      "description": "『死んだ過去が、復讐に来る』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/49cadcc27fee9aee49e2e8ec938c65e5ef03454a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "steam.achievement.0012",
+      "defaultvalue": 0,
+      "displayName": "同担拒否過激派",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/c5c700c889dc843f6ab2107cc375a26f7a2d477f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "steam.achievement.0013",
+      "defaultvalue": 0,
+      "displayName": "フォーメーションダンス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/d3f78c05fcccdd272c22105ae36ab3a96efab3da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "steam.achievement.0014",
+      "defaultvalue": 0,
+      "displayName": "イカした瞳に乾杯",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/47e0821c9e51dabbaf58c25c48810d55d1729504.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2376580/520688c838437b416e1513fb76e8fb68f04e3dec.jpg",
+      "percent": "4.7"
+    }
+  ]
+}

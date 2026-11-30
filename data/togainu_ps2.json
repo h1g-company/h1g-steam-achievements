@@ -1,0 +1,150 @@
+{
+  "appid": 3639520,
+  "wiki": "togainu_ps2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "咎狗の血 True Blood",
+      "hidden": 0,
+      "description": "全ての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/33aef4a7bdf27c3c8572049a67a426514e7d5b73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/a81866eda57bc9f002e97b7dc5ee8b7de0679f84.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "――たとえ、それが血の運命でも。",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/388e41a1a3c9f91d7f5e8798ffad7ca1e2b73339.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/464b7d4baa1ffff03c21ad345d2574754b7ae728.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "LOST",
+      "hidden": 0,
+      "description": "アキラが登場した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/7be788b83a8d05caa2488b3044ef761841996d16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/a3bef460f6ef7688a5116ad696a6bba8cd5321e1.jpg",
+      "percent": "83.9"
+    },
+    {
+      "name": "ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "Welcam to MUDHATER's carniBal!!!!!",
+      "hidden": 0,
+      "description": "トシマへ到着した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/ace72fdd08b8173a156337a34f2c66767ae7159d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/81e018d94b13b94ae974df39c2d1e9dc5bbc115a.jpg",
+      "percent": "65.0"
+    },
+    {
+      "name": "ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "ケイスケ END",
+      "hidden": 0,
+      "description": "ケイスケのエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/2956e11d0297c48cf27d8a088b4c3efec2871f78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/35f37cb3398f82adb22d070f58730e6554412547.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "ケイスケ BADEND",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/954e567919a2b9eb49faf12dab46b07bab5006c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/1207d997538d9d08162179fb4145bb6e78d2b10a.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "リン END",
+      "hidden": 0,
+      "description": "リンのエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/31122c76a874282ada90991bbb12060588836dfa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/411acc6940b2dd154e7305d11b7d981d68c298f7.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "源泉 END",
+      "hidden": 0,
+      "description": "源泉のエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/7f766a96dd9d5f6a3dc5b8a63e3f2189b8b09353.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/fad8413a99ecf38cdc84ca4744aa6d5187c694bd.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "ユキヒト END",
+      "hidden": 0,
+      "description": "ユキヒトのエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/07dde1fdad3c1fcdda6aad01b31f88964c6dff88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/8af65b8c00e6c4b2bdfcbf957a6b95f6f485a1af.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "アルビトロ BADEND",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/d9c9d23252f6d7911648ea5b5c845c4260a59c81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/4cf974c409a6748637328a02f1f7cd5f65faa53d.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "シキ END１",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/8ad82fe82ac9e964a9f353d9289afe1dfa273da5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/11d8efcbdd46a6ca92e98997b5ded19ae454ccd5.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "シキ END２",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/2cdedbe4433fd639899330afff452b69b92d4a33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/91b1c6c9bdcea235ec008ab578170b2b175d9d26.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "シキ BADEND",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/1dbe3097ed3ef58d83170e870f86f4933ad94f68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/683b6403cfa5e060eaed6ba1857006fff3f24d3e.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "ｎ END",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/191c01ee9a9da1a507f7c343b4176597e2038a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/2f1214d0ba7e03f8cfa68fc2b7aa6a22e28cabae.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "CONGRATULATIONS",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/d5218a3f79ace5ed759e6cb4c441a586c7791020.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3639520/9e754ef920e7b378957639d279cf024d3e27b5d8.jpg",
+      "percent": "14.3"
+    }
+  ]
+}

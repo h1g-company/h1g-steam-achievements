@@ -1,0 +1,888 @@
+{
+  "appid": 921570,
+  "wiki": "octopathtraveler",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_000",
+      "defaultvalue": 0,
+      "displayName": "きみだけの物語",
+      "hidden": 0,
+      "description": "全てのアチーブメントを獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3d5ab0a233588745b985ce583343637b349c0a5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a609f34f7a7ed81ad21dd44287741dac48e51c64.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "ACHIEVEMENT_001",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～試練のために～",
+      "hidden": 0,
+      "description": "原初の洞窟の試練を終え“種火”を手に入れたオフィーリアは、聖火の運び手として式年奉火の儀式のため旅立った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ef238f022eed055a62d0615d6a3f466199a074de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/8b9b6c41a17a6ece3fa8903bf01cd986c618f416.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "ACHIEVEMENT_002",
+      "defaultvalue": 0,
+      "displayName": "子どもたちを導く",
+      "hidden": 0,
+      "description": "儀式を終えたオフィーリアは、喧嘩をしている３人の子どもたちを導き仲直りを見届けた後、次の目的地へ向かった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/7efec7fa79ad86588996eba32008fb4fe5eed59d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/fee34cb20a89121e522e1050cdc38da49023905f.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "ACHIEVEMENT_003",
+      "defaultvalue": 0,
+      "displayName": "救世主",
+      "hidden": 0,
+      "description": "“救世主”の信者に誘拐された子供を救い、無事儀式を済ませたオフィーリアをリアナが襲う。オフィーリアは種火を奪ったリアナを追って平原の村ウィスパーミルへと急ぐ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2228e56cd269d3a8de51464ba12c93f23fb786a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f52871250272412a4e42bc38306a91ec1e5d3774.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "ACHIEVEMENT_004",
+      "defaultvalue": 0,
+      "displayName": "思い出の丘",
+      "hidden": 0,
+      "description": "救世主を討ち果たし、リアナの心を救ったオフィーリアは、これからも人々を導き続ける。――聖火のお導きがありますように。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/eefe2b19f65c8525428491e3b67e3d3444992777.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/21f38bb3587d7f72ab5d4682271b46194b796a23.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "ACHIEVEMENT_005",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～真実のために～",
+      "hidden": 0,
+      "description": "学院から追放されたサイラスは、１５年前に行方不明になった“辺獄の書”の謎を解明するため旅立つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/18c43e8fe89f00922f45d79c8bd3c49543d1923b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/9fdd67f07ff0a143d6b2449ff551168111dccc98.jpg",
+      "percent": "59.2"
+    },
+    {
+      "name": "ACHIEVEMENT_006",
+      "defaultvalue": 0,
+      "displayName": "辺獄の書の手がかり",
+      "hidden": 0,
+      "description": "町で起こった行方不明事件の調査を終えたサイラスは、先輩オデットの力を借り“辺獄の書”の写本が作られた町を突き止める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/5ff77eedd16a3184aca3320a453ab32e1db0f7d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/986eba7fae0378315a7950b689885e284ab1d72a.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "ACHIEVEMENT_007",
+      "defaultvalue": 0,
+      "displayName": "異形の学長",
+      "hidden": 0,
+      "description": "辺獄の書を悪用し異形に成り果てていた学長イヴォンを倒したサイラスは、首謀者である秘書ルシアの後を追う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2112c2cfaa31140e0c39eef69f5371be8f2c150f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/915700e732ab6ea1d93838fc225a8fd8dc31fb6f.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "ACHIEVEMENT_008",
+      "defaultvalue": 0,
+      "displayName": "未来のために",
+      "hidden": 0,
+      "description": "古代遺跡の奥でルシアと決着をつけ、“辺獄の書”の解読に成功したサイラスは、知識を後世に伝えるという自らの使命を胸に探求を続ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/92249feaff67459b70791d36a773ba11d372375f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ee1a9c9a8b661f55370ca170c63c145a09d5be02.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ACHIEVEMENT_009",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～宝物のために～",
+      "hidden": 0,
+      "description": "一流の商人を夢見るトレサは、かつての大海賊レオンより贈られた名もなき“手記”を手に、まだ見ぬ宝を求めて旅立つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/57e838f7171859422bc5ed61dc16668d55091197.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/8a48002e58630d7e5179bff5cfe525543d381dfb.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "ACHIEVEMENT_010",
+      "defaultvalue": 0,
+      "displayName": "大競売を目指して",
+      "hidden": 0,
+      "description": "捕らわれた商売敵アリーを救い、強欲領主を追い出すことに成功したトレサは、いつかアリーと共に“大競売”に出ることを誓い合い旅を続ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/6c079936280423185a3e2254ee66e57d289d3aaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/97a7440bea0d89c0fc51ef128d1b2e4a8eeccb4d.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "ACHIEVEMENT_011",
+      "defaultvalue": 0,
+      "displayName": "本当の宝物",
+      "hidden": 0,
+      "description": "再会したレオンと親友バルタザールの思い出を聞いたトレサは、自らの“宝物”は何なのか迷いながら“大競売”の開催地グランポートを目指す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/dfb9888d219b2f26bce034460b0f3484805c74ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/0a3a76f46b3ce133a28977459202dda77d019b7c.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "ACHIEVEMENT_012",
+      "defaultvalue": 0,
+      "displayName": "手記のつづき",
+      "hidden": 0,
+      "description": "これまでの旅こそが“宝物”だと気づいたトレサは、手記の続きをノーアに託すことに決め、一流の商人を目指す旅を続ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3eba270362580f4a71bb7d9e7b98886aea13f6e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/df09b33220545018128b6513a8f452862318725e.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "ACHIEVEMENT_013",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～再起のために～",
+      "hidden": 0,
+      "description": "山賊から村を救ったオルベリクは、村人に見送られながら旅立った。――自らの再起のために。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/944aa5b9da8c00662afc234d7b6d6c88c688f7fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/7c10aec82551537f90718984f907823dc5553515.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "ACHIEVEMENT_014",
+      "defaultvalue": 0,
+      "displayName": "それぞれの剣",
+      "hidden": 0,
+      "description": "武闘大会で優勝したオルベリクは、エアハルトを追って砂漠へと向かう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a4e8522f9a2a74c401dd8dab73526d18aa878e6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/61d23fd50a2be20c172a74cab4a34046851c0c0f.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "ACHIEVEMENT_015",
+      "defaultvalue": 0,
+      "displayName": "烈剣と剛剣",
+      "hidden": 0,
+      "description": "エアハルトとの共闘により街を守ったオルベリクは、真の仇である領主ヴェルナーを討つため砂漠の街を去る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3e4c6e5f4c279c8bf5153fb157df592e114cf61a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/6e6ad4420462ec8ccb6d2872fffa22684265330d.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "ACHIEVEMENT_016",
+      "defaultvalue": 0,
+      "displayName": "守るべきもの",
+      "hidden": 0,
+      "description": "ヴェルナーを討ち果たしたオルベリクは、己の“守るべきもの”を胸に旅を続ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ed3a0968d1a8da9d551b85352fb98a1474811f39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/272efb5b606726d58ac7768dae41a40434b631ad.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "ACHIEVEMENT_017",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～復讐のために～",
+      "hidden": 0,
+      "description": "カラスの入墨をした３人の男への復讐を誓うプリムロゼは、ようやく得られた手がかりを追い旅立つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f646c663ce78fde53ff3cf67c97791e29edebd4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/974ebb0d33c2b3a9157bf4a9b14fe0bd700bfceb.jpg",
+      "percent": "56.5"
+    },
+    {
+      "name": "ACHIEVEMENT_018",
+      "defaultvalue": 0,
+      "displayName": "家訓を胸に",
+      "hidden": 0,
+      "description": "左腕の男ルフスを討ち果たしたプリムロゼは、父の死の真相を求めて復讐の旅は続く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/1d418442f3bb34d245041b75cb9e334344db7246.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/cce371f88520c77815be3aa2ad82fd2379f66149.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "ACHIEVEMENT_019",
+      "defaultvalue": 0,
+      "displayName": "思い出の街",
+      "hidden": 0,
+      "description": "右腕の男アールバスを討ち果たしたプリムロゼは、かつての恋人シメオンこそが真犯人――首筋の男であると知る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/66b1da73ab67510c178c51c0aec51479108ae5e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2870263792c1f6c3f94d4296f5c8b87d35ad00f9.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "ACHIEVEMENT_020",
+      "defaultvalue": 0,
+      "displayName": "誓いを果たして",
+      "hidden": 0,
+      "description": "復讐を果たしたプリムロゼは、自らの脚で踊り続けることを誓い、再び歩き出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a9805a290a303e7748a094f89f7f6143dc1202bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/286091d1db6905a3c6c2dc1c3d781edf0320ff90.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACHIEVEMENT_021",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～治療のために～",
+      "hidden": 0,
+      "description": "親友ゼフに背中を押されたアーフェンは、大陸中の人々を救うため旅立った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/381d412cfb5a90397decbcad6293df73fe506561.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/bb70e47959aab573a015d3c119efea2924a7f618.jpg",
+      "percent": "54.1"
+    },
+    {
+      "name": "ACHIEVEMENT_022",
+      "defaultvalue": 0,
+      "displayName": "悪徳薬師",
+      "hidden": 0,
+      "description": "悪徳薬師ヴァネッサの企みを暴き、病に冒された少女を救ったアーフェンは、リバーランド地方最大の都市セントブリッジを目指す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/1d2dc421245623c8cfe4c85e7e2aba99136839e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e4f88afc42aa63a48fbd6c5f60cf49f6810f26a1.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACHIEVEMENT_023",
+      "defaultvalue": 0,
+      "displayName": "命の価値",
+      "hidden": 0,
+      "description": "自分が命を救った男が罪のない少年の命を奪おうとしたことで信念がゆらぎはじめたアーフェンは、救う価値のない命もあるという薬師オーゲンの言葉を反芻しながらクリフランド地方を目指す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/8d2bdc979b2fda17e902c6afd505c63b4194c92e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e29001f5a549ee221afcd4cfa3223b1d0fc01de7.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "ACHIEVEMENT_024",
+      "defaultvalue": 0,
+      "displayName": "恩人の言葉",
+      "hidden": 0,
+      "description": "オーゲンの命を救ったアーフェンは、恩人である旅の薬師グラムから受け継いだ信念と共に旅を続ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f250f4169577a168b78b2905d928725f29692a92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ff5acdf710263eb10888772a06ddb01bd2c6721f.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "ACHIEVEMENT_025",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～師匠のために～",
+      "hidden": 0,
+      "description": "師匠ザンターの行方を追うため、ハンイットは相棒のリンデと共に旅立つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/da652b320be418992f62bbe6a68e4b18fe2dac8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/8c8b9789a79efdfabd990d03b8f037eab4f7067f.jpg",
+      "percent": "58.7"
+    },
+    {
+      "name": "ACHIEVEMENT_026",
+      "defaultvalue": 0,
+      "displayName": "師匠を追って",
+      "hidden": 0,
+      "description": "“赤目”との戦いにより石化したザンターを発見したハンイットは、置き手紙に従い占い師スサンナの元へと向かう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/18b0da37dc834b9cf505ee07f04cf2947737070a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/c7ad75af74392c6591e96357c0f6c25fe35b4024.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "ACHIEVEMENT_027",
+      "defaultvalue": 0,
+      "displayName": "ドラゴン狩り",
+      "hidden": 0,
+      "description": "ドラゴンと戦い石化を防ぐ薬を得たハンイットは、赤目が目撃されたという砂漠へ急ぎ向かう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/0b5e5d0ffaedd4587199c9bf0263d3b820490ced.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/5dbe8f56acd672724855050e4a85d9c29e162215.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "ACHIEVEMENT_028",
+      "defaultvalue": 0,
+      "displayName": "師匠と弟子",
+      "hidden": 0,
+      "description": "赤目を討ちザンターと再会したハンイットは、これからも様々な物語を紡ぎ続ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/6a951e1a3eddfd5418a78e33070d4a6cef3c4886.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ecdbc07daae4115ac3ab56a3afb486b7ce2c78d7.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "ACHIEVEMENT_029",
+      "defaultvalue": 0,
+      "displayName": "旅立ち　～自由のために～",
+      "hidden": 0,
+      "description": "罪人の腕輪をはめられてしまったテリオンは、腕輪を外すために３つの“竜石”を取り戻す旅に出る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e7a1bb7144674c493ebd1c956947038dbb7e57e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/8a76db31acfadbfb010c638bfb25dad5a57bb9d1.jpg",
+      "percent": "59.3"
+    },
+    {
+      "name": "ACHIEVEMENT_030",
+      "defaultvalue": 0,
+      "displayName": "竜石を追う",
+      "hidden": 0,
+      "description": "オルリックを倒し赤竜石を回収したテリオンは、緑竜石があるという砂漠の街へ向かう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3ca8fa454bd33f98380391fb36e2a9689f6346d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/aaecb6d3e7fbe1f5d0c9112f649c1020bd13d6ac.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "ACHIEVEMENT_031",
+      "defaultvalue": 0,
+      "displayName": "兄弟",
+      "hidden": 0,
+      "description": "ようやく緑竜石を見つけたテリオンだったが、かつての兄弟分ダリウスに持ち去られてしまう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2532713d5057516447a14011d6df419992e16793.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/de0bd249e9fb4fefa3632b85dc8414043d38c8e6.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "ACHIEVEMENT_032",
+      "defaultvalue": 0,
+      "displayName": "旅立つ者、見送る者",
+      "hidden": 0,
+      "description": "ダリウスから緑竜石と黄竜石を取り返し自由を得たテリオンは、再びあてのない旅に出る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/b18077756d661826d84805814534afc53ab99b30.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/d441e15903d8e46adc1b34c70fa4aada34eb1eb6.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "ACHIEVEMENT_033",
+      "defaultvalue": 0,
+      "displayName": "聖火神エルフリックの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“神官”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/c8cc4b62a52bc2628b1e62b6b065d1ad768e5aaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ea02d3bf6729335546e49aa95d2c767435b7da87.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "ACHIEVEMENT_034",
+      "defaultvalue": 0,
+      "displayName": "碩学王アレファンの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“学者”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/bb2126bcdedd7431c3e8af901640b711054bf481.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/754f447784ad01febd7db357fc12e247c806435d.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "ACHIEVEMENT_035",
+      "defaultvalue": 0,
+      "displayName": "紳商伯ビフェルガンの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“商人”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/5d451a0b9fc50fad515703d17198793a1694907d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/7d420eb7c9da62d6fb5fc315d6b669d3266a61f3.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "ACHIEVEMENT_036",
+      "defaultvalue": 0,
+      "displayName": "雷剣将ブランドの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“剣士”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/fa70f9faef1c7508039c7c1b4de9e8920b90fc78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/fff3edaa7868729dbe93ef8387fb374a2b139338.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "ACHIEVEMENT_037",
+      "defaultvalue": 0,
+      "displayName": "舞踏姫シルティージの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“踊子”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/24e8d1dd5475d342830c6647b9566fb359e6cd41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/9231442d0cb6742424beb8894e0f55c346b44791.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "ACHIEVEMENT_038",
+      "defaultvalue": 0,
+      "displayName": "霊薬公ドーターの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“薬師”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/177ef6b05f7b3a4c47cbed98d3e42be544ab6e9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/37de59ec62e692266b10b9096606b8d715d359d3.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "ACHIEVEMENT_039",
+      "defaultvalue": 0,
+      "displayName": "狩王女ドレファンドの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“狩人”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e1cb6aa604fa059a1fdd9bf98576655c96e775b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/4eff4fc11dcbf0199cd7699806fc1685f7f13cde.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "ACHIEVEMENT_040",
+      "defaultvalue": 0,
+      "displayName": "盗公子エベルの心得",
+      "hidden": 0,
+      "description": "バトルジョブ“盗賊”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2f8cc5729efbf7e8cd240826447e6b83be591433.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/95a8371acc677d7a7c64f58f92647e6e8d179a3e.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACHIEVEMENT_041",
+      "defaultvalue": 0,
+      "displayName": "魔剣士バロガーの心得",
+      "hidden": 0,
+      "description": "古のバトルジョブ“魔剣士”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/aa09fb918223c081f74106dc1a56835b1d24f207.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/30a1ce57422c7f66c33cbb43caadb660a9adc98a.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "ACHIEVEMENT_042",
+      "defaultvalue": 0,
+      "displayName": "星占師ステオーラの心得",
+      "hidden": 0,
+      "description": "古のバトルジョブ“星詠人”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/b26dff7a47c938d75396d3031f91abea6d5bc264.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/7b5e718e019d6f7a09dc680fcf68e18f55129537.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "ACHIEVEMENT_043",
+      "defaultvalue": 0,
+      "displayName": "豪武匠ウィンヒルドの心得",
+      "hidden": 0,
+      "description": "古のバトルジョブ“武芸家”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a2bc79a036edd057e3e12113bcdf0c35b69348d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/724b66d3068e2a601303efb3ba8b7f842166c619.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "ACHIEVEMENT_044",
+      "defaultvalue": 0,
+      "displayName": "魔大公ドライサングの心得",
+      "hidden": 0,
+      "description": "古のバトルジョブ“魔術師”を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f8b85a19b274cb77e04adc8a65414eacaed500a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/fe3e80e344acff57269d85bec6ce16c6934a32fc.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "ACHIEVEMENT_045",
+      "defaultvalue": 0,
+      "displayName": "聖火神エルフリックの導き",
+      "hidden": 0,
+      "description": "バトルジョブ“神官”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/c006c34a2734ce340a992cf55f2c7c3e24dbe778.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/416fdee27b613f4bed9bc25e5a144a279dffe974.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "ACHIEVEMENT_046",
+      "defaultvalue": 0,
+      "displayName": "碩学王アレファンの知識",
+      "hidden": 0,
+      "description": "バトルジョブ“学者”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/d87af8aac05d6c773c4b7ef0807a910601cf0790.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/d2016b3e25d3604a4305c742cd19af58b945ca32.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "ACHIEVEMENT_047",
+      "defaultvalue": 0,
+      "displayName": "紳商伯ビフェルガンの心眼",
+      "hidden": 0,
+      "description": "バトルジョブ“商人”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ea6c6c3cb6e60b7d5ea04be8a739141e41eca74b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f3dd28971f592295cbf80515af84a9587a0cfdb0.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACHIEVEMENT_048",
+      "defaultvalue": 0,
+      "displayName": "雷剣将ブランドの剛撃",
+      "hidden": 0,
+      "description": "バトルジョブ“剣士”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f79d2d13fb0bfb36772699e5184ff2e049403641.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/59805a6c9082c20f8e953871ea7402042035188b.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "ACHIEVEMENT_049",
+      "defaultvalue": 0,
+      "displayName": "舞踏姫シルティージの囁き",
+      "hidden": 0,
+      "description": "バトルジョブ“踊子”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2252c34b2cf921addde4d85f192bf2b325af11a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e83cf755dbb554c9b5330eca03040b9c27aadc41.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "ACHIEVEMENT_050",
+      "defaultvalue": 0,
+      "displayName": "霊薬公ドーターの恩恵",
+      "hidden": 0,
+      "description": "バトルジョブ“薬師”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3282f6c1373d249e8290051c9732a40fddf8b746.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/4dc6cb377c44e9f5b650078496867bf79b6dab23.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "ACHIEVEMENT_051",
+      "defaultvalue": 0,
+      "displayName": "狩王女ドレファンドの猛追",
+      "hidden": 0,
+      "description": "バトルジョブ“狩人”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/08fe172582ddedbfd2482ed3f6b3cdb6c2a8a7fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/fb46c1641cd82aaac8f0952fe0922bb863d34c33.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "ACHIEVEMENT_052",
+      "defaultvalue": 0,
+      "displayName": "盗公子エベルの鉤爪",
+      "hidden": 0,
+      "description": "バトルジョブ“盗賊”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/736e5ba31f4349b6bf2ec53b353e94549082c4b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f48332f555a76831295668df4f61b7e51209c5e3.jpg",
+      "percent": "29.8"
+    },
+    {
+      "name": "ACHIEVEMENT_053",
+      "defaultvalue": 0,
+      "displayName": "魔剣士バロガーの覇気",
+      "hidden": 0,
+      "description": "バトルジョブ“魔剣士”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2d8c52a7372210c2684e9bec6e84712786de7e0b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/1ce5fed5cd68890e198a3ed621cb4b002638bff4.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "ACHIEVEMENT_054",
+      "defaultvalue": 0,
+      "displayName": "星占師ステオーラの予言",
+      "hidden": 0,
+      "description": "バトルジョブ“星詠人”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/34192cbbc41ec3232d59370f32da4919b2bef243.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/c04d28ca5a98529df8f64e4c5f62ebc616daa4c5.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACHIEVEMENT_055",
+      "defaultvalue": 0,
+      "displayName": "豪武匠ウィンヒルドの咆哮",
+      "hidden": 0,
+      "description": "バトルジョブ“武芸家”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/bd9d73944059875d97fb341b8b24b6f7fa9b80fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e13b97374dc11bd6c3a140fab6071a127e4bf8bd.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "ACHIEVEMENT_056",
+      "defaultvalue": 0,
+      "displayName": "魔大公ドライサングの秘術",
+      "hidden": 0,
+      "description": "バトルジョブ“魔術師”の奥義を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/226cec398124866e27c00a0c38ee78e4526f3b34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/07cc53c54baef4306fed1476467fa797dc29f6f1.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "ACHIEVEMENT_057",
+      "defaultvalue": 0,
+      "displayName": "孤高の旅人",
+      "hidden": 0,
+      "description": "己の腕一本で道を切り拓いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/4beab69551e2c08062190069bfb9916d031efe26.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/443a6dcf2a9e14049d4dd8a75034a12fc3593144.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ACHIEVEMENT_058",
+      "defaultvalue": 0,
+      "displayName": "俊足の旅人",
+      "hidden": 0,
+      "description": "風のような素早さで旅を終えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/6d537933f253eea8e1f0a46284f9afce644d5fae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/308e25e7bf554851126441298da13159a642c1fe.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "ACHIEVEMENT_059",
+      "defaultvalue": 0,
+      "displayName": "旅路の果て",
+      "hidden": 0,
+      "description": "“黒呪帝ガルデラ”を倒し“フィニスの門”を再び封印した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/89e5be57fb4ca2692232fe098a03fa8231c6d7ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/b55dd3a0944c91f95e1db2d227bb96031b266f01.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVEMENT_060",
+      "defaultvalue": 0,
+      "displayName": "有意義な寄り道",
+      "hidden": 0,
+      "description": "大陸に住む人々の悩みを全て解決した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ce7d144d0fe807ade5b3143e7134274e121851de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/64b9ee1cc9e4dfc6dce8f20af92ac93b9259365e.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_061",
+      "defaultvalue": 0,
+      "displayName": "オルステラマスター",
+      "hidden": 0,
+      "description": "地図に描かれたすべての土地を旅した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/9438230ecee4ab100b47e7d7f71288e8cf1348d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/aa36b621aca0f17be431081cec609c2008a17d37.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACHIEVEMENT_062",
+      "defaultvalue": 0,
+      "displayName": "アビリティマスター",
+      "hidden": 0,
+      "description": "全ての“アビリティ”を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/17d2e75c34ce259a9b54d636c4a1167c5c5d9c15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/19ea97f9fa8f71ed28aba90c7553a1eba153c1e5.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "ACHIEVEMENT_063",
+      "defaultvalue": 0,
+      "displayName": "サポートアビリティマスター",
+      "hidden": 0,
+      "description": "全ての“サポートアビリティ”を習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/0e2cc33e42dbb4f66565278bac62bde838ec8881.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/cb343c217aba366905f932fa43a5362b67ad1539.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ACHIEVEMENT_064",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "全ての“宝箱”の中身を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3ea0ee9c0da14b5433ca500085f09421d4509b79.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/37a2e0fa8c96f9e7751cd48b4963bd5a0e90535a.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_065",
+      "defaultvalue": 0,
+      "displayName": "抜け目のない旅人",
+      "hidden": 0,
+      "description": "隠されたアイテムを全て手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/37da983e28a0ea3e1c0168ef1c2220e35ebc2325.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/20fa8c80c9bcbf41aee8418e5a96e100ef7128f9.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "ACHIEVEMENT_066",
+      "defaultvalue": 0,
+      "displayName": "戦略家",
+      "hidden": 0,
+      "description": "全ての敵の“弱点”を暴いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/644f4f88b78220ec8bec00550cc915e3feafbb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2b2775cc138c24565c81678849b72ae2fc398bff.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_067",
+      "defaultvalue": 0,
+      "displayName": "コレクター",
+      "hidden": 0,
+      "description": "全てのアイテムを手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/c357e20675cc784d2fc1cbc0aed974789cb4fbac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/085da189a0d088de34af831f254e0fb68d84a7ad.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACHIEVEMENT_068",
+      "defaultvalue": 0,
+      "displayName": "最強の旅人",
+      "hidden": 0,
+      "description": "ダメージの最高値を叩き出した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2d7dfb0e88ce3f3cc0d35373cd3f122fd044c49f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/de159e99f3f7d9a4e60b93288ccc4e182efaa8ee.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACHIEVEMENT_069",
+      "defaultvalue": 0,
+      "displayName": "八万長者",
+      "hidden": 0,
+      "description": "総獲得リーフが80,000リーフに達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/6dcf309c7db783d741d5b4d0b18a22b7e1690ccc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a5d62b247cd0662ea88b57401846e3fe7923e071.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "ACHIEVEMENT_070",
+      "defaultvalue": 0,
+      "displayName": "億万長者",
+      "hidden": 0,
+      "description": "総獲得リーフが1,000,000リーフに達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/7e89c45a3010a4ff6efc9690a9bc21b0f5beb0e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/20f101e4d5c928cfdea028d29dec9402a304e285.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "ACHIEVEMENT_071",
+      "defaultvalue": 0,
+      "displayName": "賢明な旅人",
+      "hidden": 0,
+      "description": "初めてバトルから逃走した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/63bb535714430b38cb33a943b92f4a9cd9aae5fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/513837e85a56886e9b6a1f3ea5257cea0b338ac3.jpg",
+      "percent": "65.0"
+    },
+    {
+      "name": "ACHIEVEMENT_072",
+      "defaultvalue": 0,
+      "displayName": "バトルの新人",
+      "hidden": 0,
+      "description": "バトル回数が10回に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/62cd07b48f6e4f909cb72d997f94d2ed863c7631.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/b39cffba4367c72e86c0d51d49e27f5653f45336.jpg",
+      "percent": "81.8"
+    },
+    {
+      "name": "ACHIEVEMENT_073",
+      "defaultvalue": 0,
+      "displayName": "バトルの名人",
+      "hidden": 0,
+      "description": "バトル回数が100回に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3df8e67c7caf58aac28c6ecb869ffe5536854492.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/4f71e148c9b8d122a5fad004a8f4dd126543c48c.jpg",
+      "percent": "54.6"
+    },
+    {
+      "name": "ACHIEVEMENT_074",
+      "defaultvalue": 0,
+      "displayName": "バトルの達人",
+      "hidden": 0,
+      "description": "バトル回数が200回に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/593610d3dc357eb57acd06c3e6289908728193fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e8b26e2cb6d836d8b20c1a58be1a9086fadd32f4.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "ACHIEVEMENT_075",
+      "defaultvalue": 0,
+      "displayName": "ブーストマスター",
+      "hidden": 0,
+      "description": "バトルで初めてLv.4のブーストを使った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a98891c58785559aea7142a8c7c9962237f21272.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/c4753a79d17e7c628df5d2096d5c82eb81665352.jpg",
+      "percent": "78.4"
+    },
+    {
+      "name": "ACHIEVEMENT_076",
+      "defaultvalue": 0,
+      "displayName": "駆出の旅人",
+      "hidden": 0,
+      "description": "プレイ時間が10時間を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/5e92cf0746527d9156a1225ce3c46896b1dfc22c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e655d8301bbbe0e4352eb0f10181ab6274369436.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "ACHIEVEMENT_077",
+      "defaultvalue": 0,
+      "displayName": "堅実な旅人",
+      "hidden": 0,
+      "description": "プレイ時間が50時間を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/bc51b02b9f93b7abdc724d72f128197416e89dbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/c306061b5bff40106540b4fbd12c4aa62ad3ed60.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "ACHIEVEMENT_078",
+      "defaultvalue": 0,
+      "displayName": "高名な旅人",
+      "hidden": 0,
+      "description": "プレイ時間が100時間を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/9abb4299ec92d24e7601b34369c2a879acd97c06.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/aa0be9e24016907ca5bde4bb542a2be45fbad4db.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACHIEVEMENT_079",
+      "defaultvalue": 0,
+      "displayName": "稽古",
+      "hidden": 0,
+      "description": "コブルストンの全住人と「試合」をし気絶させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/dd8064abe5bdc0f20da8052248be32ade82b391d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/028b82805ce069a8fb45a676e32d355c2af46169.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVEMENT_080",
+      "defaultvalue": 0,
+      "displayName": "導く旅人",
+      "hidden": 0,
+      "description": "初めて“導く”ことができた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a430f4900894ba010c4589b650d65559bcb469ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/3bd8e1239d96f83d2e9a60482cce24835b6be988.jpg",
+      "percent": "61.6"
+    },
+    {
+      "name": "ACHIEVEMENT_081",
+      "defaultvalue": 0,
+      "displayName": "探る旅人",
+      "hidden": 0,
+      "description": "初めて情報を“探る”ことができた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/ef88dac7f56f28164f847e13aab39a106eae035a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/fde5a090509580efa8114ac049e16c5074d4260b.jpg",
+      "percent": "62.4"
+    },
+    {
+      "name": "ACHIEVEMENT_082",
+      "defaultvalue": 0,
+      "displayName": "買取る旅人",
+      "hidden": 0,
+      "description": "初めて持ち物を“買取る”ことができた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/95ebaad35efadc4617d6e7981d8a9bb69a3f8736.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/825b6b0724c1a17baaf24a92213dae2a63fd5e26.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "ACHIEVEMENT_083",
+      "defaultvalue": 0,
+      "displayName": "試合する旅人",
+      "hidden": 0,
+      "description": "初めて“試合”を挑んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/2d28a5b4403133bec1e09817b9c7fe95137e385e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/fceede0ab9874b98cef6346ce142f05f0ab195df.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "ACHIEVEMENT_084",
+      "defaultvalue": 0,
+      "displayName": "誘惑する旅人",
+      "hidden": 0,
+      "description": "初めて“誘惑”することができた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/0b4756e0942bf6d80945b629720263911140497b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/9f77882ebdac360ccd40c0dc46ff0ac98b7a5a0f.jpg",
+      "percent": "57.2"
+    },
+    {
+      "name": "ACHIEVEMENT_085",
+      "defaultvalue": 0,
+      "displayName": "聞き出す旅人",
+      "hidden": 0,
+      "description": "初めて相手の情報を“聞き出す”ことができた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/f316ec85d277bfd7ffb8c7af85505a13e21fe1a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/dd62a8d8d44ebc1beadf32f87a3e1de9d3eb0336.jpg",
+      "percent": "55.2"
+    },
+    {
+      "name": "ACHIEVEMENT_086",
+      "defaultvalue": 0,
+      "displayName": "盗む旅人",
+      "hidden": 0,
+      "description": "初めて持ち物を“盗む”ことができた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/e1897d5f7697cb758eb4da5a8fbb7127353d5a94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/77d692d63e75dfe7a3478d4d36b4fe6383fd6574.jpg",
+      "percent": "62.1"
+    },
+    {
+      "name": "ACHIEVEMENT_087",
+      "defaultvalue": 0,
+      "displayName": "けしかける旅人",
+      "hidden": 0,
+      "description": "初めて魔物を“けしかける”ことができた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/d5cbcbce3684bdc2538c5a93e462201b57bd9080.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/921570/a2a7a2be417d26903a6e6e13485fa3ad63571827.jpg",
+      "percent": "61.7"
+    }
+  ]
+}

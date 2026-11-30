@@ -1,0 +1,528 @@
+{
+  "appid": 726950,
+  "wiki": "black-rose-valkyrie",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "DBI_TRP_001",
+      "defaultvalue": 0,
+      "displayName": "ビギナーズラック",
+      "hidden": 0,
+      "description": "初めてキメラを撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "61.6"
+    },
+    {
+      "name": "DBI_TRP_002",
+      "defaultvalue": 0,
+      "displayName": "強化完了！",
+      "hidden": 0,
+      "description": "初めてイグニッションを使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "DBI_TRP_003",
+      "defaultvalue": 0,
+      "displayName": "限界突破！",
+      "hidden": 0,
+      "description": "始めてオーバードライブを使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "DBI_TRP_004",
+      "defaultvalue": 0,
+      "displayName": "【カナサキ北西部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第一次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "DBI_TRP_005",
+      "defaultvalue": 0,
+      "displayName": "【カナサキ中央部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第二次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "DBI_TRP_006",
+      "defaultvalue": 0,
+      "displayName": "【センキョウ西部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第三次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "DBI_TRP_007",
+      "defaultvalue": 0,
+      "displayName": "【カナサキ-サイケイ】掃討完了！",
+      "hidden": 0,
+      "description": "第四次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "DBI_TRP_008",
+      "defaultvalue": 0,
+      "displayName": "【ジョウシン北部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第六次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "DBI_TRP_009",
+      "defaultvalue": 0,
+      "displayName": "【キョウエツ南部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第七次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "DBI_TRP_010",
+      "defaultvalue": 0,
+      "displayName": "【サイケイ北部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第八次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "DBI_TRP_011",
+      "defaultvalue": 0,
+      "displayName": "【カミサカ北西部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第十次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "DBI_TRP_012",
+      "defaultvalue": 0,
+      "displayName": "【サイケイ中央部】キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第十一次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "DBI_TRP_013",
+      "defaultvalue": 0,
+      "displayName": "強化キメラ掃討完了！",
+      "hidden": 0,
+      "description": "第十二～十五次掃討作戦で、キメラを完全に掃討した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "DBI_TRP_014",
+      "defaultvalue": 0,
+      "displayName": "【強化ヨルムンガンド】討伐完了！",
+      "hidden": 0,
+      "description": "第三次夜戦討伐任務で、ヨルムンガンドを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "DBI_TRP_015",
+      "defaultvalue": 0,
+      "displayName": "【バラキート】討伐完了！",
+      "hidden": 0,
+      "description": "第一次危険生物掃討作戦で、バラキートを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "DBI_TRP_016",
+      "defaultvalue": 0,
+      "displayName": "【バルトカイザー】討伐完了！",
+      "hidden": 0,
+      "description": "第二次危険生物掃討作戦で、バルトカイザーを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "DBI_TRP_017",
+      "defaultvalue": 0,
+      "displayName": "【アノマシャドウ】討伐完了！",
+      "hidden": 0,
+      "description": "第三次危険生物掃討作戦で、アノマシャドウを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "DBI_TRP_018",
+      "defaultvalue": 0,
+      "displayName": "【シャドウライズカイザー】討伐完了！",
+      "hidden": 0,
+      "description": "第四次危険生物掃討作戦で、シャドウライズカイザーを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "DBI_TRP_019",
+      "defaultvalue": 0,
+      "displayName": "【イグニスドラゴン】討伐完了！",
+      "hidden": 0,
+      "description": "第九次制圧任務で、イグニスドラゴンを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "DBI_TRP_020",
+      "defaultvalue": 0,
+      "displayName": "【ギガントアーマー】討伐完了！",
+      "hidden": 0,
+      "description": "第五次危険生物掃討作戦で、ギガントアーマーを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "DBI_TRP_021",
+      "defaultvalue": 0,
+      "displayName": "【キマイラ・アニマ】討伐完了！",
+      "hidden": 0,
+      "description": "第六次危険生物掃討作戦で、キマイラ・アニマを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "DBI_TRP_022",
+      "defaultvalue": 0,
+      "displayName": "【ブロウブルブラム】討伐完了！",
+      "hidden": 0,
+      "description": "第七次危険生物掃討作戦で、ブロウブルブラムを討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "DBI_TRP_023",
+      "defaultvalue": 0,
+      "displayName": "キメラブレイカー",
+      "hidden": 0,
+      "description": "キメラを100体撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "DBI_TRP_024",
+      "defaultvalue": 0,
+      "displayName": "キメラスレイヤー",
+      "hidden": 0,
+      "description": "キメラを1000体撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/605ff20fb6b09d986e8c11b696c95efb144dc97a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "DBI_TRP_025",
+      "defaultvalue": 0,
+      "displayName": "キメラバスター",
+      "hidden": 0,
+      "description": "キメラを10000体撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "DBI_TRP_026",
+      "defaultvalue": 0,
+      "displayName": "怪力部隊！",
+      "hidden": 0,
+      "description": "戦闘で与えたダメージが10000を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/605ff20fb6b09d986e8c11b696c95efb144dc97a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "36.5"
+    },
+    {
+      "name": "DBI_TRP_027",
+      "defaultvalue": 0,
+      "displayName": "剛腕部隊！",
+      "hidden": 0,
+      "description": "戦闘で与えたダメージが100000を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "DBI_TRP_028",
+      "defaultvalue": 0,
+      "displayName": "フォースレイン",
+      "hidden": 0,
+      "description": "戦闘でのHIT数が100を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "DBI_TRP_029",
+      "defaultvalue": 0,
+      "displayName": "フォースストーム",
+      "hidden": 0,
+      "description": "戦闘でのHIT数が200を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "DBI_TRP_030",
+      "defaultvalue": 0,
+      "displayName": "ハイドアタッカー",
+      "hidden": 0,
+      "description": "初めてサイドアタックを使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "DBI_TRP_031",
+      "defaultvalue": 0,
+      "displayName": "ハイドブレイカー",
+      "hidden": 0,
+      "description": "サイドアタック使用回数が100回を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "DBI_TRP_032",
+      "defaultvalue": 0,
+      "displayName": "後衛総攻撃！",
+      "hidden": 0,
+      "description": "初めてアディショナルアタックを使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "DBI_TRP_033",
+      "defaultvalue": 0,
+      "displayName": "後衛総出撃！",
+      "hidden": 0,
+      "description": "アディショナルアタック使用回数が100回を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "DBI_TRP_034",
+      "defaultvalue": 0,
+      "displayName": "連携兵術",
+      "hidden": 0,
+      "description": "初めて連携攻撃を使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "DBI_TRP_035",
+      "defaultvalue": 0,
+      "displayName": "連携兵術百式",
+      "hidden": 0,
+      "description": "連携攻撃を100回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "DBI_TRP_036",
+      "defaultvalue": 0,
+      "displayName": "連携防御",
+      "hidden": 0,
+      "description": "初めてサポート防御を使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "DBI_TRP_037",
+      "defaultvalue": 0,
+      "displayName": "連携完全防御",
+      "hidden": 0,
+      "description": "サポート防御を50回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "DBI_TRP_038",
+      "defaultvalue": 0,
+      "displayName": "必殺！",
+      "hidden": 0,
+      "description": "初めて必殺技を使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "DBI_TRP_039",
+      "defaultvalue": 0,
+      "displayName": "必殺百錬！",
+      "hidden": 0,
+      "description": "必殺技を100回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/605ff20fb6b09d986e8c11b696c95efb144dc97a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "DBI_TRP_040",
+      "defaultvalue": 0,
+      "displayName": "フォーメーション！",
+      "hidden": 0,
+      "description": "初めてフォーメーションを変更した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "DBI_TRP_041",
+      "defaultvalue": 0,
+      "displayName": "癒しの時",
+      "hidden": 0,
+      "description": "初めて治療室を利用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "DBI_TRP_042",
+      "defaultvalue": 0,
+      "displayName": "リクリエイション！",
+      "hidden": 0,
+      "description": "初めてユニフォームを補修した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "DBI_TRP_043",
+      "defaultvalue": 0,
+      "displayName": "T・C・Sエンジニア",
+      "hidden": 0,
+      "description": "初めて改造パーツを開発した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "DBI_TRP_044",
+      "defaultvalue": 0,
+      "displayName": "T・C・Sギーグ",
+      "hidden": 0,
+      "description": "改造パーツの開発を100回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "DBI_TRP_045",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア",
+      "hidden": 0,
+      "description": "ゲームをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/d1f0524aea41501b0f047a19d35713e5108df2d2.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "DBI_TRP_046",
+      "defaultvalue": 0,
+      "displayName": "豪傑部隊！",
+      "hidden": 0,
+      "description": "戦闘で与えたダメージが500000を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "DBI_TRP_047",
+      "defaultvalue": 0,
+      "displayName": "フォーステンペスト",
+      "hidden": 0,
+      "description": "戦闘でのHIT数が300を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "DBI_TRP_048",
+      "defaultvalue": 0,
+      "displayName": "ユニフォームマスター",
+      "hidden": 0,
+      "description": "いずれかのユニフォームを最大まで強化した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/aa7923192b0681396d0e5daf202af320503d3d84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "DBI_TRP_049",
+      "defaultvalue": 0,
+      "displayName": "T・C・S熟練者",
+      "hidden": 0,
+      "description": "いずれかのT・C・SをLv30まで強化した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "DBI_TRP_050",
+      "defaultvalue": 0,
+      "displayName": "スキルマスター",
+      "hidden": 0,
+      "description": "いずれかのステータスを999にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/91ff7cd7b2499e2007328876ee02d2bff001aedb.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "DBI_TRP_051",
+      "defaultvalue": 0,
+      "displayName": "完全なる救世主",
+      "hidden": 0,
+      "description": "難易度「Very Hard」でTrue Endを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/f1790010e3689362de51ca3ea9f986e2f7fd9288.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/f1790010e3689362de51ca3ea9f986e2f7fd9288.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "DBI_TRP_052",
+      "defaultvalue": 0,
+      "displayName": "最終任務達成！",
+      "hidden": 0,
+      "description": "第八次危険生物掃討作戦をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/f1790010e3689362de51ca3ea9f986e2f7fd9288.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/726950/f1790010e3689362de51ca3ea9f986e2f7fd9288.jpg",
+      "percent": "3.0"
+    }
+  ]
+}

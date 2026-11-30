@@ -1,0 +1,513 @@
+{
+  "appid": 1627720,
+  "wiki": "liesofp",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "LOP_102",
+      "defaultvalue": 0,
+      "displayName": "Real boy : They all lived happily ever after",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/cd7f8727982c85c7e101ff802eda5c4e75cc1742.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/492687aed53ea01cfe9f6d2e71b11d6a5652aa72.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "LOP_103",
+      "defaultvalue": 0,
+      "displayName": "Free from the puppet string",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8172e06c0923d848398ae0802f43692a491a7c31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/492687aed53ea01cfe9f6d2e71b11d6a5652aa72.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "LOP_104",
+      "defaultvalue": 0,
+      "displayName": "Rise of P",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/cfddf5a5ae3b7f0d1050ace45245af746ff39225.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/492687aed53ea01cfe9f6d2e71b11d6a5652aa72.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "LOP_105",
+      "defaultvalue": 0,
+      "displayName": "最初の人形",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/af6cbbbed22213d1e59bee376650f213d0d055ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "LOP_106",
+      "defaultvalue": 0,
+      "displayName": "最強の通常武器",
+      "hidden": 0,
+      "description": "通常武器を最大レベルまで強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/d4891d8642a90f399a711625d04bf7e24e6ab684.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "LOP_107",
+      "defaultvalue": 0,
+      "displayName": "最強の特殊武器",
+      "hidden": 0,
+      "description": "特殊武器を最大レベルまで強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/3d8a4d8884b44bd57287ef20528c3944072612ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "LOP_108",
+      "defaultvalue": 0,
+      "displayName": "最強のリージョンアーム",
+      "hidden": 0,
+      "description": "リージョンアームを最大レベルまで強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8dc4a03156738b820dacfeff7f025f3908b4e85b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "LOP_109",
+      "defaultvalue": 0,
+      "displayName": "極限のポテンシャル",
+      "hidden": 0,
+      "description": "P機関をフェーズ5まで解放させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/a9ea6a11b6f4d99951e6c5a3326f62feab3683e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "LOP_110",
+      "defaultvalue": 0,
+      "displayName": "クラットのピアニスト",
+      "hidden": 0,
+      "description": "ホテル・クラットのピアノで完璧な演奏を披露する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/7d699e23e3196cf4bc2bcfa4347476e160b841f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "LOP_111",
+      "defaultvalue": 0,
+      "displayName": "リージョンアームコレクター",
+      "hidden": 0,
+      "description": "すべてのリージョンアームを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/dd1fab12005858c4f6f9002d9f539b273de933f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "LOP_112",
+      "defaultvalue": 0,
+      "displayName": "特殊武器コレクター",
+      "hidden": 0,
+      "description": "すべての特殊武器を集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/7adc0733dcb7a2c3c330f059eee7dc1101ed2844.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "LOP_113",
+      "defaultvalue": 0,
+      "displayName": "通常武器コレクター",
+      "hidden": 0,
+      "description": "すべての通常武器を集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/44406ff758af335041f7837d7f02ce0e946677f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "LOP_114",
+      "defaultvalue": 0,
+      "displayName": "黄金の旋律",
+      "hidden": 0,
+      "description": "すべてのレコードを集めて再生する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/00766cad48180f3281174ef7284b86e18b8261f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "LOP_115",
+      "defaultvalue": 0,
+      "displayName": "感情について学ぶ",
+      "hidden": 0,
+      "description": "すべてのジェスチャーを学ぶ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/dfc5b03de8383826bf2df2f02567fd8da391a551.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "LOP_116",
+      "defaultvalue": 0,
+      "displayName": "ベテラン探検家",
+      "hidden": 0,
+      "description": "すべての暗号器を解読し、報酬を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/be60912b432216a789f1790884a02a4a94c0eeb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "LOP_117",
+      "defaultvalue": 0,
+      "displayName": "なぞなぞ終了",
+      "hidden": 0,
+      "description": "すべての三位一体の聖域を発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/0c21d7a92bc45e8ceaff660f7ad15176a257453b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "LOP_118",
+      "defaultvalue": 0,
+      "displayName": "最初の嘘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8ef6e6adaef4fb36d09f4c7b86a98b8573b41ce7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "87.4"
+    },
+    {
+      "name": "LOP_119",
+      "defaultvalue": 0,
+      "displayName": "スターゲイザーの導き",
+      "hidden": 0,
+      "description": "スターゲイザーを修復する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/aeca6faa0ac1c7fd9390bbceca7ba5e589ef463a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "95.2"
+    },
+    {
+      "name": "LOP_120",
+      "defaultvalue": 0,
+      "displayName": "可能性の追求",
+      "hidden": 0,
+      "description": "武器の調合を試みる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/ff343db9c747eaf71a82eeeeca34c64041edfb44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "64.5"
+    },
+    {
+      "name": "LOP_121",
+      "defaultvalue": 0,
+      "displayName": "究極のディフェンス",
+      "hidden": 0,
+      "description": "ジャストガードで敵の武器を破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/cc4d99a1d8a40e325fb965ab3f81d1f0d184719b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "81.5"
+    },
+    {
+      "name": "LOP_122",
+      "defaultvalue": 0,
+      "displayName": "致命的な一撃",
+      "hidden": 0,
+      "description": "致命攻撃を成功させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/861a49e43a6b3138b387586c7ce4fb088a5f1402.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "96.0"
+    },
+    {
+      "name": "LOP_123",
+      "defaultvalue": 0,
+      "displayName": "バスタードとスイーパー",
+      "hidden": 0,
+      "description": "ストーカーズを殺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8cc063a0b3fe916286a4689047cf0bee15c5d8f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "77.2"
+    },
+    {
+      "name": "LOP_124",
+      "defaultvalue": 0,
+      "displayName": "パレードマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/c7203addcfc32f3494c4be9b1b10d89544ed2fea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "87.7"
+    },
+    {
+      "name": "LOP_125",
+      "defaultvalue": 0,
+      "displayName": "スクラップ警備員",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/68eb0908c0a53667cd6ba8266d4dae118dda3331.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "75.5"
+    },
+    {
+      "name": "LOP_126",
+      "defaultvalue": 0,
+      "displayName": "王の炎",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/c8b924da784b045180d28e076dd2627ecd7af79f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "68.3"
+    },
+    {
+      "name": "LOP_127",
+      "defaultvalue": 0,
+      "displayName": "堕落した大司教",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/b30d29dd1431bf85e93eff0cb392946bcbd4e747.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "LOP_128",
+      "defaultvalue": 0,
+      "displayName": "持ち越された勝負",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/c3c9d92c566b2cd9ca0328f2d859cd2293cda3b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "59.4"
+    },
+    {
+      "name": "LOP_129",
+      "defaultvalue": 0,
+      "displayName": "人形の王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/46a71edaa61a33aef3808d20c58c859a79209a4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "55.0"
+    },
+    {
+      "name": "LOP_130",
+      "defaultvalue": 0,
+      "displayName": "進化の王者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/1579aec5ced2de6f8b8c0d9988d8bd325679b048.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "52.3"
+    },
+    {
+      "name": "LOP_131",
+      "defaultvalue": 0,
+      "displayName": "人形喰らいのグリーンモンスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/b05953f12c089c9569e437280e13f8e7152c5966.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "49.6"
+    },
+    {
+      "name": "LOP_132",
+      "defaultvalue": 0,
+      "displayName": "汚されたパレードマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/ac19424293594469fec500f552dddd4c8bb7c906.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "LOP_133",
+      "defaultvalue": 0,
+      "displayName": "黒の復讐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/3f74ddfe528b69b6df10c76cfeed7687b030c243.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "LOP_134",
+      "defaultvalue": 0,
+      "displayName": "完成されし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/51a293e81f837a55358e622892f3a7e5008068fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "LOP_135",
+      "defaultvalue": 0,
+      "displayName": "目覚めた神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6bc0a6b06da86123f5a43e4e79c350856ce770fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "LOP_136",
+      "defaultvalue": 0,
+      "displayName": "金に輝く実を結ぶ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/ddb2ef37f57e0ccbca892498b2242d23cc5adbfc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "LOP_137",
+      "defaultvalue": 0,
+      "displayName": "裂け目の向こうから",
+      "hidden": 0,
+      "description": "次元の蝶を全種類殺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/47a41d211e3f17c1a97c42368f68f582a27ccd14.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "54.2"
+    },
+    {
+      "name": "LOP_138",
+      "defaultvalue": 0,
+      "displayName": "貴公子の物語",
+      "hidden": 0,
+      "description": "ベニーニの物語を最後まで確認する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/0dc3f66dbb6ab901b5e05399c12b9234ea396036.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "LOP_139",
+      "defaultvalue": 0,
+      "displayName": "上品な老婦人の物語",
+      "hidden": 0,
+      "description": "アントニアの物語を最後まで確認する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/ed15427796bc6539021abb82617070a26df687f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "LOP_140",
+      "defaultvalue": 0,
+      "displayName": "夢を見た者の物語",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/a8729d226a7f05c79a83ce400c9b60a90c7f1480.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "LOP_141",
+      "defaultvalue": 0,
+      "displayName": "ある父親の物語",
+      "hidden": 0,
+      "description": "ゼペットの物語を最後まで確認する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/c1de01f6812455e26a88b026265fe76ef14db288.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "LOP_142",
+      "defaultvalue": 0,
+      "displayName": "異国の少女の物語",
+      "hidden": 0,
+      "description": "ユージェニーの物語を最後まで確認する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/b4fc4063e8e75c2f4e05f502682c528803876da3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "LOP_143",
+      "defaultvalue": 0,
+      "displayName": "青いチョウの物語",
+      "hidden": 0,
+      "description": "ソフィアの物語を最後まで確認する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/059be932c20fa1264ff9d00b68ba30f6cafc9dbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "LOP_144",
+      "defaultvalue": 0,
+      "displayName": "The Rose's Memory",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/cbf211002c4d463af0a3cf3ce7690bb6ac33e63c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "LOP_145",
+      "defaultvalue": 0,
+      "displayName": "繋がる意思",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/cebab10844a39608bb2a857f2437f4d1fd4803bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6f2c4f6b43304ba5934a36494b82bc9a4392a162.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "LOP_146",
+      "defaultvalue": 0,
+      "displayName": "真の戦闘装備コレクター",
+      "hidden": 0,
+      "description": "忘れられた時間の中のすべての武器とリージョンアームを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/240ec35bdcbda64c27a75bf69272446e2e707c5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "LOP_147",
+      "defaultvalue": 0,
+      "displayName": "無限の可能性、その先へ",
+      "hidden": 0,
+      "description": "P機関の能力をさらに強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/d83523c6ab1e2e47f819d159b4025f26aafa044e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "LOP_148",
+      "defaultvalue": 0,
+      "displayName": "思い出の旋律",
+      "hidden": 0,
+      "description": "忘れられた時間の中のすべてのレコードを集め、再生する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/434f02c44b6955dc8a1e3fa3b97bc1f4bbc03898.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "LOP_149",
+      "defaultvalue": 0,
+      "displayName": "人間について学ぶ",
+      "hidden": 0,
+      "description": "忘れられた時間の中のすべてのジェスチャーを学ぶ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/45acadbd2599ac140e620a1959e06133d5b2e55b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "LOP_150",
+      "defaultvalue": 0,
+      "displayName": "黒い秘密のトラッカー",
+      "hidden": 0,
+      "description": "すべての機械式暗号機に隠された手がかりを解読し、報酬を回収する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/6cf9301f2329efb08407bd5354b807215c9d8cb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "LOP_151",
+      "defaultvalue": 0,
+      "displayName": "死の傀儡師",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/c8468c0178f471a9db757c54c97f9960ab192b88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "LOP_152",
+      "defaultvalue": 0,
+      "displayName": "悲しみに囚われた守護者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/2b2ee507888c6e62719b2e4f5339ba2a2216ff9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "LOP_153",
+      "defaultvalue": 0,
+      "displayName": "血の芸術家",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/5253c68e3249bf534b7e44f9dd42a180e790baa5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "LOP_154",
+      "defaultvalue": 0,
+      "displayName": "名誉と復讐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/a6697f96d11e941ee1e7b9a405c8c72a16d81d81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1627720/8c617bdb98c6ccd7d07a89c17a814d9a23998c88.jpg",
+      "percent": "17.3"
+    }
+  ]
+}

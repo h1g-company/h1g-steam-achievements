@@ -1,0 +1,408 @@
+{
+  "appid": 1356670,
+  "wiki": "sakuna",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "GameClear",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア",
+      "hidden": 0,
+      "description": "ゲームをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/c9b76c773afc458b3e14731c4801a8da437e7d2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/494bc2a32af1029742276bea20143019a62c9732.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "TravelMax",
+      "defaultvalue": 0,
+      "displayName": "ヒノエ島開拓記",
+      "hidden": 0,
+      "description": "総合探索度が最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/0ab24bc8f4b3c92505289ae1a97e8681ce02a3ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/59ad317369ed2157afed5a34aaa9d082bc73e256.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "BigDamage",
+      "defaultvalue": 0,
+      "displayName": "力こそパワー",
+      "hidden": 0,
+      "description": "一撃で10000以上のダメージを叩き出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "Strike",
+      "defaultvalue": 0,
+      "displayName": "一掃",
+      "hidden": 0,
+      "description": "衝突を一気に5体の敵にぶつけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "65.5"
+    },
+    {
+      "name": "StrikeComboA",
+      "defaultvalue": 0,
+      "displayName": "ホームラン王",
+      "hidden": 0,
+      "description": "三連衝突を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "StrikeComboB",
+      "defaultvalue": 0,
+      "displayName": "ホームラン神",
+      "hidden": 0,
+      "description": "五連衝突を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/35947986bcfb7fe4054eea777352db122351045e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/ac3ee9ce864734acd7a7152bb10ab7525d6bf986.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "HagoromoTurn",
+      "defaultvalue": 0,
+      "displayName": "夢幻の舞",
+      "hidden": 0,
+      "description": "羽衣で100回敵の後ろへ回り込んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "65.2"
+    },
+    {
+      "name": "AerialHagoromo",
+      "defaultvalue": 0,
+      "displayName": "天空の舞",
+      "hidden": 0,
+      "description": "空中コンボ中に2回羽衣で敵の後ろへ回り込んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "79.9"
+    },
+    {
+      "name": "HeavyDebuff",
+      "defaultvalue": 0,
+      "displayName": "駄目押し",
+      "hidden": 0,
+      "description": "羽衣技の弱体化を多重に掛けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "Parry",
+      "defaultvalue": 0,
+      "displayName": "鉄壁の構え",
+      "hidden": 0,
+      "description": "弾きを30回成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "51.1"
+    },
+    {
+      "name": "SkillXpMaster",
+      "defaultvalue": 0,
+      "displayName": "技の極み",
+      "hidden": 0,
+      "description": "いずれかの武技熟練度を最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "ManyHarvest",
+      "defaultvalue": 0,
+      "displayName": "豪農",
+      "hidden": 0,
+      "description": "500以上の米を一度に収穫した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "KineusuHakumai",
+      "defaultvalue": 0,
+      "displayName": "お米のありがたみ",
+      "hidden": 0,
+      "description": "杵臼で白米を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/17eb1aa4b87b409b5fff16fe71168a9e83e8f6f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/ac3ee9ce864734acd7a7152bb10ab7525d6bf986.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "SuperManure",
+      "defaultvalue": 0,
+      "displayName": "闇鍋",
+      "hidden": 0,
+      "description": "100個以上の素材を投入した肥料を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "IneYield",
+      "defaultvalue": 0,
+      "displayName": "多収米生産者",
+      "hidden": 0,
+      "description": "基準よりも『量』を大きく上げて収穫した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/17eb1aa4b87b409b5fff16fe71168a9e83e8f6f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/3077d58bad38c7059314fcb9b4fab5c9f953c60e.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "IneTSH",
+      "defaultvalue": 0,
+      "displayName": "低アミロース米生産者",
+      "hidden": 0,
+      "description": "基準よりも『味粘硬』を大きく上げて収穫した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/35947986bcfb7fe4054eea777352db122351045e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/3077d58bad38c7059314fcb9b4fab5c9f953c60e.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "IneAesthetic",
+      "defaultvalue": 0,
+      "displayName": "美麗米生産者",
+      "hidden": 0,
+      "description": "基準よりも『美』を大きく上げて収穫した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/35947986bcfb7fe4054eea777352db122351045e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/ac3ee9ce864734acd7a7152bb10ab7525d6bf986.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "IneAroma",
+      "defaultvalue": 0,
+      "displayName": "香り米生産者",
+      "hidden": 0,
+      "description": "基準よりも『香』を大きく上げて収穫した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/17eb1aa4b87b409b5fff16fe71168a9e83e8f6f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/3077d58bad38c7059314fcb9b4fab5c9f953c60e.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "IneLevel",
+      "defaultvalue": 0,
+      "displayName": "豊穣神",
+      "hidden": 0,
+      "description": "稲の強さが格50に到達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/c9b76c773afc458b3e14731c4801a8da437e7d2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/59ad317369ed2157afed5a34aaa9d082bc73e256.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "PrayAll",
+      "defaultvalue": 0,
+      "displayName": "祈祷師",
+      "hidden": 0,
+      "description": "全ての祈祷を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "HeishoAll",
+      "defaultvalue": 0,
+      "displayName": "武火命からの手向け",
+      "hidden": 0,
+      "description": "全ての兵書を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "NoushoAll",
+      "defaultvalue": 0,
+      "displayName": "豊花比売からの贈り物",
+      "hidden": 0,
+      "description": "全ての農書を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "EnchantUnlock",
+      "defaultvalue": 0,
+      "displayName": "熟練",
+      "hidden": 0,
+      "description": "真価を30回解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "25.6"
+    },
+    {
+      "name": "Kaji",
+      "defaultvalue": 0,
+      "displayName": "鍛冶師",
+      "hidden": 0,
+      "description": "鍛冶で20種類の農具を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "Hataori",
+      "defaultvalue": 0,
+      "displayName": "機織りの匠",
+      "hidden": 0,
+      "description": "機織りで10種類の衣や笠を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "Collecting",
+      "defaultvalue": 0,
+      "displayName": "資源王",
+      "hidden": 0,
+      "description": "全ての採集地で採集した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "Cooking",
+      "defaultvalue": 0,
+      "displayName": "料理名人",
+      "hidden": 0,
+      "description": "料理を50種類食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "DinnerRice",
+      "defaultvalue": 0,
+      "displayName": "お米大好き",
+      "hidden": 0,
+      "description": "米類だけ5品で夕餉をとった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "DinnerDessert",
+      "defaultvalue": 0,
+      "displayName": "デザートマニア",
+      "hidden": 0,
+      "description": "菓子類だけ5品で夕餉をとった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "DinnerSake",
+      "defaultvalue": 0,
+      "displayName": "利き酒",
+      "hidden": 0,
+      "description": "酒類だけ5品で夕餉をとった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "DinnerWater",
+      "defaultvalue": 0,
+      "displayName": "水っ腹",
+      "hidden": 0,
+      "description": "水5つの夕餉をとろうとした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "DinnerBalance",
+      "defaultvalue": 0,
+      "displayName": "推奨献立",
+      "hidden": 0,
+      "description": "主食、汁、菜、菓子、飲物の5品で夕餉をとった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "68.5"
+    },
+    {
+      "name": "Training",
+      "defaultvalue": 0,
+      "displayName": "日々鍛錬",
+      "hidden": 0,
+      "description": "稽古場で10回練習した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "Trade",
+      "defaultvalue": 0,
+      "displayName": "人気ブランド・天穂",
+      "hidden": 0,
+      "description": "都と取引した額が1000を越えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "Zoo",
+      "defaultvalue": 0,
+      "displayName": "ヒノエ動物園",
+      "hidden": 0,
+      "description": "我が家に全ての動物が揃った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/35947986bcfb7fe4054eea777352db122351045e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/3077d58bad38c7059314fcb9b4fab5c9f953c60e.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "Engawa",
+      "defaultvalue": 0,
+      "displayName": "働きたくない",
+      "hidden": 0,
+      "description": "全ての四季に縁側で休憩した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "Rooftop",
+      "defaultvalue": 0,
+      "displayName": "絶景かな",
+      "hidden": 0,
+      "description": "一番高い家の屋根に登った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/61835378d3c0893968af9cf04c183cab86b9e9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/20487d670eff0d98139cc1ceae53bce064da8ec1.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "Koe",
+      "defaultvalue": 0,
+      "displayName": "悪戯っ子",
+      "hidden": 0,
+      "description": "肥桶を持った状態で人に話しかけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/7f604a2609a7b36af0e968fd4f5baaddedef0cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/dc4644f866e62d3f6993dff89da954aa68db929f.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "Hanasaka",
+      "defaultvalue": 0,
+      "displayName": "花咲かのサクナヒメ",
+      "hidden": 0,
+      "description": "花咲かサクナをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/17eb1aa4b87b409b5fff16fe71168a9e83e8f6f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/ac3ee9ce864734acd7a7152bb10ab7525d6bf986.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "Amagaeshi",
+      "defaultvalue": 0,
+      "displayName": "天返宮",
+      "hidden": 0,
+      "description": "天返宮の最深層をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/c9b76c773afc458b3e14731c4801a8da437e7d2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1356670/59ad317369ed2157afed5a34aaa9d082bc73e256.jpg",
+      "percent": "10.2"
+    }
+  ]
+}

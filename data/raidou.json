@@ -1,0 +1,415 @@
+{
+  "appid": 2288350,
+  "wiki": "raidou",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "MAIN_ALL_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "真のデビルサマナー",
+      "hidden": 0,
+      "description": "すべての実績を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/d71104f17c54bab87c88e6a777cc3fe429d3dcf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/e43df6fd24ec303931b544526ba898ca1f13deb1.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "MAIN_NAME_SUCCESSION",
+      "defaultvalue": 0,
+      "displayName": "十四代目葛󠄀葉ライドウ襲名",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/ee9a215f91ba37a256b3ad21c7e647cf85e0c9b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/eddf31af6db592a4613d3c63faf28b2e349d5751.jpg",
+      "percent": "91.7"
+    },
+    {
+      "name": "MAIN_END_S01",
+      "defaultvalue": 0,
+      "displayName": "第壱話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/fb94cf38b807bfad85fccf52c9408c61a9374a47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/37432839e9718bc0f34a60fbf87a0529f436817b.jpg",
+      "percent": "62.8"
+    },
+    {
+      "name": "MAIN_END_S02",
+      "defaultvalue": 0,
+      "displayName": "第弐話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/fb26c6379ef48ca42e54bdbddeb703a3173449aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/470cd17fa053136e681f622635944e217624c45b.jpg",
+      "percent": "51.7"
+    },
+    {
+      "name": "MAIN_END_S03",
+      "defaultvalue": 0,
+      "displayName": "第参話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/f1302b762ad822c2f69914756a3478bdf553e0a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/29545002eee764e1908ca35afa6b3e1f3cc601c2.jpg",
+      "percent": "46.8"
+    },
+    {
+      "name": "MAIN_END_S04",
+      "defaultvalue": 0,
+      "displayName": "第四話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/dec515598f2f67fbc488307539a5f165c913c057.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/18f8a4adcc2c09c939cf3f8bf1c9d69f74f0df19.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "MAIN_END_S05",
+      "defaultvalue": 0,
+      "displayName": "第伍話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/dec515598f2f67fbc488307539a5f165c913c057.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/18f8a4adcc2c09c939cf3f8bf1c9d69f74f0df19.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "MAIN_END_S06",
+      "defaultvalue": 0,
+      "displayName": "第六話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/dc4acda44ebfed1c8e71cb1be6c1320fdcb77522.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/54a7eda299cee2ddbdaec90bf1351f4000b0c61b.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "MAIN_END_S07",
+      "defaultvalue": 0,
+      "displayName": "第七話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/c4d591a58eeb2507b1ba85016c4eae94aadbd275.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/d43e613fd64f8b1bc63f8329558096f741e03321.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "MAIN_END_S08",
+      "defaultvalue": 0,
+      "displayName": "第八話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/8cd01f6e0a930b3dc16caaca3804f9b9b99b8ed9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/2572fdf7551d1c6c1eeaa3b3352007d011344dc7.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "MAIN_END_S09",
+      "defaultvalue": 0,
+      "displayName": "第九話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/fb355f303b63dcfc63af1773a3cc9e7c7ab6ff5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/1357cb8b64fa3b69471bcdd0e43c48c36612d6ef.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "MAIN_END_S10",
+      "defaultvalue": 0,
+      "displayName": "第拾話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/413474f9bfdfa7d6dbf3f257e691e72c49693de5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/8631a32eb08ed65e0d3015e9ede3d1121603e4cd.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "MAIN_END_S11",
+      "defaultvalue": 0,
+      "displayName": "第拾壱話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/808e01c4b920c36ad080505e4d79ea5045f1ded0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/a6e367d1931c9ecbd7e431e535ae2f84e626b081.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "MAIN_END_S12",
+      "defaultvalue": 0,
+      "displayName": "最終話完遂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/143f0d1a3c76ea51ee9d452e2af734fa48954a7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/92e5832b0c207672596f9eb98c137869b4733af7.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "MAIN_END_LEVEL_RIDOU",
+      "defaultvalue": 0,
+      "displayName": "悪魔召喚皇",
+      "hidden": 0,
+      "description": "難易度「超・葛󠄀葉ライドウ」でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/cbf5a7799fed338d88c5399ca068a8c11b1d24bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/6ddfa6f38fb32d970672b17008cd2edc5055ca3f.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "MAIN_TRAIN_MONEY",
+      "defaultvalue": 0,
+      "displayName": "後生畏るべし書生",
+      "hidden": 0,
+      "description": "ゴウトに運賃の立替をしてもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/d9bd4b51805a0ff2d0e89474f3b2d89689237557.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/e218f9b76b9dc52b45f037e25a6ed6a163b3229d.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "MAIN_FIELD_MAP21",
+      "defaultvalue": 0,
+      "displayName": "新進気鋭のデビルサマナー",
+      "hidden": 0,
+      "description": "初めて異界へ降り立った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/28cc539f04397ad22d0aeb648a4bead0fa37908d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/00191ca71ed85a1593a24b6f6467ad9b34df1f3d.jpg",
+      "percent": "77.7"
+    },
+    {
+      "name": "MAIN_BATTLE_SYUGEN_BOSS",
+      "defaultvalue": 0,
+      "displayName": "鬼神をも哭かしむる",
+      "hidden": 0,
+      "description": "修験界最下層のボスを討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/46bf8863e32a1034f5a335bd76feadb6972c1fbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/e436772017a8d542cac6eb725fce4cdda5669bd3.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "MAIN_OFFERTORY_BOX",
+      "defaultvalue": 0,
+      "displayName": "新十八番今弁天",
+      "hidden": 0,
+      "description": "賽銭箱にお金を入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/5487c94d8688af53a6886589bbe1ed8a8b65d322.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/8eeac3bc02ea442794639b0868497bb102747e35.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "MAIN_ZAKURO_1ST",
+      "defaultvalue": 0,
+      "displayName": "噂をすれば影が差す",
+      "hidden": 0,
+      "description": "ザクロを初めて祓った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/ffb34d7d6b929c6860a397c8dfe2305e4f781506.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/05a954642236caae779ff1947a4c22a46801df8c.jpg",
+      "percent": "72.0"
+    },
+    {
+      "name": "MAIN_ZAKURO_CLEAR_20",
+      "defaultvalue": 0,
+      "displayName": "悪因悪果の仕置き人",
+      "hidden": 0,
+      "description": "ザクロを20箇所祓った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/522b6c285d098b24906a296a98b3e947ed950cf2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/e050d8f27fb0dd7d7d256d69f94797585278634e.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "MAIN_BATTLE_WIN",
+      "defaultvalue": 0,
+      "displayName": "異界に咲く少年",
+      "hidden": 0,
+      "description": "初めての戦闘で勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/fe6e0751f2ce7176d334689d62562ba57f05a85c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/a8866fd79b18b48233740d38a8c7507b508088ac.jpg",
+      "percent": "95.6"
+    },
+    {
+      "name": "MAIN_BATTLE_COMB100",
+      "defaultvalue": 0,
+      "displayName": "怪力乱神を語り継ぐ",
+      "hidden": 0,
+      "description": "神剣特技の戦闘用特技を300回発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/20f307ecdca77ee34e0c2986f47fc4f233597ec4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/386c572b4b33366b7288a98eaaab32a3ff6c983f.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "MAIN_BATTLE__SETUMA_100",
+      "defaultvalue": 0,
+      "displayName": "葛󠄀葉の一枚看板",
+      "hidden": 0,
+      "description": "殺魔一閃で敵を50体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/d39c2346d9fa9b91f89363df288ac15b0bbc544d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/702b3dc6a17ed7c4eb8f648821347f70ca55cafc.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "MAIN_BATTLE_KILL_1000",
+      "defaultvalue": 0,
+      "displayName": "一天多界に敵なし",
+      "hidden": 0,
+      "description": "敵を1000体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/be27e3870bcc0ee657f789309e501b5d4aac3767.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/1b49f6a2bd2b846a800399254681eafbbf6012b2.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "MAIN_BATTLE_CONTINUE",
+      "defaultvalue": 0,
+      "displayName": "暗中飛躍の特命ボウイ",
+      "hidden": 0,
+      "description": "戦闘不能から復帰する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/998da0c1981cefb01debcfe60d1ab7cc00803dab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/bde7ed3efc92282d2870998edb10e100533b1643.jpg",
+      "percent": "57.0"
+    },
+    {
+      "name": "MAIN_BATTLE_HUUMA",
+      "defaultvalue": 0,
+      "displayName": "悪魔が来たりて管を抜く",
+      "hidden": 0,
+      "description": "封魔術で初めて悪魔を仲魔にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/460aca20c8157a3df7e4e6f8ebe251382ea47b70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/86c965966e0b8a96993c0baa8d4b9c9c76ea41f1.jpg",
+      "percent": "93.1"
+    },
+    {
+      "name": "MAIN_BATTLE_HUMMA30",
+      "defaultvalue": 0,
+      "displayName": "グロテスクを統べるモボ",
+      "hidden": 0,
+      "description": "封魔術で30体の悪魔を仲魔にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/a047e38438ba646bd49172b8bf0085ac7204811d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/067f54e273831ab7291c72792d735952fe37bc8f.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "MAIN_COMBINE_1ST",
+      "defaultvalue": 0,
+      "displayName": "霊的國防少年",
+      "hidden": 0,
+      "description": "悪魔合体を初めて行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/b3695eb73978155709a1e6a128a5cf83593849dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/cbd6616980fbda7e1782402777be1fae1fccc4ac.jpg",
+      "percent": "68.3"
+    },
+    {
+      "name": "MAIN_COMBINE_50",
+      "defaultvalue": 0,
+      "displayName": "誉れ高き悪魔遣い",
+      "hidden": 0,
+      "description": "悪魔合体を50回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/dfc44e851193d477ffb21017705eb3b6731e0459.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/23206584bf967dbfeb65ff1223feff1080cc58d4.jpg",
+      "percent": "27.6"
+    },
+    {
+      "name": "MAIN_COMBINE_LETTER_100",
+      "defaultvalue": 0,
+      "displayName": "威風凛々たる悪魔団長",
+      "hidden": 0,
+      "description": "仲魔から手紙を50回受け取った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/a3bd9975f9e32018971dd828c2e53addc803c8a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/896c8426c8877e3a0c41d3f0b424c27f1c196735.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "MAIN_COMBINE_SORD_1ST",
+      "defaultvalue": 0,
+      "displayName": "神動抜刀",
+      "hidden": 0,
+      "description": "初めて、錬剣術を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/57382652a9be074e16402ab89caea054e742e7ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/c7f5447e41ed79c156bc0b577b5f576b96b48389.jpg",
+      "percent": "59.9"
+    },
+    {
+      "name": "MAIN_NAKAMA_BERUZE",
+      "defaultvalue": 0,
+      "displayName": "口八丁管八丁の式神使い",
+      "hidden": 0,
+      "description": "ベルゼブブを仲魔にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/3d3965b2503f67d16e798ae07cc5236ab938a373.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/b9089ebdbece405a88535d47090532954ae86ca7.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "MAIN_NAKAMA_RAIHO",
+      "defaultvalue": 0,
+      "displayName": "褌凛々しい伊達男",
+      "hidden": 0,
+      "description": "ライホーくんを仲魔にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/ac86cb483991e83fdb8e5b176eaef8fe2628bd58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/2188107277104642e096a06b9b282cace4b3ae31.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "MAIN_CHART_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "永世無極召喚師",
+      "hidden": 0,
+      "description": "デビルカルテの悪魔登録率100％達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/c61c52acc03fd0437a51c3210e4543f85c4cd553.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/7c62462c26e8011cdf2896f5ea1c62227efec14a.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "MAIN_SORD_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "大正の世の金字塔",
+      "hidden": 0,
+      "description": "すべての武器を作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/9848d7af484805f20bd0818ebfa4e0278543e056.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/2c20730df4ba1f2d6c2b8f7897de50fd9d424c0d.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "MAIN_SKILL_OMPLETE",
+      "defaultvalue": 0,
+      "displayName": "百萬帝都の妖探偵",
+      "hidden": 0,
+      "description": "すべての神剣特技の戦闘用特技を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/ea7a5be26fb60cd695244b6e086e729f2620d261.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/ce1b80e45e2f40e3467eb0193cd20cb8cf236f10.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "MAIN_KINOUYA_MAX",
+      "defaultvalue": 0,
+      "displayName": "金王屋でブギウギ",
+      "hidden": 0,
+      "description": "金王屋のお得意様度を最大まで上げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/3c6db5751afb896163a399126a62fec58e68994f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/b139c9ca4ce7e8d911881962405fe2538df81d18.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "MAIN_MILKHOLE_MAX",
+      "defaultvalue": 0,
+      "displayName": "モダン陰陽生",
+      "hidden": 0,
+      "description": "ミルクホール新世界のお得意様度を最大まで上げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/5aea66b158898c1f7070e20134d882b8dbb35e56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/c209f1ab5ef6dfe70308e0a45c111eec575c080a.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "MAIN_SRANK_30",
+      "defaultvalue": 0,
+      "displayName": "東洋一の降魔器量",
+      "hidden": 0,
+      "description": "デビルサマナーの格を30回上昇させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/8b6d69ca7266b962e8a9a1a2e2b620469383cc01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/92a7a88e645be7c7a94e19d1e7df133c47c534c1.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "MAIN_BEKKEN_1ST",
+      "defaultvalue": 0,
+      "displayName": "大正妖都の純情",
+      "hidden": 0,
+      "description": "別件依頼で初めて依頼を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/40af5b9a4672b0337b776b091a4688d4c2a77524.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/3293c5bd544556b437892ea7bc31fbaf1009a85d.jpg",
+      "percent": "71.5"
+    },
+    {
+      "name": "MAIN_BEKKEN_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "鳴神雷動千本桜",
+      "hidden": 0,
+      "description": "別件依頼ですべての依頼を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/37961b027cfd11bb1ae7644245cd4eec70158215.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/9e8eec134f9155b815a893d28c84386eb0d85b43.jpg",
+      "percent": "5.8"
+    }
+  ]
+}

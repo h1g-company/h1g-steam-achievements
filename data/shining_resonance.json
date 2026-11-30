@@ -1,0 +1,478 @@
+{
+  "appid": 809890,
+  "wiki": "shining_resonance",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "tr_material_1",
+      "defaultvalue": 0,
+      "displayName": "アルフヘイムの探索者",
+      "hidden": 0,
+      "description": "マテリアルを２００種類集めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "tr_map_1",
+      "defaultvalue": 0,
+      "displayName": "大陸横断！",
+      "hidden": 0,
+      "description": "すべてのマップを渡り歩いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "tr_alchemist_1",
+      "defaultvalue": 0,
+      "displayName": "錬金マニアック",
+      "hidden": 0,
+      "description": "５０種類のアイテム、スキルピースを錬成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "tr_alchemist_2",
+      "defaultvalue": 0,
+      "displayName": "大いなる錬成",
+      "hidden": 0,
+      "description": "希少なスキルピースを錬成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "tr_tuning_2",
+      "defaultvalue": 0,
+      "displayName": "世界に響く旋律",
+      "hidden": 0,
+      "description": "全てのチューニングを集めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/557e88182268563fdb80e607744f91ad20ad408b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "tr_tuning_3",
+      "defaultvalue": 0,
+      "displayName": "竜奏マエストロ",
+      "hidden": 0,
+      "description": "いずれかのチューニングが最高ランクになった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "tr_monster_hunter_1",
+      "defaultvalue": 0,
+      "displayName": "アストリアの騎士",
+      "hidden": 0,
+      "description": "初めて戦闘に勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "74.9"
+    },
+    {
+      "name": "tr_monster_hunter_2",
+      "defaultvalue": 0,
+      "displayName": "竜奏騎士、猛進！",
+      "hidden": 0,
+      "description": "モンスターを５００匹倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "tr_monster_hunter_3",
+      "defaultvalue": 0,
+      "displayName": "竜奏騎士、奮迅！",
+      "hidden": 0,
+      "description": "モンスターを１０００匹倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "tr_monster_hunter_4",
+      "defaultvalue": 0,
+      "displayName": "竜奏騎士、覚醒！",
+      "hidden": 0,
+      "description": "モンスターを２０００匹倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "tr_hit_maker",
+      "defaultvalue": 0,
+      "displayName": "ヒットメーカー",
+      "hidden": 0,
+      "description": "９９ヒットを達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "tr_BAND_1",
+      "defaultvalue": 0,
+      "displayName": "B.A.N.Dメンバー",
+      "hidden": 0,
+      "description": "初めてB.A.N.Dを使った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "tr_BAND_2",
+      "defaultvalue": 0,
+      "displayName": "私たちが、センター！",
+      "hidden": 0,
+      "description": "全てのキャラクターをセンターにしてB.A.N.Dを行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "tr_battle_dragon_1",
+      "defaultvalue": 0,
+      "displayName": "竜の魂を継ぐ者",
+      "hidden": 0,
+      "description": "初めて竜装変化した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "43.6"
+    },
+    {
+      "name": "tr_battle_dragon_2",
+      "defaultvalue": 0,
+      "displayName": "竜よ静まりたまえ",
+      "hidden": 0,
+      "description": "ドラゴンの暴走を静めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/557e88182268563fdb80e607744f91ad20ad408b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "tr_battle_dragon_3",
+      "defaultvalue": 0,
+      "displayName": "Trance Form LIVE",
+      "hidden": 0,
+      "description": "竜装変化を行って勝利した回数が、１００回を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "tr_battle_advantage_encount",
+      "defaultvalue": 0,
+      "displayName": "神速のコンダクター",
+      "hidden": 0,
+      "description": "アドバンテージエンカウントを１０回発生させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "tr_battle_no_damage",
+      "defaultvalue": 0,
+      "displayName": "進撃のメロディ",
+      "hidden": 0,
+      "description": "ノーダメージで戦闘に勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "72.9"
+    },
+    {
+      "name": "tr_battle_narrow_margin",
+      "defaultvalue": 0,
+      "displayName": "全休符",
+      "hidden": 0,
+      "description": "戦闘不能者を出して戦闘に勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "40.2"
+    },
+    {
+      "name": "tr_battle_level_1",
+      "defaultvalue": 0,
+      "displayName": "筋骨竜々",
+      "hidden": 0,
+      "description": "仲間の誰か１人がレベル１００になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "tr_battle_break_1",
+      "defaultvalue": 0,
+      "displayName": "ブレイク・ファースト",
+      "hidden": 0,
+      "description": "初めてブレイクした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "63.7"
+    },
+    {
+      "name": "tr_battle_break_2",
+      "defaultvalue": 0,
+      "displayName": "ブレイク・ビート",
+      "hidden": 0,
+      "description": "ガードしている敵を３０回ブレイクした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/62e26e8e7520340cd44142a233d05951449fb498.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "tr_battle_break_3",
+      "defaultvalue": 0,
+      "displayName": "ブレイク・サラウンド",
+      "hidden": 0,
+      "description": "詠唱している敵を３０回ブレイクした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "tr_battle_resoance_1",
+      "defaultvalue": 0,
+      "displayName": "レゾナンス・フォルテ",
+      "hidden": 0,
+      "description": "共鳴が３０回発生した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "32.1"
+    },
+    {
+      "name": "tr_battle_force_1",
+      "defaultvalue": 0,
+      "displayName": "フォース・メドレー",
+      "hidden": 0,
+      "description": "フォース技を１００回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/62e26e8e7520340cd44142a233d05951449fb498.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "tr_battle_boss_1",
+      "defaultvalue": 0,
+      "displayName": "あなたを狙い撃ち",
+      "hidden": 0,
+      "description": "レアなモンスターを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "tr_battle_boss_2",
+      "defaultvalue": 0,
+      "displayName": "宿敵への鎮魂歌",
+      "hidden": 0,
+      "description": "アルフヘイム各地の強敵を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/7b114aa77bd6e5a526e9b76ab2b5a5385465ef50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "tr_chapter_clear_1",
+      "defaultvalue": 0,
+      "displayName": "月下の序曲",
+      "hidden": 0,
+      "description": "１章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "65.5"
+    },
+    {
+      "name": "tr_chapter_clear_2",
+      "defaultvalue": 0,
+      "displayName": "竜奏騎士の練習曲",
+      "hidden": 0,
+      "description": "２章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "tr_chapter_clear_3",
+      "defaultvalue": 0,
+      "displayName": "魂の追想曲",
+      "hidden": 0,
+      "description": "３章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "tr_chapter_clear_4",
+      "defaultvalue": 0,
+      "displayName": "金色に響く奏鳴曲",
+      "hidden": 0,
+      "description": "４章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "tr_chapter_clear_5",
+      "defaultvalue": 0,
+      "displayName": "裏切りの聖譚曲",
+      "hidden": 0,
+      "description": "５章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "tr_chapter_clear_6",
+      "defaultvalue": 0,
+      "displayName": "絶対強者の狂詩曲",
+      "hidden": 0,
+      "description": "６章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "tr_chapter_clear_7",
+      "defaultvalue": 0,
+      "displayName": "妖精たちの哀歌",
+      "hidden": 0,
+      "description": "７章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "tr_chapter_clear_8",
+      "defaultvalue": 0,
+      "displayName": "七色に煌めく協奏曲",
+      "hidden": 0,
+      "description": "８章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "tr_kirika_end",
+      "defaultvalue": 0,
+      "displayName": "恋というもの",
+      "hidden": 0,
+      "description": "「キリカ」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "tr_sonia_end",
+      "defaultvalue": 0,
+      "displayName": "ノーブルラバーズ",
+      "hidden": 0,
+      "description": "「ソニア」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/62e26e8e7520340cd44142a233d05951449fb498.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "tr_agnum_end",
+      "defaultvalue": 0,
+      "displayName": "頼むぜ相棒",
+      "hidden": 0,
+      "description": "「アグナム」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "tr_lesty_end",
+      "defaultvalue": 0,
+      "displayName": "救うための戦い",
+      "hidden": 0,
+      "description": "「レスティ」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "tr_marion_end",
+      "defaultvalue": 0,
+      "displayName": "お互いの幸せ",
+      "hidden": 0,
+      "description": "「マリオン」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "tr_rinna_end",
+      "defaultvalue": 0,
+      "displayName": "お姉さんの教育",
+      "hidden": 0,
+      "description": "「リンナ」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "tr_jinas_end",
+      "defaultvalue": 0,
+      "displayName": "双璧を成す者",
+      "hidden": 0,
+      "description": "リフレインモードで「ジーナス」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "tr_excella_end",
+      "defaultvalue": 0,
+      "displayName": "小さな恋のプレリュード",
+      "hidden": 0,
+      "description": "リフレインモードで「エクセラ」エンドを迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "tr_event_night",
+      "defaultvalue": 0,
+      "displayName": "二人きりの会話",
+      "hidden": 0,
+      "description": "初めてナイトイベントを起こした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/557e88182268563fdb80e607744f91ad20ad408b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "36.5"
+    },
+    {
+      "name": "tr_event_date",
+      "defaultvalue": 0,
+      "displayName": "初めてのデート",
+      "hidden": 0,
+      "description": "初めてデートをした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6224a6c5ca39caf929bcf1a14938647711447d22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "tr_personality_1",
+      "defaultvalue": 0,
+      "displayName": "人を知り己を知る",
+      "hidden": 0,
+      "description": "パーソナリティを１００個取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/6cab2e4f8a0557f62d81d5ed22842682b812a14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "tr_personality_2",
+      "defaultvalue": 0,
+      "displayName": "Wheel of Fortune（運命の輪）",
+      "hidden": 0,
+      "description": "ふたりの願いを見届け、リフレインの編曲家に話しかける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/233d40d2235a01f49844752f4daf2c248a228fb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/809890/e00c3ff015e49ec07f0bd9e3bb18b3179bf5c56b.jpg",
+      "percent": "2.1"
+    }
+  ]
+}

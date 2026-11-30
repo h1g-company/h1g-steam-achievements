@@ -1,0 +1,250 @@
+{
+  "appid": 1201270,
+  "wiki": "aspacefortheunbound",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_1",
+      "defaultvalue": 0,
+      "displayName": "ほら、アトマ。キミだよ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/e4c76475f859f34c0425078b43b15bdfcbd5b488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/12ce2576f06574eb676dc68652aaef5ea5ee224f.jpg",
+      "percent": "78.8"
+    },
+    {
+      "name": "ACH_2",
+      "defaultvalue": 0,
+      "displayName": "そしたら映画に行かない、アトマ？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/0b7a4367cfe4ab4d0d8973845b36c5ebe748c126.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/31d186cee9a7705de042de13c48f23a3ffa46d0f.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "ACH_3",
+      "defaultvalue": 0,
+      "displayName": "一口だけ食べてみて、すっごく美味しいケーキなの！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/1b857c53f3778eb9869ad60a9747d29399f3d5fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/16124ccccbd47de7e7ee2f4f96bb6a8a57087e55.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "ACH_4",
+      "defaultvalue": 0,
+      "displayName": "ふたり一緒に橋で花火を見るのって、完璧じゃない？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/16a9321d26a5fe11aeec8e1090fb733468871511.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/ac4f9f5ddc7db43f5febbf2fdf108f840d8d9a9b.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "ACH_5",
+      "defaultvalue": 0,
+      "displayName": "お祭りってすっごく楽しい！ けど、アトマはなんで浮かない顔してるの？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/6ba22dc2c55b3f2a7052dab1e394e8135dd59be0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/0156824508880c437d0b0e2b3af1b0d3ed7c8d95.jpg",
+      "percent": "35.9"
+    },
+    {
+      "name": "ACH_6",
+      "defaultvalue": 0,
+      "displayName": "私の特別な宝物は... キミとの思い出だよ。",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/5ad02c7aef8e437b60337b31a648a18613962a63.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/8fdd32d46327baed18dbad44bdf1d364918c7b11.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "ACH_7",
+      "defaultvalue": 0,
+      "displayName": "アトマも見てる？ 空がすっごく綺麗だよ。",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/ce18c497eb9f00b7ba6aaa4ae2f1565c489402ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/3baed3becd41bcce089962bc067157a949a0c628.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "ACH_8",
+      "defaultvalue": 0,
+      "displayName": "私はもう大丈夫。前に進むよ。",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/f7d8a19cbbbe2d532319b1dba50fe99917a234e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/15e4b1d502c825807a5daf5616a3fa13c706d43b.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACH_9",
+      "defaultvalue": 0,
+      "displayName": "街の動物たちがみんな、キミのことを話してるよ！",
+      "hidden": 0,
+      "description": "この世で一番モフモフの動物を撫でる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/ad8add672a14d4d2eee5b375bd838afad3271bd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/af1e5f16cc340a92c25b785ab2539f4b172b5c01.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "ACH_10",
+      "defaultvalue": 0,
+      "displayName": "どれもカラフルでピッカピカ！",
+      "hidden": 0,
+      "description": "ビンの王冠を20個、集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/e7a4dc638665e4b2308d8f65757ebc360946b136.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/e9713b4853f6e0194a9432e34c6e8fc4c49a1de1.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "ACH_11",
+      "defaultvalue": 0,
+      "displayName": "文字を集めるのが楽しいんだよね？",
+      "hidden": 0,
+      "description": "YOMANの5文字をすべて集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/9b18608bd01f3d157dea21e7e39acc7788b7cc7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/76f48a8abe7b9550c04137307d8da3a7e5f0bcc6.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "ACH_12",
+      "defaultvalue": 0,
+      "displayName": "ありがとう、音楽家の皆さん！",
+      "hidden": 0,
+      "description": "音楽を聴いてギャン泣きする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/30998540ebe92d96a0bb865c7b1ccdc259756ead.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/772fb5285def54eeb4da43ff4c21ff0d06e561cf.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "ACH_13",
+      "defaultvalue": 0,
+      "displayName": "キミはこの街で最強のファイターだね！",
+      "hidden": 0,
+      "description": "「フューチャー・ファイター」でハイスコアを出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/ef1f3007d0579162239ad285b6d2a69c3ec5cae0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/85c40d54fff00ace0d1913bc991217c533bd7254.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "ACH_14",
+      "defaultvalue": 0,
+      "displayName": "テヘッ。",
+      "hidden": 0,
+      "description": "クントンガンを鳴らす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/3af6cb34c19c500d8e7f2c258e184c6d76f906bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/76b5389fdb6a535c07f8250fd749b9a5e210ce69.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "ACH_15",
+      "defaultvalue": 0,
+      "displayName": "わざとやったでしょお？",
+      "hidden": 0,
+      "description": "ラヤの手をうっかり握る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/bde2542e8c9be12b004ed27e7a1a219ede697b32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/56a3af7c2f812e1a0734b31a8360e86be469928a.jpg",
+      "percent": "64.0"
+    },
+    {
+      "name": "ACH_16",
+      "defaultvalue": 0,
+      "displayName": "ボールの魔術師って感じ。",
+      "hidden": 0,
+      "description": "リフティングを70回、成功させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/1b00e05d7c8a4e289d08044893f89543bd8ae0cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/23ee8253c71039e6e868197e787718f7e8ecd5c2.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "ACH_17",
+      "defaultvalue": 0,
+      "displayName": "ゲームは1日1時間までって、言われなかった？",
+      "hidden": 0,
+      "description": "「フューチャー・ファイター」で1700点に達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/0100a266224aa5e5f447c3e8fdf6ab8fed3433bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/c5d82ecab12d64fda2d52d22d6d485cd2fc3947a.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "ACH_18",
+      "defaultvalue": 0,
+      "displayName": "ポケットにカンペを隠してないよね、アトマ？",
+      "hidden": 0,
+      "description": "クイズ三兄弟のクイズに答える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/65d194b9350353cbab5f215a49e2865465683065.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/d49738b5abbad86722de897cc261483a81bf4d85.jpg",
+      "percent": "36.3"
+    },
+    {
+      "name": "ACH_19",
+      "defaultvalue": 0,
+      "displayName": "次は切手を集めよっか、アトマ？",
+      "hidden": 0,
+      "description": "切手と「O」の文字を交換する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/84f3803171e4b2ec0bd7483ac07e0e2cb578a7eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/6701324aa68fe677c8c31aa1386ab00e44b66223.jpg",
+      "percent": "65.6"
+    },
+    {
+      "name": "ACH_20",
+      "defaultvalue": 0,
+      "displayName": "ボールと友だちになれたんじゃない？",
+      "hidden": 0,
+      "description": "リフティングを50回、成功させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/20cb370435d113eea7c2fa34f99863a1ae70a82f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/ffc7e612723f4631e5b5b49c985406584d697495.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "ACH_21",
+      "defaultvalue": 0,
+      "displayName": "一度もゲームをしないでチケットを手に入れたのお？ ずっるー！",
+      "hidden": 0,
+      "description": "ゲーセンチケットを14枚集めて、「A」の文字を手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/d7a284c46a07348bfaaab8edad9cabdece94814e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/688290340f2b3d05203cfd5899e4230bcd470d98.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "ACH_22",
+      "defaultvalue": 0,
+      "displayName": "テレビばっか観てるとバカになっちゃうぞ、アトマ。",
+      "hidden": 0,
+      "description": "テレビを観る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/c84fd5b5ea11cf88a8ca5c33d9b498c763b65f78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/6f92a784698552b4244f1713373e194ba8fc697d.jpg",
+      "percent": "62.1"
+    },
+    {
+      "name": "ACH_23",
+      "defaultvalue": 0,
+      "displayName": "失われたものを見つけたね。",
+      "hidden": 0,
+      "description": "迷子のアヒルを撫でる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/c4d7eaf6902a98286a56a4fbfc3e6ed8cdc1cfe1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/8b6cca185c746b41b68a0d925dddadb67c8404ae.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "ACH_24",
+      "defaultvalue": 0,
+      "displayName": "一番凶暴なネコも手懐けちゃうなんて、さっすがアトマ！",
+      "hidden": 0,
+      "description": "凶暴なネコを撫でる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/099b4378bcd82e1224df0a8fa3205732c28dd013.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/76d5918315ae53580d4086c0c1b1b7969967537c.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "ACH_25",
+      "defaultvalue": 0,
+      "displayName": "これってさ、プレゼントの箱を開けるみたいじゃない？",
+      "hidden": 0,
+      "description": "犬が吠えている箱の中身を知る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/03d93bfe29f11e28574dfe394fb51f2ca6f20b9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1201270/e10a1f2b95558f2536792991f2cca78c74c712e7.jpg",
+      "percent": "31.3"
+    }
+  ]
+}

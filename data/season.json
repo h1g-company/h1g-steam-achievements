@@ -1,0 +1,160 @@
+{
+  "appid": 695330,
+  "wiki": "season",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_THEEND",
+      "defaultvalue": 0,
+      "displayName": "結末",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/aab0f03d9f216f30e2d847a71c00fec260aa1a70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/5badd2f964d06f29d5ec0b6a961baf3eb6e2b670.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "ACH_DEEPLISTENER",
+      "defaultvalue": 0,
+      "displayName": "耳を澄ませば",
+      "hidden": 0,
+      "description": "隠された植物の声を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/fbcb79dbf6c77d4ea294b00d13c0db674bf470aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/2c65934768b1150b14bc813839ce779946838c8b.jpg",
+      "percent": "33.8"
+    },
+    {
+      "name": "ACH_GREYHANDSPRAXI101",
+      "defaultvalue": 0,
+      "displayName": "グレイハンズ実践教育101",
+      "hidden": 0,
+      "description": "政治の勉強を始める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/003513d00e557cba23a68e0f300c5b6079d6c27d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/76cda737b7e21b5f6e892bfb7e9ee081dc7dded3.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACH_LOVEUNCOVERER",
+      "defaultvalue": 0,
+      "displayName": "愛の探索者",
+      "hidden": 0,
+      "description": "秘密のロマンスを明らかにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/bbbef11d4941f849f2ca03af849543d04488bb7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/b134d181d52241a1ce5fff778ea0cb864ed3f980.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "ACH_GRAFFITIARTIST",
+      "defaultvalue": 0,
+      "displayName": "グラフィティアーティスト",
+      "hidden": 0,
+      "description": "ティエン谷に印を残す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/659ad38b36cfac45674233eba5fcfe40ccba1661.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/f99734f7d4f12ff35cfaa79cfc2035b7da81a556.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "ACH_JOURNALBEAUTIFIER",
+      "defaultvalue": 0,
+      "displayName": "日記編集者",
+      "hidden": 0,
+      "description": "日記のページのカスタマイズを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/e22ffd0e9e863dd3cd47757c995e39c8993488ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/fe6b90fd707e5aa34a34ed840b4b1877f49aa25a.jpg",
+      "percent": "82.7"
+    },
+    {
+      "name": "ACH_DREAMLISTENER",
+      "defaultvalue": 0,
+      "displayName": "夢の話",
+      "hidden": 0,
+      "description": "友人が語る奇妙な、しかし意味ありげな夢の話に耳を傾ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/6da8dafcd0cefed9493789585aebd540eebad5dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/a89df3793ba36ae028ddc114abdeac9539fecfd0.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "ACH_MUSICFORCOWS",
+      "defaultvalue": 0,
+      "displayName": "牛達のミュージック",
+      "hidden": 0,
+      "description": "牛の群れに彼らが好きなジャンルの音楽を聞かせてあげる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/11ed5eaa035316ee236f728332c0a4d8fc68ca95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/366a0e47f26f046df90206aeaabe1abb82974dcc.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "ACH_TOURDETIENG",
+      "defaultvalue": 0,
+      "displayName": "ツール・ド・ティエン",
+      "hidden": 0,
+      "description": "自転車に乗り、少年の案内で谷の各地を訪れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/a3d33e516b8deb9d6647e34725f1e4874263bef3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/5d2ddb58cc23fab640b2da817f6403e658034a7c.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACH_HOMELEAVER",
+      "defaultvalue": 0,
+      "displayName": "旅立ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/8064cdb9770ecd41de5b44bbd4d5cdc909681bfc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/bf4f1d2d9a9e9fbff0f63e025cc0fe087fe357dd.jpg",
+      "percent": "83.3"
+    },
+    {
+      "name": "ACH_OUTSIDEWORLDSEER",
+      "defaultvalue": 0,
+      "displayName": "外の世界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/f8fef01441c715b64b8e9b50b633fe1fa5d880ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/982fe981e7c93e04293877fea889b90f49e4b181.jpg",
+      "percent": "67.6"
+    },
+    {
+      "name": "ACH_STRANGERENCOUNTERER",
+      "defaultvalue": 0,
+      "displayName": "遭遇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/ede4aeae4a576b64cb51fd22cbf6d78db9d672f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/81489ac91d56c135d82024c9f91d7ddb2aa5b447.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "ACH_EMOTIONALBAGGAGEHANDLER",
+      "defaultvalue": 0,
+      "displayName": "引っ越し狂想曲",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/bdbeb25ee274d70009acf0ed761f86cbf4633098.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/839866667d61737fb59a1aa1e72a8cd6bd0a52da.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "ACH_ARTISTASSISTANT",
+      "defaultvalue": 0,
+      "displayName": "芸術家の助手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/be9bd70a69b2a434adc715882912dd63f7d34198.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/316975291f27b20d0baf2fe2e47933cc81b23002.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "ACH_SHRINEARRIVER",
+      "defaultvalue": 0,
+      "displayName": "参拝者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/77f1a14911e2db3ed0de2a4961cdffc360642605.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/9dc9f4f0c2863c5ae0bc54c0e0a955d599a38468.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "ACH_GOODBYETIENGVALLEY",
+      "defaultvalue": 0,
+      "displayName": "さようなら、ティエン谷",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/2d6876b356e4b45897e3afedc3c35ceb3dffd4ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/695330/4dc8b2fdc520a0325937f26c1da6bd2ee3183e7f.jpg",
+      "percent": "17.7"
+    }
+  ]
+}

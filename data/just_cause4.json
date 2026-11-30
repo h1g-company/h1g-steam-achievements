@@ -1,0 +1,609 @@
+{
+  "appid": 517630,
+  "wiki": "just_cause4",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ach_complete_campaign_sandstorm",
+      "defaultvalue": 0,
+      "displayName": "大砲配備",
+      "hidden": 0,
+      "description": "オペレーション・サンドスティンガーを完遂する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/90b3a9b99c4e30f3da6964e50b6505c46df81b7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/075982482cf015e2175852098a73a0f45f99c314.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "ach_collectible_all_pointing_statue",
+      "defaultvalue": 0,
+      "displayName": "導き",
+      "hidden": 0,
+      "description": "古代の像を全て見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/f3304b856217d0aa6932f9d7fb2d2c67b36781ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/73f9d293a821ba940a80e678aed0f08aaa49ab8a.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ach_collectible_all_speed_ring",
+      "defaultvalue": 0,
+      "displayName": "ワイルドスタント",
+      "hidden": 0,
+      "description": "全てのスピードスタントを撮影する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/5acf86fa8a61573806ede502c7d20ddc82f43728.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/6c8f1e2fc0bc857b253eae07590ac706d102d0e3.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ach_collectible_all_surveillance",
+      "defaultvalue": 0,
+      "displayName": "沈没船",
+      "hidden": 0,
+      "description": "監視飛行船を全て破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/8a9c0115d4462a102ecac2c475a91ddd085a19f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/124d25f1a5419dc562e02ece610a1293463c6091.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ach_collectible_all_vehicle_ring",
+      "defaultvalue": 0,
+      "displayName": "スタントドライバー",
+      "hidden": 0,
+      "description": "ビークルスタントを全て撮影する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/e04bb97ea1810c4d3b9dcb0932f7f1102cb2bfaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a419d916dc0c84f2a75f1359e2c8fcab675aed31.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "ach_collectible_all_wingsuit_ring",
+      "defaultvalue": 0,
+      "displayName": "栄光の彼方に",
+      "hidden": 0,
+      "description": "ウィングスーツスタントを全て撮影する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/eff026d611fc8f5d674a69ec73f30e5bdc314d75.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/48323a70b58b8b4fda3e0141e08e490382a5012f.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ach_discover_half",
+      "defaultvalue": 0,
+      "displayName": "旅人",
+      "hidden": 0,
+      "description": "全ロケーションの50%を見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/8d4aa1bf457c0612d03c03d53ea91f615a3a6abd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/75f9bccc76436aa92532c6e7c24d9ec47fa6b098.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "ach_beat_game",
+      "defaultvalue": 0,
+      "displayName": "スコーピオンズ・テイル",
+      "hidden": 0,
+      "description": "イヤパを制圧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/24cbbc22cf236066c953a656c518c6c604bfdab5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/609aaeabd247bec990ecbe7955f17f272a4f8e38.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "ach_all_supply_drop",
+      "defaultvalue": 0,
+      "displayName": "ストック満タン",
+      "hidden": 0,
+      "description": "補給物資の設計図を全て入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/8ed88734380ce447eb84b3844dbc16c7592fa50f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/b44f2fc4ee8ffa29f4d51e2784fa3b7b6977c9ac.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "ach_complete_campaign_tornado",
+      "defaultvalue": 0,
+      "displayName": "飛び込んでみた",
+      "hidden": 0,
+      "description": "オペレーション・ウィンドウォーカーを完遂する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/ad134185e5b8d0cae33f6a713c1afdbbf3610a0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/51713ecc1957986b2def7dba5e6a731fe62e2109.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "ach_complete_campaign_tropical_storm",
+      "defaultvalue": 0,
+      "displayName": "やってやれ！",
+      "hidden": 0,
+      "description": "オペレーション・サンダーバージを完遂する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/5b0d518be0fe428f9917254c38f25764f2da0295.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/ea763c5fb926b217e734771546063f9a04285bf5.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "ach_discover_everything",
+      "defaultvalue": 0,
+      "displayName": "世界一周人",
+      "hidden": 0,
+      "description": "全てのロケーションを発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/4cc303029c6ba4efc673616a5a1fe1afc182e9b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/bb8cd833ae4c953a5d84fcc0421fd9d0ab22c5be.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "ach_all_nodes",
+      "defaultvalue": 0,
+      "displayName": "革命よ永遠なれ",
+      "hidden": 0,
+      "description": "全ての地域を制圧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a860a6dc4f24c5a6fc13782d60c622a738fdae7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a2c911966dac78f935b03772ed26f47099c8ea7f.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "ach_retooler_all_unlocked",
+      "defaultvalue": 0,
+      "displayName": "何事もやってみる主義",
+      "hidden": 0,
+      "description": "全てのグラップリングフックMODをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/25da462fbfe966139f458de8fcf6e800b3b8326d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/5949149dfe091045826339c4856d12173f2e75a7.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ach_quest_finale_garland",
+      "defaultvalue": 0,
+      "displayName": "ラスト・アクションヒーロー",
+      "hidden": 0,
+      "description": "ガーランド・キングの映画撮影を最後まで手伝う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/9669167db40cd4b40118f6f100442d36e46b4a7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a0ae3490ce0052048b88a6638c03514aecafa193.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ach_quest_finale_javi",
+      "defaultvalue": 0,
+      "displayName": "知識は力なり",
+      "hidden": 0,
+      "description": "オトロンゴの失われた墓の秘密を解き明かす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/fed6b2fb1144120dbd2dddf3b8c20525f102d679.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/d29e33aa69d8d9babc9d84661417849ef8bb9123.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "ach_quest_finale_sargento",
+      "defaultvalue": 0,
+      "displayName": "その名はルイス",
+      "hidden": 0,
+      "description": "サルヘントと共にブラックハンドの援軍の侵攻を止める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/fff83d649c016b777e4eb9aec4e8aa3820f6250f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/77feb1f03d7efc77dbf6c78a8fe86a90829ab8d2.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ach_all_pilots",
+      "defaultvalue": 0,
+      "displayName": "荒くれ者たち",
+      "hidden": 0,
+      "description": "全てのパイロットを採用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/7519791829f84331ca36ebce1be98f0e7c7e5335.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/bd30aa070b387e1ac76400de19104a97e4ac29f0.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ach_quest_all_intros",
+      "defaultvalue": 0,
+      "displayName": "お見知りおきを",
+      "hidden": 0,
+      "description": "サルヘントを助け、ハヴィ・ウエルタに会い、現場のガーランド・キングのノリに流される",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/0286fd174beb69226275c4a44f71dfceeaf24d88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/2b14cf035908d4b20514f25ead9580a0127b2bc4.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "ach_all_factories",
+      "defaultvalue": 0,
+      "displayName": "今日も元気に稼動中",
+      "hidden": 0,
+      "description": "工場を全て制圧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/3f383098ac1cad04ce9848b357c0125e5a9052f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/0e1dff4561a2d868895867624542bc6892e43fe2.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "ach_feat_try_all",
+      "defaultvalue": 0,
+      "displayName": "俺の名は",
+      "hidden": 0,
+      "description": "全てのレコードでランキング入りを果たす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/4c3d5204be83b664daf2a06c90cd171091a058fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/3514a9c139c56e67a283fa235dc2b3bd681d85a7.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ach_max_chaos_milestone",
+      "defaultvalue": 0,
+      "displayName": "超カオスアーミー",
+      "hidden": 0,
+      "description": "カオスアーミーのレベルが14に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/52821d62d146a0caaaba6d343e4d465f2a389dd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/84bf152b401e5044987ac731e180725bfc6d79e5.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ach_retooler_air_lifter_only",
+      "defaultvalue": 0,
+      "displayName": "より高みへ",
+      "hidden": 0,
+      "description": "通算で15分間、エアリフターのみを使用する (ブースターおよびリトラクターは外す必要あり)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/f95667613f7f63478e8b52f1a517ebfcf4367ae9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/91a213806f51f0b101717da67d533c147219c3e4.jpg",
+      "percent": "51.5"
+    },
+    {
+      "name": "ach_retooler_booster_only",
+      "defaultvalue": 0,
+      "displayName": "リフトオフ",
+      "hidden": 0,
+      "description": "通算で15分間、ブースターのみを使用する (エアリフターおよびリトラクターは外す必要あり)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/9a6d1030bc7a750be1bb78f8d05968659b228c2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/b1bf4e68171ee722b8f068b9b1033ed35fcba7e4.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "ach_retooler_retract_only",
+      "defaultvalue": 0,
+      "displayName": "クラシックヒット",
+      "hidden": 0,
+      "description": "リトラクターのみを通算15分使用する (ブースターおよびエアリフターは外す必要あり)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/7649078883298c20cac4da16ebeb3fc5e19edb19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/f9fd9d4a8b4d921980869158c16b8debc384d4f6.jpg",
+      "percent": "82.8"
+    },
+    {
+      "name": "ach_feat_track_and_beat",
+      "defaultvalue": 0,
+      "displayName": "恐れ戦け",
+      "hidden": 0,
+      "description": "フォローしているスコアレコードを破る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/0a5ba8c3478c5f1bd0922f59312439407b91d543.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/59c76c4f9b86cd38f1fd36a6d0ee1211dd703d4c.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ach_aoc_tier",
+      "defaultvalue": 0,
+      "displayName": "カオス・マイルストーン",
+      "hidden": 0,
+      "description": "カオスバーを進めてカオスアーミーのレベルを上昇させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/5df42c80d7c88aeed45321add7abc2a7801e2bdc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/b2fb896f4eb72cfabcffd8c1a695f92dc5c79872.jpg",
+      "percent": "73.9"
+    },
+    {
+      "name": "ach_shotgun_secondary_vehicle",
+      "defaultvalue": 0,
+      "displayName": "ピンボール",
+      "hidden": 0,
+      "description": "PBX オートスラッグ 4のセカンダリでビークルを破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/39c74ddc585ca9eab4bad0594d8bfcaa47576159.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/41088da442d3699dbafe4afd4b29dc8edc51be92.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "ach_plane_chicken",
+      "defaultvalue": 0,
+      "displayName": "チキンレース",
+      "hidden": 0,
+      "description": "自らが操縦する飛行機を飛んでいる飛行機に激突させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/b3bfe5ce756e72b556d0533e2fdbeb20c15c9882.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/f11c92e83764f6646cb5b3b05ef8e14be7725bf8.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "ach_cow_gun",
+      "defaultvalue": 0,
+      "displayName": "カウ・モー・フラージュ",
+      "hidden": 0,
+      "description": "カウガンを使い、1回のセッションで10人のブラックハンドを牛に変える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/cc79d631ab95d98cec74efad06db52615f7fc5dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/c942ad4d483d65762c170e5cbbe2d1c403c15069.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ach_highest_point",
+      "defaultvalue": 0,
+      "displayName": "相応しい場所",
+      "hidden": 0,
+      "description": "ソリスで最高峰の地点に立つ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/2117ae42afa6839e508087643b87e77265aabec6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/eaaa9d127bddffd63e666e70ab96cae514f8d260.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ach_one_hundred_percent",
+      "defaultvalue": 0,
+      "displayName": "リコ参上",
+      "hidden": 0,
+      "description": "Just Cause 4の実績を全て解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a4c327c1f0708fd7aa9a8465cdd3b166a6e685d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/e40a0f4e92724ef4fe5786fad1d5294ac7d6d577.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ach_all_weapons",
+      "defaultvalue": 0,
+      "displayName": "武器っ子",
+      "hidden": 0,
+      "description": "小火器および重火器の設計図を全て確保する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1ed012b430ac97fa8ff4cfdd810cd501d1867983.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/4b597e258f82e54d00ce122311fbce66be63705e.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ach_import_harbor",
+      "defaultvalue": 0,
+      "displayName": "爆弾処理",
+      "hidden": 0,
+      "description": "ソリス中の港から爆薬を仕掛けられたビークルを全て排除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/cd92d5c562b36b7d2d96afc8f83bb9e21c4a7e48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/810b6338f8488aec37b9345241d93d55af8650a8.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "ach_a1",
+      "defaultvalue": 0,
+      "displayName": "ルーキー・オブ・ザ・イヤー",
+      "hidden": 0,
+      "description": "「新参者への試練」でBランクを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a82319c9771a9f77ea9dc049500f20188b95e987.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/7bde863bbb550ef225b03f7789c5fa28497ca369.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "ach_a2",
+      "defaultvalue": 0,
+      "displayName": "破壊のデアデビル",
+      "hidden": 0,
+      "description": "「栄光への試練」でBランクを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/0076e2dbee19f6b0a460ca9cf15e9e6e3c0df00a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/2f444bf3eff936aaab19e1489e7fc5333082c6c7.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ach_a3",
+      "defaultvalue": 0,
+      "displayName": "チェの道",
+      "hidden": 0,
+      "description": "LNPの「イスラ・インテンサの試練」でBランクを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/6768d6af53ae4e9584f5fbbc3138a59882f09996.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/45e321fd47c7035eaa2e1ea873045124be219212.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ach_a4",
+      "defaultvalue": 0,
+      "displayName": "破壊のドーニャ",
+      "hidden": 0,
+      "description": "ギアヘッドの「ゴッドボウルの試練」でBランクを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/9a3b7e733b00a64fa04171b32dc8d669aad98195.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/6222ad4511cf45fab1be95b1c17830af2825e225.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ach_a5",
+      "defaultvalue": 0,
+      "displayName": "レイ・スレイヤー",
+      "hidden": 0,
+      "description": "ロス・アルティスタスの「ラ・ラトネーラの試練」でBランクを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/6af2e6b7b7083c3889191eb796fb7da163ffa322.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/f708765d9d21b47bf2301f11f953540314b46e05.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ach_a6",
+      "defaultvalue": 0,
+      "displayName": "暴走ライダー",
+      "hidden": 0,
+      "description": "1回のチャレンジでビークルを15台破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/85ed5bd986c88ffc4942d6d9110ef9e4c732242c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/5af605d38e3b24dddfd2830f12a5e836e18d8c40.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ach_a7",
+      "defaultvalue": 0,
+      "displayName": "プロ破壊師",
+      "hidden": 0,
+      "description": "1回のチャレンジでビークルを25台破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/9e795ccfeeba9c96d0aa2007403e128aa8dac8ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/df8d97352e7da0a5ec2f5e91611abcc48fc1241b.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ach_a8",
+      "defaultvalue": 0,
+      "displayName": "タイガー・テイマー",
+      "hidden": 0,
+      "description": "ソリス・アンダーグラウンドのチャレンジで、すべてのARタイガーを通過する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/591a21e2ec8c2a43752b96675dcc0fc3140195fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/780533f517fcb10d9d0f7e2813a9b82a1b1760d0.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ach_a9",
+      "defaultvalue": 0,
+      "displayName": "ソリス・グランプリ",
+      "hidden": 0,
+      "description": "ソリス・アンダーグラウンドの全コースでSランクを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/ab7b338c5cb58b318be324ed570a6e9c2c25c745.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/7ad9369d2cca50b9861a7aba7e0e1a85e8820ecd.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ach_b1",
+      "defaultvalue": 0,
+      "displayName": "馬鹿はどっちだろうな？",
+      "hidden": 0,
+      "description": "「遺物」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/737f4e7d8c3b425207ce9b59f24b2261549a3cf0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/8fd6ca27a26eacb0fa9a0811fe0f4a9962409811.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ach_b2",
+      "defaultvalue": 0,
+      "displayName": "今回の件は忘れよう",
+      "hidden": 0,
+      "description": "駆除を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/964de11e1a288ac517eb586cfdff86933dbe6d48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/0bca7beedcc8f741aa4bb3e329436fc53686b90f.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ach_b3",
+      "defaultvalue": 0,
+      "displayName": "クシ街の悪夢",
+      "hidden": 0,
+      "description": "本島の侵食領域を除去する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/ed92098986f517b9568043c83eb7f31e46b8f8da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/66d2770683c1d2dad51c093189c74358ed603552.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "ach_b4",
+      "defaultvalue": 0,
+      "displayName": "ラマたちの沈黙",
+      "hidden": 0,
+      "description": "農場の侵食領域を駆逐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/9462caa00e330e39dd232bbb64d0e07fd5a0196c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/c22326ebc7e0d16991f402e3fdd4191d1129022d.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "ach_b5",
+      "defaultvalue": 0,
+      "displayName": "リコの力が汝を滅ぼす",
+      "hidden": 0,
+      "description": "教会の侵食領域を滅する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/c74e4106ef68257b7c2bcf7f5fac84e93ff94e42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/0ca2e1acd73d60f3f4f4c581a74fc6bcf55fa99d.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ach_b6",
+      "defaultvalue": 0,
+      "displayName": "ソリノ・チェーンソー",
+      "hidden": 0,
+      "description": "施設の侵食領域を根絶する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/36a689847a525c970ffc848846a6c34389e8ed10.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/6455a5912d2a6a2c0353c16f005a3d9d9f53e5e5.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ach_b7",
+      "defaultvalue": 0,
+      "displayName": "湖に棲む悪魔",
+      "hidden": 0,
+      "description": "湖の侵食領域を浄化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/5e885fa5c4e54ded3a63eb7dff1faebaa93a9407.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a960fc16886569243d19ff584da006a306b69ed1.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "ach_b8",
+      "defaultvalue": 0,
+      "displayName": "デーモン・フライト",
+      "hidden": 0,
+      "description": "墜落現場の侵食領域を撃滅する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/f5ffb5ca5eed76136ae5535dfb6daeb5c778a03b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/a67bf371e5a4ad99b19d7d17b7b44c38c3c6098a.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ach_b9",
+      "defaultvalue": 0,
+      "displayName": "フライング・デッド",
+      "hidden": 0,
+      "description": "山頂の侵食領域を滅却する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/5ca6c3c49ada6e4d96dfda0a6f7b32e979dd4805.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/66d2770683c1d2dad51c093189c74358ed603552.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ach_b10",
+      "defaultvalue": 0,
+      "displayName": "堕天牛",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/6218a09c07d4c2393245e9f8932206205d519024.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/b061d0a40a1089d1ef021c977710f2f111e9746b.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "ach_c1",
+      "defaultvalue": 0,
+      "displayName": "妨害",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1e66e0d3eba57ade5c44ec3605f9892ebb248f2f.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ach_c2",
+      "defaultvalue": 0,
+      "displayName": "経験豊富",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1e66e0d3eba57ade5c44ec3605f9892ebb248f2f.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ach_c3",
+      "defaultvalue": 0,
+      "displayName": "ドローン仕合",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/405029fa05be636f8cb592aab012548b9404091d.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ach_c4",
+      "defaultvalue": 0,
+      "displayName": "デンジャー・ドローン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1e66e0d3eba57ade5c44ec3605f9892ebb248f2f.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ach_c5",
+      "defaultvalue": 0,
+      "displayName": "お喋りな奴",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1e66e0d3eba57ade5c44ec3605f9892ebb248f2f.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ach_c6",
+      "defaultvalue": 0,
+      "displayName": "爆走",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1e66e0d3eba57ade5c44ec3605f9892ebb248f2f.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "ach_c7",
+      "defaultvalue": 0,
+      "displayName": "長旅",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1e66e0d3eba57ade5c44ec3605f9892ebb248f2f.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "ach_c8",
+      "defaultvalue": 0,
+      "displayName": "命がけのホバー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/952ba7f9543ca07c8a86c0314dc2244a0bed6179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/517630/1e66e0d3eba57ade5c44ec3605f9892ebb248f2f.jpg",
+      "percent": "1.6"
+    }
+  ]
+}

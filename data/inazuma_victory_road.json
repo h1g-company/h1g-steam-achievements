@@ -1,0 +1,510 @@
+{
+  "appid": 2799860,
+  "wiki": "inazuma_victory_road",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_0000",
+      "defaultvalue": 0,
+      "displayName": "英雄たちのヴィクトリーロード",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/3046d71d3c93473e80ccd7828a46d2f7aa3e97bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/daca1750fb499d8b867220309528ddad7f6b203e.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0001",
+      "defaultvalue": 0,
+      "displayName": "君はサッカーができる",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "80.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0002",
+      "defaultvalue": 0,
+      "displayName": "どん底から最高へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "77.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0003",
+      "defaultvalue": 0,
+      "displayName": "サッカーが変わる日",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "74.0"
+    },
+    {
+      "name": "ACHIEVEMENT_0004",
+      "defaultvalue": 0,
+      "displayName": "襲来 サッカーモンスター‼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "70.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0005",
+      "defaultvalue": 0,
+      "displayName": "泣き虫ライバル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "68.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0006",
+      "defaultvalue": 0,
+      "displayName": "南雲原よ、ひとつになれ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "64.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0007",
+      "defaultvalue": 0,
+      "displayName": "化身は嵐の中に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "60.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0008",
+      "defaultvalue": 0,
+      "displayName": "アリスの世界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "57.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0009",
+      "defaultvalue": 0,
+      "displayName": "雲から太陽はのぞく",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/6470e0ce00e421e5ab77b30bdf5396744916eb1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/4b7d8ef0ba4c962e37ab6bc2aba160dd0b7ec132.jpg",
+      "percent": "54.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0010",
+      "defaultvalue": 0,
+      "displayName": "お助け中学生",
+      "hidden": 0,
+      "description": "ストーリーモードでサブクエストを４５個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0011",
+      "defaultvalue": 0,
+      "displayName": "アクティブ部長",
+      "hidden": 0,
+      "description": "アクティビティを５０個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "86.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0012",
+      "defaultvalue": 0,
+      "displayName": "レスバモンスター",
+      "hidden": 0,
+      "description": "ストーリーモードでフォーカスバトルに２０回勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "74.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0013",
+      "defaultvalue": 0,
+      "displayName": "妄想は現実に",
+      "hidden": 0,
+      "description": "ストーリーモードでサッカーボールチェストを２０回蹴った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "83.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0014",
+      "defaultvalue": 0,
+      "displayName": "はじめての白星",
+      "hidden": 0,
+      "description": "ストーリーモードで初めて試合に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "71.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0015",
+      "defaultvalue": 0,
+      "displayName": "ねこ可愛がり",
+      "hidden": 0,
+      "description": "ストーリーモードでねこを５回なでた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "60.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0016",
+      "defaultvalue": 0,
+      "displayName": "キズナを結ぶ者",
+      "hidden": 0,
+      "description": "ストーリーモードで１０人スカウトした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0017",
+      "defaultvalue": 0,
+      "displayName": "練習はおにぎりだ！",
+      "hidden": 0,
+      "description": "ストーリーモードで特訓を１０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "68.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0018",
+      "defaultvalue": 0,
+      "displayName": "EXTEND STORY",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "29.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0019",
+      "defaultvalue": 0,
+      "displayName": "伝説の始まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "59.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0020",
+      "defaultvalue": 0,
+      "displayName": "宇宙からの侵略者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0021",
+      "defaultvalue": 0,
+      "displayName": "世界への挑戦！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0022",
+      "defaultvalue": 0,
+      "displayName": "雷門に吹く新しい風",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0023",
+      "defaultvalue": 0,
+      "displayName": "クロノ・ストーン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "ACHIEVEMENT_0024",
+      "defaultvalue": 0,
+      "displayName": "グレートマックスな戦い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/6470e0ce00e421e5ab77b30bdf5396744916eb1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/4b7d8ef0ba4c962e37ab6bc2aba160dd0b7ec132.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0025",
+      "defaultvalue": 0,
+      "displayName": "ユニバースの解放者",
+      "hidden": 0,
+      "description": "プレイヤーズユニバースで選手を１０回解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "80.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0026",
+      "defaultvalue": 0,
+      "displayName": "オブジェクト収集家",
+      "hidden": 0,
+      "description": "キズナオブジェを２０種類以上入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0027",
+      "defaultvalue": 0,
+      "displayName": "タウンクリエイター",
+      "hidden": 0,
+      "description": "キズナタウンで１０個以上のオブジェクトを配置した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0028",
+      "defaultvalue": 0,
+      "displayName": "キズナの旅人",
+      "hidden": 0,
+      "description": "他のプレイヤーのキズナタウンに３回以上訪問した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0029",
+      "defaultvalue": 0,
+      "displayName": "スタジアムの挑戦者",
+      "hidden": 0,
+      "description": "キズナタウンのスタジアムで対戦を３回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVEMENT_0030",
+      "defaultvalue": 0,
+      "displayName": "対戦チャレンジャー",
+      "hidden": 0,
+      "description": "オンライン対戦を１０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0031",
+      "defaultvalue": 0,
+      "displayName": "対戦の花形",
+      "hidden": 0,
+      "description": "オンライン対戦で１０回勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0032",
+      "defaultvalue": 0,
+      "displayName": "エースストライカー",
+      "hidden": 0,
+      "description": "オンライン対戦で５０回ゴールした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0033",
+      "defaultvalue": 0,
+      "displayName": "超次元サッカー",
+      "hidden": 0,
+      "description": "オンライン対戦で必殺技を５０回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0034",
+      "defaultvalue": 0,
+      "displayName": "最後の砦",
+      "hidden": 0,
+      "description": "オンライン対戦でＧＫが５０回ブロックした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0035",
+      "defaultvalue": 0,
+      "displayName": "フォーカスの達人",
+      "hidden": 0,
+      "description": "オンライン対戦でフォーカスで５０回勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "ACHIEVEMENT_0036",
+      "defaultvalue": 0,
+      "displayName": "スクランブル名人",
+      "hidden": 0,
+      "description": "オンライン対戦でスクランブルで２０回勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0037",
+      "defaultvalue": 0,
+      "displayName": "技の仕事人",
+      "hidden": 0,
+      "description": "オンライン対戦でリアルスキルを５回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0038",
+      "defaultvalue": 0,
+      "displayName": "チェインシューター",
+      "hidden": 0,
+      "description": "オンライン対戦でシュートチェインして２０回ゴールした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0039",
+      "defaultvalue": 0,
+      "displayName": "サッカーやろうぜ！！",
+      "hidden": 0,
+      "description": "選手バンクの登録数が１００人に到達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0040",
+      "defaultvalue": 0,
+      "displayName": "大いなるキズナ",
+      "hidden": 0,
+      "description": "スピリット召喚を５０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "57.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0041",
+      "defaultvalue": 0,
+      "displayName": "重なる力",
+      "hidden": 0,
+      "description": "スピリット合成を５０回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0042",
+      "defaultvalue": 0,
+      "displayName": "集う英知",
+      "hidden": 0,
+      "description": "監督を５人獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "41.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0043",
+      "defaultvalue": 0,
+      "displayName": "能力解放",
+      "hidden": 0,
+      "description": "アビラーボードで５０マス解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "82.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0044",
+      "defaultvalue": 0,
+      "displayName": "必殺技マニア",
+      "hidden": 0,
+      "description": "必殺技を１００個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0045",
+      "defaultvalue": 0,
+      "displayName": "覚醒パワーの探求者",
+      "hidden": 0,
+      "description": "覚醒パワーを４個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0046",
+      "defaultvalue": 0,
+      "displayName": "必殺タクティクスコレクター",
+      "hidden": 0,
+      "description": "必殺タクティクスを２０個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0047",
+      "defaultvalue": 0,
+      "displayName": "装備品フリーク",
+      "hidden": 0,
+      "description": "装備品を１００個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "90.0"
+    },
+    {
+      "name": "ACHIEVEMENT_0048",
+      "defaultvalue": 0,
+      "displayName": "エンブレムホルダー",
+      "hidden": 0,
+      "description": "エンブレムを５０個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0049",
+      "defaultvalue": 0,
+      "displayName": "ユニフォームコレクター",
+      "hidden": 0,
+      "description": "ユニフォーム５０個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/33f7909b57ab56c37dc4dd72927bda6c48c5ea05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0050",
+      "defaultvalue": 0,
+      "displayName": "集うヒーローたち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "56.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0051",
+      "defaultvalue": 0,
+      "displayName": "パワフルイレブン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/e2547197af31a884ceed5d94a75b563eff9be977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2799860/cf66e329c5addc4053e49a85df73cb120064d868.jpg",
+      "percent": "65.2"
+    }
+  ]
+}

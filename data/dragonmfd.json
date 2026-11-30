@@ -1,0 +1,329 @@
+{
+  "appid": 1149440,
+  "wiki": "dragonmfd",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "歩く卵",
+      "hidden": 0,
+      "description": "ヨロイビナを20体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/d9baa2d336838dd2004bda7f7cd28874b706e886.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/6c8bf48138afb546ef2c4daf6bed9b8d4b79e3c2.jpg",
+      "percent": "71.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "馬殺し",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/f6f5b2882f2ebe15cb4be9724d7b6bef85abc003.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/d3eda4f81ee9c6ed15a2f478fbbd82f32dee9dfb.jpg",
+      "percent": "90.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "砦の王子様",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/cb8ce73488030db6e073b0ca09bc60953cf0b15f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/c047c5c449797b5260822ce010405e47ccb2032d.jpg",
+      "percent": "82.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "駆け出しの勇者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/a67f8ce67d9e48a2a64289af251ff11d5d009c8a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/46e809478412b8f68cfce219bdcd012f21bc1af8.jpg",
+      "percent": "69.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "中堅の勇者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/adec3b11118b588ec492344a4002c3a4c573c1ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/7c006641858ccd3df3bf507bda851e40e42b0465.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "熟練の勇者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/2dad0cb03f00538f250bac1165f8ba19e56ce95b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/01f9c0bbb7f62852e5b620f23045638522a80345.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "100000ゴールド貯めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/ddcdc4d656b856534bd7dfdd1e16e185bcf2fe0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/7437c6a02bcb4708ba74317dc05a979e2ce20448.jpg",
+      "percent": "46.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "買い物上手",
+      "hidden": 0,
+      "description": "店で100回 物を買った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/61e4e00ade60c74b5824e57540ebe68df30553e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/7131d952c9d8ee1f4d83eae64ef6fb3c1da98f5d.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "断捨離名人",
+      "hidden": 0,
+      "description": "店で100回 物を売った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/f2aa3612d1b71fc55e77cce135d95e1190affd11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/05eb69bb526a91865cd5e600e4c297f767dc1253.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "トレードマスター",
+      "hidden": 0,
+      "description": "闇市で30回 物を交換した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/3a7590f53afa9d5637c4d427e95cc4e90ff49c65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/c849df91995337903d2120ee9445e2a2d5e4391e.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "鉱物博士",
+      "hidden": 0,
+      "description": "ドラゴナイトを10回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/6d6d9a458adaa33e5e7079a2600a2e10601b5f98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/6f71dcc88710bcaefa1a025e8983367372129c29.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "華麗なる女剣士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/93645be94a5e81fff865c68cb5819ea43c2c8956.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/52b9047dc17404fc800b3c6673bb9cad43a81b2c.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "鋼の戦士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/89d32909dfd1bf4f7df01fd2065fbc4ce652b480.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/35e6cc160d42bb2aabeecbfbbc5d8437fcecd49d.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "疾風の忍び",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/05eb624feb4198cc607031489ecda7926578a701.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/bee0def04e22d4b45d2eaa25283c4c2fea829fba.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "魔法の達人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/7a574796003f17aec6b4ca876c233344d4b22ede.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/b7999c4e231471a102ddfc18145b307efc2d46ee.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "神聖なる歌声",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/8d06686c59c9d6785461ae4165c279500ff69988.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/6f5278cc295357d7b03a3676ba8830289715d216.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "勝利の奪略",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/e29e6b928c075b98dfebf429d1a35727cf1b4bc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/490fe298d753cf4c742775c9184c70b8b23ecea0.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "未来への希望",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/1250da2d0399442c580e36313ff34db279990bd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/2e54dfb7f0f5ae93ce83e066fc1ae0d292ae0035.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "救われた帆船",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/1872692b4ab30fd55e8296c145ff1b705a8dc71e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/08da23d0cae0eed59ca08ea7615a6cdd812ab37f.jpg",
+      "percent": "65.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "悲しき同胞",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/3e488e6cad16dbc2de5b7c3ac6f70ea67bdfc0ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/02160f7e7fca4b00733ede2813487be728932fbd.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "食べられないゼリー",
+      "hidden": 0,
+      "description": "ディーヴァスライムを10体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/e4f59f838d6c60cfa0f82278f3a84d94817a60fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/eaf3e84a50391d3e4c14f9c8b0d286923bd11862.jpg",
+      "percent": "45.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "除草名人",
+      "hidden": 0,
+      "description": "ボムツボミを20体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/0bae820daf87047c256c8e31f234f4378e0d7b6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/2b2f99ca34676ce561e870fdbb3c49cecc8ece43.jpg",
+      "percent": "62.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "新種発見",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/d1771f8077b35691e3445f69ea8c5361ec3ee792.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/578c96c46fb57ac21889875cb6149fdc310bbb38.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "貝殻コレクター",
+      "hidden": 0,
+      "description": "オオヤドカリを10体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/656f8749da6eee85807e9812d740efdce44669d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/b4b11b298787250d4eb14a9a9f6b736dc2a13f60.jpg",
+      "percent": "48.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "聖王家への報復",
+      "hidden": 0,
+      "description": "聖騎士を10体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/1d97b8ea32f3742ab9f85735b4eca5960f471cd2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/6e67f0929466b1f94fb99a2b3c95490355e721e9.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "月夜のレクイエム",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/09350b4d2dc18277b7c91845e87d88de2b4907d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/4ae009d0c789ee0ad644df0a142bba1f6c9e2ec0.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "新米の冒険者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/c3c34602bda05f5a4ac1a6c1dd725be5725399d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/e01ed3d96bd15ab8b8d50f8a0b8f7691a17cd3b3.jpg",
+      "percent": "55.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "名うての冒険者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/73bd0d4e3fdb1b6f18c859b45e62d8036299907e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/63a84078793ba588ff0b8c0611bddf0cd66a92b5.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "つぶらな瞳",
+      "hidden": 0,
+      "description": "モルモルを200体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/68ccc2b1082e7b2413f7cf057b22264cb7ac6531.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/4e04ddf92960729bec3bde04b4aeb262443d0440.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "大食いチャンピオン",
+      "hidden": 0,
+      "description": "回復系アイテムを100個拾った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/12c8d2265ac69771bacaf8cd2b83de5f199de23e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/ead10f3f0d5b61d31b42713a88c70ad251dc8cfa.jpg",
+      "percent": "54.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "キノコ狩り",
+      "hidden": 0,
+      "description": "ムラサキダケを20回燃やした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/d990424c20fc321a888ad6dc361712eb63ade4be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/0b57fb485fbb6e5121b76a14e8240a1f302df720.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "残念な宝箱",
+      "hidden": 0,
+      "description": "ミミックを20体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/0b5a318e36f3e6dc93bc069815402e5b9a1d3985.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/fcf13d5084aaf51c626cbfe2ad49a82b0cbc327e.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "くだもの狩り",
+      "hidden": 0,
+      "description": "皇女で食べられる木の実を10回落とした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/afa568ddfc0ec8a881ae4cd8204a1cb2e98cf80f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/78d194ab7bbee91a3b4a815d5c6c166c213ad3c1.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "壊れた棺",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/160370ba1f9569c53c2bb2d5cb9a6278656393b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1149440/739a765f2a2b90c5c2005bcee2081e88efa43253.jpg",
+      "percent": "27.3"
+    }
+  ]
+}

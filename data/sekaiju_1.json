@@ -1,0 +1,220 @@
+{
+  "appid": 1868180,
+  "wiki": "sekaiju_1",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "01_ClearAll",
+      "defaultvalue": 0,
+      "displayName": "世界樹の踏破者",
+      "hidden": 0,
+      "description": "全てのアチーブメントを取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/23444a40e19140cdc4e2e18a1b1645c0f9a5d830.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/a52ef306394d4646053bfbe89fbddde39789d413.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "02_ReachAreaOne",
+      "defaultvalue": 0,
+      "displayName": "翠緑ノ樹海",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/91bd1906261ec8d196729803cfe035e5b56be50d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/47ddf33b8e9a03ab08c3ba63b7e313988ba1201f.jpg",
+      "percent": "84.0"
+    },
+    {
+      "name": "03_ReachAreaTwo",
+      "defaultvalue": 0,
+      "displayName": "原始ノ大密林",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/098f0879db8f5e741857d875a2685b0dea8d4ec2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/0f6b6282082ca0d50fa4851d17d77ad85ed48427.jpg",
+      "percent": "38.6"
+    },
+    {
+      "name": "04_ReachAreaThree",
+      "defaultvalue": 0,
+      "displayName": "千年ノ蒼樹海",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/959cf5368904c6e3758928e68b82db3b3256068e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/ced3f9c9edf12fcea3b32a22abf67ecce84b8d3f.jpg",
+      "percent": "27.6"
+    },
+    {
+      "name": "05_ReachAreaFour",
+      "defaultvalue": 0,
+      "displayName": "枯レ森",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/853b330737ed04ed3a7c331250b02aed56c3cb67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/9524dd2b7afd59876504562a5caf874ef669d325.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "06_ReachAreaFive",
+      "defaultvalue": 0,
+      "displayName": "遺都シンジュク",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/5fb731e5c914a96ad0a664523cf13f3b1795292d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/463526a00b0c1c185810fe7fc8746a0eb0be2e5c.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "07_ReachAreaSix",
+      "defaultvalue": 0,
+      "displayName": "真朱ノ窟",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/9efe90b4d616439977a788e6adf64a097c41727b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/d953968ccc48e95dcb1e4243c0db331a9dca9d45.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "08_KillEnemy109InExpertMode",
+      "defaultvalue": 0,
+      "displayName": "真の強者",
+      "hidden": 0,
+      "description": "難易度EXPERTで第六階層ボスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/0d7c8945be905f085feaec8ee6ed56066e78230f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/dcf0e4dec67dee2c6ce1f4598e410adb7c0c4741.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "09_KillEnemy105",
+      "defaultvalue": 0,
+      "displayName": "世界樹の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/0c8887d97da05d32d0944a4f5d0f63c4c7ea68f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/b62a63774b5186668054ef48179f438f9d5f1916.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "10_KillEnemy109",
+      "defaultvalue": 0,
+      "displayName": "迷宮の災厄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/8f903f0849cf26e0587c978abd8dd73d43745c46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/f7885ba800ec8c02fb4dddff07120df996c4c442.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "11_DiscoveredWorldTree",
+      "defaultvalue": 0,
+      "displayName": "樹海を歩く不思議",
+      "hidden": 0,
+      "description": "世界樹の芽、世界樹の双葉、世界樹の四つ葉を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/36480a04aec4d375e86749257ea390f2755bb8d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/cfb92a00761854b3abcf2b491258190de7baacf8.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "12_RetireHero",
+      "defaultvalue": 0,
+      "displayName": "今までよく戦った",
+      "hidden": 0,
+      "description": "冒険者を引退させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/1eb2a26aa696dcfcdddf7bc473307305aea6394d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/2e293989daa339aa832db789248cbe436370677d.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "13_TrainingHero",
+      "defaultvalue": 0,
+      "displayName": "心身共に休もう",
+      "hidden": 0,
+      "description": "冒険者を休養させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/1e1ff3003636bc4e244969ee014fe9002dc0cb2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/1a630ec5414da324f0beea3a8d6d0cfad547512e.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "14_OpenedCurseMaker",
+      "defaultvalue": 0,
+      "displayName": "呪言の使い手",
+      "hidden": 0,
+      "description": "カースメーカーを解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/faa9cde76ea0a3a8be6d12f0880f5cf292bff917.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/e619809687004242d7394491f2efe07905cbdb3b.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "15_OpenedBusido",
+      "defaultvalue": 0,
+      "displayName": "武の探求者",
+      "hidden": 0,
+      "description": "ブシドーを解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/cf94c0d5be02345e7e16cae06621cf24b9a880cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/d2097545e68d665b08dd758844f2cc5228cc984a.jpg",
+      "percent": "25.6"
+    },
+    {
+      "name": "16_ReachGoldAmount",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "所持金が25万enを超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/6c348e8fd1db22992fe71fc56dfe4bb17f21a51e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/a46066b022ec72c1a5e87f115f31f20faebaaa23.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "17_Mission86",
+      "defaultvalue": 0,
+      "displayName": "一端の冒険者",
+      "hidden": 0,
+      "description": "冒険者の魂に安らぎあれをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/d7009585e8275337395101e68dc38252b973d60e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/db760df531196189796709c2db4f3342ae08e3ce.jpg",
+      "percent": "16.8"
+    },
+    {
+      "name": "18_ReachDamage",
+      "defaultvalue": 0,
+      "displayName": "渾身の一撃",
+      "hidden": 0,
+      "description": "一発で1000ダメージを与えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/cdfe95140ff217b788ae12b7da34a7152345bff4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/b4c83fcdda448ee78c41352927343d2f849685e6.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "19_KillFOEnemyBlackInOneTurn",
+      "defaultvalue": 0,
+      "displayName": "疾風怒濤",
+      "hidden": 0,
+      "description": "１TURNでボスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/f8e79a0db391eedcc1a3804b850cef191ffe529a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/29f04b83397615a506b337bfaadb788ed111439e.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "20_KillEnemy106",
+      "defaultvalue": 0,
+      "displayName": "偉大なる赤竜",
+      "hidden": 0,
+      "description": "偉大なる赤竜を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/36f369884199e1c1ac8259fa7c573c49e2cd1608.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/e8a2e423390fb43d3ea06312b04f6ad55aec4a7b.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "21_KillEnemy107",
+      "defaultvalue": 0,
+      "displayName": "氷嵐の支配者",
+      "hidden": 0,
+      "description": "氷嵐の支配者を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/0c4564beade6c292ea081522fe196f0a88947b37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/e58e0e81467cf4544ee50dd700105fc2eb64d9ea.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "22_KillEnemy110",
+      "defaultvalue": 0,
+      "displayName": "雷鳴と共に現る者",
+      "hidden": 0,
+      "description": "雷鳴と共に現る者を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/e36ac809fd6aa4623da8756205c4efbc45057b23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868180/f4e0535ee8858ed8457555f629df3d065b619c7a.jpg",
+      "percent": "7.2"
+    }
+  ]
+}

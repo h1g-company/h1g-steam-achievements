@@ -1,0 +1,499 @@
+{
+  "appid": 738540,
+  "wiki": "tov_ps3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROP001",
+      "defaultvalue": 0,
+      "displayName": "初めて合成した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/85499327240d66e577cfc022dea059ca77cf03a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/0d0371835d1009c1e8a6984ed5a79e243fa86d21.jpg",
+      "percent": "49.1"
+    },
+    {
+      "name": "TROP002",
+      "defaultvalue": 0,
+      "displayName": "初めてフェイタルストライクを決めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/2240ac2f91d9b25a87d6a8c65e0aa8ec37507423.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/bf301901e8dc282169d50b6b87bcc410bfb9c907.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "TROP003",
+      "defaultvalue": 0,
+      "displayName": "初めてギガントモンスターを倒した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/b22a8926cd498e1b8188d897d3d06f368a5340b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/85ee13a3d8d17b8b935741193096163ad1aa0eb4.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "TROP004",
+      "defaultvalue": 0,
+      "displayName": "１５０コンボを達成した",
+      "hidden": 0,
+      "description": "コンボ、コンボ、またコンボ……途切れることないコンボはもはや芸術！これに満足せず、もっと上を狙っていきましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/a6750e825682ce9cad8f4060eaeb5e2cdbef4c88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/7c6d5b64b6ba372d9efa0efc772f4aac83355cd3.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "TROP005",
+      "defaultvalue": 0,
+      "displayName": "プレイ時間が100時間を越えた",
+      "hidden": 0,
+      "description": "１００時間……休憩なしで考えるとまるまる４日強。この旅をどこで終えるか、全てはアナタ次第……",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/be40ea99e5dc49ae29e89bcd0c72e83f72931aa1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/cf450a0e12807e0bf1770d26439b14fdf52ad96f.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "TROP006",
+      "defaultvalue": 0,
+      "displayName": "総移動距離５万Km",
+      "hidden": 0,
+      "description": "振り返ればよくも遠くへ来たものだ！？フルマラソンに換算すると１１８５回分に相当します",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/1d352ebc46cec46cd44b0fafc32301f072e74276.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/c194aace6bcb1fd9f51a6eea29e60ca833f75f4d.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "TROP007",
+      "defaultvalue": 0,
+      "displayName": "敵を１０００体撃破",
+      "hidden": 0,
+      "description": "戦って戦って、戦い続けて……魔狩りの剣をはるかにしのぐ戦闘回数。すごいですが、怖い人にはならないでね",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/5ee626d3247e811276cb45fe3d75b46faac288c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/3d536cb594959e7442bdf3795d58b8ed787009ea.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "TROP008",
+      "defaultvalue": 0,
+      "displayName": "チップ獲得数が10万枚を超えた",
+      "hidden": 0,
+      "description": "名ギャンブラーと威張っていいでしょう。くれぐれも本来の目的は忘れないように……",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/570243210842c9286adc14f12cae3bf7ae381277.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/b69bd380689da7338fabc5f425a337464bebf036.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "TROP009",
+      "defaultvalue": 0,
+      "displayName": "クイズで全問正解",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/f86a272fdb46ad76151c381fba7bbb5d34a3b6eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/bba8c4e9dd1aa2a26a7ea65bf0c7783f5a1dc738.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "TROP010",
+      "defaultvalue": 0,
+      "displayName": "1000万ガルド貯めた",
+      "hidden": 0,
+      "description": "一般市民では考えられないほどの収入です。ですが今回はお金の使い道がまだまだたくさん！いろいろ援助などしてみましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/8255e89ee874bd4ca6fed0be5ed6156e28bc5b6c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/7f01e6574d9e50776ea488d7b8fe54e076900b21.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "TROP011",
+      "defaultvalue": 0,
+      "displayName": "全スキット制覇",
+      "hidden": 0,
+      "description": "すべてのスキットを見た証。キャラたちの意外な一面が垣間見える！？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/bd4969e58c5901499d06fd4773f3288bf3ebf96a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/bdf1fbdfb490ee476cef631966e5407566b4fd79.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "TROP012",
+      "defaultvalue": 0,
+      "displayName": "レベル200達成キャラ",
+      "hidden": 0,
+      "description": "最強に強まった証。これ以上強くなるには、ハーブを使うしかありません。君はどこまで強くなれるか！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/f07925baa10a0f80b91d5cf8a48dca59b23836d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/285d92ec462bec718789cfe23004bb36cf4a3feb.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "TROP013",
+      "defaultvalue": 0,
+      "displayName": "記憶術式めぐり",
+      "hidden": 0,
+      "description": "すべての記憶術式（セーブポイント）をめぐる、なかなかマニアックな冒険",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/01dd1a2ef607990198cae1065d34dab48e763681.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/cc8b65b74fa0bae0953879966bd19dae9a42e078.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "TROP014",
+      "defaultvalue": 0,
+      "displayName": "合成を２０回行った",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/b758328f142425e4462ee33ea4065e0162ae4653.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/71989c6064924bd21feeb674bc47eed6360355f0.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "TROP015",
+      "defaultvalue": 0,
+      "displayName": "低レベルチャレンジャー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/d12df91b0b1229cb6d5289fd04e1b3bfa1c9f3a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/12573f1c5c82dc73decf848310f12763f382fc15.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "TROP016",
+      "defaultvalue": 0,
+      "displayName": "スピードゲーマー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/ae0e9dfe3fc05753b815536b65eac5a7c3bcbbfb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/b231e1a805315bad019d4c1d8349f53bffae9710.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "TROP017",
+      "defaultvalue": 0,
+      "displayName": "ウサギルドメンバー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/425240b0c0057264b0f15ea48d74e97527e345b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/ed5688546f5afbe58e6cd570fe841c45c5eb73ab.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "TROP018",
+      "defaultvalue": 0,
+      "displayName": "スノーボーダー",
+      "hidden": 0,
+      "description": "ミニゲーム「ボーダーラピード」のコース１でタイムが40秒以下！！　これは速い！速すぎる！！これができたら、さらにそのゴーストにも挑戦だッ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/3fb712909f303d4a84506bf78ec8682a1ae12cff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/5f18e135f83c159cf802781e3e136d38a3938981.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "TROP019",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/3b834fb0df5217a430c8812570c92550c9bf186d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/bdfc1cdb45120d793fd023f104da3ab7ec9945dc.jpg",
+      "percent": "63.1"
+    },
+    {
+      "name": "TROP020",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション２",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/4429deabe9ecc9b384de2722eedcba06e88eb078.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/16671c2e9b1c325e623d165e7ad4b62be89250fc.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "TROP021",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション３",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/d066874ad5d79afebbfa31986b2c631aaa5b7542.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/e5df1b8d72836fd7a01308df04837d0645aa686a.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "TROP022",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション４",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/c525c3e23de18d40f27789f92a2edbce5e907209.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/d9c8e2f9fdb2ad7ccd1f983018dd75365641f5c4.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "TROP023",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション５",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/3110ce3685f334d773eddb82824f49b0baf1049c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/90db8b8a16d32a148436b116c3feeefa7fa1bfc9.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "TROP024",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション６",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/e9fd60eff145244d2dbc1dcc8a2ac3c97d319515.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/587ed1a6257b1b697617036e5fc2d6a3a9055815.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "TROP025",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション７",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/25501bbc03075121a25b2d5c6c925f13f2003a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/55e4bb37327ca3b927d8fc7c3777ab31922622ca.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "TROP026",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション８",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/c087592e0d9518f5ad1adf8284d62a2702353e56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/61a33c51d83abc8f979db13ff952cf576e5314af.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "TROP027",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション９",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/fb4c1d6f021494fd5fef90df028aa9481c72b8dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/2fc0364eb4b925fb42a99e3f57d866941d6743ae.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "TROP028",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１０",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/a19f6e1e6fc4d0d51f8bf2e198467a7f13709db0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/850d8ea760c2b778e647bf37a80b62e0ab2225f4.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "TROP029",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１１",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/679dde799230a63c492f757726cdfe230049f211.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/f9affe442a664c017a240639d228ac491d50e59c.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "TROP030",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１２",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/f925d44d96b1e35786a4a420c58ecdb77468ed0b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/e8d382f6a411ed924635eda0aaaa8c3c114777da.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "TROP031",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１３",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/a804847646b3d6d9cf93ec21048d8a31b4fbfa12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/ccef4aadd01f8dd0a98f917921a7188550b1e936.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "TROP032",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１４",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/b9b0b401aa6f64bba6eebdc46f191c011378e98d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/8cde1492109d5cc204970aa5d72f355ca9541b77.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "TROP033",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１５",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/ecede64e262fdb66fe13ea517ee9663f1f82877c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/2811bf0bf1da96033571a45e845dc6a8c9bd0a65.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "TROP034",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１６",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/cd6fc3c99067cd0bd3557a1bd8c171a60c62eef3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/f08e92a4cf514132e4a444beff81c0d2137f4978.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "TROP035",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１７",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/ac9251af1cdb38086907be1331b4ec32e8fdb10b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/417baa9876051bfa72797681109754cd3d047167.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "TROP036",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１８",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/f59f21c0bc5ffde6264f04037880a191eb70437e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/f15514185598b6947d7a11aa555949f6c447ac2f.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "TROP037",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション１９",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/14964929aca673e71519208a2df9a85e15f30742.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/2051c5e7e5b4f885e8beeb7db3ff00581450c5cd.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "TROP038",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション２０",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/9a3e4c1b287c1ac507517ff5f82a6f67aaa565b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/060ba941397d11e638ec8ea751a96c1c00e37b12.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "TROP039",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション２１",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/b808cadee871eb2db5eb94c77d4876b036c3c681.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/0261e5721cb81d6c8535b7fe48fb0c49cf6ed7b6.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "TROP040",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション２２",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/d40b3073962401d3ce42c45c1bb07735b9e0504a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/ac07599c25b55046eb81fb1ed0da7eacb2b6d583.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "TROP041",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション２３",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/8de48d5fed48645ee9978339f951e51c33f7e8b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/8bea728e7ae7bda210084f69db8baef3906a69d7.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "TROP042",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション２４",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/cfb9698696c0de0afb67a6e9deeeb7c5f5992034.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/e815dc871696dc30f1bd14a20fe477f1878b9714.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "TROP043",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション２５",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/8c759212bfbb1155aad6b000265ecf05bbe7f29a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/794e61583cd7e4188baecc9d538fe190ac1cb345.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "TROP044",
+      "defaultvalue": 0,
+      "displayName": "称号コンプリート",
+      "hidden": 0,
+      "description": "ヘンなものからカッコいいものまで……胸を張って好きな称号を名乗りましょう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/c80335c612632e45a1b47acc8db5e3e07b2b82c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/88b9ac48493606be607864a7133a8db7a89b5fe4.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "TROP045",
+      "defaultvalue": 0,
+      "displayName": "ギガントハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/38cf703a4842765b73f5e539d2796936be46c860.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/7391db89e302d1538bcc0df527b6b34bfde7b12b.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "TROP046",
+      "defaultvalue": 0,
+      "displayName": "ワールドマップ完成",
+      "hidden": 0,
+      "description": "世界の果てまで冒険しつくした証。あなただけのプレシャス、きっと見つかる！？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/30ecc5fa62037ad5263139a60849267daab663b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/c280914e7678fadd9b281326060f0d890a004731.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "TROP047",
+      "defaultvalue": 0,
+      "displayName": "モンスター図鑑コンプリート",
+      "hidden": 0,
+      "description": "最も獲得が難しいトロフィーのひとつ。達成できたらモンスターマスター！この図鑑を元に弱点を突けば……って、その頃にはもう必要ない！？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/88b8af5f81d182a79788a714ed55c7d269fbb96f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/89762bcd48008f463fd4d3704b00061cf905a0ce.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "TROP048",
+      "defaultvalue": 0,
+      "displayName": "コレクター図鑑コンプリート",
+      "hidden": 0,
+      "description": "最も獲得が難しいトロフィーのひとつ。まさにアイテムマスター！おや？ だれかこの図鑑を必要としている人が……？一晩だけ貸してあげますか？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/83d636a370c845b92e7e11de1c63afc4765f3cd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/4be9e8231d9d9defb3a8378b8cd5c74e9ed89260.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "TROP049",
+      "defaultvalue": 0,
+      "displayName": "追憶の迷い路制覇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/3098a9120206719d8779be2e7f2160ab22e86a9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/4462a0a2661d77bebf1262d317087e57b91180a4.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "TROP050",
+      "defaultvalue": 0,
+      "displayName": "望鏡の墓所制覇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/9384c119bfde61dcc89f83443bb1a33587880774.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/7ad219134a748dc78f3fc47bfd4077444a7eba1a.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "TROP051",
+      "defaultvalue": 0,
+      "displayName": "水道魔導器の魔核を奪還",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/6990f55cbf75daa8c12b09dbaaf0c635bab2ebbd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/ad6022c6fc16bbf6346d2fe72faabb86c5077262.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "TROP052",
+      "defaultvalue": 0,
+      "displayName": "アレクセイの野望を阻止",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/a76c3e289b1c58a7b0d7619c4331e2bed1600161.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/e2a939092c1993ab669571bd80d7dbfa5813a87f.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "TROP053",
+      "defaultvalue": 0,
+      "displayName": "星喰みを撃破",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/990c1a0791d8e5f892d11deab73e239dc3166dc2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/738540/e48e65b62506a7e3fd4ca7943eee9a50475ca295.jpg",
+      "percent": "17.1"
+    }
+  ]
+}

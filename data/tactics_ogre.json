@@ -1,0 +1,321 @@
+{
+  "appid": 1451090,
+  "wiki": "tactics_ogre",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "真なる英雄",
+      "hidden": 0,
+      "description": "すべてのトロフィーを獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/3a0b4df713e8572de0f897070fda7fdfc4ab8938.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/0df76cc3ae5eeffd74600fc69cbbccbfa77a1239.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "ゴリアテの若き英雄",
+      "hidden": 0,
+      "description": "ガルガスタン軍に囚われたロンウェー公爵をアルモリカ城から救出した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/045c14daede2a1a203c7e2127d800dde44861e7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/0df76cc3ae5eeffd74600fc69cbbccbfa77a1239.jpg",
+      "percent": "83.8"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "屍と踊る男",
+      "hidden": 0,
+      "description": "クァドリガ砦で怪しげな屍霊術の研究に勤しむニバスと遭遇し、討伐することに成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/35c67ac7aec8241eb23f18fc72c9c06e4c0750e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "55.9"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "ゴリアテの虐殺王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/5508650efb4eefb8e8ee71ee6a656120e4176aa9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "汚れた英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/2415df6b8f80f7e54b72da42741a8bffdbaafa4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "身の証を立てし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/37cdfd564fe048a032ceccc2f459e0f695c812fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "29.1"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "仲間と共に進む者",
+      "hidden": 0,
+      "description": "ボード砦にて、元ヴァレリア解放戦線のメンバーを新たな仲間として迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/8dc719d45b4c9b8055f9d2e66dfbd9720205c9e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "理想を追い続ける者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/2a41966bdc9b6ad18cfd91061b4b577792a7eec9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "帰還した英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/53848454129a9c205aa78b1c476ef850ccc1ebc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "無法者の敵",
+      "hidden": 0,
+      "description": "クァドリガ砦において、海賊に追われていた傭兵ザパンを救った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/a2e95f1ea7aec6907e892b4da5013ca6590036c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "新たなる指導者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/e16f061527ebf50725efb50e6cdfc4d9937c9026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "暗黒騎士を破りし者",
+      "hidden": 0,
+      "description": "ボード砦にて暗黒騎士オズを打ち破り、戦士セリエを救出した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/a20fd4ddfe076cc9e4515d69590d01c6961cf915.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "亡国の残党を討ちし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/c42b24257cf7eaeee1a8251629e0a38cbeb20a6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "窮地を救う者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/5bde2481b23884e8a25e3097c2224b03eb819209.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "定めに立ち向かう者",
+      "hidden": 0,
+      "description": "バハンナ高原にて、ウォルスタ解放軍に追われていた盲目の剣士・ハボリムを救出した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/c9d31c40ed39d75290b319fb6b23403a7bd12199.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "汚れなき英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/7a7a13444848d824af8ab5b0fdf8cabbac3fa974.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "国を取る者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/a9517638ca9945cc84f66b8b426297c9b999497f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "闇を進む者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/bbdbe1993c647353e5d00168a671ff05d13413af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "ガルガスタン軍を滅ぼす者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/5b6906a7a7ba15a840f30087427c37676ddec210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "南ヴァレリアの解放者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/026afa7a8b973b15ec7bad06b3801999ffab3bd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/99e91ccc8b5219dd1e51b0fade5d142feeaf8269.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "平和主義者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/5e19ff9da55c6704c9b0c2591b3f15c6bbbee62a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "王女を救いし英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/57224ba14b4ffefc52dfbedc9ee3272dc59f55de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "内乱に終止符を打つ者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/aabb2b638676a949af91c6e2469b154184897f42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "闇の覇王を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/7a558181347c2d6ad030c308e087ed61c3f28846.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "海の魔女を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/ee72e1b1924f8d233264875afe702efeee891985.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "深淵へと踏み出す者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/ae31c008f5e3beb5667a5b3ecd491f9fa4fd4990.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "堕ちた屍術師を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/6986594d39a0900655af46d6e66ddf1a7cf65612.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/3e09a4e0b307f2b4f4d8834a64fbcc59d030a68f.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "風の守護獣を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/9e174238372ea2b292215eed9bb9e0afaef961e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "土の守護獣を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cbf1637035b7834420eeeda3d8cea05a8c4187f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "雷の守護獣を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/160ea16013ff14ccf42036d5839a9093e849aa99.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "水の守護獣を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/a3d1da99876971f73dcdee4f980092883397f1c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/0df76cc3ae5eeffd74600fc69cbbccbfa77a1239.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "火の守護獣を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/5b36dee180865b520c03f109fbdf39dba31b8883.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "氷の守護獣を討伐せし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/d43a1ce96f86ea64b053332fd333d18e3d84b34c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "運命を知る者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/6ba1846b65c6392280d2e7801dac7321d9fabc3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1451090/cf5f24ec59a7ca2ab8ff0ea915fd5facc11a210c.jpg",
+      "percent": "2.4"
+    }
+  ]
+}

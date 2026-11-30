@@ -1,0 +1,173 @@
+{
+  "appid": 2080800,
+  "wiki": "shinigami",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "死噛",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b0877a9eb56accbf486a68d3ca07d1c1f1d17d5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "遺魂",
+      "hidden": 0,
+      "description": "初めて遺魂を回収した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b640c9e476a35013df00e0fc67b2a69324830026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "76.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "１章　シビトマギレ",
+      "hidden": 0,
+      "description": "１章　シビトマギレを開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/a38a679bbc25af11d6610bbf0728926f02dc34e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "93.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "１章　完",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/a38a679bbc25af11d6610bbf0728926f02dc34e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "84.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "２章　トイレの華子",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b640c9e476a35013df00e0fc67b2a69324830026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "80.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "２章　完",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b640c9e476a35013df00e0fc67b2a69324830026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "74.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "３章　口裂けカシマ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b640c9e476a35013df00e0fc67b2a69324830026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "71.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "３章　完",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b640c9e476a35013df00e0fc67b2a69324830026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "68.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "４章　シビトの気配",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b640c9e476a35013df00e0fc67b2a69324830026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "67.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "４章　完",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "65.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "５章　コックリおじさん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "64.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "５章　完",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "６章　シビトの祟り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "61.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "６章　完",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "60.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "７章　シビトの嫁入り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "60.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "７章　完",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "59.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "グッドエンド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/f107e58b5a636ce5f34e7e77fb7eba98fb8b7f6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "バッドエンド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/b640c9e476a35013df00e0fc67b2a69324830026.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2080800/0e9569180849cdc3f153321ea60ddb94caaa4373.jpg",
+      "percent": "32.9"
+    }
+  ]
+}

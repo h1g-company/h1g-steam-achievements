@@ -1,0 +1,474 @@
+{
+  "appid": 3125750,
+  "wiki": "edens_zero",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Achievement_ClearGranbell",
+      "defaultvalue": 0,
+      "displayName": "桜舞うソラに",
+      "hidden": 0,
+      "description": "グランベル王国をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/f7d29d600f29849f3820e1bea550ca1d59775328.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/ee0c411268241d165289ac8825a513adc08bbaa2.jpg",
+      "percent": "85.3"
+    },
+    {
+      "name": "Achievement_ClearNorma",
+      "defaultvalue": 0,
+      "displayName": "鉄の涙",
+      "hidden": 0,
+      "description": "惑星ノーマをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/b31414ef8f954eaed87b6d21006a3bd7b7acb7eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/2635a3c56f7fc81050df1dea9ef76d8d88991148.jpg",
+      "percent": "56.6"
+    },
+    {
+      "name": "Achievement_ClearEdensZero",
+      "defaultvalue": 0,
+      "displayName": "魔王戦艦",
+      "hidden": 0,
+      "description": "エデンズ ゼロを手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/d70294ae6085d6a2656121a6b0f2f3f06767cc11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/e0fbb9fad13296fd4482db17d13f64dcad937172.jpg",
+      "percent": "50.1"
+    },
+    {
+      "name": "Achievement_ClearGirst",
+      "defaultvalue": 0,
+      "displayName": "新たな仲間たち",
+      "hidden": 0,
+      "description": "惑星ギルストをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/919825476ca974d727f2f4b440e6b218174606e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/09370d8911dcd1f4326763dbe819e3f76f3bcead.jpg",
+      "percent": "40.5"
+    },
+    {
+      "name": "Achievement_ClearDigitalis",
+      "defaultvalue": 0,
+      "displayName": "花火",
+      "hidden": 0,
+      "description": "超仮想惑星デジタリスをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/e98bfafc227a4b4fa4309733558e2093e8243b27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/bd741f14e203c45f453bdb7c5f6d6507ca583b54.jpg",
+      "percent": "33.8"
+    },
+    {
+      "name": "Achievement_ClearMildian",
+      "defaultvalue": 0,
+      "displayName": "永永無窮の星より",
+      "hidden": 0,
+      "description": "時の惑星ミルディアンをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/d63f36312d36bced30d8022fcfe544349ba480a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/80acf14722c081c720aeb30a59ae412a1a158ea9.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "Achievement_ClearSaintjewel",
+      "defaultvalue": 0,
+      "displayName": "愛する者",
+      "hidden": 0,
+      "description": "宝石の惑星サン・ジュエルをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/b7105d1d3d1e7aba269dde28a28c3fe1e82ffc44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/19730c66b2a4def55ba4d2c293f6db5288cafe8b.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "Achievement_ClearBelialgoa",
+      "defaultvalue": 0,
+      "displayName": "俺はもう友達を泣かせない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/77cede396237b9f2146b3f5c46e21b5262066d6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/8cdc158776f1acdafe277eaaa6bdcd54df19a355.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "Achievement_ClearGuildKeyQuest",
+      "defaultvalue": 0,
+      "displayName": "悪夢の終わり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/f1517ea111a7a12114382f2e677e3cdc4b885bf1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/1e67f05faed8d36e6f4aae4d2f16101b688ddb4e.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "Achievement_AddPlayableJinn",
+      "defaultvalue": 0,
+      "displayName": "なれ合うつもりはない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/bb2765b0445a8bcf30573e4ab733a1ce471ed078.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/6ce75c14ba9314c5d77f2e5b5e0e6bedfc95636e.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "Achievement_EstericAttackCont_0",
+      "defaultvalue": 0,
+      "displayName": "じいちゃんの見た夢の続き",
+      "hidden": 0,
+      "description": "奥義・究極奥義を累計100回発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/712ef1ad9041823bad2ff413b3d4ca45d1d718fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/90ac611ea91cabd4e13fd76eaaeee2db660d12ff.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "Achievement_JustAvoidCount_0",
+      "defaultvalue": 0,
+      "displayName": "アレ？　この感じ…どこかで…",
+      "hidden": 0,
+      "description": "ジャスト回避を50回、発動させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/d8c0d0f65c7abe3479b8e4153f7a5c87ed927396.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/4a1def0bf4652e18638f953f9f25e8c395cd5ca2.jpg",
+      "percent": "33.4"
+    },
+    {
+      "name": "Achievement_ComboCount_0",
+      "defaultvalue": 0,
+      "displayName": "そろそろ止めたほうがよいでしょうか？",
+      "hidden": 0,
+      "description": "コンボ数が200回を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/4dcc821c0f2c3d534e0ff7b98e887a9c4e2408a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/76955020fb979049fff4b230eb4f92bb63200561.jpg",
+      "percent": "54.7"
+    },
+    {
+      "name": "Achievement_BreakCount_0",
+      "defaultvalue": 0,
+      "displayName": "おいしすぎるわ！！",
+      "hidden": 0,
+      "description": "敵を20回ブレイクダウンさせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/01c50c102820537cc91c827d61bb7cbcc15360bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/54874365a1604d47208151827d913e00d49f3199.jpg",
+      "percent": "30.7"
+    },
+    {
+      "name": "Achievement_DestroyCount_0",
+      "defaultvalue": 0,
+      "displayName": "私はまだ斬り足りぬゆえ",
+      "hidden": 0,
+      "description": "敵の累計撃破数が1000を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/97318a2ab86a01764ea7c3af71a454c30d21ef3c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/3d9c53b49d9df38810f6944fc2ba54806303c71c.jpg",
+      "percent": "33.8"
+    },
+    {
+      "name": "Achievement_GuildRankUpD",
+      "defaultvalue": 0,
+      "displayName": "駆けだし冒険者",
+      "hidden": 0,
+      "description": "冒険者ランクがDにランクアップした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/890be13cb59bfdd750b3a06b50b4fb8b78b925bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/064ebaf8b137d20f315cf7129f6cd01171f699db.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "Achievement_GuildRankUpC",
+      "defaultvalue": 0,
+      "displayName": "新米冒険者",
+      "hidden": 0,
+      "description": "冒険者ランクがCにランクアップした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/890be13cb59bfdd750b3a06b50b4fb8b78b925bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/064ebaf8b137d20f315cf7129f6cd01171f699db.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "Achievement_GuildRankUpB",
+      "defaultvalue": 0,
+      "displayName": "中堅冒険者",
+      "hidden": 0,
+      "description": "冒険者ランクがBにランクアップした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/890be13cb59bfdd750b3a06b50b4fb8b78b925bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/064ebaf8b137d20f315cf7129f6cd01171f699db.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "Achievement_GuildRankUpA",
+      "defaultvalue": 0,
+      "displayName": "ベテラン冒険者",
+      "hidden": 0,
+      "description": "冒険者ランクがAにランクアップした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/71cd9fc841ab7665289fd2ec371159f638e3a4e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/40a466b4b43d3da4e7c1de249d8b714d41f69006.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "Achievement_GuildRankUpMaster",
+      "defaultvalue": 0,
+      "displayName": "桜花大綬賞級の冒険者",
+      "hidden": 0,
+      "description": "冒険者ランクがMasterにランクアップした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/13a482bdc16f86bea1e0a943811292aa975964b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/3b4f14dd940f5abca5c87e8fb242058f29d7f50f.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "Achievement_ClearAllScenario",
+      "defaultvalue": 0,
+      "displayName": "おしゃべりなクルーたち",
+      "hidden": 0,
+      "description": "全ての仲間との友情を深めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/97318a2ab86a01764ea7c3af71a454c30d21ef3c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/3d9c53b49d9df38810f6944fc2ba54806303c71c.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "Achievement_FIrstFriendScout",
+      "defaultvalue": 0,
+      "displayName": "オレと友達になってくれ!!",
+      "hidden": 0,
+      "description": "はじめて友達をスカウトした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/78b008a3cf681432cffcc71e9a31d7d48241cd81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/b4a4a52f901826c06c1996aa62ce3714f8c068e0.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "Achievement_ComplateFriendScout",
+      "defaultvalue": 0,
+      "displayName": "みんな友達だ",
+      "hidden": 0,
+      "description": "友達を全員スカウトした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/96b3884add3a800a07d800943e49bcadf470e338.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/c2bfc63b9978044e3ad3c778efd8efb998881aa4.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "Achievement_FacilityLevelMax",
+      "defaultvalue": 0,
+      "displayName": "本来の姿",
+      "hidden": 0,
+      "description": "エデンズ ゼロの全施設を最大強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/84a43f4d57302e79c314013dca12c7e1e7bbfef5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/467c57bbe571b4b1d92d97085c5ad521d5cb40d2.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "Achievement_ReleaseEGearShiki_0",
+      "defaultvalue": 0,
+      "displayName": "魔王シキ・グランベル",
+      "hidden": 0,
+      "description": "シキのエーテルギアを30以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/712ef1ad9041823bad2ff413b3d4ca45d1d718fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/90ac611ea91cabd4e13fd76eaaeee2db660d12ff.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "Achievement_ReleaseEGearRebecca_0",
+      "defaultvalue": 0,
+      "displayName": "跳躍者",
+      "hidden": 0,
+      "description": "レベッカのエーテルギアを30以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/d8c0d0f65c7abe3479b8e4153f7a5c87ed927396.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/4a1def0bf4652e18638f953f9f25e8c395cd5ca2.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "Achievement_ReleaseEGearWeisz_0",
+      "defaultvalue": 0,
+      "displayName": "宇宙を駆けるヒーロー",
+      "hidden": 0,
+      "description": "ワイズのエーテルギアを30以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/9ef404cb1059168be2d028ac8f312d98aa91da30.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/c6fd7ee0591ce8fb70aeb81a6b0afbbf9a10f07d.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "Achievement_ReleaseEGearWitch_0",
+      "defaultvalue": 0,
+      "displayName": "魔王四煌星、エデンズの盾",
+      "hidden": 0,
+      "description": "ウィッチのエーテルギアを30以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/5aae454470f36bf89ccf09e397daea3f766e825d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/77beee382bd3cb11d3f03290fac489f5db5ee3f4.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "Achievement_ReleaseEGearSister_0",
+      "defaultvalue": 0,
+      "displayName": "魔王四煌星、エデンズの命",
+      "hidden": 0,
+      "description": "シスターのエーテルギアを30以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/637b0f1c8e93ce8818d79d881bc4e723c90cbe9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/fa81994e2b393afecc804a7e239864dccf29e912.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "Achievement_ReleaseEGearHermit_0",
+      "defaultvalue": 0,
+      "displayName": "魔王四煌星、エデンズの心",
+      "hidden": 0,
+      "description": "ハーミットのエーテルギアを30以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/8030953fd23795ae88e23b25dbb5c4813157de58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/aed967cb69213c1d7d843790800a269b664ae626.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "Achievement_ReleaseEGearHomura_0",
+      "defaultvalue": 0,
+      "displayName": "魔王四煌星、エデンズの剣",
+      "hidden": 0,
+      "description": "ホムラのエーテルギアを30以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/97318a2ab86a01764ea7c3af71a454c30d21ef3c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/3d9c53b49d9df38810f6944fc2ba54806303c71c.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "Achievement_ReleaseEGearJinn_0",
+      "defaultvalue": 0,
+      "displayName": "天械流、エデンズの風",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/8dc7f2cbc6708db7e095f69e704b3283eff8fbbd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/d47203029eca8b507dc5567becfb02a6c36a0652.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "Achievement_ReachLevelAllPlayer",
+      "defaultvalue": 0,
+      "displayName": "俺たちにならできる",
+      "hidden": 0,
+      "description": "メンバー全員のレベルが70以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/c23babc7bb2d889c0a3aa5f95d83d56ffb3c915a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/5188ddd2a11957d36d7473a3a6bb0af3ae5c10cf.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "Achievement_ActivatedtPinoAction",
+      "defaultvalue": 0,
+      "displayName": "EMP発動!!!",
+      "hidden": 0,
+      "description": "ピーノの補助行動を発動させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/4dcc821c0f2c3d534e0ff7b98e887a9c4e2408a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/76955020fb979049fff4b230eb4f92bb63200561.jpg",
+      "percent": "52.1"
+    },
+    {
+      "name": "Achievement_CreateAccanyone",
+      "defaultvalue": 0,
+      "displayName": "イメチェンは大事だぜ",
+      "hidden": 0,
+      "description": "ドレスファクトリーでアクセサリーもしくはピーノ衣装を1つ作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/9a292bb5845f6bc5250141783cb5b0b187393e41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/26117d25cbcb05e57d5021d4a55ac3f9aed0e2fd.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "Achievement_CreateAccSpecified_0",
+      "defaultvalue": 0,
+      "displayName": "お！こんなのもあるのか",
+      "hidden": 0,
+      "description": "ドレスファクトリーでアクセサリーもしくはピーノ衣装を20種作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/a2ff2e831d488262f0010ee6902786226367f879.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/e7705e46d5141e6aec05044a3a9c2de389b1cf9c.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "Achievement_CreateAccAll",
+      "defaultvalue": 0,
+      "displayName": "絶対似合うと思ったんだー",
+      "hidden": 0,
+      "description": "ドレスファクトリーで全てのアクセサリーとピーノ衣装を作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/85df5832646284d83afd7aa64490b1e60dc861b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/280ec0fdd21758a0a3242b1a9c0107f28f264755.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "Achievement_LvMaxEquipmentAnyOne",
+      "defaultvalue": 0,
+      "displayName": "まさか私も改造するんですか!!?",
+      "hidden": 0,
+      "description": "ドレスファクトリーでいずれかの装備を最大強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/4b941090bb1fe17145bb664743868c775eb14b27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/f5df738df25b1c0280691bd82e44888538f61b2c.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "Achievement_MaxEquipmentPlayer",
+      "defaultvalue": 0,
+      "displayName": "とても素敵ね",
+      "hidden": 0,
+      "description": "いずれかのキャラクターのすべての装備を、最大強化されたもので揃えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/935949d5751d073fbde4642e1a09e8d113eeabf0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/e0516c8fbbc060249c3771ecaa6b44b53acfa889.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "Achievement_BreakArea",
+      "defaultvalue": 0,
+      "displayName": "あいさー！！！！",
+      "hidden": 0,
+      "description": "探索モードの休憩所を全て開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/54d11d665b52b0e2ff9b549e2d85b8349c649b95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/1a0a7ea814adae542b868a60f2a43be7083ae9fd.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "Achievement_CreateCookingAll",
+      "defaultvalue": 0,
+      "displayName": "動画3年分は作ったかな？",
+      "hidden": 0,
+      "description": "エデンズキッチンで全ての料理をつくった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/4e8a5d2e9278770d14e74ef1dc1996315009ec45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/39f249f0dba32d49d596df0fd97c37ef73cccd4b.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "Achievement_AllCollectionCard",
+      "defaultvalue": 0,
+      "displayName": "アニメは宇宙を救う",
+      "hidden": 0,
+      "description": "コレクションカードを全て収集した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/e38d30d0b3062cf880d3127b2f9016dbd6fcd439.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/16bcc354aa7780e541a94ffacd5947eb6d3caa6f.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "Achievement_AllEnemyLibrary",
+      "defaultvalue": 0,
+      "displayName": "悪い奴リスト",
+      "hidden": 0,
+      "description": "エネミー図鑑を全て埋めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/600cdfb26e08ec8438950538dff8316cec0641c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/ec4419bc7a3f829f917963183eef163316368c42.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "Achievement_EGearEvolutionFirst",
+      "defaultvalue": 0,
+      "displayName": "気持ちいいね～",
+      "hidden": 0,
+      "description": "初めてエデンの湯でエーテルギアを1段階進化させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/d52f46c053bc92c4cc5e1e73d8d79c1cc18b4b7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/073678e959844f535609caa0b72ca58862ba999f.jpg",
+      "percent": "43.8"
+    },
+    {
+      "name": "Achievement_MScoreMassage_0",
+      "defaultvalue": 0,
+      "displayName": "理性崩壊拷問＆快楽マッサージ",
+      "hidden": 0,
+      "description": "一度のマッサージで5000以上のポイントを取得しクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/5aae454470f36bf89ccf09e397daea3f766e825d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/77beee382bd3cb11d3f03290fac489f5db5ee3f4.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "Achievement_MgameScorePunishment_0",
+      "defaultvalue": 0,
+      "displayName": "「される側」の皆様",
+      "hidden": 0,
+      "description": "一度のオシオキで5000以上のポイントを取得しクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/9a292bb5845f6bc5250141783cb5b0b187393e41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/26117d25cbcb05e57d5021d4a55ac3f9aed0e2fd.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "Achievement_UnlockAll",
+      "defaultvalue": 0,
+      "displayName": "エデンズ ゼロ マスター",
+      "hidden": 0,
+      "description": "すべての実績を解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/458952ef84e75530d5e7aa22d2e0334019ba487c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3125750/c165f125782aaf4253e6c05a17fe8f1dbfd1400b.jpg",
+      "percent": "1.9"
+    }
+  ]
+}

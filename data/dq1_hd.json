@@ -1,0 +1,479 @@
+{
+  "appid": 2893570,
+  "wiki": "dq1_hd",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "ロトの伝説",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/fb3270342646354d204a61112a2fa258ece7ecd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "すべての始まり",
+      "hidden": 0,
+      "description": "DQ1　初めてフィールドに出た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/6297b6423f27acc90d6edd3b2563a01c575bff78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "90.0"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "伝説の大盗賊？",
+      "hidden": 0,
+      "description": "DQ1　カンダタを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/92329a085ec6fbd08443ce307646d430b0ae9e45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "76.9"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "激闘",
+      "hidden": 0,
+      "description": "DQ1　沼地の洞窟のドラゴンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/bb603811e6f323b833939fe0f9f4dd29fcfadd34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "68.6"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "要塞の守護人形",
+      "hidden": 0,
+      "description": "DQ1　ゴーレムを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/447867180c790921f8564360169ee05ddf7dce49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "65.3"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "よろいの番人",
+      "hidden": 0,
+      "description": "DQ1　ドムドーラのあくまのきしを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/078b586883f0849aa8bda0d7d086f99bbaecf6c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "59.4"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "５つの紋章を作りし者",
+      "hidden": 0,
+      "description": "DQ1　5つの紋章を作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/2568c48f2788537a125bfde0b2f7f247512a643a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "61.6"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "光を取り戻した者",
+      "hidden": 0,
+      "description": "DQ1　エンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/10e1f9fdfefef5c1f355f907ff7c10951b381ceb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "56.7"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "使命を帯びて",
+      "hidden": 0,
+      "description": "DQ2　フィールドに出た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/d8ab51bf1364e92a02a6ffeda26557c087f1d8b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "59.3"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "いやー　さがしましたよ。",
+      "hidden": 0,
+      "description": "DQ2　サマルトリアの王子が仲間に加わった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/aec72f5183625611ea74e788cb340cadbeaf30c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "56.9"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "気軽に呼んでください",
+      "hidden": 0,
+      "description": "DQ2　ムーンブルクの王女が仲間に加わった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/e06b151e53f926e741cb0a0f4fc7d92ac8b2a1d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "54.8"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "海原に漕ぎ出して",
+      "hidden": 0,
+      "description": "DQ2　船を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/bd40013de184e9aca30fde376bb08226b1d8de37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "52.0"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "あたしが　守ってあげるからね！",
+      "hidden": 0,
+      "description": "DQ2　サマルトリアの王女が仲間に加わった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/925c62415a2c90279ef16a4223566267aacf2f25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "48.4"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "力の証明",
+      "hidden": 0,
+      "description": "DQ2　月の紋章を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/71ba72954166b0c600cb37cb634d58a131312d16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "46.8"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "大灯台に潜むもの",
+      "hidden": 0,
+      "description": "DQ2　星の紋章を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/5f9240f2495f368b9d04d73b572c4f0ea0482485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "47.3"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "雨降って地固まる",
+      "hidden": 0,
+      "description": "DQ2　太陽の紋章を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/5344be747fa7eb15060dfc2a390052a8fc76e1ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "人魚の街",
+      "hidden": 0,
+      "description": "DQ2　平和なアルメハを訪れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/b9d5f383250042559d8aa5f1ed73298bd47061f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "45.3"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "狙われた紋章",
+      "hidden": 0,
+      "description": "DQ2　水の紋章を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/0873701f4b970bc288f507377dbe448332814b10.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "44.1"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "海底の研究所",
+      "hidden": 0,
+      "description": "DQ2　命の紋章を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/bc6a23d5974c9d0a5bfdf41827e5f3ee04e7e745.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "精霊の目覚め",
+      "hidden": 0,
+      "description": "DQ2　紋章を集めてルビスを復活させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/0e6a3c326ccb03c9194e9d70a53457096adb4ee9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "41.3"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "あっぱれだ！！",
+      "hidden": 0,
+      "description": "DQ2　デルコンダル王に力を示した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/5c0a8aa4969106038f1a3a5bf339d4bcfe30710e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "42.4"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "一面の銀世界",
+      "hidden": 0,
+      "description": "DQ2　ロンダルキアの洞窟を抜けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/0122a79f82a75d01000e7ba4928a2a5dc5c9ac80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "悪霊の神々",
+      "hidden": 0,
+      "description": "DQ2　アトラス、バズズ、ベリアルを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/ec8d83bd87bb5ef5dde4a8fc25344bdb65245096.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "闇に落ちた大神官",
+      "hidden": 0,
+      "description": "DQ2　ハーゴンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/5385f222584dcc9e7958c009d847b233289daf9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "新たな王の誕生",
+      "hidden": 0,
+      "description": "DQ2　通常エンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/26ec420bd0f97b6d3dcd1320c88affaf87b98b4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "おかえりなさい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/fa0b63c710d10df8718b5249d7ad1fbcb292fb9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "みごとだっ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/57d6b0b71c94db8adf328d8474bf97fb68270a98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "アレフガルドの救世主",
+      "hidden": 0,
+      "description": "DQ1　モンスターを800体討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/4cdd36a88a77d8aca32013ec87fc5f3329208064.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "魔物狩りの第一人者",
+      "hidden": 0,
+      "description": "DQ2　モンスターを1500体討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/98dc3107ad836c71947819a2af80faf8699fe4fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "42.4"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "アイテム殿下",
+      "hidden": 0,
+      "description": "DQ1　アイテムを150種見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/7f6f05de6e286ebfa5cac8f5a887e2f25a9a6b12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "アイテムプリンス",
+      "hidden": 0,
+      "description": "DQ2　アイテムを320種見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/2fd8344234358de579ed0a7a5ba609a6a676fe55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "剣神",
+      "hidden": 0,
+      "description": "DQ1　すべての呪文・特技を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/f1a57c50ad431ecd015f10a639298248a23875de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "破壊神",
+      "hidden": 0,
+      "description": "DQ2　すべての呪文・特技を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/883ec9427d2e943ac7d3bdbfd814581920182aca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "メダルマスター",
+      "hidden": 0,
+      "description": "DQ1　メダル王からすべての景品を貰った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/6e42493e28d5f7f5473e696dbc6443d42ba002fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "メダル勇者",
+      "hidden": 0,
+      "description": "DQ2　メダル皇帝からすべての景品を貰った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/f3cbb672871063e56db8d766514860f877cfa95a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "メタルハンター",
+      "hidden": 0,
+      "description": "DQ2　メタルスライムとはぐれメタルを合わせて10体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/a83e920efe84ed050ae849c585e1a64444d3e772.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "巻物ルーキー",
+      "hidden": 0,
+      "description": "巻物を初めて使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/3d130425fecd4c47a1039c5fd3f0750a15b2cd9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "82.8"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "しんでしまうとは　なにごとだ！",
+      "hidden": 0,
+      "description": "初めて全滅した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/2e0e2dfc782925b1b9151eee0b633262d7697e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "75.6"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "よみがえる伝説",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/34ce3caafc7ca92d86c42352ab8076718de63fef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "ゆうべは　おたのしみでしたね",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/443aef24dc83f279459598deff200066c4c3d7d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "49.0"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "錬金マスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/3d0121c1d137bc62263e1e53972210ef724d41ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "セカイノ　ハンブン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/b702ff61173917efed9d957d1db012543586d970.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "ぽっ…。",
+      "hidden": 0,
+      "description": "DQ1　ローラ姫を城に連れ戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/b318e14c70fa2512e5427bec7142fcc9e57f7008.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "新たなるロトの詩",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/9b365b6c856eac33968c4329374bfbdb63a33bd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "白き竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/7a01c62ee11a1a6a7dac2ccb4cc1d89f35df7142.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "おめでとうございます！",
+      "hidden": 0,
+      "description": "DQ2　ふくびきで特等を当てた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/7b9dec12c108425085b04240a6d24f6d764d977a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "いぬねこ天国",
+      "hidden": 0,
+      "description": "DQ2　四人全員でぬいぐるみを着た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/2abe6e88f10e60a631412ed1a5385ffce4ab4010.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "宝物庫の番人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1b4ae5139fca1ca23fc1a097b94dcfb235e514bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2893570/1dbc826520d8a385179f892825a032f0e40cc557.jpg",
+      "percent": "34.3"
+    }
+  ]
+}

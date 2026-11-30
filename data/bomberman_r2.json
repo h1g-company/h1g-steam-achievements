@@ -1,0 +1,377 @@
+{
+  "appid": 1913740,
+  "wiki": "bomberman_r2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "1",
+      "defaultvalue": 0,
+      "displayName": "みんなのヒーロー",
+      "hidden": 0,
+      "description": "全ての実績を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/4863e26e18de2d0520b87f67c4b543a4fb04f882.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/9f48db784d994db37ed2174678ac1f5e5590a88a.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "2",
+      "defaultvalue": 0,
+      "displayName": "初めての出会い　",
+      "hidden": 0,
+      "description": "エルオンを見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/5a349893c057ae384002d6d4815df8c9eba359d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/85a66febeeb313ee4523278bbf8aa612920b12e9.jpg",
+      "percent": "61.1"
+    },
+    {
+      "name": "3",
+      "defaultvalue": 0,
+      "displayName": "通せんぼ",
+      "hidden": 0,
+      "description": "エルオンシャッターを開いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/43c571c12d7bf80e9380878b9bf207ccb901594e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/1d397a7e07943d3364e91f4c5a0de414f50050e7.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "4",
+      "defaultvalue": 0,
+      "displayName": "秘密のパズル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/7ade72e6a9c5efbf92618979db14ad9765b705ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/669856bbb041f3e7cd7dafe4bd37c4f67b5361a1.jpg",
+      "percent": "28.4"
+    },
+    {
+      "name": "5",
+      "defaultvalue": 0,
+      "displayName": "フルビタスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/75118a71a8ed924357c1402ba9847cfe0ad1ba31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/1757dfe9fe75188449df33edc0aa8d93727163df.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "6",
+      "defaultvalue": 0,
+      "displayName": "アクアスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/78a845764809810bdbd37cb6d198659682a297f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/7ccfa96aa7ba3c46946e6bbe2f0a139960d7d848.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "7",
+      "defaultvalue": 0,
+      "displayName": "アンノウンスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/08cfb63917797681f21f29e2a874067c9799aee1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/6e6aa427d30cb7ae5a0d7ccc15b738077aceb7a9.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "8",
+      "defaultvalue": 0,
+      "displayName": "宇宙の平和",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/d53eb8843bdcb7ec33860771f92afaae6e4f152f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/5e3479faaf8cc2f4aa7c3ca7d2e4e40057763f98.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "9",
+      "defaultvalue": 0,
+      "displayName": "力を合わせて",
+      "hidden": 0,
+      "description": "拠点防衛をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/ad5bade4d4c600c630a25d674cea1f347d25cc4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/a168f1fe1c4d6dd387c0fe941bbb9c913fbc3f77.jpg",
+      "percent": "58.4"
+    },
+    {
+      "name": "10",
+      "defaultvalue": 0,
+      "displayName": "乗り込め！",
+      "hidden": 0,
+      "description": "要塞攻略をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/9f42dc19fa5802530ac1870684aa4e181c55b022.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/252902637ff6d547baf5ae389a007f61b3d29aaa.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "11",
+      "defaultvalue": 0,
+      "displayName": "パトロール",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/48273eba887dfbb71dacd14b240a109bf707c773.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/bc79cfbc9731d794bf8c9b39f656fc9a4bb504b4.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "12",
+      "defaultvalue": 0,
+      "displayName": "いろんな仲間　",
+      "hidden": 0,
+      "description": "全ての種類のエルオンを見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/5e4962f6afb389e39b5cca5551629d09ce8295e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/9a96ef09152c8bb8470be783346d0cfdeaea9bf7.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "13",
+      "defaultvalue": 0,
+      "displayName": "救出完了！",
+      "hidden": 0,
+      "description": "全てのエルオンを保護した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/abdc0cc0662b3c8085e634b5fd28de1894e7033b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/96ab764345f48233094418deba66b7bb87f9e1f7.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "14",
+      "defaultvalue": 0,
+      "displayName": "秘密基地",
+      "hidden": 0,
+      "description": "ワールドレベルを最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/55d7c1012462601a26ad4c5bbd8d12688cc83a11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/9c834ebadfd67fb637063c676230c8ae07bd961d.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "15",
+      "defaultvalue": 0,
+      "displayName": "城主",
+      "hidden": 0,
+      "description": "キャッスルを作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/5ede6cee87c6362ac5dbfc5a074a9a5a50743b70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/8a49d68bc801b4bf58e60d7eb62915ee51a8f8d9.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "16",
+      "defaultvalue": 0,
+      "displayName": "キャッスルマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/82cd3c15882d0cfbc69c51f7e28184b22cd4720e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/000998b1a765ffac71025a591fa571ba659e5aa2.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "17",
+      "defaultvalue": 0,
+      "displayName": "試行錯誤",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/f21964902b8969bef51364cae4ac52e543253196.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/6afb403906e6032f19ff9bc5bd99b9ea5cc3cc4a.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "18",
+      "defaultvalue": 0,
+      "displayName": "自慢の城",
+      "hidden": 0,
+      "description": "キャッスルをアップロードした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/6918d01e094fa32a3a1fece737d4e6d4f1d78cf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/058a49243f0dc29752d99e2fe1df5279671bb043.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "19",
+      "defaultvalue": 0,
+      "displayName": "かかってこい！",
+      "hidden": 0,
+      "description": "自分の作成したキャッスルでグレードマッチに参加した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/3ab441a4c9216ca529a0a701e6a27d854bbc9f9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/44b2eb02cd37f45584fb2e8805e95cbc23318407.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "20",
+      "defaultvalue": 0,
+      "displayName": "キャッスルサイド勝利",
+      "hidden": 0,
+      "description": "オンラインバトル:キャッスルサイドで勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/46de0f74af548a7ed95bb3a7cf83cee880c3a7a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/edefe92bc6bd9544be1b4223131acbfa65ba9504.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "21",
+      "defaultvalue": 0,
+      "displayName": "アタックサイド勝利",
+      "hidden": 0,
+      "description": "オンラインバトル:アタックサイドで勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/159c5da9bab69aedf418f9e01fa50541f89b5682.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/592ee8ba8568b0bc4facf2c25857488e8cdc4bbb.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "22",
+      "defaultvalue": 0,
+      "displayName": "特別な力",
+      "hidden": 0,
+      "description": "オンラインバトル:ウェポンを使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/ab6e813cbc690b9ea64109928cb56748e8fabd04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/f6fd8b5eeab580e83e6159f4ba39195153d7b004.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "23",
+      "defaultvalue": 0,
+      "displayName": "硬派",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/03a06c283eac437854c26f1b33677dcdfa461fac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/a18047f81bae6f3d105e4255ac10ec7b65cb6866.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "24",
+      "defaultvalue": 0,
+      "displayName": "ここは通さない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/cef05453d3a79a71669532df6e76a29cca8efcd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/557f2f6daeb4dcb55f0fbd12bed664468e10d24a.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "25",
+      "defaultvalue": 0,
+      "displayName": "門番",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/b7567ec995150e9ad11f052815e2032881dab7b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/21fcc5c926bc0afff415229e622f8cedd4e23ccc.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "26",
+      "defaultvalue": 0,
+      "displayName": "解体工事",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/977ee4e5bb195d6e47ad793ef5073928fe3daf17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/f537a436c264e4e3b3c51aee9b0e0bd72f91e0c0.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "27",
+      "defaultvalue": 0,
+      "displayName": "お先に失礼！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/90c4cd4ccd16c39c59a5d179f4cbd978f01ef160.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/461bfb58b3b5271daad4cf75981483486ae5746a.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "28",
+      "defaultvalue": 0,
+      "displayName": "落とし物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/037ee17cf26c13fc654e1886624ac49ad11322af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/d1fdf72d4eae2a0cefef81a0b737680d80c8218f.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "29",
+      "defaultvalue": 0,
+      "displayName": "ラストチャンス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/ebe52c654be6747ecbb5db3a2d771bfe9deee187.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/4795f6b8421db48ed052cc23cb01a56d5da5e774.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "30",
+      "defaultvalue": 0,
+      "displayName": "ボンバーワン",
+      "hidden": 0,
+      "description": "バトル64で1位になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/18ceebd502578658fcbf08ce2c2fa8cc23d82cff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/8395a26bbfbdd0df8e0a21694aa22f67ac25c366.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "31",
+      "defaultvalue": 0,
+      "displayName": "余裕の勝利",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/9b2d47b09a0eedec1df2384101a57836625c8e32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/bf01d9200bdd0df51b0201c498a9b16cba4c7085.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "32",
+      "defaultvalue": 0,
+      "displayName": "グランプリ勝利",
+      "hidden": 0,
+      "description": "グランプリで勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/820bd2cbfb5decf0343e36e6a88bf69da2fbf6d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/d6e309096743df32a2baecd6144e39bb6a707682.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "33",
+      "defaultvalue": 0,
+      "displayName": "スタンダード勝利",
+      "hidden": 0,
+      "description": "スタンダードで勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/d6baec383b3fa6d24653c0b022d8cca1b45adecd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/1d5e855f208a64883d785038566f15053ab6c433.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "34",
+      "defaultvalue": 0,
+      "displayName": "ボンバーマン八兄弟",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/7e58cec3905ba500b6131e00a19467ca38aedc21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/b94ebb2379839c3590dcb4b6fe597c86fa904a56.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "35",
+      "defaultvalue": 0,
+      "displayName": "成長期",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/76f0f0f0b5e00d3b7f9d91dbd667313eb4aa5b15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/d2bad4331c9619dc91792b6775dd4ded2c7e9f50.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "36",
+      "defaultvalue": 0,
+      "displayName": "相棒",
+      "hidden": 0,
+      "description": "ルーイに乗った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/c74574ce64d35f9974fe6cb8e76e624716884c26.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/e65c7ba9465b68838a90f2feeaf8c5d6664bd0cc.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "37",
+      "defaultvalue": 0,
+      "displayName": "復活",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/e096ae6a2f88e6a5f5ebc9b7b1a82cc10cfae3d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/77263dd141a44aad10d20046bde63a9e59c0c3ff.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "38",
+      "defaultvalue": 0,
+      "displayName": "自爆",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/e2531f866df5ed31dfad9da8fbdd91d4ac548147.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/5312f54b8c8f1a14b71a9992bcfd5fdcd5ae7000.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "39",
+      "defaultvalue": 0,
+      "displayName": "奈落",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/cfd7e1611ead4413d94c77a19d7da96cb8997e88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1913740/3c2c5058c60d76521777c9e8248401431cc18659.jpg",
+      "percent": "2.5"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "appid": 981890,
+  "wiki": "tokyo2020_game",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "M_A_01",
+      "defaultvalue": 0,
+      "displayName": "サッカーで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、サッカーで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/19d196028e022d6617711c4b57433fedc30febeb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/6d5b8e73c9105dfdb8a1df46eef73f790f5f6782.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "M_A_02",
+      "defaultvalue": 0,
+      "displayName": "ラグビーで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、ラグビーで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/ba7611d7c8399b03979fd6a2f0283197b88caad3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/809ac165750c5c33bae2dcb54dfa161d999a91a4.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "M_A_03",
+      "defaultvalue": 0,
+      "displayName": "ビーチバレーボールで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、ビーチバレーで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/652dde6172cf673d87f34e92f991955460606bb2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/e4ac78d2ee31984fc3c83b465e30021ed724a658.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "M_A_04",
+      "defaultvalue": 0,
+      "displayName": "野球で初勝利",
+      "hidden": 0,
+      "description": "モード問わず、野球で初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/7f4ddaa96df6975ce4b23b0c974b34cfe5667170.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/489284f18c9fe00808f101cd58689f619977efa1.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "M_A_05",
+      "defaultvalue": 0,
+      "displayName": "バスケットボールで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、バスケットボールで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/671f335e5c3934df7b9e238061e6f2eb4b05718c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/547a099d3cbd3ce4c2d332257ed8f6e778a41574.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "M_A_06",
+      "defaultvalue": 0,
+      "displayName": "ボクシングで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、ボクシングで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/bc38315661ebbd4bc9376c6e32913cb1174e6619.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/0297a120bbdea560126cffc7beb0c229a6dc23cd.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "M_A_09",
+      "defaultvalue": 0,
+      "displayName": "テニスで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、テニスで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/88ba0e44eecda65fcddcfcf4a9e931d8d68e9001.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/7677332fbbe82d03cf1bb112682ce3e0af194536.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "M_A_10",
+      "defaultvalue": 0,
+      "displayName": "100mで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、100mで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/7178c41de17be9062c1be36222f03870b748e59a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/f3b9074a2c1fe320b6599a8ae68b21b310d007b8.jpg",
+      "percent": "60.4"
+    },
+    {
+      "name": "M_A_11",
+      "defaultvalue": 0,
+      "displayName": "100m自由形で初勝利",
+      "hidden": 0,
+      "description": "モード問わず、100m自由形で初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/eb6eb7ea6110b3b701a3a7af0c8f7f3c8bbfd2ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/c71f7e875439e488e4e833dd06a7a76231b84ff2.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "M_A_12",
+      "defaultvalue": 0,
+      "displayName": "BMXで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、BMXで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/21184d1335ada2d5cb13de9e2e7454f36f667283.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/d3fbdd2934573950f075665376af333be6133198.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "M_A_13",
+      "defaultvalue": 0,
+      "displayName": "110mハードルで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、110mハードルで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/90a586e43b48ea4f21a82da6f64b292cbeee3efa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/4ab7ba5a24924505cb87e909483d4cb9a4ba13b7.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "M_A_14",
+      "defaultvalue": 0,
+      "displayName": "ハンマー投で初勝利",
+      "hidden": 0,
+      "description": "モード問わず、ハンマー投で初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/804aedd93fab916b2e117639a94e560650f46c60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/4e1afca2f94a36a4d0d416d6b669b959e904535f.jpg",
+      "percent": "27.6"
+    },
+    {
+      "name": "M_A_15",
+      "defaultvalue": 0,
+      "displayName": "走幅跳で初勝利",
+      "hidden": 0,
+      "description": "モード問わず、走幅跳で初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/2987d7fd5c1e02cdfce19f7d016553ca1aa873ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/5edfe135bee5fb4239fbdf29ab4c223b2064af95.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "M_A_16",
+      "defaultvalue": 0,
+      "displayName": "200m個人メドレーで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、200m個人メドレーで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/758466ead13903560b294468d95682d2e4e126fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/2e909c5715d5c2e9df2d01e9e14b5b58615c22db.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "M_A_19",
+      "defaultvalue": 0,
+      "displayName": "卓球で初勝利",
+      "hidden": 0,
+      "description": "モード問わず、卓球で初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/a4fa01931edda31b4d345f3d674aba2fee7d858e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/cde45f053946162fda75ec4db5d9c450264fb283.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "M_A_20",
+      "defaultvalue": 0,
+      "displayName": "柔道で初勝利",
+      "hidden": 0,
+      "description": "モード問わず、柔道で初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/19a39a4c782e772fd0310401debe456fbdead69b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/2ef752df6c0822d07c3cd9e1fe204e0648acda77.jpg",
+      "percent": "29.8"
+    },
+    {
+      "name": "M_A_21",
+      "defaultvalue": 0,
+      "displayName": "スポーツクライミングで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、スポーツクライミングで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/f613f66f424ca4dcbe38be8842ded8407b9ff3e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/1806b53e5af00f3e1e04dd71011168d086e379c2.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "M_A_22",
+      "defaultvalue": 0,
+      "displayName": "4×100mリレーで初勝利",
+      "hidden": 0,
+      "description": "モード問わず、4×100mリレーで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/bf0531a9a1c5e21c483024a2783e3cd5cc45e5ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/b7122766bf196ab2a35a6e7ed28f442b40597994.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "M_A_23",
+      "defaultvalue": 0,
+      "displayName": "全競技プレイ",
+      "hidden": 0,
+      "description": "モード問わず、全20種目を1回以上プレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/fdfbe5f9092cd1cee0f650514fb07722ee4d7694.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/e66d07360352dfa47b2bff4e766599dfa05d5ead.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "M_A_24",
+      "defaultvalue": 0,
+      "displayName": "初ランクゲームス",
+      "hidden": 0,
+      "description": "初めてランクゲームスをプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/53785474e68dddf84b669ca4f5cb2bea1dbb102d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/82c077c989144f0945043334fb209e174cd125f1.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "M_A_25",
+      "defaultvalue": 0,
+      "displayName": "初オンラインレコード更新",
+      "hidden": 0,
+      "description": "初めてオンラインオリンピックレコードを更新する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/aa4605245d96ff250398ebd1e26414c92a0c8dba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/b5bb11aa7f6ccca395d81a1e521ab94478d2e501.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "M_A_26",
+      "defaultvalue": 0,
+      "displayName": "初レコード更新",
+      "hidden": 0,
+      "description": "初めてオリンピックレコードを更新する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/5141fea2e3aacfbc42a29e56e7a9cf8316a6de1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/b8ee305c4fe2eeb6731743bb66f182573669fc03.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "M_A_27",
+      "defaultvalue": 0,
+      "displayName": "初プリセットメドレー（インターネット）",
+      "hidden": 0,
+      "description": "初めてプリセットメドレーをプレイする（インターネット）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/6f9fdd27ed3a53511d3a154d15fb6b29600067dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/0c7fed0fd7dfdade5461023978ea9e0d1cf98900.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "M_A_28",
+      "defaultvalue": 0,
+      "displayName": "初カスタムメドレー（インターネット）",
+      "hidden": 0,
+      "description": "初カスタムメドレーをプレイする（インターネット）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/6292c0789654b31fca61c5a6d8f5dfc2474999f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/308a6fc41b8e190b28485bd56ee97ea13383182d.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "M_A_29",
+      "defaultvalue": 0,
+      "displayName": "メドレー初勝利（インターネット）",
+      "hidden": 0,
+      "description": "プリセットメドレーまたはカスタムメドレーで初めて勝利する（インターネット）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/4fbdf135a8a01ad3af00b04d2b6bfd3de9b7194c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/4c20d1b361dd5d5d4e25b0dc915ec6c4065012f2.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "M_A_30",
+      "defaultvalue": 0,
+      "displayName": "メドレーマスター（インターネット）",
+      "hidden": 0,
+      "description": "プリセットメドレーまたはカスタムメドレーで勝利した回数が10回に達する（インターネット）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/519c9222c3c1604fa9bfbe2c16ac40f1ee3ba209.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/e06fd570ce9efef60d4cb5bb54e6977ee4767466.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "M_A_31",
+      "defaultvalue": 0,
+      "displayName": "初プリセットメドレー",
+      "hidden": 0,
+      "description": "初めてプリセットメドレーをプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/12ff0dad14fabeb10d24ee9c010f9284580c66be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/05fda468dfa414dc5a38c4c0cf18bdf27a90b240.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "M_A_32",
+      "defaultvalue": 0,
+      "displayName": "初カスタムメドレー",
+      "hidden": 0,
+      "description": "初カスタムメドレーをプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/60fe0cb9d3f5cc1294fc9956ac3ae5ae1d61518a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/0060c8cbe993030fd7bb3fe8b69d350866acbf8b.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "M_A_33",
+      "defaultvalue": 0,
+      "displayName": "メドレー初勝利",
+      "hidden": 0,
+      "description": "プリセットメドレーまたはカスタムメドレーで初めて勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/130205fdc18b7fd22849c4c8f37cbdc16b1cee82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/2743b7b9467d4847035b83edcd5ade7f3eada050.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "M_A_34",
+      "defaultvalue": 0,
+      "displayName": "メドレーマスター",
+      "hidden": 0,
+      "description": "プリセットメドレーまたはカスタムメドレーで勝利した回数が10回に達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/c9fec69dcf44ee2fb08f3ccf7c536b728f16df92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/ebf9543cdeee0122549f9f90a07255ef4d816944.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "M_A_35",
+      "defaultvalue": 0,
+      "displayName": "初クイックマッチ（インターネット）",
+      "hidden": 0,
+      "description": "初めてクイックマッチをプレイする（インターネット）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/4318e9f7844ff41431599b66264cde85d9ce9516.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/148f94e26aa038474ef32b48ed657ebcaa634d61.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "M_A_36",
+      "defaultvalue": 0,
+      "displayName": "クイックマッチ初勝利（インターネット）",
+      "hidden": 0,
+      "description": "クイックマッチで金メダルを獲得する（インターネット）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/e3b9c51665402fde24fb6a7c127de35fe97337ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/26462558a7425aade6ba0d0881a360171a8ce3d2.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "M_A_37",
+      "defaultvalue": 0,
+      "displayName": "クイックマッチマスター（インターネット）",
+      "hidden": 0,
+      "description": "クイックマッチで獲得した金メダルが合計10個に達する（インターネット）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/89328dea367b7e82c9b5997337970967510a2506.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/a6a8c7d99bcf6a4a93c2b97f5fabf3d8c9a5e9fe.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "M_A_38",
+      "defaultvalue": 0,
+      "displayName": "初オリンピックイベント",
+      "hidden": 0,
+      "description": "初めてオリンピックイベントをプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/8bc822844675334a5a1f1cfe3193ce244c21a380.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/b1fd96d0c82c8628c90215d4088f96333aadddee.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "M_A_39",
+      "defaultvalue": 0,
+      "displayName": "オリンピックイベント初勝利",
+      "hidden": 0,
+      "description": "オリンピックイベントで金メダルを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/497b1a18df2f720347aa15dcbbed5dd1fc0fe142.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/191231af3f340f8a3cb5ee38bd94947e86960554.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "M_A_40",
+      "defaultvalue": 0,
+      "displayName": "オリンピックイベントマスター",
+      "hidden": 0,
+      "description": "オリンピックイベントで獲得した金メダルが合計10個に達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/af4752b27c538251058c149613cfe0109d8d1c89.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/83a035b38b4230feee946438b3e7cbce41bbc909.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "M_A_41",
+      "defaultvalue": 0,
+      "displayName": "初トレーニングモード",
+      "hidden": 0,
+      "description": "初めてトレーニングモードをプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/71f0a8ce55bdc8cd6b12afa300da0cbbed2faaa6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/d3c59ec02a557b493f9e7aa6fbc6f234f64ce1a1.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "M_A_42",
+      "defaultvalue": 0,
+      "displayName": "新しい自分",
+      "hidden": 0,
+      "description": "初めて自分をエディットし、任意の競技をプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/4006b002fec71e8008f3f50fd4c5abd9ae100571.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/02cb85712b755770d3f2dbd6a3562f8ae6f6b290.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "M_A_43",
+      "defaultvalue": 0,
+      "displayName": "見た目は大事",
+      "hidden": 0,
+      "description": "任意の種目で、初めて自分のウェアを変更してその種目をプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/76c8bdd03db6a698146b081bc2e915398429167e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/31fbcb7a4608150b6026842ab9c0e426e3efa7fa.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "M_A_44",
+      "defaultvalue": 0,
+      "displayName": "新しい仲間",
+      "hidden": 0,
+      "description": "初めてチームメンバーをエディットし、そのチームメンバーが出場する任意の競技をプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/1d7a36e26d789acd9d8be83748bf585c1163e997.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/96e6fc4d9eea04a6379fb382ec7f3eadddc6f9d6.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "M_A_45",
+      "defaultvalue": 0,
+      "displayName": "コーディネート",
+      "hidden": 0,
+      "description": "任意の種目で、初めてチームメンバーのウェアを変更してその種目をプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/9456c59ee51b1a1047729d031b2dda8352b6739a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/c34678fdccb5753c870363382593f3567a72079a.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "M_A_46",
+      "defaultvalue": 0,
+      "displayName": "衣装コレクター",
+      "hidden": 0,
+      "description": "衣装/マスコットをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/c60ee6e2dca52b2f3d089b62446b8ba58798aa09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/22b448e533825700169b09249ac448073a5478a6.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "M_A_47",
+      "defaultvalue": 0,
+      "displayName": "帽子コレクター",
+      "hidden": 0,
+      "description": "帽子/マスクをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/c2ff9335142b3541b034aa18e8b98fc45ae0b700.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/ec30a727eabc812d8519a4d2c462d51c9a9597f3.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "M_A_48",
+      "defaultvalue": 0,
+      "displayName": "タイプコレクター",
+      "hidden": 0,
+      "description": "能力タイプをすべて入手する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/67893369bbb263ee388f177d07d6d19c7b03d40e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/ae6c57cebfc3b4d8e3a83040617647fe0a4f2687.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "M_A_49",
+      "defaultvalue": 0,
+      "displayName": "TIPSコレクター",
+      "hidden": 0,
+      "description": "TIPSをすべて入手する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/7c57ba2b7d03600207268817d9c27125c0350346.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/491c93afdf2cc5a6756f063b4ccf53dd94777a28.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "M_A_50",
+      "defaultvalue": 0,
+      "displayName": "ほしかったもの",
+      "hidden": 0,
+      "description": "初めてポイント交換を行う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/dd39aacadbfb68708c63016fad416a1673e140b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/289e50de24f21aab657eb3ddc71b1ff0f7786e06.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "M_A_51",
+      "defaultvalue": 0,
+      "displayName": "極めし者",
+      "hidden": 0,
+      "description": "すべての実績を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/9e4ad6e86094d04bdd613637724106e98d1c8184.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/981890/b3e01a9b46ed0f2d552630d7b23bbab342396378.jpg",
+      "percent": "0.4"
+    }
+  ]
+}

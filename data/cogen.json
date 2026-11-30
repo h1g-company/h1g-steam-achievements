@@ -1,0 +1,381 @@
+{
+  "appid": 1514380,
+  "wiki": "cogen",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Platinum",
+      "defaultvalue": 0,
+      "displayName": "COGEN",
+      "hidden": 0,
+      "description": "全ての実績を解除する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/05bfe0dbac5434f6c6040427670742cbfa0b2363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "CollectAllStageRankS",
+      "defaultvalue": 0,
+      "displayName": "完全主義者",
+      "hidden": 0,
+      "description": "全てのステージでランクS以上を取る。誰も私を止められない！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/5936fa2ee21a490ebcaeec334df45908ab5247ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ClearStage_01",
+      "defaultvalue": 0,
+      "displayName": "おわりの始まり",
+      "hidden": 0,
+      "description": "ステージ1をクリアした。君を目的地までサポートする事になる剣である。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "79.8"
+    },
+    {
+      "name": "ClearStage_02",
+      "defaultvalue": 0,
+      "displayName": "大鳥重工生産工場",
+      "hidden": 0,
+      "description": "ステージ2をクリアした。これほどの施設を有せるのは、世界でもほんの僅かな企業だけだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "63.9"
+    },
+    {
+      "name": "ClearStage_03",
+      "defaultvalue": 0,
+      "displayName": "特異環境試験場",
+      "hidden": 0,
+      "description": "ステージ3をクリアした。あっつ…。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "ClearStage_04",
+      "defaultvalue": 0,
+      "displayName": "オンボロ開発センター見学",
+      "hidden": 0,
+      "description": "ステージ4をクリアした。機械は叩けばなおるもんね！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "ClearBadEnd",
+      "defaultvalue": 0,
+      "displayName": "繰り返される物語",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "ClearStage_01EX",
+      "defaultvalue": 0,
+      "displayName": "始まりのおわり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "ClearStage_02EX",
+      "defaultvalue": 0,
+      "displayName": "大鳥重工生産工場再建",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "ClearStage_03EX",
+      "defaultvalue": 0,
+      "displayName": "最終極熱所",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "ClearStage_04EX",
+      "defaultvalue": 0,
+      "displayName": "オンボロ開発センター再見学",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "29.2"
+    },
+    {
+      "name": "ClearGoodEnd",
+      "defaultvalue": 0,
+      "displayName": "コーゲンシティ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/5936fa2ee21a490ebcaeec334df45908ab5247ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "NoBackClearStage_01",
+      "defaultvalue": 0,
+      "displayName": "時戻しを知らない者",
+      "hidden": 0,
+      "description": "時戻しを使わずにステージ1ボスに辿り着いた。時は金なり。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "NoBackClearStage_02",
+      "defaultvalue": 0,
+      "displayName": "工場部長",
+      "hidden": 0,
+      "description": "時戻しを使わずにステージ2ボスに辿り着いた。節約も大事だが、それよりも命が大事だ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "NoBackClearStage_03",
+      "defaultvalue": 0,
+      "displayName": "灼熱に慣れし者",
+      "hidden": 0,
+      "description": "時戻しを使わずにステージ3ボスに辿り着いた。ここまでできると、もうこの力はいらないか？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "NoBackClearStage_04",
+      "defaultvalue": 0,
+      "displayName": "暗黒を歩む者",
+      "hidden": 0,
+      "description": "時戻しを使わずにステージ4ボスに辿り着いた。別に使ってもいいんだぞ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "NoBackClearStage_05",
+      "defaultvalue": 0,
+      "displayName": "コーゲンシティを知るもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/caf6bc14440fb2d8354c8032cca80f25822b684d.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "NoBackClearStage_01EX",
+      "defaultvalue": 0,
+      "displayName": "時戻しを不要とする者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "NoBackClearStage_02EX",
+      "defaultvalue": 0,
+      "displayName": "工場長",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "NoBackClearStage_03EX",
+      "defaultvalue": 0,
+      "displayName": "灼熱を克服した者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "NoBackClearStage_04EX",
+      "defaultvalue": 0,
+      "displayName": "漆黒の探索者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "NoBackClearStage_05EX",
+      "defaultvalue": 0,
+      "displayName": "コーゲンシティを熟知したもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "NoEnemyDeathClearStage_01",
+      "defaultvalue": 0,
+      "displayName": "無血解決",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "FindShortcutStage_02",
+      "defaultvalue": 0,
+      "displayName": "抜け道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "38.3"
+    },
+    {
+      "name": "NoCallEnemyStage_03",
+      "defaultvalue": 0,
+      "displayName": "隠密行動",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "FindShortcutStage_04",
+      "defaultvalue": 0,
+      "displayName": "勇気の一歩",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "NoGimmickDeathClearStage_05",
+      "defaultvalue": 0,
+      "displayName": "無事故",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/28f7c833c1e3f68d7542feae75320f059622e82c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "CollectStageRankS",
+      "defaultvalue": 0,
+      "displayName": "超越者",
+      "hidden": 0,
+      "description": "1つのステージでランクS以上を取る。高みで待ってるよ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "KillEnemy_100",
+      "defaultvalue": 0,
+      "displayName": "スクラップ業者",
+      "hidden": 0,
+      "description": "敵を100体倒した。流石に倒しすぎかな？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "72.4"
+    },
+    {
+      "name": "KillEnemy_1000",
+      "defaultvalue": 0,
+      "displayName": "真の破壊者",
+      "hidden": 0,
+      "description": "敵を1000体倒した。破壊、解体、撃沈！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "Death_100",
+      "defaultvalue": 0,
+      "displayName": "恐れ知らず",
+      "hidden": 0,
+      "description": "合計で100回やられた。いや？1回もやられてないよ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "BackTime_BreakThrough",
+      "defaultvalue": 0,
+      "displayName": "限界帰還時間",
+      "hidden": 0,
+      "description": "時戻しを限界まで使用した。もっと戻りたいんだけど…。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "87.0"
+    },
+    {
+      "name": "BackTime_30Seconds",
+      "defaultvalue": 0,
+      "displayName": "タイムトラベラー",
+      "hidden": 0,
+      "description": "時戻しをたくさん使用した。悪あがき癖があるわ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "73.7"
+    },
+    {
+      "name": "BreakWall",
+      "defaultvalue": 0,
+      "displayName": "発見者",
+      "hidden": 0,
+      "description": "破壊可能な壁を壊した。肉はでないぞ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "54.9"
+    },
+    {
+      "name": "ExplodeThreeEnemies",
+      "defaultvalue": 0,
+      "displayName": "一石三鳥",
+      "hidden": 0,
+      "description": "爆発で敵を3体同時に倒した。爆発は美術だ！だっけ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "LiftingBomb",
+      "defaultvalue": 0,
+      "displayName": "リフティング好き",
+      "hidden": 0,
+      "description": "爆弾を地面に落とさず、上斬りで3回攻撃した。スリルが強すぎるよ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "CollectAllBonus",
+      "defaultvalue": 0,
+      "displayName": "ボーナスコレクター",
+      "hidden": 0,
+      "description": "全てのボーナスを達成した。え！？今後、ボーナスはなし！？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "Reflect_100",
+      "defaultvalue": 0,
+      "displayName": "見切りの達人",
+      "hidden": 0,
+      "description": "100回敵の弾を反射した。見切った！！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/7e5a464457a6a08456a3004b84a53b6395086f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "68.0"
+    },
+    {
+      "name": "AllViewEventArchive",
+      "defaultvalue": 0,
+      "displayName": "観測者",
+      "hidden": 0,
+      "description": "イベントアーカイブを全て見た。私は、こはく。COGENを全て知るもの。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/1388d42ec3a4bc71c9c01d0d9c3f6ec979850d38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1514380/793a1e2357c639617b0f01562abf7964f0f46099.jpg",
+      "percent": "4.4"
+    }
+  ]
+}

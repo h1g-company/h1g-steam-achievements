@@ -1,0 +1,549 @@
+{
+  "appid": 644830,
+  "wiki": "thesurge2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHV_01",
+      "defaultvalue": 0,
+      "displayName": "かすり傷",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0b4368b9edb0ff99b13a57aada0be9b33fdbff82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/5f396be77c7149299e43929e1a21efd4a75a843f.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "ACHV_02",
+      "defaultvalue": 0,
+      "displayName": "脱獄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/53157aa895b01daf7a42a7b5faa8b2d553ef81c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/30a1fceeb9b3967374e46e90d32c52580e418b4b.jpg",
+      "percent": "68.4"
+    },
+    {
+      "name": "ACHV_03",
+      "defaultvalue": 0,
+      "displayName": "動かぬ天使",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/7c969f282c0f79de891ba13c8f784b0ff2148c1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/027cc6240560da761d3243d7393df59ae9cd9abc.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "ACHV_04",
+      "defaultvalue": 0,
+      "displayName": "オーバーヒート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a29703a42e00f35e0027c395b2131a1466cac44f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/deac779732073a271a60042232b830590bb8651a.jpg",
+      "percent": "36.3"
+    },
+    {
+      "name": "ACHV_05",
+      "defaultvalue": 0,
+      "displayName": "剣の錆となれ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0c6a1b480a87696320e1a4a439b1a6c9ddb7fe36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/1844225b09665ccbbe071a36fbb659ed30b0942e.jpg",
+      "percent": "30.5"
+    },
+    {
+      "name": "ACHV_06",
+      "defaultvalue": 0,
+      "displayName": "家宅侵入",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/05e8ce568bb3e47f35f46a364e8bd6da187bb8e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/3eb2c47de356edb1473963fac59ad24a397184a3.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "ACHV_07",
+      "defaultvalue": 0,
+      "displayName": "軍事裁判",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/53b0f697d43e1a06f5bc12df3563b516631039a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a19a82c2966b2cf058b66c061be75b2a53c9f163.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "ACHV_08",
+      "defaultvalue": 0,
+      "displayName": "愛と憎しみ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/65a0dac299e304b9bf28ec11f9d6de4e45325416.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a22871d1b9a9e1fc79b38df63b4e97173ad03b33.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "ACHV_09",
+      "defaultvalue": 0,
+      "displayName": "悪い子",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/9193f44c06f2702b1ad8f95d464fbe66599160b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0cfd317485f2c831db07accc0bfc97b0fac7a60c.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "ACHV_10",
+      "defaultvalue": 0,
+      "displayName": "美女の崩壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/1da535fd5ac9dceadc69faf9a2891109206c4717.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/b2ffa60ae37d6011aed59f151bd5d2a98c7b9ba8.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "ACHV_11",
+      "defaultvalue": 0,
+      "displayName": "拒まれた預言",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/9c6ddd345e0c25c17aa49b623bb124cded4152c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/997c02ec70f68dfa8a32596b268987b29be23faa.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "ACHV_12",
+      "defaultvalue": 0,
+      "displayName": "リバースエンジニアリング",
+      "hidden": 0,
+      "description": "ギデオンの岩場の像の武器でギデオンの岩場の像を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a31736cc9318df83d800418912a504cfb3e83405.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/b41bcf4924ef6a21896e93cfa0c5996cb55f1a72.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACHV_13",
+      "defaultvalue": 0,
+      "displayName": "自業自得",
+      "hidden": 0,
+      "description": "デルベールのヘリックスかデルベールのヘリックスV2.0で、デルベール・エコーを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/afc28e8f23bf9a271c41469423bb0168ea05e12b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/f51aa5b3e879d4bbb290bb2886a99101da811030.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHV_14",
+      "defaultvalue": 0,
+      "displayName": "リボーン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/d730d3e9977be756cf9c93e7b6d441323816f84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0b3d10ca15e446b50d8f5eb6d4380eadb7f6ee9f.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "ACHV_15",
+      "defaultvalue": 0,
+      "displayName": "闇、懐かしき我が友",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/ea16d1bc7c11012103138a7456d1eea944d7a5ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/ecb1d48c045a814ad158c139cacb85dea0fb1f0d.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "ACHV_16",
+      "defaultvalue": 0,
+      "displayName": "装着せよ、新たな自分",
+      "hidden": 0,
+      "description": "アイアンマウスのセットと正義のアイアンマウスの武器を装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/aa69e65cc0112e9c0f8199b7c9afb96c04340d1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/4995c1476e22be9f8504f6015a6a4e280776ef7a.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "ACHV_17",
+      "defaultvalue": 0,
+      "displayName": "足跡を追って",
+      "hidden": 0,
+      "description": "奇妙なビジョンを10個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/9a3419d53642f614390e8c5bfd32e537cec3ab86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/4f913b6b2d42d2a2ba32eb31ac33381b53459726.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "ACHV_18",
+      "defaultvalue": 0,
+      "displayName": "真の生存者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/160030a3365ae5f01f89b72cc0578d9ecb9929c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/b869899accf68b3cb2065aaf8ce6d31954e11f45.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "ACHV_19",
+      "defaultvalue": 0,
+      "displayName": "多層防御",
+      "hidden": 0,
+      "description": "セット中のギアピースを全て最大レベルまでアップグレードする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/c6eedea144c4d75d6bc33a706a6c374e3141033b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/7d0983a49778cd6717396825d7f7799ec6a85f86.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "ACHV_20",
+      "defaultvalue": 0,
+      "displayName": "大成功",
+      "hidden": 0,
+      "description": "武器を最大レベルまでアップグレードする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/ca6af04024a64cd3c54ffde26380854493441625.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/b1888b171f5e233b1e62d7d531c63a4d4bb4975b.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "ACHV_21",
+      "defaultvalue": 0,
+      "displayName": "地元経済に活気を",
+      "hidden": 0,
+      "description": "物売りで50,000テックスクラップを使う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/647ee1113c5379a34ea2997a77de34808c4f48e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/d333cdfcc1fc1ebf25904cc9bb1df721b8549fdf.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACHV_22",
+      "defaultvalue": 0,
+      "displayName": "攻撃的な防御",
+      "hidden": 0,
+      "description": "指向性ブロックを30回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/61f64335f21a4162b235e7feb5edadeab68814bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0df3ce2250567422b300adaf12239ca51c5c535a.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "ACHV_23",
+      "defaultvalue": 0,
+      "displayName": "ヘッドショット",
+      "hidden": 0,
+      "description": "ヘッドショットで敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/3f6b716ee729901e3f6ee1749c5ab0f79a301111.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/83e282663ce6006709ccab5d30619f2701b4e2de.jpg",
+      "percent": "44.1"
+    },
+    {
+      "name": "ACHV_24",
+      "defaultvalue": 0,
+      "displayName": "ギア全制覇",
+      "hidden": 0,
+      "description": "20個のギアセットをクラフト",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a9fd3f2aad51505cde34a2cdd1b67ae20f5e0962.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/f1c1d32c550dca2e79e7cc6b36c5f1dad904c8a8.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "ACHV_25",
+      "defaultvalue": 0,
+      "displayName": "武器庫は充実",
+      "hidden": 0,
+      "description": "50個の武器を集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/46516d99e4d94c79e1f6b8f43542dd2a7a800fac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/030b59150fcbffd9f445547c913164f9d1929a39.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "ACHV_26",
+      "defaultvalue": 0,
+      "displayName": "準備万端",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/6d7d877a4b59f992885b844aa46937ca0d011d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/32a838c5d0e41cf41628661483b5d24651137f15.jpg",
+      "percent": "79.3"
+    },
+    {
+      "name": "ACHV_27",
+      "defaultvalue": 0,
+      "displayName": "ハイパフォーマンス",
+      "hidden": 0,
+      "description": "ボスから特別報酬を受け取る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/1f53dfef7f67232275e24b3d906da8ef9666eebc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/d362a7b7d3b1d073ebd849f733fab344d9f8cb75.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "ACHV_28",
+      "defaultvalue": 0,
+      "displayName": "クリーンカット",
+      "hidden": 0,
+      "description": "背後からキックした後に敵の手足を切る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/3ff91c829fd39d3aaf3b7b1096be8bff24496e99.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/7c326a7e021d6b92f12ef7b433845e31df1463ba.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "ACHV_29",
+      "defaultvalue": 0,
+      "displayName": "三つ子",
+      "hidden": 0,
+      "description": "デルベール・エコーを全て倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/ca9946c1d4e44ee7396313617734ef4f3532aa05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/c9179cbe4c2742866a757639d9a3cdc7f91da8bd.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "ACHV_30",
+      "defaultvalue": 0,
+      "displayName": "出力をあげろ",
+      "hidden": 0,
+      "description": "コアパワーを50にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/f5487b62ff6589a79406e0b127076af2e8c102e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/820d6526f45215b2f712d4ae99547921a0a937a7.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "ACHV_31",
+      "defaultvalue": 0,
+      "displayName": "ここから始まった",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/c3082662b184a8c462b9a208474b7a38ff57c305.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/2aa8bf5a0f85a85010bda893259998e7e8394c91.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ACHV_32",
+      "defaultvalue": 0,
+      "displayName": "遠隔手術",
+      "hidden": 0,
+      "description": "ドローンで人型の敵の手足をすべて切り落とす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/3b82c364fb0a7ad91a6dc9525c4a5602aa4d51c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/ce770e124ef9e0f84e603566e230def6d34a7e15.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ACHV_33",
+      "defaultvalue": 0,
+      "displayName": "万能ドローン",
+      "hidden": 0,
+      "description": "戦闘ドローンモジュールを全て手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a7683ae213fa3bef6bc553f8a955b82307a5bd8e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/38124ad6d169a6d6a1d52da12b533eb2590224df.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACHV_34",
+      "defaultvalue": 0,
+      "displayName": "ショック",
+      "hidden": 0,
+      "description": "EMP-44「スターフィッシュ」を敵に使う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a6c6761e0d6e2c548b3d729065bcd96ad37ad091.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/94751df55464d4166ac6043810ee480c26d232c0.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "ACHV_35",
+      "defaultvalue": 0,
+      "displayName": "魚と共に眠れ",
+      "hidden": 0,
+      "description": "敵を溺れさせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/4ca4a2151aeca9b1af959593f51bc53015063e3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/208eddd33b0633a741b254bbbde22748a9a8f89b.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "ACHV_36",
+      "defaultvalue": 0,
+      "displayName": "信じられるは自分のみ",
+      "hidden": 0,
+      "description": "100,000テックスクラップを所持する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/502c19886a2ff427bb67b44ef6213aca0e21c85a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0892f892dbfefd1d0aeed3d65b5ca580f2de695f.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "ACHV_37",
+      "defaultvalue": 0,
+      "displayName": "指導者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/7f40ac909511ab0c2f932c807fbac9f3179fe1e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/1af64cc027675043b1551c5df13460085c0fb773.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ACHV_38",
+      "defaultvalue": 0,
+      "displayName": "リスク許容度",
+      "hidden": 0,
+      "description": "30,000テックスクラップを持ったままボスを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0731e135ddc38cc91c9055f09f195e13474b0451.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/f4ab918213280d63280757097c4f9a2c937cc431.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "ACHV_39",
+      "defaultvalue": 0,
+      "displayName": "見覚えのある顔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/c86d9d1602ec6212665b73bfc6b80158835ddfc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/57a360d8fa1f4a6fa49d8d144acbbdf27cf4dfaf.jpg",
+      "percent": "76.3"
+    },
+    {
+      "name": "ACHV_40",
+      "defaultvalue": 0,
+      "displayName": "一石二鳥、いや三鳥",
+      "hidden": 0,
+      "description": "ホーミングミサイルで1度に敵を3体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/73a6cace3dd3869f752fff78245775d18ad7d01d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/7a80f482f3e146f62710a20c39784037309e607d.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACHV_41",
+      "defaultvalue": 0,
+      "displayName": "ドレスアップ",
+      "hidden": 0,
+      "description": "ギアセット一式を装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/a3266f9fe0d2c024961b130e078cd956dd604d40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/dbd207aa6b58722eb6c18ad6a1d3c5fb2f920a22.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "ACHV_42",
+      "defaultvalue": 0,
+      "displayName": "おっと見えなかった",
+      "hidden": 0,
+      "description": "隠れたハンターを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/1d6b4ee2e194184bb670e24de9a7b237557a2900.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/1bdce98bba4ecbb89de9c2d84fbe8958228908d2.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "ACHV_43",
+      "defaultvalue": 0,
+      "displayName": "頭に残る曲",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/daffa24279deef52c6392d039569ad1e02d79704.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/278f7a27003a72a2cc1ff7f421bbc6a16b8464c0.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACHV_44",
+      "defaultvalue": 0,
+      "displayName": "カウンタースナイパー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/c664a7d807b569fb8844621fd642d58b1f8160c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/9fb063c316180de0b231782d4cee5e278b1853d9.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHV_45",
+      "defaultvalue": 0,
+      "displayName": "罠",
+      "hidden": 0,
+      "description": "アラームを起動させずに、A.I.D.チェックポイントの走査ゲートを停止する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/10529ef89ae49f0b0952ecad78067b09f52d0187.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/3d9fd74139915ea9d0fd4c40f1e9d57aa32e5f33.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "ACHV_46",
+      "defaultvalue": 0,
+      "displayName": "予期せぬ結果",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/efe4aed73560251ca9fc1d6e2f66412e71a33a02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/30650ba9ea6362547fa07e86a6d3a3a0ca3ca594.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "ACHV_47",
+      "defaultvalue": 0,
+      "displayName": "降下せよ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/6a78edfcb5788c4a7beb2b6ad73fb1cdc0391838.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/5f6b2f8fec9084a48b7c14cc2fe51cc36ad24cfd.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ACHV_48",
+      "defaultvalue": 0,
+      "displayName": "ターボブースター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/3fe51c1e92b160070880fb76d2d15b11d9d73f13.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/fff7ea91371f33b313ed72d3eb9b70a28e0f2543.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACHV_49",
+      "defaultvalue": 0,
+      "displayName": "大ヒット",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/2941035cfdecf78905525bdb44f17a52e9854ad1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/ae7c9250bf5249c6cac6ad3e37530dc244685be1.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHV_50",
+      "defaultvalue": 0,
+      "displayName": "シュリンプカクテル",
+      "hidden": 0,
+      "description": "ロボットカニを30体倒した(種類を問わない)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/d3da739cae55d98baf46834c293105ab7d416c66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/d7672ee7680581c2f9a65bad0020de213f83dd9a.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACHV_51",
+      "defaultvalue": 0,
+      "displayName": "ホームレッカー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/041a07f67f33250c811dcc9ddd8f514541bd27bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/40523262d7672740f31660a0a68f1f2929cc63bb.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "ACHV_52",
+      "defaultvalue": 0,
+      "displayName": "ジュースアップ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/8885cfb160d1027a027b54bb4f9656e11d10d6bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/b45a9b7a4de27bd6a71a508a08b515c55cf7c49e.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACHV_53",
+      "defaultvalue": 0,
+      "displayName": "郵便屋",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/715d618ecccd06fd327ea350edcdc2d1c363d042.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/e37d85ff2287bc6cd3110988d9f94eee87900b78.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHV_54",
+      "defaultvalue": 0,
+      "displayName": "お手軽な出口",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/b56dbbf45655fcb958a4302074e185226d28ac4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/62b1e4eb084e944395fcddd6c8bd221ba7beb604.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHV_55",
+      "defaultvalue": 0,
+      "displayName": "木板",
+      "hidden": 0,
+      "description": "板から海賊の攻撃者を落とした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/0e05f28c3b17917d3949387d756aa929ab229343.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/95f5193286227e810483f647228993c5eac4156f.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACHV_56",
+      "defaultvalue": 0,
+      "displayName": "交換したイカ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/5c56d5c24c2da80c3f46736e8acc80586249abd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/27d50115e96fda91443df2c07d1b0fe303c25ae6.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ACHV_57",
+      "defaultvalue": 0,
+      "displayName": "襲撃、略奪、工作",
+      "hidden": 0,
+      "description": "Kraken DLCのギアセットを全て作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/50d4205de84a4adfa55fa83f05b13b24e2a68a5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/644830/480dca1a47163a0dd84d07f557b550887ce54a05.jpg",
+      "percent": "3.7"
+    }
+  ]
+}

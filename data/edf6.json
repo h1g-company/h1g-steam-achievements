@@ -1,0 +1,398 @@
+{
+  "appid": 2291060,
+  "wiki": "edf6",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Conquest5",
+      "defaultvalue": 0,
+      "displayName": "達成度５％",
+      "hidden": 0,
+      "description": "本編の総合達成率が５％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/9db7b554b8defe3403c00d23f913cd2a880225c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/8956cbf8c721ac9474b291917c276b06a2da08d5.jpg",
+      "percent": "66.8"
+    },
+    {
+      "name": "Conquest10",
+      "defaultvalue": 0,
+      "displayName": "達成度１０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が１０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/e1a22b19f4d32521087b645a21cb805425d751b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f51a6759392d01ebb61f3ffebd31eaa73a4e0992.jpg",
+      "percent": "54.0"
+    },
+    {
+      "name": "Conquest15",
+      "defaultvalue": 0,
+      "displayName": "達成度１５％",
+      "hidden": 0,
+      "description": "本編の総合達成率が１５％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/26ad4dadd359f8eadaa8b5badd9413f62753cc4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/36f32df5cdb8fe3cce19ffcacb913705b35d10f3.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "Conquest20",
+      "defaultvalue": 0,
+      "displayName": "達成度２０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が２０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/9b00bc5a1872f0f90f90c656e9cdd96d9eaaf505.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/7367cc2d9311519c71069d14f7692f07fea755c3.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "Conquest25",
+      "defaultvalue": 0,
+      "displayName": "達成度２５％",
+      "hidden": 0,
+      "description": "本編の総合達成率が２５％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/6cc7ac1f086fcbbf18800e38610d874aaebffa9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/9a1e115909c3b3e00420d3616293fc02c313b423.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "Conquest30",
+      "defaultvalue": 0,
+      "displayName": "達成度３０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が３０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/b318ec4637f31cb2321d836fc1923df1960bfe09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/b68f0be968c27e252fd1ecc982956cea2a85764e.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "Conquest35",
+      "defaultvalue": 0,
+      "displayName": "達成度３５％",
+      "hidden": 0,
+      "description": "本編の総合達成率が３５％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/d33de6c55663073a83015dcf046f9a43e235cca2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f43b79ec73c2cccaa23aaf1d6de638735965e47e.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "Conquest40",
+      "defaultvalue": 0,
+      "displayName": "達成度４０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が４０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/2f4fb552c6bc74ede583b900fc17f7086b4c4473.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/d4f7c7d4a87bd5a6961d317c24bc8077772149f3.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "Conquest45",
+      "defaultvalue": 0,
+      "displayName": "達成度４５％",
+      "hidden": 0,
+      "description": "本編の総合達成率が４５％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/8c52d5804e9e213076c00bc7b80d565e7395c239.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/618d51272b3af1638069e25b31653a1062d03cc6.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "Conquest50",
+      "defaultvalue": 0,
+      "displayName": "達成度５０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が５０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/c533dfcd7100ab75b267faac036200551b9a5dfd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/14aaa4453b4c05425e56fdbbc5bbf0a7f99e4e38.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "Conquest55",
+      "defaultvalue": 0,
+      "displayName": "達成度５５％",
+      "hidden": 0,
+      "description": "本編の総合達成率が５５％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/915122ded14c0226bc75889b386a3280b2238713.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/3d1b172258f52cabd3b16ca97b3bbd454a51c767.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "Conquest60",
+      "defaultvalue": 0,
+      "displayName": "達成度６０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が６０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/5a858b897a36aa4f35eade99b8ff4db7d1f42d34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/07aeb10f207d964b353997f9acd401ef194d5c72.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "Conquest62",
+      "defaultvalue": 0,
+      "displayName": "達成度６２％",
+      "hidden": 0,
+      "description": "本編の総合達成率が６２％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/e1ca0a4ed1615e42ae27110f1e6f75dcd9951354.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/3e7f582dab125f4c5aeab4f7b4b39fd533a593c8.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "Conquest64",
+      "defaultvalue": 0,
+      "displayName": "達成度６４％",
+      "hidden": 0,
+      "description": "本編の総合達成率が６４％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/e5f27b7f533c39f1e84a669a4414ec69586f73b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/5dbcaa19917fdf4250798800b679d47ec511301d.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Conquest66",
+      "defaultvalue": 0,
+      "displayName": "達成度６６％",
+      "hidden": 0,
+      "description": "本編の総合達成率が６６％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f25231a66f1466620295aa1cea8190a2ca8534f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/c6401111ed9fe209dd06983ad206cba76cbc881c.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "Conquest68",
+      "defaultvalue": 0,
+      "displayName": "達成度６８％",
+      "hidden": 0,
+      "description": "本編の総合達成率が６８％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f1d715e55841cf15fb78f1bac23347b0880f8e1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/17714bd55048f611464571bb3d0ac7de899a1183.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "Conquest70",
+      "defaultvalue": 0,
+      "displayName": "達成度７０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が７０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/5a00dbdd94174c7846c95c3f55c7aa0d92946aba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/3aa2c7718cc78eb8038fd625900e5aa905154605.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "Conquest72",
+      "defaultvalue": 0,
+      "displayName": "達成度７２％",
+      "hidden": 0,
+      "description": "本編の総合達成率が７２％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/39129bdb7986a3c9acc1eda284939db4e472d6cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/85d15b5dc6c72b133e24e58506ac1ec3e98ff549.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "Conquest74",
+      "defaultvalue": 0,
+      "displayName": "達成度７４％",
+      "hidden": 0,
+      "description": "本編の総合達成率が７４％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/c0837325ac7c0b833a10e2cd3167229ddfb20e52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/5fde22575686684109bb8da1f4401e5772501bda.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "Conquest76",
+      "defaultvalue": 0,
+      "displayName": "達成度７６％",
+      "hidden": 0,
+      "description": "本編の総合達成率が７６％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/80d46c9b4b61cf97c609ab4d37405ed3fab2c899.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/964424227096ca385c50ed95a9772857b11b7aa7.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "Conquest78",
+      "defaultvalue": 0,
+      "displayName": "達成度７８％",
+      "hidden": 0,
+      "description": "本編の総合達成率が７８％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/1535fe6b36cf076a7e41755594c5729b7b586d06.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/3e62deda690a84dcbd320fb736c7b37cf7c1e368.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "Conquest80",
+      "defaultvalue": 0,
+      "displayName": "達成度８０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が８０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/a494100bfb5e5bc9c657952928b0269396982e52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/330459d91cdac27921f9e798d09d3eb171ea4cf1.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "Conquest82",
+      "defaultvalue": 0,
+      "displayName": "達成度８２％",
+      "hidden": 0,
+      "description": "本編の総合達成率が８２％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/c0e8cc8cee0f7e4db2d9833739232c4ad45f0928.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/19d4feaf54113463c43eafa90005fcf37bba1e5f.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "Conquest84",
+      "defaultvalue": 0,
+      "displayName": "達成度８４％",
+      "hidden": 0,
+      "description": "本編の総合達成率が８４％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f85f7f963568a5357421cd59deda71f4a942de95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/44d5a4a1b1136ed0555c77fb5f6a96cdaefbbad9.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "Conquest86",
+      "defaultvalue": 0,
+      "displayName": "達成度８６％",
+      "hidden": 0,
+      "description": "本編の総合達成率が８６％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/9a6428b27619a4b6279c1e3913b3ed4023b1998c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/e1d904947d0641f4dda461f9a081b3d42d1853ef.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "Conquest88",
+      "defaultvalue": 0,
+      "displayName": "達成度８８％",
+      "hidden": 0,
+      "description": "本編の総合達成率が８８％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/bcc2c7a330532a914d79815424709f09eca6338b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/c34cd507a11d5222b8160c2a1449e15b0e8547a6.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "Conquest90",
+      "defaultvalue": 0,
+      "displayName": "達成度９０％",
+      "hidden": 0,
+      "description": "本編の総合達成率が９０％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/ac30f34d85df3fd010b9c5c701c6edb9dfa1c328.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/d9734e8c4d95e7fdc7aed50c1d746d5fb2f46568.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "Conquest92",
+      "defaultvalue": 0,
+      "displayName": "達成度９２％",
+      "hidden": 0,
+      "description": "本編の総合達成率が９２％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/8045e11b3a3e8613165b3b077ffc76d40e7c7e4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/ef5594948759e475ab3be4073bed5a07f942611a.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "Conquest94",
+      "defaultvalue": 0,
+      "displayName": "達成度９４％",
+      "hidden": 0,
+      "description": "本編の総合達成率が９４％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/724d420a5ee55dbfa1287593b7ae96011234a1d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/8711ebdc791523b17fcc035a056ffad74a96a70f.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "Conquest96",
+      "defaultvalue": 0,
+      "displayName": "達成度９６％",
+      "hidden": 0,
+      "description": "本編の総合達成率が９６％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/343b307407f04f12d9ddaf22df746435e2783e47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/ce9997da3adf46f0e628100cb3dbb83a33ec645e.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "Conquest98",
+      "defaultvalue": 0,
+      "displayName": "達成度９８％",
+      "hidden": 0,
+      "description": "本編の総合達成率が９８％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/137db97db837e1d2644fb725d701d4318fbcc749.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/21fa95c5a7ae21657d0c8498f0ccd6aa1a26aa50.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "Conquest100",
+      "defaultvalue": 0,
+      "displayName": "達成度１００％",
+      "hidden": 0,
+      "description": "本編の総合達成率が１００％に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/0ed70d126fd7b6ae935e73a37e75840edf78dd6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/9fe9cb74fe60e31b4d92d742fa6beb77cd6a01b5.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "MasterRanger",
+      "defaultvalue": 0,
+      "displayName": "マスターレンジャー",
+      "hidden": 0,
+      "description": "レンジャーの体力が１０００に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/e029d3bd67caaaeae5063e1bb5c29eb703b6d093.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/bc0853586f6712766dc5a6f85eec4c71b244988b.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "MasterWingDiver",
+      "defaultvalue": 0,
+      "displayName": "マスターダイバー",
+      "hidden": 0,
+      "description": "ウイングダイバーの体力が５５０に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/221c5f5f3f9e6e5cd1762daff4112b4b7c856c3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/5b4b8771ced51da220ba3e0b1e617eafdb7d0eb1.jpg",
+      "percent": "48.3"
+    },
+    {
+      "name": "MasterAirRaider",
+      "defaultvalue": 0,
+      "displayName": "マスターエアレイダー",
+      "hidden": 0,
+      "description": "エアレイダーの体力が１０００に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/5fb6c52e53e6d30f76f9b762620b52a47d4b4bb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/b3468bd98b7808aec0d5d8b4fb732689ca9915b1.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "MasterFencer",
+      "defaultvalue": 0,
+      "displayName": "マスターフェンサー",
+      "hidden": 0,
+      "description": "フェンサーの体力が１２５０に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/58334ebc1f1c34dd191902a5ea4de5ea15afb895.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/53aa64a0e18a22bbaf3daa54369e06242b462cff.jpg",
+      "percent": "36.9"
+    },
+    {
+      "name": "Rescue",
+      "defaultvalue": 0,
+      "displayName": "レスキュー",
+      "hidden": 0,
+      "description": "協力プレイ時に、他プレイヤーを５人救助した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/456558fab2ffa4a1ae9003033a02b330b6624e66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/3a1972e4f1c104629940e3d8a328a7673fb7da43.jpg",
+      "percent": "58.8"
+    },
+    {
+      "name": "SuperRescue",
+      "defaultvalue": 0,
+      "displayName": "スーパーレスキュー",
+      "hidden": 0,
+      "description": "協力プレイ時に、他プレイヤーを５０人救助した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/c6d0581497a49351ff0c96900fe44ededb8b6d60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/91c838db9832f05f923886d6a68092296fb033ba.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "Medic",
+      "defaultvalue": 0,
+      "displayName": "メディック",
+      "hidden": 0,
+      "description": "協力プレイ時に、他プレイヤーを回復した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f05c01d26cbc8974b178fd91d9a442c84f990479.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f48c6efb8930b209639ff8116e123b9f5e450687.jpg",
+      "percent": "38.6"
+    }
+  ]
+}

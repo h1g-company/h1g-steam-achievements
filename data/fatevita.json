@@ -1,0 +1,279 @@
+{
+  "appid": 2396980,
+  "wiki": "fatevita",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_000",
+      "defaultvalue": 0,
+      "displayName": "オールクリア",
+      "hidden": 0,
+      "description": "全ての実績を解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/7ae16d8239627076bade8e58011a52ef2c804d66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "ACH_001",
+      "defaultvalue": 0,
+      "displayName": "セイバーＥＤ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f3274fcf0f52ba0e0b3c6f46c686ccf9ba14c4ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "ACH_002",
+      "defaultvalue": 0,
+      "displayName": "凛グッドＥＤ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/891af8ab82f0e29ed458f157aa7e94fe08246810.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_003",
+      "defaultvalue": 0,
+      "displayName": "凛トゥルーＥＤ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/a43b754fba210e4fe001d4cda5b633af77a3c4c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "ACH_004",
+      "defaultvalue": 0,
+      "displayName": "桜ノーマルＥＤ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f4544b9aec00fcca0616be15294e709425bb482b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "ACH_005",
+      "defaultvalue": 0,
+      "displayName": "桜トゥルーＥＤ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/c054f9bd8dc5d641f6fc8d1dfbcfd97418cd5776.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_006",
+      "defaultvalue": 0,
+      "displayName": "ラストエピソード",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/b29da532e1224534811d216b56f6378a8e7bb830.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACH_007",
+      "defaultvalue": 0,
+      "displayName": "シナリオコンプリート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/335f7583ddf48fd23f3322460861e31c3fac4a2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ACH_008",
+      "defaultvalue": 0,
+      "displayName": "プロローグ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/11db49af4f890bbcaa715c09d644731c8e585927.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "47.9"
+    },
+    {
+      "name": "ACH_009",
+      "defaultvalue": 0,
+      "displayName": "タイガー道場",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/0d0f5cce9d91cb84b22f96c69b982130a881d63c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "ACH_010",
+      "defaultvalue": 0,
+      "displayName": "Weapon",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/7d70c39033a04326eff4759922f691729d707036.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "ACH_011",
+      "defaultvalue": 0,
+      "displayName": "Servant",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/7d70c39033a04326eff4759922f691729d707036.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "ACH_012",
+      "defaultvalue": 0,
+      "displayName": "Weapon全情報入手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/7d70c39033a04326eff4759922f691729d707036.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACH_013",
+      "defaultvalue": 0,
+      "displayName": "セイバー召喚",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/9f714a2e451b7f62b0542fc143bcfcd5d17c4ad3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "ACH_014",
+      "defaultvalue": 0,
+      "displayName": "改造手術",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/8e122bbf7bb9cba160d5f0f86a3c3f3d679bc2d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "ACH_015",
+      "defaultvalue": 0,
+      "displayName": "魔術回路移植",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/fb6bbc4300e1a35ef55f0d7ea8fabbbad5162e29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "ACH_016",
+      "defaultvalue": 0,
+      "displayName": "セイバーの剣を投影",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/fc2fba8ad30b5ba53b3286967ef8e4af18284a7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "ACH_017",
+      "defaultvalue": 0,
+      "displayName": "アーチャーの双剣を投影",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/128c38c3e7198886b4fce5be751db43aac002061.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "ACH_018",
+      "defaultvalue": 0,
+      "displayName": "凛と契約したセイバー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/31883adc86e8acddaf72c323df2d3ca44ff95344.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "ACH_019",
+      "defaultvalue": 0,
+      "displayName": "士郎VSアーチャー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/0253dd5166a6d2b9600f39bd4766062d27b79078.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "ACH_020",
+      "defaultvalue": 0,
+      "displayName": "魔術刻印移植",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/750b12293b025dac7f08c01117dcbbe021b6b6ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "ACH_021",
+      "defaultvalue": 0,
+      "displayName": "無限の剣製",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/c781178932c791035beaf10fc5c8cd3af02da0c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "ACH_022",
+      "defaultvalue": 0,
+      "displayName": "聖骸布を解く",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/4ff66059ea47783bb1af33fa640156fbf325fe15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACH_023",
+      "defaultvalue": 0,
+      "displayName": "宝石剣投影",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/9ced92e2df5538cec5d3a8b5764d07037a2e1a9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACH_024",
+      "defaultvalue": 0,
+      "displayName": "ロー・アイアス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/e483de51824c1d680dafbdd1e431ec8e61c369d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_025",
+      "defaultvalue": 0,
+      "displayName": "言峰との決闘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/1584e4442bb79865027a9b0d35f306e9f39a6a55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_026",
+      "defaultvalue": 0,
+      "displayName": "ミニ劇場１",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/6aa5fce959e41d37f4ec16bfd80e5a3c0e36728b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACH_027",
+      "defaultvalue": 0,
+      "displayName": "ミニ劇場２",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/7a70ea2d145c14dcbcb3ca2c65fce6100db3edf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACH_028",
+      "defaultvalue": 0,
+      "displayName": "ミニ劇場３",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/01b5543c20fe2b6531ae96de28e7a47fd1477086.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACH_029",
+      "defaultvalue": 0,
+      "displayName": "タイガー道場スペシャル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/5be4434996425d4100398a2079bc70b8e7080ec5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2396980/f405d6838deace938e489936e6718294bb85cdc0.jpg",
+      "percent": "5.4"
+    }
+  ]
+}

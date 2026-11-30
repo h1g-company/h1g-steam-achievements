@@ -1,0 +1,514 @@
+{
+  "appid": 2627260,
+  "wiki": "ninja_gaiden4",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "1",
+      "defaultvalue": 0,
+      "displayName": "真の忍",
+      "hidden": 0,
+      "description": "全ての実績を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/c726eea4b0b7c192c09be2ebaf2163ed268cdb83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/caedb1b6c0e4afba506b2e5c1466b41a539a407e.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "2",
+      "defaultvalue": 0,
+      "displayName": "滅却の法",
+      "hidden": 0,
+      "description": "滅却を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/063054bd949bf20b045d0f7386052488eb03c789.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/96af4b29bb8cf1e7ea9b82c82acb86a0630a617d.jpg",
+      "percent": "96.0"
+    },
+    {
+      "name": "3",
+      "defaultvalue": 0,
+      "displayName": "血楔忍術 鵺の型",
+      "hidden": 0,
+      "description": "鵺の型を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/573cf52d93c83182b3775392d61b02a39d27b03c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/6122b465277856d4828a896156018bfa29e9aed5.jpg",
+      "percent": "95.2"
+    },
+    {
+      "name": "4",
+      "defaultvalue": 0,
+      "displayName": "血殺の法",
+      "hidden": 0,
+      "description": "血殺を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/fc796b72c30daaa99e4bd139dcd01a96b0ebaa08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/5fcb01a866e8a8430b0381a01481e0e58d6e1c61.jpg",
+      "percent": "74.6"
+    },
+    {
+      "name": "5",
+      "defaultvalue": 0,
+      "displayName": "乱血殺の法",
+      "hidden": 0,
+      "description": "乱血殺を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/eaa9c33678a54ca02b0f989e3f521fe18e168d09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/4fc73c12e2deadbd78934866d2d72ab130fd4d11.jpg",
+      "percent": "61.5"
+    },
+    {
+      "name": "6",
+      "defaultvalue": 0,
+      "displayName": "鴉忍具「飛螻蛄」",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/b3e4865e8bff4bf2aa34284959c053c35d470c53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/5244d8facdadfde87059977d942b4b19796eb4a5.jpg",
+      "percent": "80.1"
+    },
+    {
+      "name": "7",
+      "defaultvalue": 0,
+      "displayName": "鴉忍具「揺蚊」",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d2b99d5d0eba206979edf295b37aff4871a7d492.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/6c6e1569ef1ee166ff558df2194d9dfd67a9bef8.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "8",
+      "defaultvalue": 0,
+      "displayName": "鴉忍具「水馬」",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/8066849e7a6455ba7c58d6158dde0fa9b9aa97a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d6585ca3f2d23da2bb9a456c4446634cb80ac59d.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "9",
+      "defaultvalue": 0,
+      "displayName": "艶やかなる命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/ff9c939f68a3b7d29d59bbb84d7e007030478a6e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/aafaac1aaf09f927f741dfad61e2165d0c9052cd.jpg",
+      "percent": "60.0"
+    },
+    {
+      "name": "10",
+      "defaultvalue": 0,
+      "displayName": "山嶺に舞う",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/b547acc9bf5dc9f32415534efde20b8ab1383225.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/19e23deebf3e10d4b30a512fa643209a7879bc4a.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "11",
+      "defaultvalue": 0,
+      "displayName": "外界の鮫",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/fd360091172ff9cf3933294656e421f83a168826.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/22ae714f420f85672c7d7ca96c5ae46819739521.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "12",
+      "defaultvalue": 0,
+      "displayName": "黒龍の巫女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/40087ca6fe5b2f59c17520debf48d6491efeab3c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/3459b200cb5a498e01b748818174623f610b58ec.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "13",
+      "defaultvalue": 0,
+      "displayName": "最強の忍者 再び",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/2f0825a6da1344b54f7ad5140c7bf081cc1b06ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/47ebb347f7a1a25af280345cc6c348f69e316b87.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "14",
+      "defaultvalue": 0,
+      "displayName": "巫女の願い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d7c02936908d7684889e799b0f253aeb99c976f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/2e628304488dad1e1233b23a5236148fe9a408b6.jpg",
+      "percent": "36.9"
+    },
+    {
+      "name": "15",
+      "defaultvalue": 0,
+      "displayName": "血の運命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/1da4571be57630ac811c23e3212497343db5f64d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/04a738b55d9d0008be43a1d42afc9eb97a7e86bf.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "16",
+      "defaultvalue": 0,
+      "displayName": "新たなる超忍",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/efef72430eca37cb0e592b3e2d3466c402c5dc2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/51253795607b097ad1b13554239478802600e046.jpg",
+      "percent": "35.9"
+    },
+    {
+      "name": "20",
+      "defaultvalue": 0,
+      "displayName": "超忍の道",
+      "hidden": 0,
+      "description": "難易度「MASTER NINJA」でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/9091cab87517af3c814536c52bc5caa9ce837bb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/4312e276e51e311efb4fd942bf07e3af37b8ea44.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "21",
+      "defaultvalue": 0,
+      "displayName": "忍耐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/3f2b1ece975d351e6b57bc61b880dd91387ceced.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/14ece0f0224c954d6a1a4b8261ff9454f001c335.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "22",
+      "defaultvalue": 0,
+      "displayName": "延伸の極意",
+      "hidden": 0,
+      "description": "鬼刃建御名方を使い、同時に5体以上の敵へ攻撃を当てた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/89468d5770bdeb9c7f12ade928850b5f55e28207.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/6a1c34f907b9696bbceec1d93a348fec1c8774b5.jpg",
+      "percent": "53.1"
+    },
+    {
+      "name": "23",
+      "defaultvalue": 0,
+      "displayName": "廻転の極意",
+      "hidden": 0,
+      "description": "降魔夜刀穿を使い、短時間で大ダメージを与えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d094744d7eb3661bf5e6ee74e72a7b01f60d1a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/55529ba6b4689044745cdb7ca699935b4cec55ec.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "24",
+      "defaultvalue": 0,
+      "displayName": "破砕の極意",
+      "hidden": 0,
+      "description": "崩震槌マガツヒを使い、短時間で5体以上血殺した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/aa59fb09e4b385e1447d967baf94b4991e0d9069.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/0142a88df9beea14efe942ece7147d5d33c9fc60.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "25",
+      "defaultvalue": 0,
+      "displayName": "暗刃の極意",
+      "hidden": 0,
+      "description": "秘器・影蛭子を使い、空中の敵を浮かせたまま倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/c0d4f298562d0e7dbae26308ed528a2450316dc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/3c498c8cbdaf1086810326dc1e289d3495ee1eb9.jpg",
+      "percent": "31.5"
+    },
+    {
+      "name": "26",
+      "defaultvalue": 0,
+      "displayName": "魔刀",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/9a234c2f509c922c836da071343d75dbcffcda66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/7561e80fdc937bec04ed3ebfbd2fd00efa0fa7f4.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "27",
+      "defaultvalue": 0,
+      "displayName": "魔に堕ちる",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/9a19032b7ca2f4e0d058b2aa2e45ff66104d21a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/7e49ee5078374c86d7ba643265e8d524bc3a29c9.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "28",
+      "defaultvalue": 0,
+      "displayName": "忍の行",
+      "hidden": 0,
+      "description": "忍務を累計20種類達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/33d45a3df445b2420d237d20e9576cb3a0d9500d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/999b71441e3d1ac1c2ac4833e3e3cb6f49bd0337.jpg",
+      "percent": "30.2"
+    },
+    {
+      "name": "29",
+      "defaultvalue": 0,
+      "displayName": "富豪",
+      "hidden": 0,
+      "description": "忍貨を累計100,000以上入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/32811ead18a7a0d86a55ae29cd02a042fe2868e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/4cd8380ab30d39972589ea7c6c354dcda6acb6c5.jpg",
+      "percent": "58.6"
+    },
+    {
+      "name": "30",
+      "defaultvalue": 0,
+      "displayName": "萬の者",
+      "hidden": 0,
+      "description": "アイテムを累計30回入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/6a1608a27fef9541e0b608100851f92323924a74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d8e5cd08b65865e5790839077ddd65da0bf56124.jpg",
+      "percent": "64.9"
+    },
+    {
+      "name": "31",
+      "defaultvalue": 0,
+      "displayName": "龍の業",
+      "hidden": 0,
+      "description": "絶技で敵を3体連続で倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/5ad4cf4db1ce0c088f5d02cb39d4c1bfd45cd25a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/534e32f00293fd401901083eaf3c2dcc3cd0e9d6.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "32",
+      "defaultvalue": 0,
+      "displayName": "連撃の行",
+      "hidden": 0,
+      "description": "連撃スコア2000を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/76e1dde2f616717c9a61dcadcaf6b6789d59eb93.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/02a2739ab1bcf99a423ab39cd57d2d05683cf6d8.jpg",
+      "percent": "40.7"
+    },
+    {
+      "name": "33",
+      "defaultvalue": 0,
+      "displayName": "綱渡り",
+      "hidden": 0,
+      "description": "CHAPTER02で一度も落下せずにクリアした　※オート移動時は除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/1eb5c01dee926fd0a6f583f49900262b89b0de7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/53118c27cded0bec42c4d698c9fd7db6bff9f442.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "34",
+      "defaultvalue": 0,
+      "displayName": "飛翔",
+      "hidden": 0,
+      "description": "CHAPTER06で一度も障害物に当たらずにクリアした　※オート移動時は除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/80aa2543321b83313a4b65e84e5a99b63b360d23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/f353b355d96d6e0d817f99d9d9eecf93628798e0.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "35",
+      "defaultvalue": 0,
+      "displayName": "波乗り",
+      "hidden": 0,
+      "description": "CHAPTER10で一度も障害物に当たらずにクリアした　※オート移動時は除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/0b540526e998cbc1cfeb0a8918d6a65f8f4945f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d5901e28cfe5adbf2f8cb67a094afa9dfb578397.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "36",
+      "defaultvalue": 0,
+      "displayName": "光線網",
+      "hidden": 0,
+      "description": "CHAPTER12でレーザーに一度も当たらずにクリアした　※オート移動時は除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/49e5f2b2408311b36c24eb8460f78c6db2f1891d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/c3804baea6e7a668c34d334515446697868d9f4a.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "37",
+      "defaultvalue": 0,
+      "displayName": "鬼刃建御名方を極めし者",
+      "hidden": 0,
+      "description": "鬼刃建御名方の全ての技を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/f2a080038db1528e8a7a59bfbb44b67f26490be0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/c3e98af8d4195d7b333467bdfadf8f98fbe7c80f.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "38",
+      "defaultvalue": 0,
+      "displayName": "降魔夜刀穿を極めし者",
+      "hidden": 0,
+      "description": "降魔夜刀穿の全ての技を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/deba1afdeeee5dd7518a2849e04245e30084f924.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/ebdf170bc99cddbb5e062dfe22cdf264a992c131.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "39",
+      "defaultvalue": 0,
+      "displayName": "崩震槌マガツヒを極めし者",
+      "hidden": 0,
+      "description": "崩震槌マガツヒの全ての技を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/6e78d9274476e0d4633b112b792902d55a1dd212.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d5933eebafa197ff8abe97694d8b683abd2f46ae.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "40",
+      "defaultvalue": 0,
+      "displayName": "秘器・影蛭子を極めし者",
+      "hidden": 0,
+      "description": "秘器・影蛭子の全ての技を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/83a0beeac8e3c9bcf1493eb12f74762e849561bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/a1b4e23cb5c6e99ad58fafaa9f8212cf8774d0ac.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "41",
+      "defaultvalue": 0,
+      "displayName": "黒龍丸・血光を極めし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/a308171a61164631a31532c817fdf884d46806c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/3a1ff525b72e4d947632b37cf66f6e528d11646b.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "42",
+      "defaultvalue": 0,
+      "displayName": "忍を極めし者",
+      "hidden": 0,
+      "description": "体術を全て会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/164bcfc4420da87953270f5f3def091eda32d3a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/97a162e65193d828956b4fd585637f2f46b442d1.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "43",
+      "defaultvalue": 0,
+      "displayName": "必殺の行",
+      "hidden": 0,
+      "description": "すべての敵を滅却した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/5716eeb336a0e879285482d96862d63dbcbfe413.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/8ccd91e992f5491cd52fc43cba9bd7dad5e5f50d.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "44",
+      "defaultvalue": 0,
+      "displayName": "変怪",
+      "hidden": 0,
+      "description": "瓜瓢箪を全て入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/443fa6d3b22f82602259005ee7fe072ebf6d524e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/e87d43c0e5a28ee2ea2557293a986027c4ad2715.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "45",
+      "defaultvalue": 0,
+      "displayName": "仕事人",
+      "hidden": 0,
+      "description": "忍務を全てクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/c2e844e331d9be5a806c9031d0067d15a2df6cdf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/4ccb39a46ab0404e0bbb6070cee59718d41c963e.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "46",
+      "defaultvalue": 0,
+      "displayName": "殲滅",
+      "hidden": 0,
+      "description": "煉獄を全てクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/77cf0898100e09addf9924fdd1060f22a1f38199.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/91b16110e8f27ae2557957c1e1804123b005ba1e.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "48",
+      "defaultvalue": 0,
+      "displayName": "忍の達人",
+      "hidden": 0,
+      "description": "いずれかのCHAPTERで、一度もGAME OVERにならずにクリアした　※CHAPTER00と14は除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/3ae2f94011a64430ef5218b7692625b33663b8c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/2604c23c9eb217ff586043b0b85270a644a90f05.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "49",
+      "defaultvalue": 0,
+      "displayName": "挑戦者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/f737f82d7c24b2c6a97270a7304ff3bc05bd9262.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/5bfde407262d4503eae201f44bc1b1df09addff1.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "50",
+      "defaultvalue": 0,
+      "displayName": "使命を追う者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/7a332178563e43f1c5a08a518b0e7f3666baabfd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/b873e131b11f9f2d858947d4dadf2c2d60f2b96f.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "51",
+      "defaultvalue": 0,
+      "displayName": "使命に生きる者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/e2f6da847f62474173a8a5fd3d62a14a50a496e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/6b0fd9263bc06c504df2cb148d7044184a90acba.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "52",
+      "defaultvalue": 0,
+      "displayName": "二人の超忍",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/ca5a98654f861052a6c3f2d15e06f8bd76de75e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/e4145cd5797e43b94444c0663345ffa12a5f5fa4.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "53",
+      "defaultvalue": 0,
+      "displayName": "新たなる超忍の道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/1fdb42347c75a5bf6944beff486b93519f5fdc7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/f12a4d6af9cbb1f7bd463d4729a3d76f7c98d99e.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "54",
+      "defaultvalue": 0,
+      "displayName": "御影の母君",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/d2f9307e81242c190e4ef04c30a7543db01995a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/98e1a00388ea543a75a54198ba8c9b783213e835.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "55",
+      "defaultvalue": 0,
+      "displayName": "鉄壁の悪鬼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/acca0f23795c89e938f13739cb2496303b6ab1d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/7ccb74687b17ca8e46e99b7296df5204e36069fe.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "56",
+      "defaultvalue": 0,
+      "displayName": "究極の試練",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/99872d4d67d19340f6aca88e141f146d20793ea6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/b0e0d260a215fa33787dbec95511991d4e9e7eb7.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "57",
+      "defaultvalue": 0,
+      "displayName": "地獄の回廊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/eb33de0ba1023ef7957cbbd95ca0e64126f9e11b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2627260/b627857319e58c6e9ee376bd57ef2dd84d2916c1.jpg",
+      "percent": "1.9"
+    }
+  ]
+}

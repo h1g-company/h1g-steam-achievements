@@ -1,0 +1,292 @@
+{
+  "appid": 2844850,
+  "wiki": "fantasian",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "AC01",
+      "defaultvalue": 0,
+      "displayName": "バトルマスター",
+      "hidden": 0,
+      "description": "モンスターを100体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "67.9"
+    },
+    {
+      "name": "AC02",
+      "defaultvalue": 0,
+      "displayName": "グラディエーター",
+      "hidden": 0,
+      "description": "モンスターを1,000体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "AC03",
+      "defaultvalue": 0,
+      "displayName": "絶対王者",
+      "hidden": 0,
+      "description": "モンスターを5,000体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/1385e33e2c96d7923f20dcbc6cd2af874ffac3af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/8708ebcd9fea1bab439b9f30a6504b19aa0e8348.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "AC04",
+      "defaultvalue": 0,
+      "displayName": "ブルジョア",
+      "hidden": 0,
+      "description": "総獲得Gが500,000を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "33.0"
+    },
+    {
+      "name": "AC05",
+      "defaultvalue": 0,
+      "displayName": "セレブオブセレブ",
+      "hidden": 0,
+      "description": "総獲得Gが5,000,000を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "AC06",
+      "defaultvalue": 0,
+      "displayName": "鋼職人",
+      "hidden": 0,
+      "description": "装備強化を10回",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "AC07",
+      "defaultvalue": 0,
+      "displayName": "超神槌",
+      "hidden": 0,
+      "description": "装備強化を50回",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "AC08",
+      "defaultvalue": 0,
+      "displayName": "探究者",
+      "hidden": 0,
+      "description": "成長マップを100個解放",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "AC09",
+      "defaultvalue": 0,
+      "displayName": "極めしもの",
+      "hidden": 0,
+      "description": "成長マップを300個解放",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "AC10",
+      "defaultvalue": 0,
+      "displayName": "武器コレクター",
+      "hidden": 0,
+      "description": "手に入れた武器の種類20以上",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "AC11",
+      "defaultvalue": 0,
+      "displayName": "ウェポンマニア",
+      "hidden": 0,
+      "description": "手に入れた武器の種類50以上",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "AC12",
+      "defaultvalue": 0,
+      "displayName": "防具コレクター",
+      "hidden": 0,
+      "description": "手に入れた防具の種類10以上",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "AC13",
+      "defaultvalue": 0,
+      "displayName": "アーマーマスター",
+      "hidden": 0,
+      "description": "手に入れた防具の種類30以上",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "AC14",
+      "defaultvalue": 0,
+      "displayName": "宝石コレクター",
+      "hidden": 0,
+      "description": "手に入れた宝石の種類20以上",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "44.0"
+    },
+    {
+      "name": "AC15",
+      "defaultvalue": 0,
+      "displayName": "宝石の王",
+      "hidden": 0,
+      "description": "手に入れた宝石の種類50以上",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "AC16",
+      "defaultvalue": 0,
+      "displayName": "世話焼き",
+      "hidden": 0,
+      "description": "クエストを5種クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "AC17",
+      "defaultvalue": 0,
+      "displayName": "なんでも屋",
+      "hidden": 0,
+      "description": "クエストを10種クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "AC18",
+      "defaultvalue": 0,
+      "displayName": "シーフ",
+      "hidden": 0,
+      "description": "解錠した宝箱数20個",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "AC19",
+      "defaultvalue": 0,
+      "displayName": "大泥棒",
+      "hidden": 0,
+      "description": "解錠した宝箱数50個",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "AC20",
+      "defaultvalue": 0,
+      "displayName": "冒険の始まり",
+      "hidden": 0,
+      "description": "はじめてモンスターを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/5d5c1f63e48d31bce045764c6e2546ea3c0d8076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/2edae1c6dc3bb0d2cf34f4fe0d2efd2e1cbc0891.jpg",
+      "percent": "94.1"
+    },
+    {
+      "name": "AC21",
+      "defaultvalue": 0,
+      "displayName": "頂点",
+      "hidden": 0,
+      "description": "レベルが99になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/1385e33e2c96d7923f20dcbc6cd2af874ffac3af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/8708ebcd9fea1bab439b9f30a6504b19aa0e8348.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "AC22",
+      "defaultvalue": 0,
+      "displayName": "時戻し",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "AC23",
+      "defaultvalue": 0,
+      "displayName": "限界突破",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/1385e33e2c96d7923f20dcbc6cd2af874ffac3af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/8708ebcd9fea1bab439b9f30a6504b19aa0e8348.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "AC24",
+      "defaultvalue": 0,
+      "displayName": "ミュージックボックス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "AC25",
+      "defaultvalue": 0,
+      "displayName": "混沌の末路",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "37.7"
+    },
+    {
+      "name": "AC26",
+      "defaultvalue": 0,
+      "displayName": "行き過ぎた秩序",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/1385e33e2c96d7923f20dcbc6cd2af874ffac3af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/8708ebcd9fea1bab439b9f30a6504b19aa0e8348.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "AC27",
+      "defaultvalue": 0,
+      "displayName": "虚無の先に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/1385e33e2c96d7923f20dcbc6cd2af874ffac3af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/8708ebcd9fea1bab439b9f30a6504b19aa0e8348.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "AC28",
+      "defaultvalue": 0,
+      "displayName": "読書家",
+      "hidden": 0,
+      "description": "小説をすべて読んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/d4ffaf334c0534454f2c991bc98f55e279a534c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/bbc8f3bbf384cf947790a9d6426c31cb650db89b.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "AC_PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "完全制覇",
+      "hidden": 0,
+      "description": "すべての実績を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/34b322729e7a215cdaca7097f28b005aebf9425d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2844850/b457059fb947ea3499326e29dc3da4046403d8fd.jpg",
+      "percent": "2.1"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "appid": 311240,
+  "wiki": "zeroescape",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Zero_Escape",
+      "defaultvalue": 0,
+      "displayName": "ZERO ESCAPE",
+      "hidden": 0,
+      "description": "全てのトロフィーを取得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/87915f6e2f1cef371b88fd4cb786a50937829497.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "Still_a_Rookie",
+      "defaultvalue": 0,
+      "displayName": "謎解き初心者",
+      "hidden": 0,
+      "description": "Questパートを1ステージクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/a8b218ba56550e3852462e0edf2be0e491d3f111.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "61.8"
+    },
+    {
+      "name": "In_the_Big_Leagues_Now",
+      "defaultvalue": 0,
+      "displayName": "謎解き中級者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/dc193394eb7f854c3793e911aeb4c9e2f883125b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "53.0"
+    },
+    {
+      "name": "The_Go_To_Guy",
+      "defaultvalue": 0,
+      "displayName": "謎解き上級者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/6165ad4872aa28e25d056cc305d776ba37f44f0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "A_Grain_of_Sand",
+      "defaultvalue": 0,
+      "displayName": "知識の切れ端",
+      "hidden": 0,
+      "description": "Cinema FILEをひとつ入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/97296a318e820a35ef135a7c4062f076aab7ad29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "76.2"
+    },
+    {
+      "name": "Mountain_of_Knowledge",
+      "defaultvalue": 0,
+      "displayName": "知識の事典",
+      "hidden": 0,
+      "description": "Cinema FILEを全て入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ab872e5cd191a8242004ac9f1a1303092dd9b227.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "Crib_Sheet",
+      "defaultvalue": 0,
+      "displayName": "近道への知恵",
+      "hidden": 0,
+      "description": "Quest FILEをひとつ入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/de61aa17cc2030fcc97d88158aa858995bb97cd4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "63.0"
+    },
+    {
+      "name": "All_Seeing_Wisdom",
+      "defaultvalue": 0,
+      "displayName": "最短への知恵",
+      "hidden": 0,
+      "description": "Quest FILEを全て入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/a179fe34cfdf5b8ea65b441330fe0c681c374dc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "Beginning_of_the_End",
+      "defaultvalue": 0,
+      "displayName": "終わりか始まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/cb673b7ae64029c39d59177f88bd10f818584441.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "79.3"
+    },
+    {
+      "name": "Fly_Me_to_the_Moon",
+      "defaultvalue": 0,
+      "displayName": "そして月へ……",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/9f197b5617eb322495e707179e91dad10b79c4a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.8"
+    },
+    {
+      "name": "What_is_Love_Dont_Hurt_Me",
+      "defaultvalue": 0,
+      "displayName": "真実は目に見えない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/99df7dc7d40125d435907b63c36db8dc03549543.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "It_Came_From_Within",
+      "defaultvalue": 0,
+      "displayName": "見逃されていた危険人物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/dee5b006dc2e93713b1e6082470402ec0993a6ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "A_Rabbit_in_My_Future",
+      "defaultvalue": 0,
+      "displayName": "止められなかった未来",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/764c3ce9a4c0e4c1db6f46415cd227e276e326fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "49.8"
+    },
+    {
+      "name": "A_Silver_Lining",
+      "defaultvalue": 0,
+      "displayName": "希望と絶望",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/df4f8c4da645990c86a0663ffd18e0f26a31ded2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "The_Final_Decision",
+      "defaultvalue": 0,
+      "displayName": "最後のDecision",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/37aed67eabcd8b728513b03511af394c3b334620.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.4"
+    },
+    {
+      "name": "Gotta_Go_Back_in_Time",
+      "defaultvalue": 0,
+      "displayName": "これもひとつの運命だ",
+      "hidden": 0,
+      "description": "バッドエンドを初めて見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/f8d38dfa73550b24748e552d9e322eac81b48d94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "61.1"
+    },
+    {
+      "name": "Coming_Up_on_90_Minutes",
+      "defaultvalue": 0,
+      "displayName": "90分の記憶",
+      "hidden": 0,
+      "description": "物語の断片のコンプリート演出を初めて見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/59b2d3a349075b1c526233cd57ea7144579552b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "63.0"
+    },
+    {
+      "name": "C_Team_Subject_Report",
+      "defaultvalue": 0,
+      "displayName": "Cの歴史の観測者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/5c9c59bdbc9a3e377353822f3859cfe4638947f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "Q_Team_Subject_Report",
+      "defaultvalue": 0,
+      "displayName": "Qの歴史の観測者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/a3ea7693b31d7c8512779683fa77004a87ad92d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "42.9"
+    },
+    {
+      "name": "D_Team_Subject_Report",
+      "defaultvalue": 0,
+      "displayName": "Dの歴史の観測者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/04339b3dde2a357d364dd5093f36c59c2c4d5342.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "SHIFTer",
+      "defaultvalue": 0,
+      "displayName": "SHIFTER",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/4a849e9fbc5f2a9677159b4bcb0ba60f35ffd8aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "42.8"
+    },
+    {
+      "name": "Down_the_Hatch",
+      "defaultvalue": 0,
+      "displayName": "決死の２進法",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/3620cbd87b370d8f06e8d0944febb8c7c1d58499.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "54.3"
+    },
+    {
+      "name": "Geronimo",
+      "defaultvalue": 0,
+      "displayName": "助かるために命を捨てて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/02bf024e0e5e1cb02f3816bc36a767b9081397d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.9"
+    },
+    {
+      "name": "Blessed_by_Lady_Luck",
+      "defaultvalue": 0,
+      "displayName": "いつか来る強運",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/9c5aefba277933d7e0701cdbc0b6fac40607901f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "Tell_Them_What_They_Won",
+      "defaultvalue": 0,
+      "displayName": "現実が直観と反する時",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/f8590f1313aa463c05a57a8b23bf3e2e16ee7b5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "52.8"
+    },
+    {
+      "name": "Wrinkle_in_Time",
+      "defaultvalue": 0,
+      "displayName": "刻を超えた結末",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/2e8cbb40e897b91fab91905ed75902db879ebc0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.6"
+    },
+    {
+      "name": "Virtual_Reality",
+      "defaultvalue": 0,
+      "displayName": "プログラムされた幸福",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/6c7420bdb40fd003baa90aaa0d19cc1851b17c84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.6"
+    },
+    {
+      "name": "What_Are_Ya_Chicken",
+      "defaultvalue": 0,
+      "displayName": "押すなよ？絶対に押すなよ？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/86db425612bfb741dd4f2ee55fb5e0a8ac1c8515.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "53.9"
+    },
+    {
+      "name": "Calculated_Risk",
+      "defaultvalue": 0,
+      "displayName": "50%の運命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/2fe0e4191a721857d25843b6a1bf947054784c8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "Unforgettable",
+      "defaultvalue": 0,
+      "displayName": "忘れるはずがない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/cbf0a74ceaa279a1a811edf73061888efbcb51fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "48.3"
+    },
+    {
+      "name": "Schrodingers_Cat",
+      "defaultvalue": 0,
+      "displayName": "脱いだらすごいタイプ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/3350b8b3a0c5faff07023bf04ba135ccfe5f740d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "Virtues_True_Reward",
+      "defaultvalue": 0,
+      "displayName": "善人志望デス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/98c188bb551279998c3e3641185340fcb7dbd9bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "50.8"
+    },
+    {
+      "name": "Bigger_on_the_Inside",
+      "defaultvalue": 0,
+      "displayName": "強制終了者達",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/6af8ef10c2caeed1d9f9611e73a77cb655ca0e1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/311240/ebfd1ff8932328966efbca9ba8b9d76041e5887c.jpg",
+      "percent": "47.7"
+    }
+  ]
+}

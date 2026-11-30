@@ -1,0 +1,118 @@
+{
+  "appid": 1015890,
+  "wiki": "tasomachi",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH01",
+      "defaultvalue": 0,
+      "displayName": "はじまりの時",
+      "hidden": 0,
+      "description": "静閑渓谷を復旧する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/37ee442232b1b37e8d7e3af713a6d8967f9b498e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/00bb0f0d6bfd4d2635a03dd617dd7c5fa91f16d8.jpg",
+      "percent": "78.6"
+    },
+    {
+      "name": "ACH02",
+      "defaultvalue": 0,
+      "displayName": "美しい港街",
+      "hidden": 0,
+      "description": "潮風埠頭を復旧する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/ea41750392abe5e8e2ecc5f04c13598cc762b330.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/4dd5da76857adce82c3e9d5d03993e192b39cce0.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "ACH03",
+      "defaultvalue": 0,
+      "displayName": "賑やかな街",
+      "hidden": 0,
+      "description": "双子大橋を復旧する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/43248dd27e7320079de1b9b93bd6d1cee38129a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/11d514d6a42dd87c3be25947e13addce7307af7b.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "ACH04",
+      "defaultvalue": 0,
+      "displayName": "華やかな都",
+      "hidden": 0,
+      "description": "弦月湖畔を復旧する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/e848f1c209c1c7f749776f272a19b3a55c170b1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/5c11828b93150b23124ca66877ea47279adcb5cb.jpg",
+      "percent": "30.5"
+    },
+    {
+      "name": "ACH05",
+      "defaultvalue": 0,
+      "displayName": "自由な翼",
+      "hidden": 0,
+      "description": "円環の聖域で飛行船を修理する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/5dd9d8e45372c76ced9d36030285a06d2801825a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/360a11aab51ac969fc07e70d6dd51f4b21c17cc3.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "ACH06",
+      "defaultvalue": 0,
+      "displayName": "旅の終わりに",
+      "hidden": 0,
+      "description": "黄昏の聖域をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/4250c045555d9a207857e402051db39593b7e6f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/252635655adb5cb1e90bf4ec0e134f1781f08c26.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "ACH07",
+      "defaultvalue": 0,
+      "displayName": "カバンがパンパン",
+      "hidden": 0,
+      "description": "大地の源を全て集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/128b4094777c3dfa6fd66f18bacf6803c81e26ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/b21ec14ba00b880ad00775e87d8a2bc1b07542df.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "ACH08",
+      "defaultvalue": 0,
+      "displayName": "買い物依存症",
+      "hidden": 0,
+      "description": "家具を全て買う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/0ec22f85262439790392232f6549895cdc03f301.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/1d50b8fe736f54f16b5411358711c25c8214275f.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACH09",
+      "defaultvalue": 0,
+      "displayName": "お気に入りの衣装",
+      "hidden": 0,
+      "description": "衣装を全て買う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/6adf2f7c86e665285f6d029143ad28e59284d293.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/3f11983e3d9dda93b3b8085d7cfaa2832552a76a.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACH10",
+      "defaultvalue": 0,
+      "displayName": "この街で起きたこと",
+      "hidden": 0,
+      "description": "街に落ちているメモを全て読む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/7d64e83dd4d5c21e236bf497d63375e455285c27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/4551f415aea1dd2e728baec2ad31838cac0b9601.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACH11",
+      "defaultvalue": 0,
+      "displayName": "狙いは外さない",
+      "hidden": 0,
+      "description": "蝕まれた大地の源を全て破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/422dac24fcc8126969a6c91e471a50d921d9db1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1015890/b1f16a14be09d88d5bb3438b82245a259f29c9f1.jpg",
+      "percent": "9.0"
+    }
+  ]
+}

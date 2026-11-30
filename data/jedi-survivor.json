@@ -1,0 +1,515 @@
+{
+  "appid": 1774580,
+  "wiki": "jedi-survivor",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Achievement_GOSCC_a1",
+      "defaultvalue": 0,
+      "displayName": "屋上対決",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/c812dadaf1eb4957b669fc2dd446ed1138601c9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/fff318418da1f5a538505a54903aa5a88f3c84a2.jpg",
+      "percent": "82.4"
+    },
+    {
+      "name": "Achievement_GOSCC_a2",
+      "defaultvalue": 0,
+      "displayName": "ソウ・ゲレラのために",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/2378c333a39161b0ad88e85e07dcd999db07023d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/f91ea8630b59ea500878402171efe902cd031c9b.jpg",
+      "percent": "81.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a3",
+      "defaultvalue": 0,
+      "displayName": "まあ、座れよ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/67ecd90743d4e2c608f42222c18e28d26270765a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/479b4513bc6fe88e72250b45be1e1e8b5a4c1e4f.jpg",
+      "percent": "73.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a4",
+      "defaultvalue": 0,
+      "displayName": "過去の存在",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/1b12f852cdd15f4d9798327f410784ffa6c1e3e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/0f4968223805f436af23df4d582cea5b011d0ccc.jpg",
+      "percent": "66.3"
+    },
+    {
+      "name": "Achievement_GOSCC_a5",
+      "defaultvalue": 0,
+      "displayName": "生存者は順応する",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/9bf6f936bf9a5934af048dee3b3bb155a1849a10.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/05c4791f895dc41920fbba66f9b57cde9809e776.jpg",
+      "percent": "63.0"
+    },
+    {
+      "name": "Achievement_GOSCC_a6",
+      "defaultvalue": 0,
+      "displayName": "マスターたちの間で",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/2547dcaec851547391d0d9a765a7f6b0a34e4566.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/edac2443959f6ffe6c7966e93471b6f330187760.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "Achievement_GOSCC_a7",
+      "defaultvalue": 0,
+      "displayName": "道のために",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/ca59f2f3509d0463e3bce60054c9d02372e25eae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e0093335c680d62119cbdba25d0a4150fe943d09.jpg",
+      "percent": "54.6"
+    },
+    {
+      "name": "Achievement_GOSCC_a8",
+      "defaultvalue": 0,
+      "displayName": "ベッドラムから逃走",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/92ee924495caa536c8aa44006c4c223c573596bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/fc5eac5ee6c3ed84cc94eb4fe1709b7392671fa1.jpg",
+      "percent": "51.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a9",
+      "defaultvalue": 0,
+      "displayName": "タナロー行き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/9af90ae397b0e68d9b077aee81e01a72f4825eec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/d788ab673247db409aa8517cb06db09edecf2abc.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a10",
+      "defaultvalue": 0,
+      "displayName": "悲劇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/0f94d6b9efc8923d2c5f174d43e167998e780c97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/a714a09f573343114e3baba8c75df8cb037ad569.jpg",
+      "percent": "45.5"
+    },
+    {
+      "name": "Achievement_GOSCC_a11",
+      "defaultvalue": 0,
+      "displayName": "絶壁にて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/d39937b3aa9cd6608b91a911b409654bb9e3005f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/75d8d6b54ff1e9cf8a675d7efa454e44586f40de.jpg",
+      "percent": "44.4"
+    },
+    {
+      "name": "Achievement_GOSCC_a12",
+      "defaultvalue": 0,
+      "displayName": "深淵の中へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/a9d77fb652493d320d47956acc09da5f3e3302df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/a077ca775783da78147f0cc778b1ade9ae700109.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a13",
+      "defaultvalue": 0,
+      "displayName": "故郷と呼べる場所",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/6f9a934a9f66cd7dfd171f99da15a2f6e44bf920.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/b4f423234b489fa2606cffbf4db4571c6559cac3.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a14",
+      "defaultvalue": 0,
+      "displayName": "ハン･スロウ",
+      "hidden": 0,
+      "description": "スロウの効果を受けている敵を50体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/5996faf65a184d8f9b8bedaa46c228187a177061.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/7d0b64f8ab7a4f8d0325aaa57977643dcbc55ff3.jpg",
+      "percent": "32.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a15",
+      "defaultvalue": 0,
+      "displayName": "実に野蛮だ",
+      "hidden": 0,
+      "description": "「ポイント・ブランク」スキルを使用して射撃で敵を10体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/03f3fe65f25cef7aa330a6a92f5a3af4abf4c019.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/8f142f3b26c3c1553390ed23c59382b811ca1973.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "Achievement_GOSCC_a16",
+      "defaultvalue": 0,
+      "displayName": "友達がいる",
+      "hidden": 0,
+      "description": "仲間に各10回の戦闘支援を指示する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/463fcdd67ec47b26d7750ba0295ac005f02d66d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/143e3498dd38775b582ca330284eebb349b0260f.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a17",
+      "defaultvalue": 0,
+      "displayName": "受け取れ！",
+      "hidden": 0,
+      "description": "1つのローラーマインで3人の敵に攻撃を当てる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/eb59d90b0bec19c0e4e910133a60105e2538d132.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/5fcd4b1bc0f1132d8d5c10fa874d91fca0d2f959.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "Achievement_GOSCC_a18",
+      "defaultvalue": 0,
+      "displayName": "予測不可能",
+      "hidden": 0,
+      "description": "こちらに気づいていない敵を20回倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/f5d7a721d0d0d2a6c911516d1d8ec315ee587aa2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/b5599a4da151d8f43a3ba0a507c9f3a24cadbf93.jpg",
+      "percent": "61.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a19",
+      "defaultvalue": 0,
+      "displayName": "これは大砲だ",
+      "hidden": 0,
+      "description": "敵を砕かれた月の採掘キャノンにプッシュで押し込む",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/4b161d6ed4b37ff7f39de9baa066404573759890.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/a4780878a48ac43d940ea91983240dab4794b354.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a20",
+      "defaultvalue": 0,
+      "displayName": "俺は生きた伝説",
+      "hidden": 0,
+      "description": "伝説の敵をすべて倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/c1ac86ffc6ee4112b3fd037ab17ea8fd48b5077e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/c013ca687279a61bde0c8e023f1363fe84b217e8.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "Achievement_GOSCC_a21",
+      "defaultvalue": 0,
+      "displayName": "そこから下りてこい",
+      "hidden": 0,
+      "description": "リフトで持ち上げた敵20体に攻撃する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/5c739d744479fc4402f049ef0f5a2d20b16fe456.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/3b3ccbed635ffea029f35306483ff57d2763a027.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a22",
+      "defaultvalue": 0,
+      "displayName": "フォースと一体に",
+      "hidden": 0,
+      "description": "フォーカス・サイトで攻撃を50回回避する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e896fa56b0f63a5bed282a0aa1a11a765aadc122.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/3b0b6435db2caa0cbcc57a0793f0c952c6e9fc04.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a23",
+      "defaultvalue": 0,
+      "displayName": "ミラーマッチ",
+      "hidden": 0,
+      "description": "混乱した敵が同じタイプの敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/c9d6e460c5f92c30da908a8f7dd40681b8dbd54e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/9737f172b7644a6ed522a52ef67fcc98b67bb200.jpg",
+      "percent": "54.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a24",
+      "defaultvalue": 0,
+      "displayName": "ピンポイント",
+      "hidden": 0,
+      "description": "完璧なタイミングのジャスト・リリースを10回実行する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/157de747696323905cf13acaec2653be74306c87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/bc02e02c2e1461d8b2702d2c254e36ee753b2c66.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "Achievement_GOSCC_a25",
+      "defaultvalue": 0,
+      "displayName": "スラムダンク",
+      "hidden": 0,
+      "description": "一回のスラムで敵を5体叩きつける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/4bf7a76059fb7e21cc7e9e9570cc37edab597625.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/ba712dcdafe11d53141d91e5f1081fe96972e457.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a26",
+      "defaultvalue": 0,
+      "displayName": "リポスト",
+      "hidden": 0,
+      "description": "フォース・プルに抵抗する敵をパリィする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/6604feabe23aec75de0369830b2f17e96f693892.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/c5a7621c6e58a58b932e90aef3640e0e3cb9a1cb.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "Achievement_GOSCC_a27",
+      "defaultvalue": 0,
+      "displayName": "スターツアーズ",
+      "hidden": 0,
+      "description": "すべてのジェダイの瞑想場（試練）を見つけて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/a9a5f3fcfb9cb53d4b1a7d6d8dd9c06efd132576.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/f3563e3c2ab55e83a0e2c760cbe3bff0fad72849.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "Achievement_GOSCC_a28",
+      "defaultvalue": 0,
+      "displayName": "世界の王様",
+      "hidden": 0,
+      "description": "ハーベストリッジの最高地点に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/d67f820a6b7e5715aa28885bcdfa0cffe6cad2c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/b3c3dbc65f06646072a84003dec3f3559bf33214.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a29",
+      "defaultvalue": 0,
+      "displayName": "ためしなどいらん",
+      "hidden": 0,
+      "description": "タール穴から船を持ち上げるのを手伝う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e92a32936fb4035a6101edf4f00ff06e5d28ed47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/4a0eb08787f2fce555fb686c048545da803bd90b.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "Achievement_GOSCC_a30",
+      "defaultvalue": 0,
+      "displayName": "これはポッドレースじゃない",
+      "hidden": 0,
+      "description": "生き物に乗って500m移動する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/668b2fd663583c4d6769234681ada2b349d0d818.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/43e192dbbd48f3d14aad4b8e4c808b5b6cc5514f.jpg",
+      "percent": "51.5"
+    },
+    {
+      "name": "Achievement_GOSCC_a31",
+      "defaultvalue": 0,
+      "displayName": "クリーンアップ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/7270f60dca6091e263d4d5328655638a51e0d78f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/1fede16ba4ca521f82893eff519a23cb7d5cab7a.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a32",
+      "defaultvalue": 0,
+      "displayName": "きっと大丈夫だろう",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/d9bb624b19452c9e76d11a7f7634e6b840485525.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e3e33ae4b4701c80bb674114787ddcb61d2922cd.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "Achievement_GOSCC_a33",
+      "defaultvalue": 0,
+      "displayName": "スカイウォーカー",
+      "hidden": 0,
+      "description": "地面や壁から60秒間足を離す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/4b1e4bff918a9aa15ff6ca5cb9b8a569e18be566.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/2a2540d6a067149dc855a65e9ca2eace87719ce6.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "Achievement_GOSCC_a34",
+      "defaultvalue": 0,
+      "displayName": "これは罠だ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/8939d7bf39f23da2b77d883929bc39d622553934.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/201adeacbbd369eb60cb152deeee9bbd40732e33.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a35",
+      "defaultvalue": 0,
+      "displayName": "最大収容人数",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/ad31d2ebf8c9b3adbab3c1a2bed66dfe9c96af97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/a96126fede09a0319e520686e84a557796914109.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a36",
+      "defaultvalue": 0,
+      "displayName": "ボグリングを撫でられる？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/514ff550e0f3be9a153cda30996f8e779fcc0beb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/da1f798223982f30df4c336230fc11ee2e01802f.jpg",
+      "percent": "69.5"
+    },
+    {
+      "name": "Achievement_GOSCC_a37",
+      "defaultvalue": 0,
+      "displayName": "ケイジ・マッチ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/d1debb58a0b2f58a65a92e607810546e0b884d04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/c249cdb810f37e7b8a840c6e0a1f3ca53a1790b4.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a38",
+      "defaultvalue": 0,
+      "displayName": "パックがどうかしたか",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/a2e05b0fbaa988d55fd2d1e9687a5f2067fbd759.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/1fcc94b77e3c8f048110604eb77e2856bb04a3a8.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a39",
+      "defaultvalue": 0,
+      "displayName": "ジョブのパーク",
+      "hidden": 0,
+      "description": "すべてのスロットにパークを装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/25ac39fdb58d43a691a4737d4299f4f976e52eb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/8d412273efe260d1b2709b64448bbe75932b6d7e.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a40",
+      "defaultvalue": 0,
+      "displayName": "グリージー・マネー",
+      "hidden": 0,
+      "description": "収集したアイテムを25個交換する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/b636f6e536be7d8749c97a330be7684bbcad13b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/dfb40505a69d46ee8156c1352e740bb8c4c29038.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a41",
+      "defaultvalue": 0,
+      "displayName": "コブラ・カル",
+      "hidden": 0,
+      "description": "ヘッドバンドを身に着けながら武器で訓練する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/28711226bb633b1ab64a3279d6470a2b1477d56b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/b4fe20c4731c5cdaa97b78f4eff54df358befe69.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "Achievement_GOSCC_a42",
+      "defaultvalue": 0,
+      "displayName": "長いこと感じなかった存在…",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/fc1d661b808634c8254771e28026395294202102.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/212e44412082228b9f94d29cdaacb8e62f46225a.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "Achievement_GOSCC_a43",
+      "defaultvalue": 0,
+      "displayName": "おい、ルークみたいだろ",
+      "hidden": 0,
+      "description": "カルのすべてのスロットに新しい装飾アイテムを装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/3983241b4c814829ed625795e259be3313001a75.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/07265c68806bb1c98c789e42693efc661711bc75.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "Achievement_GOSCC_a44",
+      "defaultvalue": 0,
+      "displayName": "ロードハウス",
+      "hidden": 0,
+      "description": "髪型「マレット」を装備して敵にドロップキックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/2902b7e79a2a9efb2f48eb5839e69e84581433c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e3b4ebfb24939b8462f2e5bdad82d13cc8de0631.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a45",
+      "defaultvalue": 0,
+      "displayName": "キットアウト",
+      "hidden": 0,
+      "description": "BD-1、ブラスター、カルのライトセーバーを新しいパーツでカスタマイズする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/030d3acc054b609cbdc2dbd1938fe10bd7152ad6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/29b82e11986b16f0feef9938088b201781099381.jpg",
+      "percent": "42.3"
+    },
+    {
+      "name": "Achievement_GOSCC_a46",
+      "defaultvalue": 0,
+      "displayName": "スクーバ・ダイビング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/fe363b0725f2a7fbd45c27ade88745a7195f81c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/463f479d0a561e55fe61cec124dcf0f5fa2c631f.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "Achievement_GOSCC_a47",
+      "defaultvalue": 0,
+      "displayName": "栽培スパート",
+      "hidden": 0,
+      "description": "庭にできるスペースをすべて見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/12881a6802712d983390205fc50e1cd311cb4b3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/29e798c5feb75df9b8960ddc39840ba09e57fa43.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a48",
+      "defaultvalue": 0,
+      "displayName": "ギャンブラー",
+      "hidden": 0,
+      "description": "ホロタクティクスの全試合に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e0b937cd155558ac5bedae2fcbf215389b463dbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/60edd4fe2b9baa27df31875c7348da2b767f18d3.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "Achievement_GOSCC_a49",
+      "defaultvalue": 0,
+      "displayName": "銀河ジオグラフィック",
+      "hidden": 0,
+      "description": "全種類の敵をスキャンして戦術ガイドに記入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/7d1d17655bb364864eb55e58bdd7bdf442f2875d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/994f8b9f7bf6a05cfdcbb68c160f00afc534cee8.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "Achievement_GOSCC_a50",
+      "defaultvalue": 0,
+      "displayName": "偵察",
+      "hidden": 0,
+      "description": "BD-1を使って遠方のターゲットを調査する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/ee3e2952647f73f0dcc1d8885f265437f191acd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e94f96910a250b24996eeea94982bf553473a5f5.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a51",
+      "defaultvalue": 0,
+      "displayName": "散財",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/c92c78cccec616c9ee10a8f3706082b1e06becd5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/802c11f66847eddb16ac68bf2568cde4fff7dd89.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "Achievement_GOSCC_a52",
+      "defaultvalue": 0,
+      "displayName": "ジェダイの道",
+      "hidden": 0,
+      "description": "3つのスキルツリーを完全にアップグレードする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/e65b84c69e8a754ff4a8841d57be1f4522d21348.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/43cbb4421e2f810316f27973b40291b5212eedb1.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "Achievement_GOSCC_a53",
+      "defaultvalue": 0,
+      "displayName": "血と汗と涙",
+      "hidden": 0,
+      "description": "すべてのフォース・ティアーをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/36a8a2e0b4cf4fa57bfe52aa2a30ae972858ee9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1774580/ebcdf182e8b04e1d3a9ecb5cf0eebaca50f3265c.jpg",
+      "percent": "5.8"
+    }
+  ]
+}

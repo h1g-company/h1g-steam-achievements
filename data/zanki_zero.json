@@ -1,0 +1,367 @@
+{
+  "appid": 819020,
+  "wiki": "zanki_zero",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "全取得",
+      "hidden": 0,
+      "description": "全ての実績を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/eed91fbc9e73a23b2087ddd11c9aa19c97a66ad3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/fc09e2f9a7df15372c3c8e38d87527078c2ef8c0.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "STORY_CLEAR_PROLOGUE",
+      "defaultvalue": 0,
+      "displayName": "プロローグクリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/7f4944204a7c36c9abbac26e8a88796bbe9b973e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "68.7"
+    },
+    {
+      "name": "STORY_CLEAR1",
+      "defaultvalue": 0,
+      "displayName": "STAGE01　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/b87660ccea36f02141b2a9831448c49a4666798b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "57.8"
+    },
+    {
+      "name": "STORY_CLEAR2",
+      "defaultvalue": 0,
+      "displayName": "STAGE02　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/fb2a2228df7801fb1333c057f8218d0c51016162.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "42.1"
+    },
+    {
+      "name": "STORY_CLEAR3",
+      "defaultvalue": 0,
+      "displayName": "STAGE03　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/adb669c40a2f18bee436ddf821a9207220a55773.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "32.1"
+    },
+    {
+      "name": "STORY_CLEAR4",
+      "defaultvalue": 0,
+      "displayName": "STAGE04　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/1d0609d53ca12df046dcf0a3a9671208ade47ece.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "25.4"
+    },
+    {
+      "name": "STORY_CLEAR5",
+      "defaultvalue": 0,
+      "displayName": "STAGE05　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/6a3ec78d342edc5e36c0bca0496e62d363b15447.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "23.7"
+    },
+    {
+      "name": "STORY_CLEAR6",
+      "defaultvalue": 0,
+      "displayName": "STAGE06　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/b222f39eb1cf32ee586d56824290713674000cf7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "21.3"
+    },
+    {
+      "name": "STORY_CLEAR7",
+      "defaultvalue": 0,
+      "displayName": "STAGE07　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/b9e86412794d5532cb3b33af8feceb129de75e0b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "19.4"
+    },
+    {
+      "name": "LAST_DOOR",
+      "defaultvalue": 0,
+      "displayName": "中央塔突破",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/9759b66083ffd606a17ca14d4295af38fc707ca8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "16.5"
+    },
+    {
+      "name": "ENDING",
+      "defaultvalue": 0,
+      "displayName": "FINAL STAGE　クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/2ac49b72334a54368b746e1d8100b9e3ae1abd36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "16.2"
+    },
+    {
+      "name": "USE_SILVER_BURST",
+      "defaultvalue": 0,
+      "displayName": "シルバースト！",
+      "hidden": 0,
+      "description": "シルバーストを使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/58d7fd831e8c0ee406c46df53e13b3d59d9a761f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/e101fdff1bcda1e0d7449b1986bc7385bfa794eb.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "USE_CLIONE",
+      "defaultvalue": 0,
+      "displayName": "クリオネ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/6bb316da02c7140211a001a662953dcee24de71d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "39.5"
+    },
+    {
+      "name": "ALL_GET_NOVEL",
+      "defaultvalue": 0,
+      "displayName": "ひとつながりの手記",
+      "hidden": 0,
+      "description": "全ての漂流廃墟から手記を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/1581ffcfbceec0a4fa4b77aa5034f24569e8585a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/55010c91b7d47dada9f655f881927c2749c54844.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_HARUTO",
+      "defaultvalue": 0,
+      "displayName": "“怠惰”の編集者",
+      "hidden": 0,
+      "description": "日暮ハルトのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/87a4e6c5275709c7eeecc1dc357d4ab09b290d9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/0ffe81e8624d1472799c2d3a3970410899a9bdc5.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_RYO",
+      "defaultvalue": 0,
+      "displayName": "“嫉妬”の芸術家",
+      "hidden": 0,
+      "description": "三花締リョウのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/c04091873e627ff6f9744247f65ddd002b2579d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/16e95cbcc3bb8719a615a0184467e54e8d967c52.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_ZEN",
+      "defaultvalue": 0,
+      "displayName": "“憤怒”の農家",
+      "hidden": 0,
+      "description": "玖保田ゼンのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/42186f4bd77a50136e28c21f16181de95d946187.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/0125b206e6f466d105d354e2d80980c9cd224cc6.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_MAMORU",
+      "defaultvalue": 0,
+      "displayName": "“強欲”の医者",
+      "hidden": 0,
+      "description": "一葉マモルのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/55e7dee70d24328781025b1820c0c1762a66a826.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/c45a35866a8539285887c4249e7e0e4b169b5e93.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_RINKO",
+      "defaultvalue": 0,
+      "displayName": "“色欲”の花屋",
+      "hidden": 0,
+      "description": "芒野リンコのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/ea6b97743eccd3f8471d25f8a07ca4fae804564d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/7e7e05f8152033c4d406f05e71ab5a68b4cf1799.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_YUMA",
+      "defaultvalue": 0,
+      "displayName": "“暴食”のお嬢様",
+      "hidden": 0,
+      "description": "真白ユマのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/6fd3156f72cdaaa8eacf44a218f407a33997ed32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/e67d3d102bf7a267446e30eb3b7a9b7b86ba512f.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_MINAMO",
+      "defaultvalue": 0,
+      "displayName": "“傲慢”の警察官",
+      "hidden": 0,
+      "description": "瀬戸内ミナモのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/bd23c18ce73658da55d7df956501c9f03b0d47ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/3a85a711ea4fd444f8b62f8605847f8c746d90af.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ALL_GET_SHIGABANE_SACHIKA",
+      "defaultvalue": 0,
+      "displayName": "“原罪”の少女",
+      "hidden": 0,
+      "description": "比良坂サチカのシガバネを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/18ae88c3c5fb22017fba65d08ec0692d2d120b1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/777dd13d53c68cb685485fc9cfe75044308b2725.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "LEVEL_MAX_FACILITY",
+      "defaultvalue": 0,
+      "displayName": "ガレキ島の生活改善",
+      "hidden": 0,
+      "description": "全ての施設のレベルを最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/aef3b8e88b22eef5dd91c9d82e1210543aeba8b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/4c5bb6bc789e160ad68289cb10230507e5ddf065.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ALL_RANKING_IN_EXTEND_SCORE",
+      "defaultvalue": 0,
+      "displayName": "スコアランキング制覇！",
+      "hidden": 0,
+      "description": "エクステンドマシンのスコアランキングを全て自分の記録で埋めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/ec09ad76ff5d0480318d4d5bc6ec882b408c9d42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/ad857b7895ce65cd599a5947d2f3c3f1f0610f2f.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "RANKING_IN_SHOOTING_GAME",
+      "defaultvalue": 0,
+      "displayName": "やり手のゲーマー",
+      "hidden": 0,
+      "description": "ステミスカイのスコアランキングに入った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/6f9e9c082599fff8011e2c3438e005bef8c9e51c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/65c48ca1b2a00764e5f9c8f9182e4dd846fe5d36.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "URINATION",
+      "defaultvalue": 0,
+      "displayName": "哀しみ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/1abf57ebdd270e892800c9d714bf50890afbc656.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "35.2"
+    },
+    {
+      "name": "LAST_DATA_CHECK",
+      "defaultvalue": 0,
+      "displayName": "深層の真相",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/490efa32481c06c49b9831db4a7c458ca68b98ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "10.2"
+    },
+    {
+      "name": "WEAPON_FULL_CUSTOMIZE",
+      "defaultvalue": 0,
+      "displayName": "ブラックスミス",
+      "hidden": 0,
+      "description": "武器を＋99まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/edeb6ab9dcef7121e5bac546b67696b7732efbd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/8707bdbbffe923b9bc4393affa836db9aa101606.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ALL_COOKING",
+      "defaultvalue": 0,
+      "displayName": "クッキングマスター",
+      "hidden": 0,
+      "description": "すべての料理を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/91e72c3a88367623e91d89a6c26742efe4eefd43.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/9db967ec5fe490c8b9f37d5bc962f40157a5fe23.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "ALL_FAVORABILITY_MAX",
+      "defaultvalue": 0,
+      "displayName": "絆",
+      "hidden": 0,
+      "description": "全ての仲間の絆を最大まで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/cd07c8e50122c899704b4ac2fa9b553d005aebdc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/d5472236436b9523ad1db83d842bd66ee1d2c34f.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "PARTS_BREAK_MENSETUKAN",
+      "defaultvalue": 0,
+      "displayName": "ネクタイ破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/9e216772be9d9ea5700124fcc02d09f697e27e24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "36.2"
+    },
+    {
+      "name": "PARTS_BREAK_HEDORO",
+      "defaultvalue": 0,
+      "displayName": "ヒゲ破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/e004852b801b1f2c34ea66dd8b3a1ea7510b6ca4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "36.1"
+    },
+    {
+      "name": "PARTS_BREAK_YOTUASHI",
+      "defaultvalue": 0,
+      "displayName": "ランドセル破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/616e6534607e2d089c0e4a6c4a64fa37ec6fd88d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "16.2"
+    },
+    {
+      "name": "PARTS_BREAK_SASORI",
+      "defaultvalue": 0,
+      "displayName": "ドレス破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/cf6a65cc5a8718b6a2ff95581152c6ebd519b91c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "18.2"
+    },
+    {
+      "name": "PARTS_BREAK_WANI",
+      "defaultvalue": 0,
+      "displayName": "ワニ頭破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/af10ca0a80a50599bf1ad34b9447ea24e4b1d4ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "21.3"
+    },
+    {
+      "name": "PARTS_BREAK_TENKYUGI",
+      "defaultvalue": 0,
+      "displayName": "花破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/e7f1d756cbff6a77983ad876534610847a2580f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "21.5"
+    },
+    {
+      "name": "PARTS_BREAK_FULL_ARMOUR_KUROSUKE",
+      "defaultvalue": 0,
+      "displayName": "アーマー破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/68926c60886c66c801191398d02b2e7520a3caff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "7.5"
+    },
+    {
+      "name": "PARTS_BREAK_LAST_BOSS",
+      "defaultvalue": 0,
+      "displayName": "疑似クリオネ破壊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/68f6e02d4b271bac37b7d23a936acc29bcedfdbe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819020/",
+      "percent": "4.5"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "appid": 3321460,
+  "wiki": "crimsondesert",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NoviceAdventurer",
+      "defaultvalue": 0,
+      "displayName": "新米冒険者",
+      "hidden": 0,
+      "description": "メインクエストチャプター1を完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/c05f04fc5033ff67d2078db084751b45eba3b91d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/9c663d35bef6c1851a0646efc4c8ff69d2f43ff9.jpg",
+      "percent": "76.8"
+    },
+    {
+      "name": "MasterCamper",
+      "defaultvalue": 0,
+      "displayName": "熟練キャンパー",
+      "hidden": 0,
+      "description": "狼の丘のキャンプの有効化を完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/2df91d42db90145457a0561585d88108054d66f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/93d03a8d684ee0a2aa55cae660b209da11418a78.jpg",
+      "percent": "58.2"
+    },
+    {
+      "name": "MazeHunter",
+      "defaultvalue": 0,
+      "displayName": "迷路ハンター",
+      "hidden": 0,
+      "description": "「迷路」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/119768c5fce4b96db3c8a45c5b918f75844c1d2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/1c02a4dd34c24b2995f38fb8bcfaab0cf668ca2a.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "TowerBreaker",
+      "defaultvalue": 0,
+      "displayName": "塔の征服者",
+      "hidden": 0,
+      "description": "「尖塔」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/9c791e66809413ced99624b9e0fe2ac18d0f1101.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/18fd38df3b32380aae784715f5dcd63528cfbffb.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "StarpathNavigator",
+      "defaultvalue": 0,
+      "displayName": "星々の案内人",
+      "hidden": 0,
+      "description": "「星座」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/6abf780b94efe545a78862dd886ab29012e126e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/155a1cdfd1d3d740ac932d7654d60213c21f4089.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "Swordmaster",
+      "defaultvalue": 0,
+      "displayName": "剣術の大家",
+      "hidden": 0,
+      "description": "「片手剣」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/076ddb13bb16683a13fff314b792314a133a0ded.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/2a7e919ca92781c9e048f5e483a0a1522b11994c.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "Shieldmaster",
+      "defaultvalue": 0,
+      "displayName": "盾術の大家",
+      "hidden": 0,
+      "description": "「盾」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/3b1df180431b87706ad49798cb1361b9fa5bb6e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/f26ab36b0c19f4ee2476782aa1974b1acc681be9.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "Bowmaster",
+      "defaultvalue": 0,
+      "displayName": "弓術の大家",
+      "hidden": 0,
+      "description": "「弓」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/8c3495c4c5e0a4ae6f4475aca2cf2a0210c9b92c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/056bbeaaf533a2e1dabc673c38f430a144838f14.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "Spearmaster",
+      "defaultvalue": 0,
+      "displayName": "槍術の大家",
+      "hidden": 0,
+      "description": "「槍」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/257444acc5d9411a3d3324d7cc8b814de492a070.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/732775acff20d36fe99c965fb1278ad4d6cadc3c.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "GreatWeaponMaster",
+      "defaultvalue": 0,
+      "displayName": "両手武器の大家",
+      "hidden": 0,
+      "description": "「両手武器」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/69affa1164fe87c2b391b5ccf54e92ad6b09d5d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/16bfb51317e195c8e7cf349b4e20588b2bf3194b.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "SiegeMaster",
+      "defaultvalue": 0,
+      "displayName": "砲術の大家",
+      "hidden": 0,
+      "description": "「大砲」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/7cbe129dc0bb025e7bfc7dc4913b52559eff2eaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/61ebe974b3648d3ff41d250feb72fb164a600239.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "RapierMaster",
+      "defaultvalue": 0,
+      "displayName": "細剣術の大家",
+      "hidden": 0,
+      "description": "「レイピアと盾」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/aec1f62bdb827b93d02c51a36b13eedbd236bb5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/8b5256a561eeb4e476d3af3b1563d0e13d0d20f8.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "Gunmaster",
+      "defaultvalue": 0,
+      "displayName": "射撃術の大家",
+      "hidden": 0,
+      "description": "「銃」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/a28700b6deeca57541ec26322afbdf969f6576e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/3afc85f92b2178503ddd5fbefd391e119770d823.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "UnbreakableFighter",
+      "defaultvalue": 0,
+      "displayName": "不屈の闘士",
+      "hidden": 0,
+      "description": "「研磨」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/e4767ae4b05c1ae6e0914947e6bc354284d3baa6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/16e0556e390607104259103407ec6ec5fcf2a246.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "BattlefieldWarlord",
+      "defaultvalue": 0,
+      "displayName": "戦場の支配者",
+      "hidden": 0,
+      "description": "「交戦」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/7dfe8c02c6cb6015df9e46c384cfe998ca9d2ae7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/cc9e1c7497433ec1b5b05626f416b00ecdf982a6.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "BrilliantTactician",
+      "defaultvalue": 0,
+      "displayName": "有能な策士",
+      "hidden": 0,
+      "description": "「作戦」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/625609b8e7ba322dc2135986505ce3713fbb1dbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/fa00bea68f39ee497446a0e2bbbb4e3fabe4723a.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "GoldenMerchant",
+      "defaultvalue": 0,
+      "displayName": "黄金の商人",
+      "hidden": 0,
+      "description": "「交易」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/3865607b5e7f544e121f971e3e635b1d30c8a382.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/0f09859166f36be64e8ce5354ff6d931225f600d.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "BeastButcherer",
+      "defaultvalue": 0,
+      "displayName": "野獣の討伐者",
+      "hidden": 0,
+      "description": "「新たな力」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/385743dbdbce3c3d363191a279e557a95f3f6848.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/a0862858bc4dd1d655ddfbdf79ee6afa278f77ec.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ShadowRuler",
+      "defaultvalue": 0,
+      "displayName": "影の支配者",
+      "hidden": 0,
+      "description": "「法の境界」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/3d5bcf197cad22d785aa622a1159a831c18acbd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/2b90974e492690717784a5240d220a4143e54a23.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HonorarySovereign",
+      "defaultvalue": 0,
+      "displayName": "名誉の君主",
+      "hidden": 0,
+      "description": "「挑戦と変化」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/dd97c5172615b7176bd786ef086c89446238f02a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/bf3d7ce16c23613b6f4f2f1314ced1841419d473.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "ConfidentReturnee",
+      "defaultvalue": 0,
+      "displayName": "誇り高き帰還者",
+      "hidden": 0,
+      "description": "パイルーンキャンプへの引っ越しを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/52e174374d915e41a99d58304b4f98f312192cbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/15c862f80c986b21c0e93445d5e84c4d89f08c11.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "SceneryPilgrim",
+      "defaultvalue": 0,
+      "displayName": "秘境の巡礼者",
+      "hidden": 0,
+      "description": "「秘境」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/5e61be52f0a5f57b48c3e28df350927ecc5fb25f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/c987f556550056815e778a3bb6ae40792bb443b0.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "PuzzleSolver",
+      "defaultvalue": 0,
+      "displayName": "謎解きの達人",
+      "hidden": 0,
+      "description": "「古代遺跡」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/0482a83ab0498e6cce5f95027ab58c2c9ca4d2d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/532674601897d1273817bacba77238970e46efc9.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "LightLeader",
+      "defaultvalue": 0,
+      "displayName": "光の導き手",
+      "hidden": 0,
+      "description": "「聖域」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/99d2b0f01339cfe3937e4e92652f0e65417eb3d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/501e9286d71c9e43f0cd64a635b3283f5a6e3151.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "UltimateWeaponCollector",
+      "defaultvalue": 0,
+      "displayName": "究極の武器収集家",
+      "hidden": 0,
+      "description": "「特殊装備」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/1f75d635084e5553ca24e699fa4fbbea2db9b451.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/04844114c5abcd5a899187a985c0810c5f255e8c.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "LegendaryTrainer",
+      "defaultvalue": 0,
+      "displayName": "伝説の調教師",
+      "hidden": 0,
+      "description": "「馬」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/0ddc1f406a0e400e644f53befb2df3800e2bc0a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/19cb19efacdaf5ccae44c298ddbd6d075307be70.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "GameConqueror",
+      "defaultvalue": 0,
+      "displayName": "真の勝負師",
+      "hidden": 0,
+      "description": "「ミニゲーム」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/6a3435f25c05104b43c0b9f0c581cf9e4bc611b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/d86a7c061ec0618a129719c6862084b1e1d0c698.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "PailuneseGuardian",
+      "defaultvalue": 0,
+      "displayName": "パイルーンの守護者",
+      "hidden": 0,
+      "description": "メインクエストチャプター7を完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/30efce32e45de2979d7405ca7a6df2b5bc957cae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/19446c5736708aee5d9e0302ba222c92e60382f8.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "UltimateHunter",
+      "defaultvalue": 0,
+      "displayName": "究極の狩人",
+      "hidden": 0,
+      "description": "「狩猟」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/aea72c848e3819ce2d1f880c4b72e1be49d9123e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/4816ebcbf819ac01ae1ef6531de8e968dd63fc4f.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "NaturalGatherer",
+      "defaultvalue": 0,
+      "displayName": "自然の収集家",
+      "hidden": 0,
+      "description": "「生活」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/0fd8de88f3ab48b55e74812105b932c81a57e30b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/878c303574325644e763f1f89e7ddf6d0475f17d.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ExpertStoryteller",
+      "defaultvalue": 0,
+      "displayName": "最高の語り手",
+      "hidden": 0,
+      "description": "メインクエストを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/790e5659ae8d8b915e47e57d753080df8724eb98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/40334f1caf8253b49bc393c9829124179419713f.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "ConqueroroftheAbysses",
+      "defaultvalue": 0,
+      "displayName": "アビスの征服者",
+      "hidden": 0,
+      "description": "「アビス」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/686a3c4abed8551b5de3c9e7cf06d7742bf7a6f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/84c2fa89c144fc147e3a0da1f342e588c351aa48.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ExpertExplorer",
+      "defaultvalue": 0,
+      "displayName": "優れた探検家",
+      "hidden": 0,
+      "description": "「探検」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/eabcf404e3d39552127b70c60f422a515217f825.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/b927c724860f9aebd5bc3ee0cc03356ee61fe881.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "TheUltimateWarrior",
+      "defaultvalue": 0,
+      "displayName": "不敗の戦略家",
+      "hidden": 0,
+      "description": "「熟練」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/90b42713d14ac72b8e87f54342c18e17bb541776.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/d9e572150d4f2ab25a6d47f32abc4034a60158f2.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "35",
+      "defaultvalue": 0,
+      "displayName": "夜明けを開く者",
+      "hidden": 0,
+      "description": "依頼「終わりと始まり」を完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/438eb62a1e3d50927128a39f3cd52586d2d517bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/d60a7958aa75e93ed58f0568c622fd5995fcc169.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "36",
+      "defaultvalue": 0,
+      "displayName": "道を残す者",
+      "hidden": 0,
+      "description": "依頼「空白」を完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/cf856470d8db9599808cdd2d868b92ee828558c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/44e1be01ce7df7ae309421e372f84f253c060bb7.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "37",
+      "defaultvalue": 0,
+      "displayName": "明日を作る者",
+      "hidden": 0,
+      "description": "依頼「決意」を完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/0045b0ccc9a9662d39e453c52a826e7343ca6c9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/51546cb699cf9bec7de64a69b2d57f66767d0a75.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "38",
+      "defaultvalue": 0,
+      "displayName": "水平線の道しるべ",
+      "hidden": 0,
+      "description": "「航海」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/b0d6d06caf7d14cf8e2aede29cfbc050c7fba961.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/dc9fc2f3b21e6f9d4fc18419648bc8056c397c2d.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "39",
+      "defaultvalue": 0,
+      "displayName": "海底の放浪者",
+      "hidden": 0,
+      "description": "「遊泳」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/e9a0a05a0e61f02a30a43ada504ee7b12c4b66ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/eddcb7d0c43dc6a4cd7e4b8d8482fc618115e55a.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "40",
+      "defaultvalue": 0,
+      "displayName": "千金の敏腕家",
+      "hidden": 0,
+      "description": "「経営」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/c1e8f4babbdef950cd3924bfe44201959e59034e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/3d62d5501793408eb52e222f588b41859ff3518c.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "41",
+      "defaultvalue": 0,
+      "displayName": "試練の果てに咲く花",
+      "hidden": 0,
+      "description": "「試練の庭園」チャレンジを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/17ae88e0e0a2d393b2a4b389ebb51466673dc046.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/6a57eb41523e510e72433a7e858038b2b29d1468.jpg",
+      "percent": "0.4"
+    }
+  ]
+}

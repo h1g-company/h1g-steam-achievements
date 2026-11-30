@@ -1,0 +1,538 @@
+{
+  "appid": 266510,
+  "wiki": "hof1",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_STAT_HEALTH_150",
+      "defaultvalue": 0,
+      "displayName": "クリシュナ",
+      "hidden": 0,
+      "description": "150 以上のヘルスを所有する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ec4e112c8dde7fc230bd315d103e3aca84fa2b92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b452647ce72ae3abfecf00cdc599edfd51d0fdf8.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "ACH_STAT_FOOD_120",
+      "defaultvalue": 0,
+      "displayName": "サプライ充分",
+      "hidden": 0,
+      "description": "120 以上のフードを所有する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ec4e112c8dde7fc230bd315d103e3aca84fa2b92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b452647ce72ae3abfecf00cdc599edfd51d0fdf8.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACH_STAT_GOLD_200",
+      "defaultvalue": 0,
+      "displayName": "富裕な主君",
+      "hidden": 0,
+      "description": "200 以上のゴールドを所有する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ec4e112c8dde7fc230bd315d103e3aca84fa2b92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b452647ce72ae3abfecf00cdc599edfd51d0fdf8.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "ACH_STARTSESSION_1_LEVEL_NODAMAGE",
+      "defaultvalue": 0,
+      "displayName": "大地主",
+      "hidden": 0,
+      "description": "プレイセッションの第一のレベルを、ダメージを受けずにコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/e53101674b00c19a9c97b85946bab35948081a04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/6a90f80b35a0c0fc1bdd9b4d1687d894f0c4accc.jpg",
+      "percent": "90.8"
+    },
+    {
+      "name": "ACH_STARTSESSION_3_LEVEL_NODAMAGE",
+      "defaultvalue": 0,
+      "displayName": "冒険",
+      "hidden": 0,
+      "description": "プレイセッションの最初の3つのレベルを、ダメージを受けずにコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/e53101674b00c19a9c97b85946bab35948081a04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/6a90f80b35a0c0fc1bdd9b4d1687d894f0c4accc.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "ACH_SUCCESSCARDS_SINGLESESSION_15",
+      "defaultvalue": 0,
+      "displayName": "非常に幸運",
+      "hidden": 0,
+      "description": "15枚の「成功」または「大成功」チャンスカードを1回のセッションで手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ae0ea1e264491a825cec314a485dc962339d5135.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/c3e8d21082d617ba10570cbcf99008495836b81e.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "ACH_FAILURECARDS_SINGLESESSION_12",
+      "defaultvalue": 0,
+      "displayName": "非常に不運",
+      "hidden": 0,
+      "description": "12枚の「失敗」または「大失敗」チャンスカードを1回のセッションで手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ae0ea1e264491a825cec314a485dc962339d5135.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/c3e8d21082d617ba10570cbcf99008495836b81e.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ACH_COMBATS_3_SINGLESESSION_NODAMAGE",
+      "defaultvalue": 0,
+      "displayName": "マスター戦闘員",
+      "hidden": 0,
+      "description": "1回のランで、ダメージは受けないで 3 回の戦闘をコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "69.9"
+    },
+    {
+      "name": "ACH_REFLECT_PROJECTILES_100",
+      "defaultvalue": 0,
+      "displayName": "速い反射",
+      "hidden": 0,
+      "description": "複数のプレイセッションで 100 の放射を交わす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "56.6"
+    },
+    {
+      "name": "ACH_WINCOMBAT_LESSTHAN_5_HEALTH",
+      "defaultvalue": 0,
+      "displayName": "すっきりと髭を剃った",
+      "hidden": 0,
+      "description": "残り 5 ヘルス未満で戦闘に勝つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "ACH_STARTCOMBAT_LESSTHAN_5_HEALTH",
+      "defaultvalue": 0,
+      "displayName": "非常に勇敢か非常に愚か",
+      "hidden": 0,
+      "description": "残り 5 ヘルス未満で戦闘に入る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "ACH_KILL_TRAPS_10",
+      "defaultvalue": 0,
+      "displayName": "ハンター",
+      "hidden": 0,
+      "description": "1つの罠で、10 人の敵を一殺する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "ACH_CONSECUTIVE_PRONEATTACKS_2",
+      "defaultvalue": 0,
+      "displayName": "スレイヤー",
+      "hidden": 0,
+      "description": "1回の戦闘で 5回、地上フィニッシャーを行う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "ACH_KILL_OWN_PROJECTILE",
+      "defaultvalue": 0,
+      "displayName": "忍者",
+      "hidden": 0,
+      "description": "敵の放射を交わして、オウン攻撃させて殺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "47.8"
+    },
+    {
+      "name": "ACH_SHIELDBASH_TRAPS_5",
+      "defaultvalue": 0,
+      "displayName": "罠のマスター",
+      "hidden": 0,
+      "description": "1つのセッションで 5 人の敵を罠に落とす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACH_KILL_ALL_TYPES",
+      "defaultvalue": 0,
+      "displayName": "チャンピオン",
+      "hidden": 0,
+      "description": "1つのセションで各モンスタータイプをひとりずつ殺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/f174e574ccc855662d10335c1577d98129254cf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2046eb3b1eb369ac1e65b3155a4d8c45abcb6bc8.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACH_UNLOCK_ALL_EQUIPMENT",
+      "defaultvalue": 0,
+      "displayName": "装備の整った",
+      "hidden": 0,
+      "description": "各アイテムカードをロック解除する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/a7e1aec40b90ba7b8b4b71b5519ee65d8ef0d11e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/731610a2335a045ae1b9a0ba3c430c99531f0ddd.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "ACH_UNLOCK_ALL_ENCOUNTERS",
+      "defaultvalue": 0,
+      "displayName": "旅慣れた",
+      "hidden": 0,
+      "description": "各エンカウンターカードをロック解除する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/a7e1aec40b90ba7b8b4b71b5519ee65d8ef0d11e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/731610a2335a045ae1b9a0ba3c430c99531f0ddd.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACH_EQUIP_ALL_DRAGONRELIC",
+      "defaultvalue": 0,
+      "displayName": "ドラゴンスレイヤー",
+      "hidden": 0,
+      "description": "全ドラゴンの遺物のアイテムを一度に装備する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/4473b4a8e4ed9bef3b4c2e4463205891ec387d1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/8634a406c74db319f6765e79e376a42b80ed144c.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACH_EQUIP_ALL_SKELETONKING",
+      "defaultvalue": 0,
+      "displayName": "アンデッドのキング",
+      "hidden": 0,
+      "description": "全スケルトンキングの遺物のアイテムを一度に装備する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/4473b4a8e4ed9bef3b4c2e4463205891ec387d1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/8634a406c74db319f6765e79e376a42b80ed144c.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_EQUIP_ALL_MAGE",
+      "defaultvalue": 0,
+      "displayName": "大魔導師",
+      "hidden": 0,
+      "description": "全魔導師のアイテムを一度に装備する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/4473b4a8e4ed9bef3b4c2e4463205891ec387d1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/8634a406c74db319f6765e79e376a42b80ed144c.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACH_INVENTORY_TRINKETS_10",
+      "defaultvalue": 0,
+      "displayName": "キラキラ",
+      "hidden": 0,
+      "description": "10 個の指輪を一度にインベントリーに持つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/4473b4a8e4ed9bef3b4c2e4463205891ec387d1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/8634a406c74db319f6765e79e376a42b80ed144c.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACH_INVENTORY_FULL_EQUIP",
+      "defaultvalue": 0,
+      "displayName": "戦闘準備完了",
+      "hidden": 0,
+      "description": "インベントリーに最低 1 つ、各タイプのアイテムを持つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/4473b4a8e4ed9bef3b4c2e4463205891ec387d1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/8634a406c74db319f6765e79e376a42b80ed144c.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "ACH_DEFEAT_DEALER",
+      "defaultvalue": 0,
+      "displayName": "ダンジョンマスター",
+      "hidden": 0,
+      "description": "ディーラーを負かす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "ACH_COMPLETE_FIREINTHEDEEP",
+      "defaultvalue": 0,
+      "displayName": "溶岩のゴーレムを放つ!",
+      "hidden": 0,
+      "description": "「深みの炎」エンカウンターをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "30.7"
+    },
+    {
+      "name": "ACH_COMPLETE_MAGES",
+      "defaultvalue": 0,
+      "displayName": "魔導師を放つ!",
+      "hidden": 0,
+      "description": "魔導師エンカウンターをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "ACH_COMPLETE_LICH",
+      "defaultvalue": 0,
+      "displayName": "リッチを放つ!",
+      "hidden": 0,
+      "description": "リッチエンカウンターをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "ACH_COMPLETE_MINOTAUR",
+      "defaultvalue": 0,
+      "displayName": "ミノタウロスを放つ!",
+      "hidden": 0,
+      "description": "ミノタウロスエンカウンターをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_CHARITY",
+      "defaultvalue": 0,
+      "displayName": "慎ましい",
+      "hidden": 0,
+      "description": "6 つの慈善エンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_DEMONTRADER",
+      "defaultvalue": 0,
+      "displayName": "堕落した",
+      "hidden": 0,
+      "description": "6 つの悪魔の商人エンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_BLOODAUCTION",
+      "defaultvalue": 0,
+      "displayName": "疲労困憊した",
+      "hidden": 0,
+      "description": "6 つの血のオークションエンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b16c16c00e505babc1da1aa61f77a3ae7c185399.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/0603ef7119152a282c7865511f7018514c371f27.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "ACH_STAT_BLESSINGS_10",
+      "defaultvalue": 0,
+      "displayName": "純粋な悟り",
+      "hidden": 0,
+      "description": "10 の祝福を一度に所有する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ec4e112c8dde7fc230bd315d103e3aca84fa2b92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b452647ce72ae3abfecf00cdc599edfd51d0fdf8.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACH_STAT_CURSES_10",
+      "defaultvalue": 0,
+      "displayName": "見守られし魂",
+      "hidden": 0,
+      "description": "10 の呪いを一度に所有する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ec4e112c8dde7fc230bd315d103e3aca84fa2b92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/b452647ce72ae3abfecf00cdc599edfd51d0fdf8.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ACH_DEFEAT_DEALER_AS_WARLORD",
+      "defaultvalue": 0,
+      "displayName": "ダンジョン制圧者",
+      "hidden": 0,
+      "description": "ディーラーを将軍として打ち負かす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_APPRENTICE",
+      "defaultvalue": 0,
+      "displayName": "卒業",
+      "hidden": 0,
+      "description": "見習いエンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_WARLORD",
+      "defaultvalue": 0,
+      "displayName": "武将",
+      "hidden": 0,
+      "description": "将軍エンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_COWARD",
+      "defaultvalue": 0,
+      "displayName": "マスターオブザシャドーズ",
+      "hidden": 0,
+      "description": "シャドー・エージェントのエンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_CURSEOFTHELIONPRINCE",
+      "defaultvalue": 0,
+      "displayName": "ライオン・プリンス",
+      "hidden": 0,
+      "description": "ライオン・プリンスのエンカウンターの呪いすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_EXPLORERSGIFT",
+      "defaultvalue": 0,
+      "displayName": "探検者",
+      "hidden": 0,
+      "description": "探検者のギフトエンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_HOARDERSDESIRE",
+      "defaultvalue": 0,
+      "displayName": "常に足りない",
+      "hidden": 0,
+      "description": "貯め込みやの欲望エンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_IRONHUNGER",
+      "defaultvalue": 0,
+      "displayName": "飢えが満たされる。",
+      "hidden": 0,
+      "description": "鉄の飢えエンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_MERCHANTGUARD",
+      "defaultvalue": 0,
+      "displayName": "商人の救世主",
+      "hidden": 0,
+      "description": "商人の番人エンカウンターをコンプリートする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_MONK",
+      "defaultvalue": 0,
+      "displayName": "聖なるチャンピオン",
+      "hidden": 0,
+      "description": "僧エンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_NOMAD",
+      "defaultvalue": 0,
+      "displayName": "冒険者",
+      "hidden": 0,
+      "description": "遊牧民エンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL_SOLDIERSTRAINING",
+      "defaultvalue": 0,
+      "displayName": "エリートの訓練",
+      "hidden": 0,
+      "description": "兵士エンカウンターすべてをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/1c81c5074831786c1d4654372e99a461800640cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/cd67342b0c5d131024dd9ce2c0f2670c6fd1aaff.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACH_QUEST_KRAKEN",
+      "defaultvalue": 0,
+      "displayName": "クラーケン・マスター",
+      "hidden": 0,
+      "description": "クラーケンを打ち負かす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/be10ec4ec7d94acb9fc47579079540402439230c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/fde1a02e0439dbd26761bb3697290eac7b52c4ae.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACH_EQUIP_ALL_KRAKEN",
+      "defaultvalue": 0,
+      "displayName": "クラーケンとともにあるもの",
+      "hidden": 0,
+      "description": "クラーケンの剣とマスクを同時に装着する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/dd185e6d35a98ef0313848c501f3c300d7e2b40c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2c1f9145a7367c2f812d0017cb0a31ded74664ee.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACH_STAT_ORE_300",
+      "defaultvalue": 0,
+      "displayName": "メタル・ムガール",
+      "hidden": 0,
+      "description": "300 以上の鉱石を所有する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/ba454558c38b909daa6a048e67dfa3180aeb4a2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/4034d1c1724b4794b72935d75d19b8af8825860b.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "ACH_QUEST_ELDER",
+      "defaultvalue": 0,
+      "displayName": "エルダー・リザード",
+      "hidden": 0,
+      "description": "エルダー・リザードとトレードする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/079ea2445505415af86648d3dc291ded64952894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/2cf9b14f5d9118d838e7d2e6611d007774bea689.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "ACH_QUEST_WHITEMINOTAUR",
+      "defaultvalue": 0,
+      "displayName": "すごいハンター",
+      "hidden": 0,
+      "description": "ホワイトミノタウロスを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/be10ec4ec7d94acb9fc47579079540402439230c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/fde1a02e0439dbd26761bb3697290eac7b52c4ae.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "ACH_STAT_ENDLESS_30",
+      "defaultvalue": 0,
+      "displayName": "深淵探検家",
+      "hidden": 0,
+      "description": "エンドレスモードでレベル 30 になる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/c00ed4875da7cf99c1949f76b8a648bae17618db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/a0170627721398419f77920c8e25a0faebd40faf.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACH_QUEST_GOBLINKINGHALLS",
+      "defaultvalue": 0,
+      "displayName": "宝物室レイダー",
+      "hidden": 0,
+      "description": "ゴブリン王の大広間 IV でのエンカウンターをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/be10ec4ec7d94acb9fc47579079540402439230c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/fde1a02e0439dbd26761bb3697290eac7b52c4ae.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "ACH_QUEST_UNDERWORLD",
+      "defaultvalue": 0,
+      "displayName": "世界の救世主",
+      "hidden": 0,
+      "description": "地下世界からの襲撃を押し返す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/be10ec4ec7d94acb9fc47579079540402439230c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/266510/fde1a02e0439dbd26761bb3697290eac7b52c4ae.jpg",
+      "percent": "4.5"
+    }
+  ]
+}

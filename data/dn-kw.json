@@ -1,0 +1,408 @@
+{
+  "appid": 2213190,
+  "wiki": "dn-kw",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "CustomizePlayer",
+      "defaultvalue": 0,
+      "displayName": "お気に召しました？",
+      "hidden": 0,
+      "description": "バトルパスのレベルを上げてアイテムを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/5a2b98be3e1ec397f36b6aaaf6204888f30f8aad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/263b5ead8e96d2958a7f584ce9a31b3904685565.jpg",
+      "percent": "72.6"
+    },
+    {
+      "name": "KillPlayerC",
+      "defaultvalue": 0,
+      "displayName": "デスノートを使った人間",
+      "hidden": 0,
+      "description": "デスノートでプレイヤーを1人裁く※人数カウントは、裁いた対象の死亡時にデスノートを所持しているプレイヤーに対して行われます。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/12fe10b18f7900ef99ac50c145b342bcd01aae1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/ddf88b00a23080eb097db40f868c78dc56507916.jpg",
+      "percent": "51.0"
+    },
+    {
+      "name": "CompleteTrophy",
+      "defaultvalue": 0,
+      "displayName": "DEATH NOTE",
+      "hidden": 0,
+      "description": "全ての実績を解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/154a98e2d188bc7c3c649e4a152f76bf82636aaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/a175bcf5e6a4e7bb0f303c936fcd99dfc05671a8.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "LteamWinA",
+      "defaultvalue": 0,
+      "displayName": "正義は必ず勝つ",
+      "hidden": 0,
+      "description": "L陣営で80回勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/e1282d2ff2ce6781b40aa24e8dda483696bd864c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/2f953e816b66fa36c9d0e8518391110793710003.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "KirateamWinA",
+      "defaultvalue": 0,
+      "displayName": "新世界の神となる",
+      "hidden": 0,
+      "description": "キラ陣営で20回勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/f7ffd4259c48ef145bbce72a1c3d42d7fdfa6eca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/603d64adc6c69db2d6901a8e6ec66d92c4b30d52.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ClearTaskA",
+      "defaultvalue": 0,
+      "displayName": "エース捜査員",
+      "hidden": 0,
+      "description": "聞き込みタスクを100回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/57f8595ca24623706f69568785445b1fe55790cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/0d35bd3b879bdb89c952e4e45c5ac0387c9ceaf6.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "KillNPCA",
+      "defaultvalue": 0,
+      "displayName": "削除ォォォォォオオオ",
+      "hidden": 0,
+      "description": "デスノートで犯罪者を100人裁く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/f53684acae68e3bc2b992644863955fff1a6caf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/4a9d5fd37fd3f745fcd54826102ca62e9f0cde3c.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "GIveIDA",
+      "defaultvalue": 0,
+      "displayName": "私はあなたの目になる",
+      "hidden": 0,
+      "description": "味方に身分証を50回渡す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/435cbd94a25f3b39dd5d7a5f1d0b4963a2dbfbfa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/d3f73ba49ac3250e808e2db47eee343c17a333c7.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "KillPlayerA",
+      "defaultvalue": 0,
+      "displayName": "計画通り",
+      "hidden": 0,
+      "description": "デスノートでプレイヤーを100人裁く※人数カウントは、裁いた対象の死亡時にデスノートを所持しているプレイヤーに対して行われます。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/c38dddd93b16cdd026bfffb62bcbb7aacbb86e92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/7801c6e1e3b39e229961dbc43501c8e0225c9005.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "LteamWinB",
+      "defaultvalue": 0,
+      "displayName": "この世界の影のトップ",
+      "hidden": 0,
+      "description": "L陣営で40回勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/49bee1d6942de7119bf6c2e3b01d15fc1c70fd52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/a9bcf43a3bc8ccb07ac18aea503828b40a3cbeab.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "KirateamWinB",
+      "defaultvalue": 0,
+      "displayName": "そうだ僕がキラだ",
+      "hidden": 0,
+      "description": "キラ陣営で10回勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/07aed52c35d9b963479fe609ffc265d86571c2b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/9abfea8ecb69fa98ce6b68b5faca305af05a8a35.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "InvestigationOrderA",
+      "defaultvalue": 0,
+      "displayName": "私はLです",
+      "hidden": 0,
+      "description": "捜査指示を10回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/12bfa43f1c85aba7a14792322d4feaae61c25bf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/1c7c0b66f9d41bde4e7fb8ca606cd732accc1e17.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "ClearTaskB",
+      "defaultvalue": 0,
+      "displayName": "ベテラン捜査員",
+      "hidden": 0,
+      "description": "聞き込みタスクを50回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/8363e744f11b177f46fc596841c827bb159cb3d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/2e355c1cef8eba9c848a82820c4a02c17dbc2b84.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "KillNPCB",
+      "defaultvalue": 0,
+      "displayName": "削除...",
+      "hidden": 0,
+      "description": "デスノートで犯罪者を50人裁く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/ba42182d559a4d487ef85e9269677dd572489bfd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/63e8881a4cf4783b7912e854f31a5b86f567eb67.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "GIveIDB",
+      "defaultvalue": 0,
+      "displayName": "ノートを届けに…",
+      "hidden": 0,
+      "description": "味方に身分証を10回渡す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/7abdd67bee41d3f5f6191e01adb5da75578246eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/796c03751fee8199c085f618dc68634f836b6103.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "KillPlayerB",
+      "defaultvalue": 0,
+      "displayName": "さよならレイ=ペンバー",
+      "hidden": 0,
+      "description": "デスノートでプレイヤーを25人裁く※人数カウントは、裁いた対象の死亡時にデスノートを所持しているプレイヤーに対して行われます。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/de4024c3b6b999e5012ad7d14cbc55ba6c136d2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/ada197f7953df7ee2b659c867d09f03400bf5187.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "LteamWinC",
+      "defaultvalue": 0,
+      "displayName": "あなたがキラです",
+      "hidden": 0,
+      "description": "L陣営で1回勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/72db4479422bcadde675b9ea2bb1ac7d5f5c3f9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/997b438b1207829ace3e3502e2c6b4bf425fd2bd.jpg",
+      "percent": "65.5"
+    },
+    {
+      "name": "KirateamWinC",
+      "defaultvalue": 0,
+      "displayName": "新世界への第一歩",
+      "hidden": 0,
+      "description": "キラ陣営で1回勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/bd834550fb5f7ed7f2dcaf54a295a0e5a3bcbe7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/3e61a88d75b81cf36a27fdf47facc8e7a0d17906.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "InvestigationOrderB",
+      "defaultvalue": 0,
+      "displayName": "私も命を懸けた勝負は初めてです",
+      "hidden": 0,
+      "description": "捜査指示を1回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/7c68ba1c5d2fcba64f54bddd01ca137d2c04050a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/6ccfb4495a3c1bb74353cb2f4a0dc13deca8608b.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "ClearTaskAll",
+      "defaultvalue": 0,
+      "displayName": "警察の手を借りないわけにはいくまい",
+      "hidden": 0,
+      "description": "1日の聞き込みタスクを全て終わらせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/0597fac960a907d55de919211437098c5ddee776.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/41c590bec94b9296ba3a398e4ee7fa62101205b2.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "KillNpcAll",
+      "defaultvalue": 0,
+      "displayName": "えるしっているか",
+      "hidden": 0,
+      "description": "1日の犯罪者を全て裁く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/2d024d33fda9086ff71ad72af507016f0da0b2c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/a2e0d539ca8879293c9ba277e6e7c61432e83cee.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "GIveIDC",
+      "defaultvalue": 0,
+      "displayName": "友人と青山で待合せ。ノートを見せ合う。",
+      "hidden": 0,
+      "description": "味方に身分証を1回渡す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/93e58942f7937533c090e803bb082753d80dae59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/a74d268e934c6f16374ade4681f68e9a06d49914.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "ClearTutorialAll",
+      "defaultvalue": 0,
+      "displayName": "HOW TO USE IT",
+      "hidden": 0,
+      "description": "全てのチュートリアルをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/d6593cc62e672d862a7724a6bc78dc7cf1da87d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/1e52ad9e4e17b7c0f499f6de827ce6199e33e8fc.jpg",
+      "percent": "39.0"
+    },
+    {
+      "name": "SelectedArrester",
+      "defaultvalue": 0,
+      "displayName": "あなた方を信用する",
+      "hidden": 0,
+      "description": "アイテムを押収する人に1回選ばれる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/3c074d9579f01a0c812692ca8c5251817addb72e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/256972d08db7f6d52e8a570f8a4f3854ee4e5bc3.jpg",
+      "percent": "53.9"
+    },
+    {
+      "name": "KillByTruck",
+      "defaultvalue": 0,
+      "displayName": "デスノート…本物だ！",
+      "hidden": 0,
+      "description": "交通事故で1人を裁く※人数カウントは、裁いた対象の死亡時にデスノートを所持しているプレイヤーに対して行われます。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/a28e40faeddce902c523b8508ace20d5e48a1bee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/d95b7ecb46a3ceefcca2c45c1e636349949ec55c.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "ClearLTaskAll",
+      "defaultvalue": 0,
+      "displayName": "ジェバンニが一晩で　やってくれました",
+      "hidden": 0,
+      "description": "1日の捜査指示を全て達成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/8f8328fdfd7f19714a3e90a539d33f3565eb1007.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/0780422d9f773ae35cedac81efa285deebe976f3.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "GetIDInCommand",
+      "defaultvalue": 0,
+      "displayName": "何が何だかわからない...",
+      "hidden": 0,
+      "description": "キラのコマンドカード使用中に身分証を1回盗む",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/6bf771345039c5a04694c97dc238bc302aed4473.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/39b22164a2d5ab44f31fd58ddc6bc84eaf8d11fd.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "KillFakeL",
+      "defaultvalue": 0,
+      "displayName": "リンド・L・テイラー",
+      "hidden": 0,
+      "description": "偽のLを裁く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/942262d50b5c9dfff4af132e72ccce22b19d2d4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/839a342a312ef67e99f8369fa70350be210c7eb1.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "CameraReport",
+      "defaultvalue": 0,
+      "displayName": "Lの声を今お聞かせ致します",
+      "hidden": 0,
+      "description": "監視カメラで1回報告する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/f7557b09bfa9a557f42f1b1be85cdcfa892744b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/0260df77c6ac3b9c47073075256f4e79afbebdb2.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "InvestigationReachedMax",
+      "defaultvalue": 0,
+      "displayName": "言い逃れられるのなら　言い逃れてみせてください",
+      "hidden": 0,
+      "description": "捜査進捗レベルを最大にして1回勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/44df55ebb7454196723615fa33f42fef420309b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/c7370b197bc7223ea6935561e27d7a7e41db8517.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "NewWorldReachedMax",
+      "defaultvalue": 0,
+      "displayName": "救世主キラ伝説",
+      "hidden": 0,
+      "description": "新世界進捗レベルを最大にして1回勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/cad4a85ae82a39896b1a539f20f42696f94e9f78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/853f0cfb1f036b6e3178289fa11e320fb4784ab2.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ArrestedAfterPass",
+      "defaultvalue": 0,
+      "displayName": "僕がキラかもしれない",
+      "hidden": 0,
+      "description": "デスノートを渡した後に逮捕される",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/cd4146fa1b7a6f20c5123046b12760c3c156f7e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/f831efc98cbddad70f07bc4529b98817900f4928.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "KillteamKiraAll",
+      "defaultvalue": 0,
+      "displayName": "俺がやるしかないな",
+      "hidden": 0,
+      "description": "キラ陣営の2人を殺害して勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/6fa00cf7a3c822c7e53b638b66d39c185d121c5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/63f557771f804a30d0fa0a9f633dc331271289c2.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "KillKira",
+      "defaultvalue": 0,
+      "displayName": "一番になる",
+      "hidden": 0,
+      "description": "キラを殺害して勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/4247a20fc8b50b8011b087a523308549c8178814.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/7f2a2e76eab5620fefa9889d63b1c08e9e0f5dfa.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "WinByAnnounce",
+      "defaultvalue": 0,
+      "displayName": "All data deletion",
+      "hidden": 0,
+      "description": "自分がワタリとして殺害された日の会議で勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/9eb325f195fe24e9d31c67acc8200a5dec9cb37b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/4929e040d33dd1881a09e486348f87a821f41fc9.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "WinByEmergency",
+      "defaultvalue": 0,
+      "displayName": "夜神総一郎",
+      "hidden": 0,
+      "description": "自分が招集した緊急会議で勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/c379490c637dd3298e6db182de3cf25f95570fc2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/2c140e75d990b177daed1511ba61d68c64484a79.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "ArresterAsProxy",
+      "defaultvalue": 0,
+      "displayName": "Lとコンタクトをとれるただ一人の男",
+      "hidden": 0,
+      "description": "ワタリのときにアイテムを押収する人に選ばれる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/842693ae01f3aeb9ec94532a78feb22df8503617.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/094d4102b7797ddd31a78e21cdb6c85f4f11f7a0.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "ExileL",
+      "defaultvalue": 0,
+      "displayName": "ネタがなきゃガセでもいいから自分で作れっつーの！！",
+      "hidden": 0,
+      "description": "キラ王国カードでLを追放して勝利する※勝利時にキラの代弁者であるプレイヤーがこの実績を獲得します。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/175a3f9265e873a0cbb58c0d843cc93cef6a8e7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/4732b07b70076df5d8540924fbc8b8116ac1d539.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "WinAfterTailed",
+      "defaultvalue": 0,
+      "displayName": "Secret Provision for KIRA",
+      "hidden": 0,
+      "description": "SPKの尾行の対象者が逮捕され勝利する※勝利時にNであるプレイヤーがこの実績を獲得します。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/defc793d8823cbe5405fa33b6304646c3a8eaf5d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/9b80c8b30aae84f978186685b388bde88fe44861.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "AppointFollower",
+      "defaultvalue": 0,
+      "displayName": "あなたが神か？",
+      "hidden": 0,
+      "description": "役職が公開されているプレイヤーをキラ信者に任命する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/0cd9f00b72362f6cfaa4a5ff123143dcdcc7fb00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2213190/7ba22908f33eb82507d055b87d39284aa9c195ef.jpg",
+      "percent": "3.6"
+    }
+  ]
+}

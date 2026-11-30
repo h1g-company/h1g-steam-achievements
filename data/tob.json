@@ -1,0 +1,491 @@
+{
+  "appid": 2331020,
+  "wiki": "tob",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_ID_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "ベルセリアマスター",
+      "hidden": 0,
+      "description": "ベルベットたちと共に世界を完全踏破した証。ここまで遊んでくれてありがとう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/8b9fb1b521bab68d765f39e25a7fbc44e031c5f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/dc24fa4a34bb8f90cd5441bc0df2f8a4700cbdf9.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_001",
+      "defaultvalue": 0,
+      "displayName": "野に放たれた魔獣",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/433dab2d4c82aee213c99c7f35d1f49e592de0b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/49b06f46694988791bc6eaa03e8366a5ce2ebe18.jpg",
+      "percent": "74.3"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_002",
+      "defaultvalue": 0,
+      "displayName": "英雄を斬り裂く剣",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/fe011878dd06e025b80481b41f2dc141c3c51402.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/3cc6248874a258aefaeb4202dd093e5a7d5d52be.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_003",
+      "defaultvalue": 0,
+      "displayName": "混沌をもたらす者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/9025ab5aa1ee6e2df9c847ce52ad9379e49daa05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/2e3096a92e57d606fe7cde464d681410530e4f97.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_004",
+      "defaultvalue": 0,
+      "displayName": "罪業連鎖",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/efc55e1df25cfdb24ee0dc70f9909fec6b2daff7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/6f7acee6cddfeb028bedfe995a19cc48c7a7dc15.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_005",
+      "defaultvalue": 0,
+      "displayName": "燃え尽きぬ炎",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/54641331abaf2effc4dbaa3c8bf43d27fdb92404.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/aacd5e5eb3d45404412d7e831d546f72cc17ba47.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_006",
+      "defaultvalue": 0,
+      "displayName": "咆吼する災禍",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/8611233beb6fce6a0350790647372d13e77a84e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/aea319a897e3912849d8f2913b5b3856995bb0a5.jpg",
+      "percent": "25.6"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_007",
+      "defaultvalue": 0,
+      "displayName": "ベルベット・クラウ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/e1bcd6adc87cec70afe0d3258bfe7000bacfa26d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/6ce15f863d6097b9c7c99e7feded6ff07ad10a50.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_VELVET",
+      "defaultvalue": 0,
+      "displayName": "すべてを呑み込む魔王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/c4cb714a7ef5b952c928d818f0eb1b59ae2fc80c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/668716014f0b9f25d538acf3757d4cb638c28d11.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_ROKUROU",
+      "defaultvalue": 0,
+      "displayName": "ランゲツ流免許皆伝",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/51a2d0afc5702a24ca3bc47681cae652f501dc47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/24a613c5c1b25e818e1b23914ffb353c6551d661.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_LIFESET",
+      "defaultvalue": 0,
+      "displayName": "祈りを知る聖隷",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/69a312bb5c8dbeba48d068ee01a3c1f17edf01d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/1e5b37504651a5f6a6ca2e89b639c3db0c460592.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_AIZEN",
+      "defaultvalue": 0,
+      "displayName": "俺たちの流儀",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/778b82cf678b5a0c50a6f243145d209fc592c4d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/a071b4356ed116cccb04c55f49a0904dedaad26b.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_MAGIROUX",
+      "defaultvalue": 0,
+      "displayName": "マギルゥ奇術団の栄光！？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/956b860da8d9be50371b6da9d6a1d3ebe302ab6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/b420c3d1e7aac94812611bf4140c2453ff84fd9a.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_ELEANOR",
+      "defaultvalue": 0,
+      "displayName": "理を超えて願い想う",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/e4b3f588bde82db0f73b6d23f7a117e212f2c39c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/9c79447db203767ff2f503c898ccb25246dcac99.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_SPA",
+      "defaultvalue": 0,
+      "displayName": "癒されまくリスト",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/fd527336c360c7e527110d513fdd3f3a7664fc5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/eb193f3321fe07e7ab089d02fe25581244f000a1.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_GUEST",
+      "defaultvalue": 0,
+      "displayName": "“終末”を超えて征く者たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/30fbaceb472764cdcf18c3904b6786bc34d27843.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/518a38986c2cf10ea6207fa0f00b0ca8c96b032c.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_KAMENIN",
+      "defaultvalue": 0,
+      "displayName": "暗黒が生まれし刻",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/d5d9cb842ee73fa5c08d16e1129b2d6b25ced2c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/f05f0e210ca7df6996f0f215b161ee24a478602d.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_ZAVEID",
+      "defaultvalue": 0,
+      "displayName": "我が名にかけた約束",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/19c0e9e6599ac8921dd2c983e3af488c104a5139.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/a7e53a06b2bbed2c4e2a62a6eee4316c69fb1bf4.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "TROPHY_ID_MYSTIC_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "ミスティーミスティック",
+      "hidden": 0,
+      "description": "敵味方全ての秘奥義を目の当りにした証。運も実力のうち。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/efeb4bbd0ad4d40d64b2773d9f585bfa634c5a8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/2810e81b9c989561fbf04d350d91f030ddc42bef.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "TROPHY_ID_HIT_HIGHER",
+      "defaultvalue": 0,
+      "displayName": "ハンドレッドチーム",
+      "hidden": 0,
+      "description": "最大連続ヒット１００以上を達成！芸術的な連携で敵をねじ伏せよう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/31387406b634eb647ea201b2eaee9681604ccc01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/506eb7a48baa702d01215310ebc1c4248850ef02.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "TROPHY_ID_SOUL_HIGHER",
+      "defaultvalue": 0,
+      "displayName": "トゥエンティの国",
+      "hidden": 0,
+      "description": "１回の戦闘中に敵からソウルを２０個奪取！デンジャラスエンカウントを狙って増援を叩き伏せよう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/0346c14e5c07fdd04fa4146c26f874828324d7d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/d9f701c685672e58ef507d70d3cf5d1008cb3389.jpg",
+      "percent": "56.2"
+    },
+    {
+      "name": "TROPHY_ID_BREAK_SOUL_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "ブレイクソウル無礼講",
+      "hidden": 0,
+      "description": "全てのブレイクソウルを発動した証。特徴的な力を使いこなし、どんな敵をも圧倒しよう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/192e996ab2edb40d6a616cd65fcd5465636762e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/72fcc474a58e8149e83e8a4fb8313639623277aa.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "TROPHY_ID_DAMAGE_HIGHER",
+      "defaultvalue": 0,
+      "displayName": "何と驚きの１００００",
+      "hidden": 0,
+      "description": "単発でのダメージ１００００以上を達成！ブレイクソウルの連携・スタンによるダメージアップ、様々なスキルを組み合わせて一撃必殺を狙おう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/ead78b7110ddd4c83e8b2d6715cccd96927c86fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/02aeaf0f6c0ee6746605353ec60accefda19ad16.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "TROPHY_ID_LEVEL_MAX",
+      "defaultvalue": 0,
+      "displayName": "レベルを終わらせた者達",
+      "hidden": 0,
+      "description": "キャラクターレベル２００達成！もはや敵はいない。のか、あるいは……",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/0ebb26cd4192b99d199d99ef5fab53db82c1c10e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/dccf03e96b1e69fb3d3bb56abdddcbfe33982b4e.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "TROPHY_ID_WANDERING_ENEMY_001",
+      "defaultvalue": 0,
+      "displayName": "ハングドマンをハングハング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/9f3967a1ef5a713d2175bee23245efd94fe66c27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/98f1470a5f6ed9d1968ac9d94dab0fa40912ec9e.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "TROPHY_ID_WANDERING_ENEMY_002",
+      "defaultvalue": 0,
+      "displayName": "蜂を倒してオウオウオウ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/4821eeadbebdef473dad90d1030e9b40dbf55d2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/e1ae97b5c42435b45a3e49aecd46e84d1a5f7f02.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "TROPHY_ID_WANDERING_ENEMY_003",
+      "defaultvalue": 0,
+      "displayName": "真・逃避ヒ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/dd94c6174b658b84614c085cafc147e9c10a94fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/3fdd916ef7edafa0148da683e23e884493b136b8.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "TROPHY_ID_WANDERING_ENEMY_004",
+      "defaultvalue": 0,
+      "displayName": "漢語り返し",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/504ea3330416b5dfc9cff3a1857eb6daf09a84d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/eedde4ef34c85af2bc9fd3e636e7d0d10ea40fc4.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "TROPHY_ID_WANDERING_ENEMY_005",
+      "defaultvalue": 0,
+      "displayName": "リントブルムもブルブル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/b8fb8d21c44b02853bbfae45846cf13af1bddea1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/dac08d1cdb8a70f5964c4702e29a708a2befc143.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "TROPHY_ID_CRYSTAL_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "益々ご健勝",
+      "hidden": 0,
+      "description": "全ての魔水晶を獲得！多種多様なシステムを使いこなそう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/460d8734457f3ffefead4e41c7fb3e4591b17629.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/416f8aa90709f65a634ff6f8d1d59bb7ed96c310.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "TROPHY_ID_CHARACTER_TITLE_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "Ｂの勲章",
+      "hidden": 0,
+      "description": "全てのキャラクターの称号がランク２に！そろそろキャラクターの特性が理解できて来たのではないか。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/a9762b4722a3f0c4ae4f9f97bf9a35a432f9e828.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/8841fbe5593e27fa10e9728dc799cd86c44707cd.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "TROPHY_ID_EQUIP_MASTER_VELVET",
+      "defaultvalue": 0,
+      "displayName": "冷静鋼心ベルベット",
+      "hidden": 0,
+      "description": "ベルベットが習得できるスキルを５０種類以上覚えた証。目的のために何があっても前に進み続ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/f5722750585e57239f1b8aaea9b287dc7cc31ff1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/6875e020a1c5eabdeb56b9a56448ed9f6022faea.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "TROPHY_ID_EQUIP_MASTER_ROKUROU",
+      "defaultvalue": 0,
+      "displayName": "忠義武士ロクロウ",
+      "hidden": 0,
+      "description": "ロクロウが習得できるスキルを５０種類以上覚えた証。受けた恩は必ず返すのがランゲツ流の精神。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/05a447c6d49b5ff3c722632998de08588853a4af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/f76230ffb43557c33b2f58a6e784d2cdcf119f59.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "TROPHY_ID_EQUIP_MASTER_LIFESET",
+      "defaultvalue": 0,
+      "displayName": "好奇活性ライフィセット",
+      "hidden": 0,
+      "description": "ライフィセットが習得できるスキルを５０種類以上覚えた証。どんなことにも興味津々で成長しやすいお年頃。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/3795ba07a0f8bec21286b318507067cb09b2c6fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/82222c8def248193983371d94931b975a6d90fc5.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "TROPHY_ID_EQUIP_MASTER_AIZEN",
+      "defaultvalue": 0,
+      "displayName": "硬拳副長アイゼン",
+      "hidden": 0,
+      "description": "アイゼンが習得できるスキルを５０種類以上覚えた証。己の不運を覆すための硬い拳で仲間を守る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/632c786a3b8274effbc742a7a277975366e6d1be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/fd8af25669bc69251502479dd6009481ad97062d.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "TROPHY_ID_EQUIP_MASTER_MAGIROUX",
+      "defaultvalue": 0,
+      "displayName": "真偽不問マギルゥ",
+      "hidden": 0,
+      "description": "マギルゥが習得できるスキルを５０種類以上覚えた証。発言の真偽は怪しいが、実力だけなら折り紙つき。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/ce4db77cd8ce2d0b50d06fdc5dfa6a4bdc5d35fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/894905781e00f044accb6b7db32c8e2e933ac66b.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "TROPHY_ID_EQUIP_MASTER_ELEANOR",
+      "defaultvalue": 0,
+      "displayName": "実直不屈エレノア",
+      "hidden": 0,
+      "description": "エレノアが習得できるスキルを５０種類以上覚えた証。迷いつつも槍を振るって、前を見据えて歩んでいく。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/2bb24b7c4d5ce64e6db89fe75ab3e7bd4c1b1483.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/1a97fc253d5b91ef73bb323d4a168c65f523dd60.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "TROPHY_ID_EQUIP_POWERUP_HIGHER",
+      "defaultvalue": 0,
+      "displayName": "装備品のお手入れは忘れずに！",
+      "hidden": 0,
+      "description": "装備品の強化を行う事、はや５０回。そろそろ強化の本質がわかってきたかな？さぁ、最強装備を目指そう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/e39e57429352aa1214223b0bd7e3d254b120b65f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/e64dc738dfb077cb9be6203450fe52b1d5b5cf6e.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "TROPHY_ID_GALD_HIGHER",
+      "defaultvalue": 0,
+      "displayName": "ガルドも積もれば山となる",
+      "hidden": 0,
+      "description": "あらゆる手段を使って大金を集めた証。集めたガルドを何に使うかは君次第！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/a34670b6dcd4338ae42255ed45003a270f5f8abe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/deda52bde2764356885cea818d0e4105bf77e81f.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "TROPHY_ID_SHOP_RANK_MAX",
+      "defaultvalue": 0,
+      "displayName": "商売繁盛の立役者",
+      "hidden": 0,
+      "description": "アイテムを買ったり、売ったり、装備品を強化したり。お得意様もここまでくれば、立派な商売繁盛の立役者！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/5380e8e52b2ab8dc488013485b00f95112325173.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/639a3c696f97de4fa300d67c1f37ed7d487d01a7.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "TROPHY_ID_TREASUREBOX_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "宝箱を見つけては開け続けてきた人に与えられる栄光。中身なんて関係ない。箱があるから開けたまでだ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/07ec50e4b45365332675fd6f0e1b40401e7467b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/ee6e154589bf358866dd44cb59e272fb88c580de.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "TROPHY_ID_SHIP_TREASURE_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "パイレーツドリーム",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/b1f214d149bf757ff3f86e03e2d2693dac42128f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/f41d3900a1e81604687f3aebae6c9c9d4843577b.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "TROPHY_ID_LONGCHAT_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "旅の癒しに雑談を",
+      "hidden": 0,
+      "description": "本編も良いけど、たまにはゆっくり立ち話も。普段は分からない意外な一面が観れたでしょ？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/6e7608b13912b850682faf3878e42606465ce54c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/39f2e89cbe8f77f4139e511d7b7f6bffbad3f522.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "TROPHY_ID_ITEM_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "アイテム収集家",
+      "hidden": 0,
+      "description": "グミに装備品に食材に衣装に貴重品。良い物から変な物まであらゆるアイテムを集めた証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/05322670a5aab01b54448b25667efe3dcbabe06b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/ff8c3c9351db27d561f7fd972b5d75b20ed0423c.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "TROPHY_ID_ENEMY_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "エネミー博士",
+      "hidden": 0,
+      "description": "戦いに戦いを重ね、数多くのエネミーと対峙し計り知れない知識を得た証。相手の弱点がわかれば、対処方法も広がる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/46edb9889a1ad4cb04d295c8bc1cd03ce06bd004.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/8a1305a3df91fae03a6cbb2dab225597682757b9.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "TROPHY_ID_COOK_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "料理人の神髄",
+      "hidden": 0,
+      "description": "全ての料理を作れるようになって、ある意味最強？料理を食べたら戦闘だ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/78546b322cbd441ee0e23eec03b1628e91ec57c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/3dc16d1d5b10756e1e7ea5893b2d507d76fed947.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "TROPHY_ID_VEHICLE_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "魅惑のレアボーダー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/da7f0aa70064c850d6c2e502a335e7c9ab67a50b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/a189188fff52168bdb7a8f9378249fbc0c7aa881.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "TROPHY_ID_CATBOX_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "猛きねこにん魂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/18bba78ab94e7cf88b001efdf6c3aaf9d9e3899e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/901781fc7716c558829c7eeea19d679d7f305b22.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "TROPHY_ID_ARENA_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "管理地区を狩る者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/26ca6b6f68d1be50c87bb60fe50a0400ccfdbea8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/7ed40f715d57557087e386e97a1781103996020c.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "TROPHY_ID_HUNT_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "攻守に大活躍",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/9440855ef7be1af375a6f8c9d8a3609756e0ba25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/63ad5cafd766744d185ce2645452e8eb719ff3aa.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "TROPHY_ID_MINIGAME",
+      "defaultvalue": 0,
+      "displayName": "テイルズコイン大盛り",
+      "hidden": 0,
+      "description": "息抜きがてら遊んで手に入れたテイルズコインのはずが集めに集めて大台突破！実はその道にも通じておりますな！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/882acf3032c9b6804542370e5f66d6cba1c3348f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2331020/fdfde4ca83c49644f080703ab015acc03148c856.jpg",
+      "percent": "1.7"
+    }
+  ]
+}

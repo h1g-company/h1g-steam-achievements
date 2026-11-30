@@ -1,0 +1,308 @@
+{
+  "appid": 4165620,
+  "wiki": "rtype_dimensions3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "beat_level_1",
+      "defaultvalue": 0,
+      "displayName": "Catapult Dimension",
+      "hidden": 0,
+      "description": "Complete Stage 1",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/2a6fe9ad18b7ec536857704223bcf80e7b8e8414.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/e53929e97e8ddd2b0bfb77442ce893d36f4d0a25.jpg",
+      "percent": "32.2"
+    },
+    {
+      "name": "beat_level_2",
+      "defaultvalue": 0,
+      "displayName": "Acid Creatures",
+      "hidden": 0,
+      "description": "Complete Stage 2",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/b7dbf38198da0f890c2629c12a8b0409be3b2768.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/0734f7cdff0c03e583aaef7376bc6fbff396de24.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "beat_level_3",
+      "defaultvalue": 0,
+      "displayName": "Heavy Metal Corridor",
+      "hidden": 0,
+      "description": "Complete Stage 3",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/f7ddd01465f11d1742df7c3b75a679b2c35ee0cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/37a00c34db16af971efd83448a9139df66833c36.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "beat_level_4",
+      "defaultvalue": 0,
+      "displayName": "Fire Cask Factory",
+      "hidden": 0,
+      "description": "Complete Stage 4",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/d3ddc42b0d14e1dc76a7fd8c669ebee778db52bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9db98e7d5350247972adbcde4d41940d8ab1d64e.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "beat_level_5",
+      "defaultvalue": 0,
+      "displayName": "Bionics Laboratory",
+      "hidden": 0,
+      "description": "Complete Stage 5",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/4e945427de2a4a4be9ebae2efb6a18ff40995ee4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/6910c98d924583c7d3540b0ee8af11aa7e2a8544.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "beat_level_6",
+      "defaultvalue": 0,
+      "displayName": "Galaxy of Abyss",
+      "hidden": 0,
+      "description": "Complete Stage 6",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/7072246a80228544b1871cb948e71de527fc8a1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/52728dbd1b635ff7ae5430de685cbf0b23fbc4e3.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "beat_level_1_deathless",
+      "defaultvalue": 0,
+      "displayName": "Catapult Contender",
+      "hidden": 0,
+      "description": "Complete Stage 1 without dying",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/87307d29644f3733e5cb024b46452becda474519.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/f3a1ec541ebc551c7d30b154d2e74761c3fab24c.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "beat_level_2_deathless",
+      "defaultvalue": 0,
+      "displayName": "Acid Avenger",
+      "hidden": 0,
+      "description": "Complete Stage 2 without dying",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/34a1e73638243b6a512a8539784f23f426cda2bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/e5255c110a226373c0f78d007ee6593e364ede64.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "beat_level_3_deathless",
+      "defaultvalue": 0,
+      "displayName": "Metal Master",
+      "hidden": 0,
+      "description": "Complete Stage 3 without dying",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/587ed8b00fcda9cfefcfe040b7738c60c30349ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9f7a75e2e375955aa155f6eefc3cfb430d115181.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "beat_level_4_deathless",
+      "defaultvalue": 0,
+      "displayName": "Factory Fighter",
+      "hidden": 0,
+      "description": "Complete Stage 4 without dying",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/3d4c4ea9c0d45d99a3e747a2cbe28326ce5d1782.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/7229d685222634d555854f968fe237a6a3826290.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "beat_level_5_deathless",
+      "defaultvalue": 0,
+      "displayName": "Bionics Blaster",
+      "hidden": 0,
+      "description": "Complete Stage 5 without dying",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/30e16ec7d4a27879b0ea38c06bc4ce9fe0083b4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/b55af410a64ad463257bb3327e7d051524750913.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "beat_level_6_deathless",
+      "defaultvalue": 0,
+      "displayName": "Galaxy Gunner",
+      "hidden": 0,
+      "description": "Complete Stage 6 without dying",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/46d617a3918fb0c11cd2530a5634494a6780e90a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/02dd95c9ee5e9d42792697b4d0a6ac269ca5746b.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "beat_game_deathless",
+      "defaultvalue": 0,
+      "displayName": "The Third Lightning",
+      "hidden": 0,
+      "description": "Complete ALL Stages without dying",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/8162bdc7480cc098d332b5d6d07132a2c4d0f377.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/8acd4e183f830ed72e9d45c83f44a2adfb718fcf.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "beat_game_adv",
+      "defaultvalue": 0,
+      "displayName": "Advanced Lightning",
+      "hidden": 0,
+      "description": "Beat the game in advanced mode",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9b457303deb3c19ffaa77992bc2388abd3fe0a4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/a0a2c13d8cbde28b956f7289a08d2262a53ac1a7.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "pentakill",
+      "defaultvalue": 0,
+      "displayName": "Line 'em Up",
+      "hidden": 0,
+      "description": "Destroy 5 enemies with one Wave Shot",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/255d83e814f502b4427af1e7d8a4eb02377c2f08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/f94268148308f56e90957260fbe391f039984c93.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "defeat_boss_hypermode_chargedshot",
+      "defaultvalue": 0,
+      "displayName": "Knock 'em Down",
+      "hidden": 0,
+      "description": "Defeat any boss using the Hyper Mode charged shot.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/523fa481afbff5a6adcfca2f71454cc2eab9e679.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/afa3b50cd245fe64e67f574c79c613ddc0c97ba7.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "complete_no_force_pod",
+      "defaultvalue": 0,
+      "displayName": "Don’t Force It!",
+      "hidden": 0,
+      "description": "Complete any stage without equipping the Force",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9a6d3b141f0d91a6b718108c9b64c26aeaae6401.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/08d539a1a9335fcaadc93382c614859a9ef895a7.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "beat_level_no_autofire",
+      "defaultvalue": 0,
+      "displayName": "Manual Transmission",
+      "hidden": 0,
+      "description": "Beat a level without ever using auto fire.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/5ac094eed9d0d0607ee3892094b90d9c68e06110.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/3c33af3ba97ada1811e74edde0708309728d0b44.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "beat_stage_max_speed",
+      "defaultvalue": 0,
+      "displayName": "Full Speed Ahead!",
+      "hidden": 0,
+      "description": "Finish any stage with maximum Speed-Up items equipped",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/26109b7a7bfe6fa40dc32d6063d3e9182f17e69f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/6b1b3f4e6d87ae38a2585d045c6f0de82427d098.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "killstreak_one_hundred",
+      "defaultvalue": 0,
+      "displayName": "Get Them All!",
+      "hidden": 0,
+      "description": "Destroy 100 enemies in a single Stage without dying.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9b0f606bf694352c8d600a71dec782509e201fe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/002fea6a82cb72dc524158d53bee4fbeab4de3ab.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "score_250k",
+      "defaultvalue": 0,
+      "displayName": "Quarterly Earnings",
+      "hidden": 0,
+      "description": "Score 250k",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9f758dc922d9c152a8b51be5a92edcd65d8dcd6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/c6ce7e5052c5e66d4c202519dd8f9498b893adde.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "score_500k",
+      "defaultvalue": 0,
+      "displayName": "Half-way There",
+      "hidden": 0,
+      "description": "Score 500k",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/4418725938f1378f224696ec7139125b2c14872e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/ad8e8e13301b04feb047040f9c3f9cb4534c1bb0.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "score_1M",
+      "defaultvalue": 0,
+      "displayName": "Jackpot",
+      "hidden": 0,
+      "description": "Score 1 Million",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/775f3cdf66d6c92c13372cf23b4d4ac123a9b314.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/3007ec7ddc644c0d2934e14517efb8037c25cd29.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "kill_aliens_10k",
+      "defaultvalue": 0,
+      "displayName": "Over 9000!",
+      "hidden": 0,
+      "description": "Kill 10,000 aliens",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/8dfd9a016c930d8a932f7a635d7f28c025345ac6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/442d83125a748e961a7bdc558c8758f0f8c5f2c9.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "trash_parts",
+      "defaultvalue": 0,
+      "displayName": "Recycling",
+      "hidden": 0,
+      "description": "Destroy 45 Trash Parts in Level 1",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/c78ae25b41ddb56a8c4db68ec5207b90c306f77d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/85d9a1ee1bb45a1ab7613053bf4bddc18c4f31b7.jpg",
+      "percent": "77.1"
+    },
+    {
+      "name": "large_green_alien",
+      "defaultvalue": 0,
+      "displayName": "Don’t Forget Your Greens",
+      "hidden": 0,
+      "description": "Destroy the Large Green Alien of Level 2",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/780d37bc45b4616aae1d6785dd4819badd658ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/4e61780665c4232128ca5f32090210c367ce934b.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "alien_turrets",
+      "defaultvalue": 0,
+      "displayName": "Take Out the Turrets",
+      "hidden": 0,
+      "description": "Destroy all Alien Turrets in Level 3",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/a635c95715fa164ae1f69a8b13b5db42371e82eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/d4038014abce3d3f54c3bf934998098175bd6452.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "complete_run_standard_force",
+      "defaultvalue": 0,
+      "displayName": "Round Force",
+      "hidden": 0,
+      "description": "Complete a run with Round Force",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/53e5afc51e0db088ea308e7726164faa569f89e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/b717e15d6da0859a3137782ec5b06f6588f6ee11.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "complete_run_shadow_force",
+      "defaultvalue": 0,
+      "displayName": "Shadow Force",
+      "hidden": 0,
+      "description": "Complete a run with Shadow Force",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/fec92eb1604bc227c010935ef55a34ac5a82f31a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/14040505e290d7f26fff856d9efecee95d0c683b.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "complete_run_cyclone_force",
+      "defaultvalue": 0,
+      "displayName": "Cyclone Force",
+      "hidden": 0,
+      "description": "Complete a run with Cyclone Force",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/eb25186d478ac2376b821bb28065a6113ccce961.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/d74be5de83f5da0dd7beb0eea552dd5ace64fea0.jpg",
+      "percent": "2.3"
+    }
+  ]
+}

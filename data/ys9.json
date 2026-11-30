@@ -1,0 +1,525 @@
+{
+  "appid": 1351630,
+  "wiki": "ys9",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "King of Monstrum",
+      "hidden": 0,
+      "description": "アドル・クリスティン著『バルドゥークの檻』を熟読した証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/9747d0affc76e5af455073bb776674f66499a3b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/65643283c84d9939c605c9e13f09dadfc5cf27b4.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "完全なる地図",
+      "hidden": 0,
+      "description": "バルドゥークの地図を完成させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/326ee3e13c1789944484ce3a3a2b89c91d84b7a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/bc1f73b2a853d73fa18217bd31579002063b55b6.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "財宝ハンター",
+      "hidden": 0,
+      "description": "宝箱発見率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/d601037ef72d50f85a59fce88d7c9f9117008246.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/4b445849aae2f7fbf123f0fe36a9989ef609ee58.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "名うての仕事人",
+      "hidden": 0,
+      "description": "クエスト達成率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/3b98b71aafc173d7a4a1e5be82cccd5a52b94f81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/0d4201d46512bbf4964c6ed324ca49043c5d41d7.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "気さくな社交家",
+      "hidden": 0,
+      "description": "冒険日誌「人物」開封率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/3655522bfaa66a7d6b3bc17d5d3d14fc6f2d663e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/59c91c43d8dac49c59af9a318305ea67b098ad85.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "モンスター博士",
+      "hidden": 0,
+      "description": "冒険日誌「モンスター」開封率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/53f1d70eba004ffdc66643af9e3a5a072cacaef2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/a586962c3611388fc38bb1cf967a7f277f54e35f.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "マテリアル研究家",
+      "hidden": 0,
+      "description": "冒険日誌「素材」登録率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/d74867ebbf6e8f54899ac3d9ac698f427939071d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/f552f18259f24e9b72d497cda3c91f2fafb93e48.jpg",
+      "percent": "47.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "遥かなる探索",
+      "hidden": 0,
+      "description": "総移動距離・３００クリメライ達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/a16b268affa5adb5e0d124dc1074dc322dfd16cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/e8a6c8393b8e102b5314b4c94b782c082c85d1d7.jpg",
+      "percent": "45.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "ダンデリオンの星",
+      "hidden": 0,
+      "description": "親密度達成率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/ce35d87f2872ba9b74c88db6219baa4f5b12e8df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/72a1ca1a8e377bfc65c88e8047dc4ef63a6868f4.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "破邪の戦陣",
+      "hidden": 0,
+      "description": "降魔設備強化率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/4c67af78e048b21b2c87dd5f0f7671457086e4b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/981356656279ba9d975171fa2628cff753ee3326.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "幸せの伝道師",
+      "hidden": 0,
+      "description": "蒼い花びら収集率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/dd3f6b6d4d8f4efdf0d0912682d4c1067edd4460.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/50536751e933843840c8be5673a280d9eac3d0a1.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "落書き愛好家",
+      "hidden": 0,
+      "description": "落書き発見率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/fae5cfd6031d5e46fe2c6f37809d2acd12e8720e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/dc69837f2772bde8719d259b2356a42b1bd639c2.jpg",
+      "percent": "44.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "浪漫の探究者",
+      "hidden": 0,
+      "description": "ロケーションポイント発見率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/d40411654faabeacff6bcf5ed165b011d8745d7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/fe26751a50ff36ba52bdadf28b533a17d4593f10.jpg",
+      "percent": "38.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "ショップ開拓者",
+      "hidden": 0,
+      "description": "ショップ発見率・１００％達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/957e8f15f46e572c102077e6d0a68ae432e554c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/813b793f27016111b627b0c0a0db04645300cff7.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "宵闇の英雄",
+      "hidden": 0,
+      "description": "累計ＮＯＸポイント・2,000ポイント達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/8eecfc3f73c7befe22902beca25c59c48caddc6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/b9131cad03d38d2673dd8e08ed0bf7ebd8561376.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "さすらいの大富豪",
+      "hidden": 0,
+      "description": "最大所持金1,000,000ゴールド達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/4936096ad70390ba4795a861e8f6da31d468ac13.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/4ce2a491d233d502cfee7dcdd1873e0c4a448181.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "三ツ星レストラン",
+      "hidden": 0,
+      "description": "ダンデリオンで全ての料理が作れるようになった（全１３種類）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/3a910ca7ca8587b7e554b36a27a40cc1f51b423b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/9db0f96a3dddb3c8ee183c45f69960c5a47f159b.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "至境の技巧家",
+      "hidden": 0,
+      "description": "全てのスキルをＬｖＭＡＸにした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/32d5ddd5de4899058824d64f02afa128c0743510.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/cb40bc10d81824abbd30f26390fc8310d6efef04.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "至高の鎧",
+      "hidden": 0,
+      "description": "最強の鎧を造った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/a6a727a892abff09c1781b01f181273bb0958441.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/4485d6863c698aab187b8f8c02c109c70d3a9eaa.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "至極の武装",
+      "hidden": 0,
+      "description": "最強の武器を全員分造った（全６種類）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/a2bc4a41aa3eca85bd68cb80b0b6ac05e2dad07d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/978f98c364ef71afe62e003fad3fdeebb81130c6.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "ダブルナイン",
+      "hidden": 0,
+      "description": "誰かのＬｖを９９にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/6e57bdd320985a727b91c8a1d464c567e7b923ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/027cf5aea6fb5e7d3b942510c2a2310a9b7e910b.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "モンスターキラー",
+      "hidden": 0,
+      "description": "モンスター撃破数・２０００体達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/9ba82eae054bb5cc1f5440f8b8e0da4349254df8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/ca74c97a880aa782ccb39eb2aac75a0d2cffd005.jpg",
+      "percent": "54.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "ラルヴァスレイヤー",
+      "hidden": 0,
+      "description": "ラルヴァ撃破数・１０００体達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/185c23167a093d43d3c74ec315c7be377fd706fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/75d7fdfc1b07fb701d66a346f17d53d53fca15cd.jpg",
+      "percent": "55.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "グランブレイカー",
+      "hidden": 0,
+      "description": "ブレイク発動回数・１０００回達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/f1342434730f8c2ee0cafbcddfb60cde1f0539ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/0d6288fda9267741c6d75ec09458a012a2d00c3f.jpg",
+      "percent": "47.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "フラッシュガーダー",
+      "hidden": 0,
+      "description": "フラッシュガード発動回数・１００回達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/7c1f736f50c8ed306bf70fa419eb13144903c96c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/3387e598732286cde0b8f2b602df030611cc3f61.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "フラッシュムーバー",
+      "hidden": 0,
+      "description": "フラッシュムーブ発動回数・１００回達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/e908df1257f766c13673c86d488e5ea5819c34a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/3c33206d673f30f33d9d4a5347414af981692ba6.jpg",
+      "percent": "38.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "ブーストファイター",
+      "hidden": 0,
+      "description": "ブースト発動回数・１００回達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/dd1a19eb6db716457523f003253e74d6945490a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/1881b6a59f2a86d98ef7fc99092a0444d3a38fb9.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "エクストラマスター",
+      "hidden": 0,
+      "description": "ＥＸＴＲＡスキル発動回数・１００回達成。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/97c4accc5d58487fb5deee3b2913aec70e98dfc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/5f6966ecfcbb47a57cc9c7e24ca1b5c3b658d2c8.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "華麗なる夜",
+      "hidden": 0,
+      "description": "いずれかの《グリムワルドの夜》でＳランクを取った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/391bbff32c1489bff5422084f56121c6b8692640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/7a3e82d5541fe819383dd4d67923bc29f97d84c3.jpg",
+      "percent": "83.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "グリムワルドの覇者",
+      "hidden": 0,
+      "description": "全ての《グリムワルドの夜》をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/73a6651512b71e4b5a3895476e1e85a6bfabafb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/05801c913653b0b8c1e077195b4968e1c83f857d.jpg",
+      "percent": "44.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "絢爛なる夜皇",
+      "hidden": 0,
+      "description": "全ての《グリムワルドの夜》でＳランクを取った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/fa665930521b3491ed7a2c5fea470959c376910c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/64262811d5f56866d2ad821943c8ecafdcdb25f8.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "燃え上がる王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/cda79a8fce2371486104b9c66e420a0cdd6e7e8a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/7f054f576f6c5454aa5f973784dc45b925891f2c.jpg",
+      "percent": "61.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "軽快なる白猫",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/a71ec0f4902d4cacd0172f70ef8ce334f24248f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/cfb5a9c6aee7d395928992f11417bee8a0e98267.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "狂猛なる鷹",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/e689234862967a3e1cc55f293a478b4007ad31d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/f4d4064da4a5ad8fc30d4de39dab1e7ec16db597.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "優美なる人形",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/f601bd4f254758f0de67696b9b8536f4148398af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/53f19b2f4d0023236d82551500450830e42197a4.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "勇ましき猛牛",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/b4c45dff9c48aeb93c35ce7c0299c2248ca91283.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/761df968e510f9cbfd8a11a36ff1464fdbd4d920.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "怜悧なる背教者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/5a102b5401d6f039665b6756aa0f2d84d8ca2a53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/9c94945635abd48e051b8d0345c81a5156b794b3.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "ライトニングウォリアー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/aad5e0e26a86ecb6ff73f266e8d52a636ce56bbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/2f6d6d95630ebb5577d16d43ed9ca67a7627e0cb.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_6",
+      "defaultvalue": 0,
+      "displayName": "ミラージュソルジャー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/df67dd5bb5fddccffcaa7efdd0e8f558552313e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/790281d6899ab05519c49d5135d7fa11b6d24e5f.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_7",
+      "defaultvalue": 0,
+      "displayName": "最強の闘士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/245d19240418b5594f47c68bf831f857b3ea890c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/57246495107b6845c16e3ee98101d5e1177a8cfe.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_8",
+      "defaultvalue": 0,
+      "displayName": "無敗の王者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/16bbf845bd3e44a764d949a7fbfe3ffa8e8f2f39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/0779866211248680b421e4d1c662563485e2ef33.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_9",
+      "defaultvalue": 0,
+      "displayName": "悪夢を超えし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/4babdb090909c8aa9a2dc0b3219598827ce5fcff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/16550f810ccf09569cfcf6d3d09fedbcab30bd12.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_10",
+      "defaultvalue": 0,
+      "displayName": "暁の調伏者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/f83635c52ad4633e648ead1ea9d04924911232c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/f21693e125dc7f71884492cc5e772860dc974b97.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_11",
+      "defaultvalue": 0,
+      "displayName": "脱獄開始",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/612f687dd28f8e5bfe9b52cc911d62407364441b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/e9dc94b406feefd561582f3537f4dd89366f078a.jpg",
+      "percent": "92.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_12",
+      "defaultvalue": 0,
+      "displayName": "赤毛の脱獄者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/f39a0cea1194c5a94e11891d52d90ad64d3c32e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/09de51e27e4de5783f0e1f5d83b376d36ad4ce87.jpg",
+      "percent": "87.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_13",
+      "defaultvalue": 0,
+      "displayName": "バルドゥークの怪人たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/e7ed2e627f3aaa5c6028b24b7be5ad5f91d46fc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/6f3961725f21958cbe35b88a3d2c99d31d176b80.jpg",
+      "percent": "83.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_14",
+      "defaultvalue": 0,
+      "displayName": "白猫の憂鬱",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/cb45b3c36c95d45f8ca24bb18756b25739112203.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/52f042f8871b68f5c5e7aeec55831eb697c70686.jpg",
+      "percent": "71.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_15",
+      "defaultvalue": 0,
+      "displayName": "蒼き鷹の狂気",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/c4ee4b8f3c3d16fe0b4a59558f1c4f5b2f7b1299.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/866e8d5d3b97a729b87560fb2d32363cc835486e.jpg",
+      "percent": "65.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_16",
+      "defaultvalue": 0,
+      "displayName": "人形の探し物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/5c93b4cf77180d0cda42c99d18f2734bbda8be7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/043bb5e4988121febd87ae2ec7ad65f67dc5ec68.jpg",
+      "percent": "58.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_17",
+      "defaultvalue": 0,
+      "displayName": "猛牛の宝物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/67211732ede5bbaabe8342dc4a3b17524bb12643.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/bbebde5c8e10ba4bc02a9f015a85ef215b564dbd.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_18",
+      "defaultvalue": 0,
+      "displayName": "背教者の秘密",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/eba08c91d3259de443ea204e6b544168b80f3547.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/6a3ce2a06ee07323184a43a7902037f9ba4c4bfc.jpg",
+      "percent": "51.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_19",
+      "defaultvalue": 0,
+      "displayName": "監獄狂騒曲",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/a108d80a1a23e4f7e63f05d4a26647b5aa84906a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/5ad8ad5227d524c3e0905b426874f07041c7553f.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_20",
+      "defaultvalue": 0,
+      "displayName": "錬金術師はかく語りき",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/b1b0387acae7178e407fa7523762c56f22f51ae7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/2e7cce23501590fc9aa9de57dcfbd23cc50b0636.jpg",
+      "percent": "48.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_21",
+      "defaultvalue": 0,
+      "displayName": "怪人たちの夜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/d657ca4aad24aa15f6ed73c359d865be85a2af50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1351630/a8bdad6298d5259db5b037fa80ad0e068c5b5164.jpg",
+      "percent": "45.4"
+    }
+  ]
+}

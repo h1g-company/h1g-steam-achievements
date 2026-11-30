@@ -1,0 +1,498 @@
+{
+  "appid": 1776380,
+  "wiki": "so6",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "trophy_0001",
+      "defaultvalue": 0,
+      "displayName": "未知との遭遇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/6f2c3b8848d5aa379a5503ac0c87850a964bc538.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "84.9"
+    },
+    {
+      "name": "trophy_0002",
+      "defaultvalue": 0,
+      "displayName": "施療理術士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/39f480d1695270710d94c02db02856e374e59bbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "63.9"
+    },
+    {
+      "name": "trophy_0003",
+      "defaultvalue": 0,
+      "displayName": "大歓迎？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/148d0bac884812ca6125f12378ab98e5c7c47d3e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "trophy_0004",
+      "defaultvalue": 0,
+      "displayName": "賢者・ミダス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/68566ed258f9f6d471554d8e12d7aeb8521da239.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "56.7"
+    },
+    {
+      "name": "trophy_0005",
+      "defaultvalue": 0,
+      "displayName": "灰化病、再び",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/95ad6144e3aaf5577bd849b73879bd722ba7be31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "51.1"
+    },
+    {
+      "name": "trophy_0006",
+      "defaultvalue": 0,
+      "displayName": "いざ、王都へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/a013e2bb01f0c58825cbfaa50ec0f8edf4365754.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "trophy_0007",
+      "defaultvalue": 0,
+      "displayName": "敗走",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/50726a53fb9e6ab528b3a3a5c228e8d939f9f2f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "trophy_0008",
+      "defaultvalue": 0,
+      "displayName": "変えられぬ過去",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/1a49772ac0cf5aaf60da8a54b0e4c5ff14455847.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "trophy_0009",
+      "defaultvalue": 0,
+      "displayName": "災い転じて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/f3c35af5011b1380906f846fb6afa3eb59a48ccd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "trophy_0010",
+      "defaultvalue": 0,
+      "displayName": "私の戦い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/5af3762bc047b8487d7649d73e0214c2d61b85e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "trophy_0011",
+      "defaultvalue": 0,
+      "displayName": "作戦決行前夜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/23a196c39f6f7d93ebf074fb9f9af04a8bfd636d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "40.2"
+    },
+    {
+      "name": "trophy_0012",
+      "defaultvalue": 0,
+      "displayName": "バトル・ウエディング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/33f78dc64b9238ee51852e6e8f40af968eea255c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "trophy_0013",
+      "defaultvalue": 0,
+      "displayName": "まだ終わりじゃない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/959426c4350f8a73d63f9389aa874422abd8a181.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "trophy_0014",
+      "defaultvalue": 0,
+      "displayName": "星の海へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/37001209c78b9fa3c9d81ee91730ca540ea463fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "35.9"
+    },
+    {
+      "name": "trophy_0015",
+      "defaultvalue": 0,
+      "displayName": "出会いと別れ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/baa58384152e2cd8e5975c044e3352ce04dc3bcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "34.3"
+    },
+    {
+      "name": "trophy_0016",
+      "defaultvalue": 0,
+      "displayName": "連邦の腐敗",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/47263d18a7cd40731bfaa21da2a080090ae76446.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "33.0"
+    },
+    {
+      "name": "trophy_0017",
+      "defaultvalue": 0,
+      "displayName": "始まりの地、終わりの舞台",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/a94e88dbe2de3785b15a598ed23daa00a1e1a537.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "trophy_0018",
+      "defaultvalue": 0,
+      "displayName": "旅の終わり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/8c5a45a93f804913a7b35d0c8675c646b9e358a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "trophy_0019",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング01",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/f3c35af5011b1380906f846fb6afa3eb59a48ccd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "trophy_0020",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング02",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/39f480d1695270710d94c02db02856e374e59bbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "trophy_0021",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング03",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/68566ed258f9f6d471554d8e12d7aeb8521da239.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "trophy_0022",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング04",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/0cd8250dd00bed18de355628615c63f63658ba26.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "trophy_0023",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング05",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/47263d18a7cd40731bfaa21da2a080090ae76446.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "trophy_0024",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング06",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/82512e26213ca051fd4a6da3f8572c4b480250f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "trophy_0025",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング07",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/baa58384152e2cd8e5975c044e3352ce04dc3bcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "trophy_0026",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング08",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/f3c35af5011b1380906f846fb6afa3eb59a48ccd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "trophy_0027",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング09",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/39f480d1695270710d94c02db02856e374e59bbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "trophy_0028",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング10",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/68566ed258f9f6d471554d8e12d7aeb8521da239.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "trophy_0029",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング11",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/0cd8250dd00bed18de355628615c63f63658ba26.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "trophy_0030",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング12",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/47263d18a7cd40731bfaa21da2a080090ae76446.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "trophy_0031",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング13",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/95ad6144e3aaf5577bd849b73879bd722ba7be31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "trophy_0032",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング14",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/82512e26213ca051fd4a6da3f8572c4b480250f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "trophy_0033",
+      "defaultvalue": 0,
+      "displayName": "依頼はなんだ？",
+      "hidden": 0,
+      "description": "クエストを55以上クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/11c3cf25b6ebbe5d186dc3ebc43352d755567493.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "trophy_0034",
+      "defaultvalue": 0,
+      "displayName": "歴戦の戦士",
+      "hidden": 0,
+      "description": "エネミー図鑑に90％以上登録する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/f1e3568a701f56cf3ca2480640de3efd431bc89c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "trophy_0035",
+      "defaultvalue": 0,
+      "displayName": "エンターテイナー",
+      "hidden": 0,
+      "description": "サプライズアタックを100回成功させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b4bd72d3a2aeb751ff43789f130af90dbc82adcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "trophy_0036",
+      "defaultvalue": 0,
+      "displayName": "ボーンコレクター",
+      "hidden": 0,
+      "description": "撃破したエネミーの数が3000を超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/2a5833dbe0f477ae6672f962377f5d73fadd2fd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "trophy_0037",
+      "defaultvalue": 0,
+      "displayName": "死角に潜む者",
+      "hidden": 0,
+      "description": "ブラインドサイドを200回成功させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/ab536464096ef3a11a58403f29378f42f57cf463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "trophy_0038",
+      "defaultvalue": 0,
+      "displayName": "踏み出す一歩",
+      "hidden": 0,
+      "description": "徒歩による移動距離が100kmを超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/5af3762bc047b8487d7649d73e0214c2d61b85e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "trophy_0039",
+      "defaultvalue": 0,
+      "displayName": "翔ぶが如く",
+      "hidden": 0,
+      "description": "飛行による移動距離が100kmを超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/a8f7763d9a84f553adf04029c284406848329c44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "trophy_0040",
+      "defaultvalue": 0,
+      "displayName": "アーセナル",
+      "hidden": 0,
+      "description": "90％以上の武器を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/9ceeb58db98cc039e4d755a8deeee2db34ca1fe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "trophy_0041",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "世界中の宝箱を開封",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/9a50ad2050c7fb9f9df16b756d3434abe30ee4dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "trophy_0042",
+      "defaultvalue": 0,
+      "displayName": "バーニィがいっぱい",
+      "hidden": 0,
+      "description": "ミニバーニィをすべて見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/316dade76688207a382a715285ce8853eb319053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "trophy_0043",
+      "defaultvalue": 0,
+      "displayName": "初めての作品",
+      "hidden": 0,
+      "description": "アイテムクリエイションを初めて行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/cc15d8f88de1013fc271a8ad5c655f58486e25f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "51.6"
+    },
+    {
+      "name": "trophy_0044",
+      "defaultvalue": 0,
+      "displayName": "道の始まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/d30f992a038b29313e47b87a9a353b82cebf366c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "trophy_0045",
+      "defaultvalue": 0,
+      "displayName": "盤上の闘神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/4574a950c9f6a4bbeb04fb910e973f6f1a5e50cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "trophy_0046",
+      "defaultvalue": 0,
+      "displayName": "大団円！",
+      "hidden": 0,
+      "description": "すべてのエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/1c10eed36a97adfb0b9ffccf2baa1a2f789bed0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "trophy_0047",
+      "defaultvalue": 0,
+      "displayName": "深淵の女王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/4574a950c9f6a4bbeb04fb910e973f6f1a5e50cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "trophy_0048",
+      "defaultvalue": 0,
+      "displayName": "孤高の天使",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/bd3b5fc221ad157817fce4ce188d983dc72c270f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "trophy_0049",
+      "defaultvalue": 0,
+      "displayName": "Universeマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/a38147efe39b70d3b8510960d5b2898c2c1aa527.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "trophy_0050",
+      "defaultvalue": 0,
+      "displayName": "Chaosマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/ed458a40ab8b950e8b4eb80340031f4f511a5dd2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "trophy_0051",
+      "defaultvalue": 0,
+      "displayName": "万物創造神",
+      "hidden": 0,
+      "description": "アイテムクリエイションで90％以上のアイテムを作成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/cc15d8f88de1013fc271a8ad5c655f58486e25f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "trophy_0052",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング15",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/5af3762bc047b8487d7649d73e0214c2d61b85e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "trophy_0053",
+      "defaultvalue": 0,
+      "displayName": "個別エンディング16",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/a8f7763d9a84f553adf04029c284406848329c44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1776380/b8904f69749db8c666f60b90d979055b77f21581.jpg",
+      "percent": "2.3"
+    }
+  ]
+}

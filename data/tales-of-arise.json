@@ -1,0 +1,559 @@
+{
+  "appid": 740130,
+  "wiki": "tales-of-arise",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_ID_SCENARIO_01",
+      "defaultvalue": 0,
+      "displayName": "解放の旗手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/7df5bba96e335a99a816d415f4236fc89f0c666e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "74.9"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_02",
+      "defaultvalue": 0,
+      "displayName": "取り戻した光",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/06218c16aa63470f84ce30c4107fd84f4a2fba72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_03",
+      "defaultvalue": 0,
+      "displayName": "自由への同志",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/6d9a931a1c960699d96522af51632b262f254a44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "51.1"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_04",
+      "defaultvalue": 0,
+      "displayName": "復讐の果てに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/d828ba03770ee4f0d7af5cb98123039ec0ea68e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_05",
+      "defaultvalue": 0,
+      "displayName": "ダナの解放者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/5c853b1e04cd21b5b414fdede045da81f9cccb90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "40.8"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_06",
+      "defaultvalue": 0,
+      "displayName": "侵略阻止",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/a155750dd6c098860704772498648881c8974e64.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_07",
+      "defaultvalue": 0,
+      "displayName": "双世界の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/05e2ca65cd4708e6c1d9ca507cd0935789a3e581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "TROPHY_ID_SCENARIO_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "運命の解放者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/6872117d0a1dc25378731aa464c8450878b7402f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_ALL",
+      "defaultvalue": 0,
+      "displayName": "壁を壊す者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/1491334f8b7d648d902a5d2e4c2b88fbbb80a806.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_SIO",
+      "defaultvalue": 0,
+      "displayName": "分かち合う",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/de62cb26b64c7caf766109a101c633c5d8fa1cf9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/4458ddde6822f7a53da3e24ff94097a1dcd4234e.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_NNA",
+      "defaultvalue": 0,
+      "displayName": "素直な気持ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/daecad8c5695d91d3581d8b7d48d70c419d1289a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_ZGU",
+      "defaultvalue": 0,
+      "displayName": "越えたい背中",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/ce6fe47594d28891357b5af9e019ba8998af3b92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_MNK",
+      "defaultvalue": 0,
+      "displayName": "ささやかな夢",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/6dc7c5a796f0824667fa43d7be8ba5130b0c07f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_YRA",
+      "defaultvalue": 0,
+      "displayName": "夢見酒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/59bf9463f8a344dd3d497c63e34137351e27535d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_OWL",
+      "defaultvalue": 0,
+      "displayName": "みっしりフクロウ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/036600f5406a7d55dd09e2881170beb8f5ddfdae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_FIRST",
+      "defaultvalue": 0,
+      "displayName": "叛逆の種火",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、初めてサブクエストをクリアする。最初は小さな火でも、いつしか多くを巻き込む大火となる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/1c6d8505d77972dd0af6f01b031f8b49814f583a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "83.6"
+    },
+    {
+      "name": "TROPHY_ID_SUB_QUEST_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "万能解決人",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、サブクエストを70個クリアする。駆除、討伐、調査、収集……どんな依頼も解決してみせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/155edfdf96f7b2f0882254daf1cd716590faf02c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "TROPHY_ID_FISHING_FIRST",
+      "defaultvalue": 0,
+      "displayName": "グッドアングラー",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、初めて魚を釣る。釣りは楽しむだけではなく、貴重な食糧を得る手段でもある",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/063e7fff997779608fbfa63fd72e68c28408144b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "TROPHY_ID_FISHING_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "ゴッドアングラー",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、すべての種類の魚を釣って、釣り親父に釣り手帳を見せる。あらゆる魚をその腕一本で仕留めた証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/1d6bb56bdbf3db5fe0ce8b6a0e0dc41a22c90cf0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "TROPHY_ID_COOKING_FIRST",
+      "defaultvalue": 0,
+      "displayName": "速攻調理人",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、初めて料理を作る。この厳しい環境では、ひとまず食べられさえすればいい",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/2f2abac93dff5370252965de98510a16262ec2df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "80.8"
+    },
+    {
+      "name": "TROPHY_ID_COOKING_MANY",
+      "defaultvalue": 0,
+      "displayName": "世界を覆う食欲",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、ダウンロードコンテンツを除く、レシピを30種類入手する。美味しいものを求めて東奔西走、世界中の料理を堪能した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/33f9d00a2cd2208f39dbbf8bceaf637d91bae379.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "TROPHY_ID_WEAPON_CREATION_MANY",
+      "defaultvalue": 0,
+      "displayName": "アームズマニア",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、武器を100種類作成する。どんな武器にもいいところがあると、片っ端から作ってみた結果",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/469e620203672c1e6445c772ebf4a52e3246bc97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "TROPHY_ID_ACCESSORY_COMBINED_MANY",
+      "defaultvalue": 0,
+      "displayName": "ジュエリークラフトマン",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、アクセサリを30個作成する。美しくて機能的、究極の一品を求めて職人は今日も槌を打つ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/22e628b568e3f9dd4ebfae40d99e3e1cc474165e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "TROPHY_ID_ALIAS_FIRST",
+      "defaultvalue": 0,
+      "displayName": "名は体を表す",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、ダウンロードコンテンツを除く、称号のスキルを初めて習得する。たとえ何と呼ばれようと、その名は自身の力となる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/64a7b903a9aeee182bd897c373221593a2e386ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "83.5"
+    },
+    {
+      "name": "TROPHY_ID_ALIAS_MANY",
+      "defaultvalue": 0,
+      "displayName": "千の名を持つ英雄",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、ダウンロードコンテンツを除く、称号のスキルを400個習得する。数々の偉業を成せば、それだけ多くの名が付くというもの",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/fb1ab7da9113286685d1211299335959e3e41420.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "TROPHY_ID_MAX_COMBO_HIGH",
+      "defaultvalue": 0,
+      "displayName": "怒涛の百連撃",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、連続ヒット数が100を超える。仲間と協力して、反撃する暇も与えず攻撃を叩き込め",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/08d78735d7b06b5e3218c62a9c9b98c1f0a5faa0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "54.5"
+    },
+    {
+      "name": "TROPHY_ID_MAX_DAMAGE_HIGH",
+      "defaultvalue": 0,
+      "displayName": "渾身の一撃",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、一撃で10000以上のダメージを与える。武器と肉体と技を極めて放つ、最大最強の一発",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/89b82947182591824f63ddeff7af6179ac19840f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "42.8"
+    },
+    {
+      "name": "TROPHY_ID_FLASH_RAID_MANY",
+      "defaultvalue": 0,
+      "displayName": "アグレッシブカウンター",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、カウンターレイドを100回行う。避けるだけでは終わらない、神速の反撃をその身で味わえ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/68ef6ad1569cae118a0925560cbb156fd9130c46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "TROPHY_ID_PAID_GALD_MANY",
+      "defaultvalue": 0,
+      "displayName": "浪費家",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、400000ガルドを消費する。目に入ったものはとりあえず買う、くらいの勢い",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/39248eb5b301b1c0061cef6b862ce5f30409bb3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "TROPHY_ID_ANY_LEVEL_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "強さの頂",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、レベルが100に到達する。どん底にいた解放者たちは、今や強さの頂点に立っている",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c782ea277d77ee80c371e694bd44471f9b7d25c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "TROPHY_ID_MONSTER_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "ズーグル大百科",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、ダウンロードコンテンツを除く、120種類の敵と出会う。つぶさに観察して書き留めておけば、弱点も見えてくるはず",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/07c0f7d05644bd030b8c656aca2c532c2323afd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "29.9"
+    },
+    {
+      "name": "TROPHY_ID_DEFEAT_IFRIT",
+      "defaultvalue": 0,
+      "displayName": "猛進する大火",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/e0ad443d585a12a19f9d90ed3bb6cf3de0572373.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "TROPHY_ID_DEFEAT_KERYNEIA",
+      "defaultvalue": 0,
+      "displayName": "夜空に咲く花",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/11a0eafb332b96e6a8f4b4bf4d88b5b82a2f726e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "TROPHY_ID_DEFEAT_TITAN",
+      "defaultvalue": 0,
+      "displayName": "鳴動する大地",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/e4404b6c20037f92453f61f34cac2feee9abe732.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "TROPHY_ID_DEFEAT_GARUDA",
+      "defaultvalue": 0,
+      "displayName": "吹き荒ぶ轟風",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/beb619a940e2476deb4afb7891c2e8a135574ae6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "TROPHY_ID_DEFEAT_UNDINE",
+      "defaultvalue": 0,
+      "displayName": "猛り狂う水流",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/08609fff0d0b2841be3e0ff42f3663a0f04fd824.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "TROPHY_ID_DEFEAT_GIGANT_MANY",
+      "defaultvalue": 0,
+      "displayName": "大物狩り",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、ギガントを20種倒す。大物を見かけたら、挑んでみたくなるのが冒険者の常",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/0b45c595c67e85b08dfcc98bb2d67c169bca5da3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "TROPHY_ID_EXTRA_DUNGEON_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "異界生還者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/2299bc9419965e0d1fd7f3298fd1b78f54d681c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "TROPHY_ID_BATTLE_RUSH_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "過去を超えし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/22f5817e758d059a8cf3589c62f23ba525f20f7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "TROPHY_ID_BATTLE_ARENA_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "精鋭部隊",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、修練場で集団戦の最上級をクリアする。その一団には、もう修練など必要ないのかもしれない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/2dcba7cc93df171f6638138a13f3a8137a835d29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "TROPHY_ID_ARTIFACT_FIRST",
+      "defaultvalue": 0,
+      "displayName": "好事家",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、ダウンロードコンテンツを除く、アーティファクトを初めて入手する。奇怪で珍妙な造形が、感性を刺激して止まない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/14085b1a8afc0e9cfc20c14988748b7aa13b40af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "49.8"
+    },
+    {
+      "name": "TROPHY_ID_ARTIFACT_MANY",
+      "defaultvalue": 0,
+      "displayName": "例え奇癖と言われようとも",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、ダウンロードコンテンツを除く、アーティファクトを20種類入手する。これほど集まったのは、もはや運命というしかない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/3226125551162e53f71d8c729c860f351a83ee7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "TROPHY_ID_FARM_FIRST",
+      "defaultvalue": 0,
+      "displayName": "農業入門",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、初めて牧場で収穫する。愛情込めて育み、感謝してその命をいただく",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/1f2371289966d356d68fced2c1c7a1b8f4f6e2a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "TROPHY_ID_FARM_MANY",
+      "defaultvalue": 0,
+      "displayName": "ベテランファーマー",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、牧場で50回収穫する。そのお肉は一行の血となり力となり、戦いを陰から支える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/63a0b7058f8192b5cb517cd84164f09b1138b3d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "TROPHY_ID_FINDING_OWL_FIRST",
+      "defaultvalue": 0,
+      "displayName": "ちらほらフクロウ",
+      "hidden": 0,
+      "description": "フクロウを13羽見つけて報告する。物寂しかった杜も賑わいを見せ始めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/3f2343225ec2eecc966b4a0caf1a803c200878db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "TROPHY_ID_FINDING_OWL_MANY",
+      "defaultvalue": 0,
+      "displayName": "うじゃうじゃフクロウ",
+      "hidden": 0,
+      "description": "フクロウを32羽見つけて報告する。杜はその名に違わぬフクロウだらけの地になりつつある",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c2437cb46e911ee7b698fcefa08aec8a2147f180.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "TROPHY_ID_LONGCHAT_MANY",
+      "defaultvalue": 0,
+      "displayName": "止まらぬおしゃべり",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 本編ストーリーにて、スキットを300個見る。世界のこと、仲間のこと、自分のこと……いくら話しても話し足りない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/36d8eac3c17c2d94be204eb67cff61b7379ded1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_SCENARIO_01",
+      "defaultvalue": 0,
+      "displayName": "１つ目の封鎖",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/862cba68f66a9f098330862b137cd8b01249b3cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_SCENARIO_02",
+      "defaultvalue": 0,
+      "displayName": "収束",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/4f9440419d3911d9421844083b837be1ddee14e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_SCENARIO_03",
+      "defaultvalue": 0,
+      "displayName": "真の解放",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/479a34f60842e63e99008feab0244dc22db841ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_SCENARIO_04",
+      "defaultvalue": 0,
+      "displayName": "２つ目の封鎖",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/1cdd3630863dca884bdba8bfacf3f4745ca54d58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_SCENARIO_05",
+      "defaultvalue": 0,
+      "displayName": "旅立ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/98d19d200262510a437b39c2eb0f23678a2e56d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_WEAPON_CREATION_ASPIRATION",
+      "defaultvalue": 0,
+      "displayName": "アームズマスター",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 追加ストーリーにて、リュゴラの霊石片を素材とする武器を6種類作成した。武器は極まり、あとは己を鍛えるのみ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/4ffbd0a39d4f9c30f7d95108c441623f221c11a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_SUB_QUEST_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "凄腕解決人",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 追加ストーリーにて、サブクエストを40個クリアする。その一団に、解決できない依頼は無い",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c30791422337a97c089e6a54847d33b575e0a217.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_SUB_QUEST_CHARA_ALL",
+      "defaultvalue": 0,
+      "displayName": "それぞれの成長",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 追加ストーリーにて、キャラクターサブクエストを12個クリアする。特別な依頼は、彼らの大きな成長につながったようだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/9aeb315fe63e5a32f6b5307f4b41eea6d3a48cd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_NZM_PICTURE_ALL",
+      "defaultvalue": 0,
+      "displayName": "いつも心の中に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/4b3a7188e6fbab4825c6f74d9378ebf8036cd9c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_DIVE",
+      "defaultvalue": 0,
+      "displayName": "頂の豪傑",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/f55834ad148cf49183f3b3327a2daa5be599f7fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "TROPHY_ID_SPNL_BATTLE_ARENA_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "精鋭部隊ふたたび",
+      "hidden": 0,
+      "description": "Tales of ARISE™ 追加ストーリーにて、修練場で集団戦の最上級をクリアする。その一団には、もう戦う相手など必要ないのかもしれない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c1d2ffa8e25eaf4e67d2905a52b81cb010515aec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/c4926d23fc46a67fd6f1b10eab66a43594dad2a5.jpg",
+      "percent": "1.6"
+    }
+  ]
+}

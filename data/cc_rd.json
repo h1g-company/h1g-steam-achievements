@@ -1,0 +1,378 @@
+{
+  "appid": 1133760,
+  "wiki": "cc_rd",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ach_eve1_yumemezame",
+      "defaultvalue": 0,
+      "displayName": "夢からの目覚め",
+      "hidden": 0,
+      "description": "夢の中での初めての迷宮クリア後に目覚める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/6bd87bbe135f9348c064d2e1e6c292f959e86977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/937b3f294d04c86c7731e577dd344c1ac6e446ed.jpg",
+      "percent": "79.0"
+    },
+    {
+      "name": "ach_eve2_yumenaka",
+      "defaultvalue": 0,
+      "displayName": "夢のなかの迷宮",
+      "hidden": 0,
+      "description": "夢の中でみた迷宮古龍の砦に再び入る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/b256f0613513ea88f475f027534f2b4634b81646.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/3ff3135683dcb69594100070bab4c577abbe5c66.jpg",
+      "percent": "25.7"
+    },
+    {
+      "name": "ach_eve3_yamaneko",
+      "defaultvalue": 0,
+      "displayName": "ヤマネコ撃破",
+      "hidden": 0,
+      "description": "古龍の砦で宿敵ヤマネコを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/7a610e348fc4ba1e63281df799c6a31412ad8f36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/040c3e5f0b4c2978cbe11fc0c84c358961fcb90c.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "ach_eve4_darks",
+      "defaultvalue": 0,
+      "displayName": "ダークセルジュ撃破",
+      "hidden": 0,
+      "description": "古龍の砦で世界の敵ダークセルジュを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/dbbcbfa7714c8559f70c54829e129117f9fa3552.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/1850814c12a10a7abc48d890165b85304cde417a.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "ach_eve5_shikaku",
+      "defaultvalue": 0,
+      "displayName": "資格の持ち主",
+      "hidden": 0,
+      "description": "死海跡で龍神の祈りを使い神の庭へ入る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/bc6aafe50db86d3dc11d77a557a40118e6303005.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/358188be363b27bea8fdc13d37e36a8c6cdd6bd4.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "ach_eve6_chronop",
+      "defaultvalue": 0,
+      "displayName": "時間要塞・クロノポリス",
+      "hidden": 0,
+      "description": "時間要塞クロノポリスへ到着する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/fadb1fd5d6f2aacd0133457b7aaba3dfa2ac8da7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/a22e35f88a3e5895f2c9c2a8b1e5d50312d76ed5.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "ach_eve7_fate",
+      "defaultvalue": 0,
+      "displayName": "フェイト撃破",
+      "hidden": 0,
+      "description": "クロノポリスで中枢マザーコンピュータフェイトを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/582f48b4e5917d84e39010bdcbae9a46fb4d3dee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/c698e9b534c6e18a878d6ccf4ed5bd164342ab2e.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "ach_eve8_chrinocross",
+      "defaultvalue": 0,
+      "displayName": "クロノクロス",
+      "hidden": 0,
+      "description": "虹属性エレメント「クロノクロス」を手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/7dc2b232dbd3f71e1ed472e1c544bb2ae41f7a53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/fe6c0142bdae45d5171521aade0dd65b3bb27b3a.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "ach_eve9_tokiwokurau",
+      "defaultvalue": 0,
+      "displayName": "時を喰らうもの（進化形態）撃破",
+      "hidden": 0,
+      "description": "時を喰らうもの（進化形態）を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/183552fae5b7bf06c1b84d880374f2756fef0e79.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/8d99c89668139b4dcdcada9a548200c8a6aaeea6.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "ach_end1_good",
+      "defaultvalue": 0,
+      "displayName": "グッドエンド",
+      "hidden": 0,
+      "description": "グッドエンディングを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/fa3c068cc14e184a9f01d33ca3d535e6c1907179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/4408e291fb021261d18467ff1fc4975b88400ba0.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "ach_end2_bad",
+      "defaultvalue": 0,
+      "displayName": "バッドエンド",
+      "hidden": 0,
+      "description": "バッドエンディングを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/38a49c1cad4f9cf8d9cb2910567360bb53d513b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/fe28b9ed12f19e8cc543a8e255ff69c17d841767.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "ach_end3_kaihatu",
+      "defaultvalue": 0,
+      "displayName": "開発室",
+      "hidden": 0,
+      "description": "エンディングNo.1「開発室」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/6af70cac0853966c37e5f560892ea78adb50ee59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/61469a7f5c2db1e0eae27e05eb330426c6242d47.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ach_end4_akasia",
+      "defaultvalue": 0,
+      "displayName": "アカシア大帝国誕生",
+      "hidden": 0,
+      "description": "エンディングNo.2「アカシア大帝国誕生」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/6e32da709fd814fb66435d1637494a331e3eac63.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/9100a5da5cd832b1d3656ffcece0099e86398562.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ach_end5_akasia",
+      "defaultvalue": 0,
+      "displayName": "スラッシュステージ",
+      "hidden": 0,
+      "description": "エンディングNo.3「スラッシュステージ」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/8a6401defdfa11c019854ed51cfabe7adaa0e222.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/3e8ad26233a9738f899aa1ae59f0ed34c35372e9.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ach_end6_shop",
+      "defaultvalue": 0,
+      "displayName": "ショップでバイト＆まぬけな3人組",
+      "hidden": 0,
+      "description": "エンディングNo.4「ショップでバイト＆まぬけな3人組」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/f3776e446cec936cac6f40848dd11173fea5749b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/48005e31bdc515d912dd75efc5539a5fbdc9b0be.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ach_end7_mabure",
+      "defaultvalue": 0,
+      "displayName": "新生マブーレ",
+      "hidden": 0,
+      "description": "エンディングNo.5「新生マブーレ」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/c84eca3ffef5ffe4940bb7b96b1d74f17db0091f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/8480673fddef073c297e0bda5eb813129b289a09.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ach_end8_yamaneko",
+      "defaultvalue": 0,
+      "displayName": "ヤマネコ討伐",
+      "hidden": 0,
+      "description": "エンディングNo.6「ヤマネコ討伐」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/91152429d5b44f8b8e3661be0d5539be0060f081.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/cbefe78eae1ac28d243d37677232548b5174b43f.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ach_end9_youtien",
+      "defaultvalue": 0,
+      "displayName": "蛇骨幼稚園",
+      "hidden": 0,
+      "description": "エンディングNo.7「蛇骨幼稚園」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/de0dce1f4ca6e8f241e9774e341a4d084d7666f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/27084ef1a3d362301c2aa279e6ba58fa6d0dfd47.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "ach_end10_kuroi",
+      "defaultvalue": 0,
+      "displayName": "黒い運命の書",
+      "hidden": 0,
+      "description": "エンディングNo.8「黒い運命の書」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/384cbe11c5d3d3d8fe7bcbe0f0200ade9ec32f6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/b259fca679ae2c95d0cbe3e99528b64c92500a97.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ach_end11_ryujin",
+      "defaultvalue": 0,
+      "displayName": "龍神たちの復讐",
+      "hidden": 0,
+      "description": "エンディングNo.9「龍神たちの復讐」を見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/79254764240d04706611cf71626bee8537e83986.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/ca7624bb2df4c4f0a09e6ab9c9eadd57afec3a87.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ach_battle1_condition",
+      "defaultvalue": 0,
+      "displayName": "コンディションを整えよう",
+      "hidden": 0,
+      "description": "戦闘から逃げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/1e27414346ff611fb18220c8b66f4ffb7e22805b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/584c76172038f80c0760745baeb07431ffd35a37.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "ach_battle2_sky",
+      "defaultvalue": 0,
+      "displayName": "スカイアロー",
+      "hidden": 0,
+      "description": "セルジュの固有技エレメントLv7「スカイアロー」を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/428cd2e1f8f65d41ed788a2d172fa2a71f3f95dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/7a3e3a482cd7f64638544fc8798848d4f95ea484.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ach_battle3_heat",
+      "defaultvalue": 0,
+      "displayName": "ヒートショット",
+      "hidden": 0,
+      "description": "キッドの固有技エレメントLv7「ヒートショット」を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/c60063e17e1ad3b1b15065030ddf1c5f2e32831a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/e804500274ce97f60e4fc2142e9506005a652aeb.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ach_battle4_zero",
+      "defaultvalue": 0,
+      "displayName": "ゼロエターナル",
+      "hidden": 0,
+      "description": "ヤマネコの固有技エレメントLv7「ゼロエターナル」を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/6c5e8bc683ba673bd4d8402835a8278da0e31e48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/136a8d285007afe176e073157dff9caf547348ca.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "ach_battle5_tuki",
+      "defaultvalue": 0,
+      "displayName": "月壊",
+      "hidden": 0,
+      "description": "ツクヨミの固有技エレメントLv7「月壊」を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/6d3420709331b0cdd1455578b6ae139758ef66b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/4cd8d8dc428665ec748048552a09682df8b954e6.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "ach_battle6_mixdelta",
+      "defaultvalue": 0,
+      "displayName": "ミックスデルタ発動",
+      "hidden": 0,
+      "description": "3人連携技エレメント「ミックスデルタ」を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/31768f994609fddec195d5bfe6249047a83088f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/40089dffddcde8609e6e9a99a4688155acb9db74.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ach_battle7_zetgiri",
+      "defaultvalue": 0,
+      "displayName": "ゼット斬り発動",
+      "hidden": 0,
+      "description": "3人連携技エレメント「ゼット斬り」を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/66a29e9dda59bff73c31b6d4d68e5e83e5e50ff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/61bb2ee9944f031e8ff46a079e0b57eab95caa17.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ach_battle8_master",
+      "defaultvalue": 0,
+      "displayName": "バトルマスター",
+      "hidden": 0,
+      "description": "500回戦闘に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/797ae39f3d70fecb3a978b2b9dd4bbb2713791fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/8346b5c72700d011fafa07e97152ad32101e3bde.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ach_nakama1_jinkaku",
+      "defaultvalue": 0,
+      "displayName": "人格者",
+      "hidden": 0,
+      "description": "アイテム「クロノクロス」を使用し全ての仲間を揃える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/9d2b877d5e9cc1e5cf31e8b046bdfac91cbd537d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/7d5645f9a3fb93677c60b665561d9921a4043fb7.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ach_item1_nijibuki",
+      "defaultvalue": 0,
+      "displayName": "虹の武器を作る",
+      "hidden": 0,
+      "description": "虹の武器をどれかひとつ作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/4f3a000eb0242eed0fcd948cce9fa5b197b5ed23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/992ed2b76d603c1ee1a5f790f70983ae194d6997.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ach_item2_nijibougu",
+      "defaultvalue": 0,
+      "displayName": "虹の防具を作る",
+      "hidden": 0,
+      "description": "虹の防具をどれかひとつ作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/48a993eb556f3755f9a1835c0e65cd8eb0404641.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/66ce3b9bd1e09e109e3a360a29adf14faee91be3.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ach_item3_gran",
+      "defaultvalue": 0,
+      "displayName": "グランドリームへ進化",
+      "hidden": 0,
+      "description": "ダリオを倒しシースワローを「グランドリーム」へ進化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/dbee2a7a5c2c03e0b40c3a90cddf9370e435ef22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/e940992b945699e2cbbe5b7cc9444137018b76a3.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "ach_frame1_master",
+      "defaultvalue": 0,
+      "displayName": "フレームマスター",
+      "hidden": 0,
+      "description": "15種類あるフレームをすべて手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/b6cf47673d457bf2b14fb8ce3e85ff8e25c641bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/7cba7aaf763f91ebf33cea085a2547df7e872384.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ach_minigame1_esa",
+      "defaultvalue": 0,
+      "displayName": "龍の餌やり",
+      "hidden": 0,
+      "description": "ミニゲーム「龍の餌やり」の「100回」をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/a4f60bfed4d66e40c8ff2e408f86da3bca71bc06.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/6ba79cc5c517c4f4e2cd6be7c48edf6840810e57.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "ach_minigame2_gran",
+      "defaultvalue": 0,
+      "displayName": "グランド・スラム",
+      "hidden": 0,
+      "description": "ミニゲーム「グランドスラム」を達成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/6408db1d23dda44a548801e75662e85572c54384.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/89019a2757da8646bd0adaf8c70d5a1c55ecfbec.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ach_minigame3_roulette",
+      "defaultvalue": 0,
+      "displayName": "コンパスルーレット",
+      "hidden": 0,
+      "description": "ミニゲーム「コンパスルーレット」にて10,000ポイント手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/580b3bc1a602b6b54a8e1b650e8f3ed5af85e86a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/714a9d8b375852b7b4311752d959f06cd4297dde.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "ach_level1_gold",
+      "defaultvalue": 0,
+      "displayName": "ゴールドスター",
+      "hidden": 0,
+      "description": "レベルスターを99個手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/7c32616a8d2a447c6aeb39a1eafa0cbdd7fefc1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/dacbab3f984f354c040a297aa2fbd13fb0548bec.jpg",
+      "percent": "2.8"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "appid": 4611990,
+  "wiki": "jsp3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "stage1_normal_clear",
+      "defaultvalue": 0,
+      "displayName": "旅館監視員",
+      "hidden": 0,
+      "description": "杉屋旅館の通常業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/763a8365a5f9be73743288bde465ad4f15385020.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/d8f3ba362cf44043041a8f2a81a11dc7fe3101b5.jpg",
+      "percent": "54.8"
+    },
+    {
+      "name": "stage2_normal_clear",
+      "defaultvalue": 0,
+      "displayName": "民家監視員",
+      "hidden": 0,
+      "description": "青い家の通常業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/5a326b87fbb4f11aef91d7414c9f2b01e101611d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/ab291f8a5ad93bf5e02a8d97d2bdde1457d185f7.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "stage3_normal_clear",
+      "defaultvalue": 0,
+      "displayName": "公園監視員",
+      "hidden": 0,
+      "description": "観音崎公園の通常業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/50eac3c4c210d9901d3b594bf46d90ae2a0cd483.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/6674130ba500fd78367d106afe962194545e5348.jpg",
+      "percent": "45.6"
+    },
+    {
+      "name": "stage4_normal_clear",
+      "defaultvalue": 0,
+      "displayName": "Y邸監視員",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/161ebd5a6900d10a0252f7010dfd6acabdf4bb28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/fccc5ed2d047f83ea5d63ea97de4ecd393aced09.jpg",
+      "percent": "37.7"
+    },
+    {
+      "name": "allstage_normal_clear",
+      "defaultvalue": 0,
+      "displayName": "JSP監視主任",
+      "hidden": 0,
+      "description": "全物件の通常業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/83d8acc4682e74b7610a29cc68345b4b62bd8386.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/86b6bed196b8afe5a9c143964cdebce5d446f7b7.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "stage1_hard_clear",
+      "defaultvalue": 0,
+      "displayName": "旅館係長",
+      "hidden": 0,
+      "description": "杉屋旅館の特別手当業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/c2b686d1878725200c5ad9d3e0c9adf4c09a4601.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/d863b26e1693f30b151d43c3e33a709a590832ce.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "stage2_hard_clear",
+      "defaultvalue": 0,
+      "displayName": "民家係長",
+      "hidden": 0,
+      "description": "青い家の特別手当業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/6bfc1a3997244bb6aecbac96f81f5b0ad3e73683.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/d1cc958e32be6d1af835cf2c58dfee9ffc4788e2.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "stage3_hard_clear",
+      "defaultvalue": 0,
+      "displayName": "公園係長",
+      "hidden": 0,
+      "description": "観音崎公園の特別手当業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/e41470a00dcd4c1cd0bc1095ebfca931e30a69e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/fb5fc344f97bb6d087be4286e7d6a211bd1cc0ed.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "stage4_hard_clear",
+      "defaultvalue": 0,
+      "displayName": "Y邸係長",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/12f9b70fd3d8aecd5434e248b7390e438b4a5f00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/f53a1ef311b3452fe9d03718b40b8a14f30ba813.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "allstage_hard_clear",
+      "defaultvalue": 0,
+      "displayName": "JSP課長",
+      "hidden": 0,
+      "description": "全物件の特別手当業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/2ba619a8a2c79d7998a396a1c77653ff39ed70bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/2dc5239ded1aece52a451285a73fc90b7f97635a.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "allstages_alldifficulties_clear",
+      "defaultvalue": 0,
+      "displayName": "JSP次長",
+      "hidden": 0,
+      "description": "全物件の通常業務、特別手当業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/0491928684ed60a0f27dd6ff3eb8231d14481789.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/a12aa1184e91a58325005332b12ab2be48fbbebd.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "stage1_normal_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "旅館部長",
+      "hidden": 0,
+      "description": "杉屋旅館の通常業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/a1fb8b2111413ce36e4bad9e0ab0a14f551c145e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/46df1279c3e2e0ef7cb7d138ecf7e0cfc58cc61b.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "stage2_normal_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "民家部長",
+      "hidden": 0,
+      "description": "青い家の通常業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/d8773cedcbbab5f4be0372b00a039ac0c73ce2d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/655b2d4a3997dded2268afd10f406d1fa3de041d.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "stage3_normal_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "公園部長",
+      "hidden": 0,
+      "description": "観音崎公園の通常業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/111d38eb9cd097f5377a647bd8f30579beaa26b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/f573a36f506c318361442f02c4a7dd386cdb5c47.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "stage4_normal_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "Y邸部長",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/0282e19a506d6cc5b9107d66e68372317d05aee9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/9acad550046c141c54de9f78858a4a3557321c77.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "allstage_normal_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "JSP事務局長",
+      "hidden": 0,
+      "description": "全物件の通常業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/64354b31fa6ed700abad7926bdd9c8cc97f93ac8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/adf13c4268c1401f2e68f00ca2b6e7a6ce4525cf.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "stage1_hard_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "旅館理事",
+      "hidden": 0,
+      "description": "杉屋旅館の特別手当業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/492bb4ae6c6088f16b9cee25c756a03a26a97d36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/95520a61d006b98f41dc538a167045441b281412.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "stage2_hard_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "民家理事",
+      "hidden": 0,
+      "description": "青い家の特別手当業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/592788abebe96c371920e7a0e0dbd872f0968641.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/cbb4a8cf58900df43af028011e3c78f20e99d291.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "stage3_hard_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "公園理事",
+      "hidden": 0,
+      "description": "観音崎公園の特別手当業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/c0ed58b61613e4a7981d79c78a0c547fa7f82aad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/1132179cd89c3c6b646acc2d33469efc557131a6.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "stage4_hard_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "Y邸理事",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/15acd78d5a74e5dd76c6e18ba5189b7026f48047.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/f4c6bf79c9ae5d67f146f85e645b7a7f616de1e0.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "allstage_hard_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "JSP常務理事",
+      "hidden": 0,
+      "description": "全物件の特別手当業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/975caf6671db582f44ed7ed877f8907b6a4c02a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/e86b25f15a7d8ef424540007f0513bce1b6ff592.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "stage1_multi_clear",
+      "defaultvalue": 0,
+      "displayName": "旅館専務理事",
+      "hidden": 0,
+      "description": "杉屋旅館の協力業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/d40b4effdf85a45909d7b782fe393aae1406ce47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/fd31579867449b46cd9b994b54e83105a7890620.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "stage2_multi_clear",
+      "defaultvalue": 0,
+      "displayName": "民家専務理事",
+      "hidden": 0,
+      "description": "青い家の協力業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/5971a4ea420025750d16699c393763af8b8f1d0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/ead976829d7a9499883d4c92243cd8ecdfd5349d.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "stage3_multi_clear",
+      "defaultvalue": 0,
+      "displayName": "公園専務理事",
+      "hidden": 0,
+      "description": "観音崎公園の協力業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/f74448b1ab2a27625753341e56252082f580298c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/63175226f9a881c2942571f7332683e3554a5a4e.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "stage4_multi_clear",
+      "defaultvalue": 0,
+      "displayName": "Y邸専務理事",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/01b7880fc16941bad581840c47c76b77a710752b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/518b7d39594fa29114d96200120263e0020e365e.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "allstage_multi_clear",
+      "defaultvalue": 0,
+      "displayName": "JSP副理事長",
+      "hidden": 0,
+      "description": "全物件の協力業務を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/6096ade3d370641fbd9c34605a71f300a446394c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/6ced207d4266536ab5a16c561c817e99fdf89212.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "stage1_multi_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "旅館理事長",
+      "hidden": 0,
+      "description": "杉屋旅館の協力業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/feca56a1ea27339dd8aae53d9867323ca6fb76cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/054436b0e4efc44bb50c8551e23c0379ec69630c.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "stage2_multi_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "民家理事長",
+      "hidden": 0,
+      "description": "青い家の協力業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/eb2ea68187c91dec03fdb272162abab9091ef1ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/2e84536f7edf037935a4296092aa58b0b4b07591.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "stage3_multi_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "公園理事長",
+      "hidden": 0,
+      "description": "観音崎公園の協力業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/58d6d66ef90953019d802daf4c29d242301d664c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/fccad1a8e338cab7d5a9337c42ab646a85360470.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "stage4_multi_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "Y邸理事長",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/54d765a9f9802876f3187934c47299dd4969dc96.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/29aa42d57d3f267b07c856424387cf12701386b8.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "allstages_multi_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "JSP副会長",
+      "hidden": 0,
+      "description": "全物件の協力業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/7650e2c47dda2bb4f5216496b1203804135d946e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/b949a86a3ab116b282ed9c4f7e1f6e3ce34cb2b8.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "allstages_alldifficulties_allanomalies",
+      "defaultvalue": 0,
+      "displayName": "JSP会長",
+      "hidden": 0,
+      "description": "全物件の通常業務、特別手当業務、協力業務の異常をすべて報告した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/454e841aa7ee0d4bc118317cf525a91bd4d3176d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4611990/498130d8cbfdcefd96e17ff4c2e90cc3298bf101.jpg",
+      "percent": "0.5"
+    }
+  ]
+}

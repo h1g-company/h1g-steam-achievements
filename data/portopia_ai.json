@@ -1,0 +1,132 @@
+{
+  "appid": 2280000,
+  "wiki": "portopia_ai",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHV_YASU",
+      "defaultvalue": 0,
+      "displayName": "頼れる相棒",
+      "hidden": 0,
+      "description": "ヤスと合流する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/0bdc82a63fed95fe9b2cdab4539581d711f65ac5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/d1d3c2d3887d815923c5daca0384d21516c45d38.jpg",
+      "percent": "62.5"
+    },
+    {
+      "name": "ACHV_FUMIE",
+      "defaultvalue": 0,
+      "displayName": "無実の秘書",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/c7a73246eee110a1093c89fe26f3b6d13ce922c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/b59a31a326ad15191cb1c71910efd0476fd8836b.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "ACHV_KOMIYA",
+      "defaultvalue": 0,
+      "displayName": "無実の守衛",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/92d2edcac81b07774a4b65b7ddd313b136ef84ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/80ac9a60cb60638b08ea1064cc5d7710819afc43.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACHV_YUKIKO",
+      "defaultvalue": 0,
+      "displayName": "無実の少女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/4195f1dc70b8da8b031b4cefdb8563f817957719.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/77210905d060c4ced8e3d9c64d6049835e2e8930.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ACHV_TOSHIYUKI",
+      "defaultvalue": 0,
+      "displayName": "逮捕されたチンピラ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/473eb526ece68a76158a066f09152b5b75dd9c21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/48b15c295e2fb9a17bc1a7cf56e01a7043cd81c1.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "ACHV_OKOI",
+      "defaultvalue": 0,
+      "displayName": "無実の淑女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/c07ef55b95bbfda5efa48751267f63830d5d7f72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/4f9eafa57c69aab79c4117ea81e534ae6fcadaa1.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "ACHV_KOZO",
+      "defaultvalue": 0,
+      "displayName": "一人目の犠牲者",
+      "hidden": 0,
+      "description": "洋館でおきた密室殺人事件",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/169525076352f181b60c60a4c919f83843785642.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/6e3d07d5932bfb31fdb52bbb142c19dabb80c1d1.jpg",
+      "percent": "35.4"
+    },
+    {
+      "name": "ACHV_HIRATA",
+      "defaultvalue": 0,
+      "displayName": "二人目の犠牲者",
+      "hidden": 0,
+      "description": "山中でおきた偽装殺人事件?",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/6b8d92a4b210769829992692393318d16a4a1868.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/ac75a275926d576ff99cb05e2e1d43cb5af472c4.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "ACHV_KAWAMURA",
+      "defaultvalue": 0,
+      "displayName": "三人目の犠牲者",
+      "hidden": 0,
+      "description": "住宅街でおきた殺人事件",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/7ea0ca7a641a0874d3f10ed2ae542532152da012.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/c879882076d49580302d74033e5fb834bdf8099f.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "ACHV_ANI",
+      "defaultvalue": 0,
+      "displayName": "真犯人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/b3626504c1dd4bda648e0cbbe40dba97462b44f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/448debe172071711da536c791d9eb4e002ff68e3.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACHV_DETECTIVE",
+      "defaultvalue": 0,
+      "displayName": "敏腕探偵",
+      "hidden": 0,
+      "description": "証拠を127個以上集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/15e92e747da40917a4fe7b9f86fcb0835eb5a5b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/8c98c7a75a93f1e9c588e3e876473cd78efec7d6.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "ACHV_CONVERSATION",
+      "defaultvalue": 0,
+      "displayName": "話し好き",
+      "hidden": 0,
+      "description": "会話を255回以上行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/8c2cd54eea251c801871b2869ec81df061ca3ec9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/321e55c41f78ab515ea130c5a83f00028f2ac13a.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "ACHV_PORTOPIA",
+      "defaultvalue": 0,
+      "displayName": "ポートピア連続殺人事件",
+      "hidden": 0,
+      "description": "1983年 神戸でおきた連続殺人事件を解決する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/ce66e996b25982a707e5b9b8bf7473d0d37e1886.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2280000/8e32ff2eee6ef110170acc1b85dcc04623c17503.jpg",
+      "percent": "20.2"
+    }
+  ]
+}

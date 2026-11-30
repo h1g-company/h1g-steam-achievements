@@ -1,0 +1,341 @@
+{
+  "appid": 208670,
+  "wiki": "blades_of_time",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "GATHER_CHI",
+      "defaultvalue": 0,
+      "displayName": "ソウルコレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/5aa09b11606192ac3ca6a05771f274917b6c3761.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/2318692c3dff3b08cdaca551795f8e9e32a88384.jpg",
+      "percent": "81.4"
+    },
+    {
+      "name": "RIFLE",
+      "defaultvalue": 0,
+      "displayName": "ライフル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/a2a92591ab407c55a2edbc488104822540223a50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/4e30398ef1323fce1a80d53c4ba6da7e53445b57.jpg",
+      "percent": "73.2"
+    },
+    {
+      "name": "CORAL_DASH",
+      "defaultvalue": 0,
+      "displayName": "コーラル突進",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/be7c00d169a8b88cd94cc07840515346c0550653.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/f9a119c01b4f0f33de961d3ebe3dd18eeac8b666.jpg",
+      "percent": "60.6"
+    },
+    {
+      "name": "ENEMY_DASH",
+      "defaultvalue": 0,
+      "displayName": "エナミーダッシュ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/a070848a4bf194e0439de740d9a9531e31fab632.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/7c8d9f917f80b02aef354c2c5d8483592ff2b3ec.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "TIME_REWIND",
+      "defaultvalue": 0,
+      "displayName": "タイムリワインド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/7fad1046d3f3d147af8081df6c61fc7045f0c3dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/b0f96e0b107e4ebc6cab2c0c15626e909ff4a24d.jpg",
+      "percent": "46.0"
+    },
+    {
+      "name": "ORDER_SPELL",
+      "defaultvalue": 0,
+      "displayName": "オーダーの使い手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/f2da550282748ee004d6a71c3890318816848525.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/96cc7a20553d37b0275d1c43da423c59fde4b850.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "FREE_TO_GO",
+      "defaultvalue": 0,
+      "displayName": "通行許可",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/86c63c6fa6e5348ecc5f194a7b55a8a034763708.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/702055e6e586a5b7c5fa8f8170c6c900af7fa863.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "CLEAR_THE_JUNGLE",
+      "defaultvalue": 0,
+      "displayName": "ジャングルの果てに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/87fe693256764ddaa8315e620f7a49f6b22b240b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/41fb55f5c7e73cd9bf2df6555f1f2f565d449d98.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "YOUR_FIRE_IS_NOTHING",
+      "defaultvalue": 0,
+      "displayName": "生焼け",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/1d2b11fa172974cf1a79285e6793d7e25b5b8486.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/8893fe291868cf5ebedee36848fc15a7cd6bd0b8.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "OLD_TEMPLE",
+      "defaultvalue": 0,
+      "displayName": "古寺",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/042e5de6481bd909779b2d684db9d8035e728d98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/cf00400c3ebb2d93676874984f06ba862a1a4398.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "WORLD_OF_ORDER",
+      "defaultvalue": 0,
+      "displayName": "オーダーの静寂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/ea899d1421934a936cb222ba0604540321a75411.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/8b5052d7048b64d26879201e48e3c5a8031cd9a6.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "BIG_CORPSE",
+      "defaultvalue": 0,
+      "displayName": "極大干物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/3e3d34904b4a6a370b89a71e8912e4ec722f8e41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/b52916daffbdf678660ca5bd3f05473c3400fd91.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "SKY_ISLANDS",
+      "defaultvalue": 0,
+      "displayName": "スカイアイランド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/9f814943c054e2ce74e91d9d0f033c6d8b6b8e1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/c5d8cde77d8b23ba35f5d3eed6eebaf966412f3d.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "BRUTAL_LANDS",
+      "defaultvalue": 0,
+      "displayName": "ブルータル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/06e0576b7a0d1f68adac6da019b1006523621932.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/41af174176c0ead34cf003647b747ca1a718626c.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "DRAGON",
+      "defaultvalue": 0,
+      "displayName": "龍の生誕",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/92d52ed0334a53abd1953bca0bb91d8d2e89d39a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/7c3f046ca54c8967db4e9936fcc9d4eaa89eafd9.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "KEEPER_IS_DEAD",
+      "defaultvalue": 0,
+      "displayName": "皇帝の死",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/fbd093b3b3cd3340a917d03d7a293d0c8525222d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/115665db3d54dcb488751f1df880d5b224083ae5.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "HARD_TIMES_ARE_OVER",
+      "defaultvalue": 0,
+      "displayName": "試練克服",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/9b93f44981a96ff75ced848c9de716d72dc7bd53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/fec56adae56d7575c86faa9d2d85ad73f94ab449.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "TOO_HOT_FOR_YOU",
+      "defaultvalue": 0,
+      "displayName": "お熱いのはいかが？",
+      "hidden": 0,
+      "description": "モールをショックウェーブで凍結されることなく倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/e1aaebbc6e7e57e8e3d0548934487b7c102bd85f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/90e1c152ec05eced6b04afa7efe7f72b55a0419b.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "BRUTAL_KILL",
+      "defaultvalue": 0,
+      "displayName": "ブルータルキラー",
+      "hidden": 0,
+      "description": "同時に5体の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/77a0f549062051948f308feff8b0d79a5c5a3423.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/8ca5ea40bbb9ee2822ae5e04a3f8ff0d924113a2.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "ANNIHILATION_KILL",
+      "defaultvalue": 0,
+      "displayName": "キルマシーン",
+      "hidden": 0,
+      "description": "同時に10体の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/6ac985f61408b7f904ace01831b5f9abd4786fc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/01e9194ab6236638b6315307ac106705e8b622bf.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "FAMOUS_HUNTER",
+      "defaultvalue": 0,
+      "displayName": "カオスハンター",
+      "hidden": 0,
+      "description": "合計1000体の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/df9bf516c1de0b0f0e34439467c47cec4ade74ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/a22c21bfe8e1577eaa4858b578e2382c27602e3f.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "FASTER_THAN_YOU",
+      "defaultvalue": 0,
+      "displayName": "反撃の鬼",
+      "hidden": 0,
+      "description": "フェイタルを100回使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/2c7df75cc874b706d758980a3431b5d99ccb0e71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/057ce23c713a967d1dd06e601b21e867bbcbd374.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "GRASSHOPPER",
+      "defaultvalue": 0,
+      "displayName": "グラスホッパー",
+      "hidden": 0,
+      "description": "地面に足を着けずにダッシュオブジェクトを３０回使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/9cfca22cf355d72ce71c4d66005e60acfd44e2e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/cccd937a65b5785d687d22880f233d610a2a31d7.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "CURIOUS",
+      "defaultvalue": 0,
+      "displayName": "好奇心",
+      "hidden": 0,
+      "description": "メモの半数を見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/7a9314318eef8b012b32db3071e96571e0449a40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/814eab0e1772b858996323abd4cc315ea3316960.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "COLLECTOR",
+      "defaultvalue": 0,
+      "displayName": "収集家",
+      "hidden": 0,
+      "description": "全部のメモを見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/e9ea2e02a40ba2f095fac3eed1c533c0dddd7972.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/6c5870564748768f80223da69de848909b9b84ef.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "READY_TO_FIGHT",
+      "defaultvalue": 0,
+      "displayName": "戦闘準備完了",
+      "hidden": 0,
+      "description": "全種類の装備を見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/9b1f54dcbb43e94dcbbfdcd44657df51c240c186.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/cb23fa193def3535df2ad4926e1ea77166156970.jpg",
+      "percent": "42.8"
+    },
+    {
+      "name": "UNSTOPPABLE",
+      "defaultvalue": 0,
+      "displayName": "制止不能",
+      "hidden": 0,
+      "description": "アウトブレイクマッチに勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/37f6206752dbb87761ba3f9b2fa3732f92bc9424.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/3e4d759e4bf5099b8fb0bb34e1dcccf961680329.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "OUT_OF_MY_WAY",
+      "defaultvalue": 0,
+      "displayName": "邪魔するな",
+      "hidden": 0,
+      "description": "アウトブレイクマッチで敵のプレイヤーを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/c74804cfff982fdcd175c02400d0a93f04dc29ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/7c99f26bbddb8e32fdfce3673f3eaacc3a378ac5.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "OUTBREAK_HERO",
+      "defaultvalue": 0,
+      "displayName": "アウトブレイクヒーロー",
+      "hidden": 0,
+      "description": "アウトブレイクのボス全員を最低一回倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/01f372772aa26f31e9d8fa318731bbda002ce28a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/267608764aa6932d8b233f2306bbd52cd8d195ae.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "EXPERIENCED",
+      "defaultvalue": 0,
+      "displayName": "熟練者",
+      "hidden": 0,
+      "description": "5回以上アウトブレイクマッチをプレイする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/9c5ec9704d44e8e4b34b768e463387f04957b3c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/570a1f420d02411f2275112a7603450f34491568.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ALL_CHESTS_NORMAL",
+      "defaultvalue": 0,
+      "displayName": "お金持ち",
+      "hidden": 0,
+      "description": "ノーマルレベルのストーリーモードで全ての宝箱を見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/6bf8ebfcf89533c7777cfe5eb3db899e18100b17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/1a54b2044fcff5ddfdf9a719811ad29e9d16f7f3.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ALL_CHESTS_HARD",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "ハードレベルのストーリーモードで全ての宝箱を見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/5f0891637a3f7b18e800bd4ed1272198abeb61af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/c79a49bb15feaf9a358103398d643b14bd32ca18.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "DOUBLE_ATTACK",
+      "defaultvalue": 0,
+      "displayName": "ダブル攻撃",
+      "hidden": 0,
+      "description": "タイムリワインド中のダブルフェイタルを使って 25体の重装備の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/ea5442e4e122c4cab42cb31fc691b47f6b93edb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/e3e5d84ad160f77991db07049450b51a20ab451c.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "BERSERK_BUFF",
+      "defaultvalue": 0,
+      "displayName": "怒号",
+      "hidden": 0,
+      "description": "タイムリワインドでのバーサク中に100体の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/ea7a3509b581d94dfe38b50f1beffb6a37580d5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/d1d507924438beff668372d8bddcb95c09c8c337.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "MAGIC_ARMOR",
+      "defaultvalue": 0,
+      "displayName": "弾丸の雨",
+      "hidden": 0,
+      "description": "タイムリワインドのクローンと共に敵のマジックシールド50個を撃ち破る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/ffa09902c267a18c723585328b1f4b5a2e0e86bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208670/31b51a60bb4f889b7441a1616e7dfb402e75184a.jpg",
+      "percent": "2.5"
+    }
+  ]
+}

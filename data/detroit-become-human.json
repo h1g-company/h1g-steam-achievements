@@ -1,0 +1,441 @@
+{
+  "appid": 1222140,
+  "wiki": "detroit-become-human",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "48",
+      "defaultvalue": 0,
+      "displayName": "生存者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/82bfe4861ab7fe41c2e15c1145e5bbc0dc900a51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/478470569ceda0e434b05b5f0f244d2c19e34514.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "1",
+      "defaultvalue": 0,
+      "displayName": "THANK YOU",
+      "hidden": 0,
+      "description": "最初のシーンをプレイする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/708ce8cefbf25bef1cf0c860ce765cfeeb795a59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/c3cb5f17ee4b2f402878c13592d140dd1d9bb62c.jpg",
+      "percent": "87.9"
+    },
+    {
+      "name": "47",
+      "defaultvalue": 0,
+      "displayName": "すべて私たちの物語",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/82bfe4861ab7fe41c2e15c1145e5bbc0dc900a51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8a8545daf7ce4b9ea26410f2958f5a00c5261eb9.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "2",
+      "defaultvalue": 0,
+      "displayName": "ミッション成功",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "86.7"
+    },
+    {
+      "name": "3",
+      "defaultvalue": 0,
+      "displayName": "秘密",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f6fcc063bc3a13e9cb3fe31eb70480b34229ac43.jpg",
+      "percent": "70.7"
+    },
+    {
+      "name": "4",
+      "defaultvalue": 0,
+      "displayName": "変異体発見",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "65.9"
+    },
+    {
+      "name": "5",
+      "defaultvalue": 0,
+      "displayName": "自由",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f6fcc063bc3a13e9cb3fe31eb70480b34229ac43.jpg",
+      "percent": "65.6"
+    },
+    {
+      "name": "6",
+      "defaultvalue": 0,
+      "displayName": "自己防衛",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "7",
+      "defaultvalue": 0,
+      "displayName": "自制心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "8",
+      "defaultvalue": 0,
+      "displayName": "自白",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "43.0"
+    },
+    {
+      "name": "9",
+      "defaultvalue": 0,
+      "displayName": "一晩の宿",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f910c857df8243e9ae3be27b6d0e44f80957366d.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "10",
+      "defaultvalue": 0,
+      "displayName": "本当の相棒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "11",
+      "defaultvalue": 0,
+      "displayName": "カーラの逃亡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f910c857df8243e9ae3be27b6d0e44f80957366d.jpg",
+      "percent": "57.5"
+    },
+    {
+      "name": "12",
+      "defaultvalue": 0,
+      "displayName": "捕まえろ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "13",
+      "defaultvalue": 0,
+      "displayName": "ハンクを救え",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "14",
+      "defaultvalue": 0,
+      "displayName": "館からの逃亡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8b37bebb32a4d19b9658ef5715bd3edb439d4b65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f6fcc063bc3a13e9cb3fe31eb70480b34229ac43.jpg",
+      "percent": "51.5"
+    },
+    {
+      "name": "15",
+      "defaultvalue": 0,
+      "displayName": "無慈悲",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/a28759f742f348777c8b0ece4b45285209b4e783.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "16",
+      "defaultvalue": 0,
+      "displayName": "疑念",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/b60ea21b50a40b9b13dae881ab713d12130223ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "17",
+      "defaultvalue": 0,
+      "displayName": "ジェリコの英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "48.1"
+    },
+    {
+      "name": "18",
+      "defaultvalue": 0,
+      "displayName": "ただの機械",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "19",
+      "defaultvalue": 0,
+      "displayName": "笑顔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f910c857df8243e9ae3be27b6d0e44f80957366d.jpg",
+      "percent": "47.8"
+    },
+    {
+      "name": "20",
+      "defaultvalue": 0,
+      "displayName": "綿密な計画",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "21",
+      "defaultvalue": 0,
+      "displayName": "ジェリコの記憶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "22",
+      "defaultvalue": 0,
+      "displayName": "人間へのメッセージ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/77466141ae5b80688a9c0dfa35fdc82a02dd495e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "35.9"
+    },
+    {
+      "name": "23",
+      "defaultvalue": 0,
+      "displayName": "燃え盛る街",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "24",
+      "defaultvalue": 0,
+      "displayName": "隠蔽",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f6fcc063bc3a13e9cb3fe31eb70480b34229ac43.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "25",
+      "defaultvalue": 0,
+      "displayName": "対決",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "26",
+      "defaultvalue": 0,
+      "displayName": "堅い意志",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "27",
+      "defaultvalue": 0,
+      "displayName": "優先すべきモノ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "28",
+      "defaultvalue": 0,
+      "displayName": "絆",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "29",
+      "defaultvalue": 0,
+      "displayName": "猟犬",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "30",
+      "defaultvalue": 0,
+      "displayName": "ジェリコの脅威",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/708ce8cefbf25bef1cf0c860ce765cfeeb795a59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/c3cb5f17ee4b2f402878c13592d140dd1d9bb62c.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "31",
+      "defaultvalue": 0,
+      "displayName": "灰と化した地球",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/708ce8cefbf25bef1cf0c860ce765cfeeb795a59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/c3cb5f17ee4b2f402878c13592d140dd1d9bb62c.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "32",
+      "defaultvalue": 0,
+      "displayName": "解放",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "33",
+      "defaultvalue": 0,
+      "displayName": "モラルの勝利",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/9d397ff2425007d41714fc8ff4aa98e1f2e58fc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8072711d662b1794f0c193d46cbdacc0a4d8ddf5.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "34",
+      "defaultvalue": 0,
+      "displayName": "死からの逃亡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f6fcc063bc3a13e9cb3fe31eb70480b34229ac43.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "35",
+      "defaultvalue": 0,
+      "displayName": "最後の砦",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/001d3062e54db74c34ea567a0e1748e4e245daf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/f6fcc063bc3a13e9cb3fe31eb70480b34229ac43.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "36",
+      "defaultvalue": 0,
+      "displayName": "アンドロイド兵",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "37",
+      "defaultvalue": 0,
+      "displayName": "任務完了",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "38",
+      "defaultvalue": 0,
+      "displayName": "己の決断",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "39",
+      "defaultvalue": 0,
+      "displayName": "従順な犬",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "40",
+      "defaultvalue": 0,
+      "displayName": "仲間",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/4f558537c7846963f9cab2f7f489f6034d168dfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/6bfc6747e3d7144443b8c540f509409b731a60f5.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "41",
+      "defaultvalue": 0,
+      "displayName": "負け知らず",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/5b45a85131c22b6b99d1acd19511526142f83114.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8cacd8c9e84a37f33e3fbb5098969e7d910ec362.jpg",
+      "percent": "33.8"
+    },
+    {
+      "name": "42",
+      "defaultvalue": 0,
+      "displayName": "本の虫",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/5b45a85131c22b6b99d1acd19511526142f83114.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8cacd8c9e84a37f33e3fbb5098969e7d910ec362.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "43",
+      "defaultvalue": 0,
+      "displayName": "相棒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/3e76abe8949d38b6bb04c9e4032f298b548d0bef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/204d4fbe01899d39dddc83924c0dd66574ad81c1.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "44",
+      "defaultvalue": 0,
+      "displayName": "幸せな家族",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/1718d9190159cfc5eef9777af6fffa68972f92d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/fe53f99e0cc5100d9949cc999a2d7cc43a9c2b82.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "45",
+      "defaultvalue": 0,
+      "displayName": "復活",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/3e76abe8949d38b6bb04c9e4032f298b548d0bef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/204d4fbe01899d39dddc83924c0dd66574ad81c1.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "46",
+      "defaultvalue": 0,
+      "displayName": "私たちの物語",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/82bfe4861ab7fe41c2e15c1145e5bbc0dc900a51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222140/8a8545daf7ce4b9ea26410f2958f5a00c5261eb9.jpg",
+      "percent": "40.1"
+    }
+  ]
+}

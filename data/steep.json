@@ -1,0 +1,418 @@
+{
+  "appid": 460920,
+  "wiki": "steep",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Steep_Ach_1",
+      "defaultvalue": 0,
+      "displayName": "準備完了",
+      "hidden": 0,
+      "description": "レッスンシークエンスを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "Steep_Ach_2",
+      "defaultvalue": 0,
+      "displayName": "折り返し地点",
+      "hidden": 0,
+      "description": "名声レベル10に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "Steep_Ach_3",
+      "defaultvalue": 0,
+      "displayName": "伝説はここから始まる",
+      "hidden": 0,
+      "description": "名声レベル25に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/e26f3e950c322b2ccd7120e0d1ccc8356a0b0599.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/eee2eb2ce6a898dd79814097dded0a492438dd37.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "Steep_Ach_4",
+      "defaultvalue": 0,
+      "displayName": "小さな一歩",
+      "hidden": 0,
+      "description": "いずれかのエクスパティーズでルーキーランクに到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "Steep_Ach_5",
+      "defaultvalue": 0,
+      "displayName": "レジェンド",
+      "hidden": 0,
+      "description": "いずれかのエクスパティーズでレジェンドランクに到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "Steep_Ach_6",
+      "defaultvalue": 0,
+      "displayName": "伝説はこれからだ",
+      "hidden": 0,
+      "description": "3種類のエクスパティーズでレジェンドランクに到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "Steep_Ach_7",
+      "defaultvalue": 0,
+      "displayName": "伝説に次ぐ伝説!",
+      "hidden": 0,
+      "description": "6種類のエクスパティーズでレジェンドランクに到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/e26f3e950c322b2ccd7120e0d1ccc8356a0b0599.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/eee2eb2ce6a898dd79814097dded0a492438dd37.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "Steep_Ach_8",
+      "defaultvalue": 0,
+      "displayName": "受けて立とう!",
+      "hidden": 0,
+      "description": "アルプス・パブリックチャレンジでブロンズメダルを115個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "Steep_Ach_9",
+      "defaultvalue": 0,
+      "displayName": "ゴールドメッキのチャレンジャー",
+      "hidden": 0,
+      "description": "アルプス・パブリックチャレンジでゴールドメダルを12個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "Steep_Ach_10",
+      "defaultvalue": 0,
+      "displayName": "14カラットゴールドチャレンジャー",
+      "hidden": 0,
+      "description": "アルプス・パブリックチャレンジでゴールドメダルを58個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "Steep_Ach_11",
+      "defaultvalue": 0,
+      "displayName": "24カラットゴールドチャレンジャー",
+      "hidden": 0,
+      "description": "アルプス・パブリック・チャレンジでゴールドメダルを115個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/e26f3e950c322b2ccd7120e0d1ccc8356a0b0599.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/eee2eb2ce6a898dd79814097dded0a492438dd37.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "Steep_Ach_12",
+      "defaultvalue": 0,
+      "displayName": "金以上の輝き",
+      "hidden": 0,
+      "description": "アルプス・インビテーショナルチャレンジでゴールドメダルを7個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "Steep_Ach_13",
+      "defaultvalue": 0,
+      "displayName": "記憶に残る名場面",
+      "hidden": 0,
+      "description": "各カテゴリーで「最高の瞬間」を1つ得る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "Steep_Ach_14",
+      "defaultvalue": 0,
+      "displayName": "記念日",
+      "hidden": 0,
+      "description": "15種類の「最高の瞬間」を得る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "Steep_Ach_15",
+      "defaultvalue": 0,
+      "displayName": "昔々",
+      "hidden": 0,
+      "description": "アルプスのマウンテンストーリーを1つ完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "Steep_Ach_16",
+      "defaultvalue": 0,
+      "displayName": "山の歴史を訪ねて",
+      "hidden": 0,
+      "description": "アルプスのマウンテンストーリーを15個完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "Steep_Ach_17",
+      "defaultvalue": 0,
+      "displayName": "山の伝説",
+      "hidden": 0,
+      "description": "アルプスのマウンテンストーリーを30個完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/e26f3e950c322b2ccd7120e0d1ccc8356a0b0599.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/eee2eb2ce6a898dd79814097dded0a492438dd37.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "Steep_Ach_18",
+      "defaultvalue": 0,
+      "displayName": "ツーリスト",
+      "hidden": 0,
+      "description": "アルプスで10か所のインタレストポイントを発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "Steep_Ach_19",
+      "defaultvalue": 0,
+      "displayName": "ツアーガイド",
+      "hidden": 0,
+      "description": "アルプスでインタレストポイントを149個発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "Steep_Ach_20",
+      "defaultvalue": 0,
+      "displayName": "尋ねよ…",
+      "hidden": 0,
+      "description": "アルプスで10か所のドロップゾーンをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "Steep_Ach_21",
+      "defaultvalue": 0,
+      "displayName": "…さらば見つからん",
+      "hidden": 0,
+      "description": "アルプスでドロップゾーンを110個アンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "Steep_Ach_22",
+      "defaultvalue": 0,
+      "displayName": "この世の果て",
+      "hidden": 0,
+      "description": "アルプスの果てに到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "Steep_Ach_23",
+      "defaultvalue": 0,
+      "displayName": "手に取るように分かる",
+      "hidden": 0,
+      "description": "アルプスで1つの地域の探険率を100%にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "Steep_Ach_24",
+      "defaultvalue": 0,
+      "displayName": "秘密なし",
+      "hidden": 0,
+      "description": "アルプスでドロップゾーンを110個、チャレンジを115個、インタレストポイントを149個発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/e26f3e950c322b2ccd7120e0d1ccc8356a0b0599.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/eee2eb2ce6a898dd79814097dded0a492438dd37.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "Steep_Ach_25",
+      "defaultvalue": 0,
+      "displayName": "アップサイドダウン",
+      "hidden": 0,
+      "description": "ダブル・バックフリップを初めて行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "Steep_Ach_26",
+      "defaultvalue": 0,
+      "displayName": "連続回転",
+      "hidden": 0,
+      "description": "1080度回転を初めて行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "Steep_Ach_27",
+      "defaultvalue": 0,
+      "displayName": "衝突実験",
+      "hidden": 0,
+      "description": "90～99.9Gの間を耐える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "Steep_Ach_28",
+      "defaultvalue": 0,
+      "displayName": "得点王",
+      "hidden": 0,
+      "description": "1回のジャンプで2000ポイント以上を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/28ae4919a7dc1dfa249c5858f38a186f5e50f59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/558b06c6b25ab04f7ebea6ff89addd0d6c3f923b.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "Steep_Ach_29",
+      "defaultvalue": 0,
+      "displayName": "誰かの為に鐘は鳴る",
+      "hidden": 0,
+      "description": "ウィングスーツで滑空中に村の教会の鐘に追突して鐘を鳴らす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3152158508bb30f43a768679470bc271498f95f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/f323451375290eaddac136697c9caae938d04e68.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "Steep_Ach_30",
+      "defaultvalue": 0,
+      "displayName": "キング・オブ・ザ・ウィンターフェスト",
+      "hidden": 0,
+      "description": "ウィンターフェストで「ビースト」を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/11cceaeb3986aef1f764436c684895406925bfba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/08af0389084d79e35db1d1d4cd4e26a29facd9d1.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "Steep_Ach_31",
+      "defaultvalue": 0,
+      "displayName": "ドラゴン",
+      "hidden": 0,
+      "description": "ウィンターフェストで「ドラゴン」を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/c6e9aa14836ca7fa8bb43aa8003c357653f0a177.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/5a986425000fbd7b82402d31fbb2228dd2b2b748.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "Steep_Ach_32",
+      "defaultvalue": 0,
+      "displayName": "フラテッリ・ツインズ",
+      "hidden": 0,
+      "description": "ウィンターフェストで「フラテッリ・ツインズ」を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/6184cc7ea5956126f058afceb688c8a96418b828.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/b395a8afb5372feb707d0e26d68825fa80fe982c.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "Steep_Ach_33",
+      "defaultvalue": 0,
+      "displayName": "スーパーサボヤード",
+      "hidden": 0,
+      "description": "ウィンターフェストで「スーパーサボヤード」を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/a636228e7f169c11c7f3f90922aa1d39924a829e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/7a5b0b57a2bb540c9b7a9754b5246d5a9240fa7a.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "Steep_Ach_34",
+      "defaultvalue": 0,
+      "displayName": "リンカーン･ブラック",
+      "hidden": 0,
+      "description": "ウィンターフェストで「リンカーン・ブラック」を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/5548eb9a60e60f307c7aff2dd62f98fc7c2d7545.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/d22d15c42b9758b7bc833d45da4f1608b5ff7b10.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "Steep_Ach_35",
+      "defaultvalue": 0,
+      "displayName": "それいけ！",
+      "hidden": 0,
+      "description": "落ちずに30秒間ソリをすべる（DLCウィンターフェストパックが必要）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/b020f0f1c35e9db513353401a497c6b508ed2e49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/48005d3809e00d0fbaeef0b4da4aae619a050489.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "Steep_Ach_36",
+      "defaultvalue": 0,
+      "displayName": "エクストリーム10",
+      "hidden": 0,
+      "description": "エクストリームパックチャレンジでゴールドメダルを10つ獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/d5b6e831cd307d49b3628373aec6149ba5c6c7c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/b3e281bea75cb1dcf1dd039a11b536ffb083b68d.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "Steep_Ach_37",
+      "defaultvalue": 0,
+      "displayName": "エクストリーム5",
+      "hidden": 0,
+      "description": "エクストリームパックチャレンジでゴールドメダルを5つ獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/ed704127237ec134684e06ca948809a99223377c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3440008ec21a881908cbc30c6feb356d31d249a9.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "Steep_Ach_38",
+      "defaultvalue": 0,
+      "displayName": "準備はOK？",
+      "hidden": 0,
+      "description": "エクストリームパックで試練ローグ4をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/7a75c2faedb6142299678a3ddf4078b4a50ebbb3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/61c2ea30b11a8217bc0b40773e328032f9357f27.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "Steep_Ach_39",
+      "defaultvalue": 0,
+      "displayName": "ライディングラビッツ",
+      "hidden": 0,
+      "description": "同じスピードライディングランを5回成功させる（DLCエクストリームパックが必要）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/3f5428f66e3bb6b45e36864c701e68ab700ecf3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/d27f4ca88432f251033e4a8d372af5a49826c939.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "Steep_Ach_40",
+      "defaultvalue": 0,
+      "displayName": "鷲のごとく！",
+      "hidden": 0,
+      "description": "Rocketウィングスーツで5分間飛ぶ（DLCエクストリームパックが必要）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/fae156fbb94b30e206db5d69f4ebf65c82fc5cd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/cc0f1d08fa29e1061e289ebacc4a2b3c124fdd89.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "Steep_Ach_41",
+      "defaultvalue": 0,
+      "displayName": "最高の見晴らし",
+      "hidden": 0,
+      "description": "アラスカの7つのベースジャンプスポットから飛び降りて安全に着陸する（DLCエクストリームパックが必要）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/a419f164efc1c20b5fa0777cabdf167e69c7186c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460920/e6d1823998f4f0800a08bde0a22101d494355ffc.jpg",
+      "percent": "0.1"
+    }
+  ]
+}

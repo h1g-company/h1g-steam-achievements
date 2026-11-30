@@ -1,0 +1,564 @@
+{
+  "appid": 1868140,
+  "wiki": "dave_diver",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Achievement_14130001",
+      "defaultvalue": 0,
+      "displayName": "バンチョ寿司復活！",
+      "hidden": 0,
+      "description": "壊れた寿司屋を修理した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/bf957b96afe8080b9c70985fabd423aaab7f68e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/e3bc3bac49913fed5d8b4302e7dac20a794fde8b.jpg",
+      "percent": "85.7"
+    },
+    {
+      "name": "Achievement_14130002",
+      "defaultvalue": 0,
+      "displayName": "海のガンマン",
+      "hidden": 0,
+      "description": "銃器チュートリアル完了。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/0b9ff64100024632b0bcecd6411f6d808ed10004.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/72f849598201a33b67a0d92ed4c9070b8c9c8862.jpg",
+      "percent": "87.2"
+    },
+    {
+      "name": "Achievement_14130003",
+      "defaultvalue": 0,
+      "displayName": "イルカの友達",
+      "hidden": 0,
+      "description": "イルカを助けてあげた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/addff091e934e55061e4b47b4fe03bcde8510b37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/584fe9445aa44e9acd6ea8fe8b6f77aeb414b6e9.jpg",
+      "percent": "69.0"
+    },
+    {
+      "name": "Achievement_14130004",
+      "defaultvalue": 0,
+      "displayName": "装備アップ！",
+      "hidden": 0,
+      "description": "装備を初めて強化した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/ca7addff950571594a2f9e6525e5020770861a7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/1fbd3e556a74c3328ab1b27333f1972bfa81eabf.jpg",
+      "percent": "87.3"
+    },
+    {
+      "name": "Achievement_14130005",
+      "defaultvalue": 0,
+      "displayName": "海底文明",
+      "hidden": 0,
+      "description": "深海の町を発見した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/6dc4a365093f0c2c5765d1d1124c0af171c83434.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/51334f29b606cd30f9700e9380fa79da9af42b14.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "Achievement_14130006",
+      "defaultvalue": 0,
+      "displayName": "深海のダイバー",
+      "hidden": 0,
+      "description": "始めて深海に潜った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/af9556111e49643a0bec59c98999de6185dfad8e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/584d5d11c341d419feb4f311f4c49e5cec010fbc.jpg",
+      "percent": "67.1"
+    },
+    {
+      "name": "Achievement_14130009",
+      "defaultvalue": 0,
+      "displayName": "料理研究家",
+      "hidden": 0,
+      "description": "バンチョ寿司で新しい料理を５種開発した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/9e5f15250dea7537781a9f92e43dbf95eaa5562f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/6cbf4be08d8cf66c59a6e36e21fad91596e20373.jpg",
+      "percent": "75.9"
+    },
+    {
+      "name": "Achievement_14130010",
+      "defaultvalue": 0,
+      "displayName": "味の達人",
+      "hidden": 0,
+      "description": "バンチョ寿司の五つの料理を強化した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/263d0b26dcb383112058e7ff850ca42dc2602363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/724d735f4d23e7f2a1318bfa7eaee17b33abc802.jpg",
+      "percent": "79.4"
+    },
+    {
+      "name": "Achievement_14130011",
+      "defaultvalue": 0,
+      "displayName": "トレンディー！",
+      "hidden": 0,
+      "description": "インテリアを初めて購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/eb1794085a31bb10c4016583cb441de1d241efeb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/dd09ad25082098de1be56dde6901ed699b070711.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "Achievement_14130012",
+      "defaultvalue": 0,
+      "displayName": "インフルエンサー",
+      "hidden": 0,
+      "description": "クックスタでブロンズになった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/c603cd299950257cab2817a8b46f8ed4afaca22c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/874df4857c15238e10f3ff45ce884f1d4f5c6998.jpg",
+      "percent": "80.4"
+    },
+    {
+      "name": "RootingItems_GTID_1",
+      "defaultvalue": 0,
+      "displayName": "ガラクタコレクター",
+      "hidden": 0,
+      "description": "ブルーホールでアイテムを100個拾った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/2d92cb0ba3f66fc9dc21a7ac9ed58349d4b5e55c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/d5bde6aa4c61821c48035ca2da859716e4a1819d.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "KillFishes_GTID_2",
+      "defaultvalue": 0,
+      "displayName": "アングリーシャーク",
+      "hidden": 0,
+      "description": "サメを初めて仕留めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/9bc31610eed20b877510d3b3d9357a27e51ff156.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/870858238368559284a795e8eddfcea3eb4971c2.jpg",
+      "percent": "78.6"
+    },
+    {
+      "name": "KillingCount_ByGTIDWeapons_3",
+      "defaultvalue": 0,
+      "displayName": "デイヴ・ザ・スナイパー",
+      "hidden": 0,
+      "description": "狙撃銃で魚を10匹獲った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/a7968b891304efbe1dcee32e5466c54fab36e6e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/911137ce4bf1121616ab6a7e693568577caa032e.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "CloseCombatExpert_0",
+      "defaultvalue": 0,
+      "displayName": "近接戦の男",
+      "hidden": 0,
+      "description": "近接武器で魚を20匹獲った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/6e9475fb77bd7f534e1f6675f85bd4693c6a3c5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/02bdada9339c25640332b53188f1a6631fb515d2.jpg",
+      "percent": "65.0"
+    },
+    {
+      "name": "PlayerDeadCnt_0",
+      "defaultvalue": 0,
+      "displayName": "助かった！",
+      "hidden": 0,
+      "description": "初めて救助された。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/9ae33e6c657f96d79658a52f0fed0b600a274c0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/bad43dee400f7663556efc4c0174ad8c1f69d3b9.jpg",
+      "percent": "79.9"
+    },
+    {
+      "name": "Achievement_14130018",
+      "defaultvalue": 0,
+      "displayName": "暗く冷たい場所",
+      "hidden": 0,
+      "description": "氷河通路を発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/363037f87f31cf546c0a555fa31a21ab30cd91d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/b48475d7f28b9eac48767e39e5e1b96ce91b6533.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "Achievement_14130019",
+      "defaultvalue": 0,
+      "displayName": "モモの秘密",
+      "hidden": 0,
+      "description": "モモに対する理解を深める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/c8c674640658834e60d8a6873ba018e21b2a11db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/0efb6101840ee351668b28f87f28ac513b3134e9.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "Achievement_14130020",
+      "defaultvalue": 0,
+      "displayName": "ハックション！",
+      "hidden": 0,
+      "description": "氷河区域に初めて足を踏み入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/b834db52fe4a4a99ce8935f785986952a34e1398.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/75d811789c1e08ecf43c47e26fae426aca8a7cbb.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "Achievement_14130021",
+      "defaultvalue": 0,
+      "displayName": "平和なブルーホール",
+      "hidden": 0,
+      "description": "エンドクレジットを見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/8fcfabc5a8f327f649f44b897da70301b5499410.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/c73bc40e9ded542889b4aa3bb0986c24ed25550c.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "Achievement_14130022",
+      "defaultvalue": 0,
+      "displayName": "水底の蒸しまん",
+      "hidden": 0,
+      "description": "ミマの食堂を開く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/9cd26239cd243fa6251e4c460a6d15bbffb7bd72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/cd636347a34722e94194b4e49b4a3c312d02be91.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "Achievement_14130023",
+      "defaultvalue": 0,
+      "displayName": "生い茂った海藻",
+      "hidden": 0,
+      "description": "グモの農場を開く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/59658289e96838501579b508d4097fdb18a25b04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/1e8acd3d3df13c15483c8af4b6a00bb55d14c04a.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "Achievement_14130024",
+      "defaultvalue": 0,
+      "displayName": "貧弱な鍛冶屋",
+      "hidden": 0,
+      "description": "ドゥワの鍛冶屋を開く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/a1f794cfe5a8b1d4e3210e45a3b4915d45ab738f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/96c071649eadbe9c2df92f4dc0b4d05b5a4d6b65.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "Achievement_14130025",
+      "defaultvalue": 0,
+      "displayName": "武器コレクター",
+      "hidden": 0,
+      "description": "全ての設計図を集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/cdbf822f305639a34a5344ee6c33fdcc30fbf9c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/83258781a314cc79de9d72022c7586275439015f.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "Achievement_14130026",
+      "defaultvalue": 0,
+      "displayName": "武器マスター",
+      "hidden": 0,
+      "description": "銃器を3回強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/d85dab3b3e760e6f1f66466606c0f3326c91f7fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/5df6eea1230f4ceb4c0c75db02d4eb567daaa921.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "Achievement_14130027",
+      "defaultvalue": 0,
+      "displayName": "魚人族の歴史学者",
+      "hidden": 0,
+      "description": "氷河通路で魚人族の壁画を全て撮影する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/61fcfab2cd7b22664724598b49ede83fc1306981.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/d3dd3c44e2f64d0d418cee445ec5a95589f5212b.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "Achievement_14130028",
+      "defaultvalue": 0,
+      "displayName": "ブルーホールの捕食者",
+      "hidden": 0,
+      "description": "ブルーホールで魚を300匹捕獲した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/1e5f1577be02f1fd17a4615c7e0c32e14bd30dc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/fd7688b54379d7f4bce85443546271933bd7013f.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "Achievement_14130029",
+      "defaultvalue": 0,
+      "displayName": "レーションイーター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/688157d5b6726e049132f90c4681c8e8ff8868d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/2a3bc0614f9ee27e2f2f9c70d3e2bcc8f9bf3716.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "Achievement_14130030",
+      "defaultvalue": 0,
+      "displayName": "キャットマン",
+      "hidden": 0,
+      "description": "猫にエサを20回与える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/7a51987420ea34257059bc0fd0825bbd55528de9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/427881742579349e5b28275143b607ece3f9cc39.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "Achievement_14130031",
+      "defaultvalue": 0,
+      "displayName": "鍛冶屋サポーター",
+      "hidden": 0,
+      "description": "鍛冶屋にアイテムを200個売却する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/5703ab689e19ac5f4ae4141c58fb00725301a0d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/5111107f6efadfcc1e76eee1a14711c68b8c52e7.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "Achievement_14130032",
+      "defaultvalue": 0,
+      "displayName": "専業農家",
+      "hidden": 0,
+      "description": "畑地にスプリンクラーを設置する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/26200b228f77693b61f931e1a59503ece87ba083.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/572f44ecf786909d92ed6647c0ba44b742b962d2.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "Achievement_14130034",
+      "defaultvalue": 0,
+      "displayName": "ギャオマスター",
+      "hidden": 0,
+      "description": "ギャオを成体まで5体育てる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/4e08edfa337bad790d60abb1205e7e9b89194243.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/0cdef44a1f7332ea420a50b7597d1b64f6621615.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "Achievement_14130035",
+      "defaultvalue": 0,
+      "displayName": "写真家",
+      "hidden": 0,
+      "description": "ブルーホールのフォトスポットで10回撮影した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/d35216333ba7d0dbf8fafec81a024a41ced0615a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/e53e66554de014f8c1dac9ba0305cf42cea35d27.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "Achievement_14130036",
+      "defaultvalue": 0,
+      "displayName": "奇妙な魚たち",
+      "hidden": 0,
+      "description": "フィッシュモンを5体捕獲する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/7d8905228715281778e40346bcc412576f815673.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/c5ced4d67345e718a71342017b075d690c97fb31.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "Achievement_14130037",
+      "defaultvalue": 0,
+      "displayName": "開発者キラー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/b959b0574c6d108640f713d63fd7c69e528848f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/01ec2cd46238a2fa38b3514d1e4b33756cec258c.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "Achievement_14130038",
+      "defaultvalue": 0,
+      "displayName": "クリーチャーハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/5c7824381555f2f1c28aa16ccbd233c6153ed79f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/c6d5ce68d6df402b7a0dc7feecea7e614ad5760c.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "Achievement_14130039",
+      "defaultvalue": 0,
+      "displayName": "素晴らしき我が田んぼ",
+      "hidden": 0,
+      "description": "田を最大まで拡張する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/dcc7c5ec957180447b9b5bf8c2e4cd86bc570450.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/8d0709575e793e4142d372ae99956339dfbbd69d.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "Achievement_14130040",
+      "defaultvalue": 0,
+      "displayName": "素晴らしき我が畑",
+      "hidden": 0,
+      "description": "畑を最大まで拡張する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/fb978776153d3b2f9c41ecfed8b2e627ab5269f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/3be7345d4f295f3902b65348d113c7cae98963d4.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "Achievement_14130041",
+      "defaultvalue": 0,
+      "displayName": "雷神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/f2d9368254a209219b1d2af528fe948d689ae7d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/2c986ac920f5c8b7183b0963ccf66144a7eba493.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "Achievement_14130042",
+      "defaultvalue": 0,
+      "displayName": "バンチョ寿司の常連",
+      "hidden": 0,
+      "description": "クックスターでプラチナランクになる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/7e77ba2d054b8de97c85e51c8c4ccb430b1c4e53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/74c769bd111fd0b7fea82e2a1412f456a2a7e9b1.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "Achievement_14130043",
+      "defaultvalue": 0,
+      "displayName": "リーダーシップ",
+      "hidden": 0,
+      "description": "スタッフを育成してレベル20にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/80754770269596e268a68d933254cd52a420df24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/ab4f776274f1b5e4bf397d301ad441eb3c04e628.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "Achievement_14130044",
+      "defaultvalue": 0,
+      "displayName": "クックスターインフルエンサー",
+      "hidden": 0,
+      "description": "クックスターでダイヤモンドランクになる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/77d2c7a5dc4aa75aca5994091ac4126eb6a11e6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/af3f45cfb4949ab108fbbd3575b68c29efc74cd9.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "Achievement_14130045",
+      "defaultvalue": 0,
+      "displayName": "匠の炎",
+      "hidden": 0,
+      "description": "バンチョ寿司で新しい料理を30種研究した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/ec49d688646a90960a372b2b8425b1924a59780b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/1d944fe7dedb0ef01832a131c354b566e96b6bff.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "Achievement_14130046",
+      "defaultvalue": 0,
+      "displayName": "経営者",
+      "hidden": 0,
+      "description": "バンチョ寿司の支店を開く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/16cf3ebdaf27e81b8866427f2667997d75255833.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/2a60cbd012d5929a636838b8192cdc4be0e0006c.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "Achievement_14230001",
+      "defaultvalue": 0,
+      "displayName": "ウェルカム・トゥ・ザ・ジャングル",
+      "hidden": 0,
+      "description": "ウタラ村に到着した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/93d062eb6a51cd874d942915e94b22ee242bcdcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/a36ea86f57320dcadad848508f2dbc84a5d21c68.jpg",
+      "percent": "57.5"
+    },
+    {
+      "name": "Achievement_14230003",
+      "defaultvalue": 0,
+      "displayName": "ジャングルの守護者",
+      "hidden": 0,
+      "description": "In The Jungle DLCのエンディングを見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/97c3d8894304422ab4631578ee7375c58623391a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/9a7378f9c119ef64b79332d62ac66fcbc5e99366.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "Achievement_14230004",
+      "defaultvalue": 0,
+      "displayName": "ビートルバトラー",
+      "hidden": 0,
+      "description": "ビートルバトルで3回勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/ff2ccaffca9d82255a5ce4acd5b2f5c005f75c25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/4a5f7a40a8ff58eeebbf474b151d842ea8c55c27.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "Achievement_14230005",
+      "defaultvalue": 0,
+      "displayName": "カブトムシの王",
+      "hidden": 0,
+      "description": "巨大昆虫を2匹捕まえた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/9f651f50c8cf728c22c8012adac2031bf961602e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/1005d4789c842aae80f091f19d64b1ad6d94d50f.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "Achievement_14230006",
+      "defaultvalue": 0,
+      "displayName": "名射手",
+      "hidden": 0,
+      "description": "射撃場の全等級でSランクを達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/bbbe277e46ed88cb934ad219b3d34c1d29595dc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/2c5d0b930d2bba57e57bf09f7dff4a2820fda075.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "Achievement_14230007",
+      "defaultvalue": 0,
+      "displayName": "ジャングルの人気店",
+      "hidden": 0,
+      "description": "バンチョグリルで最高等級を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/9fc09cc5c5204b309eb07950bbe2b1c30689dc76.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/c44dea5bb3452a433ab01ad8aeaeb47cfcad1b22.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "Achievement_14230008",
+      "defaultvalue": 0,
+      "displayName": "村の友達",
+      "hidden": 0,
+      "description": "ウタラ村の住民5人と親しくなった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/98647f32e9af840b1d8ea5ab78f266daa294dbff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/2338271da7dadad9a33f7ae090ca64d846f21b91.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "Achievement_14230009",
+      "defaultvalue": 0,
+      "displayName": "環境保護",
+      "hidden": 0,
+      "description": "ウタラ湖を浄化した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/891a973a391f7da600dd0475a124d6bf66897c4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/f7a6c45750714fa2a08d4ef6f787995907111901.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "Achievement_14230010",
+      "defaultvalue": 0,
+      "displayName": "採集の達人",
+      "hidden": 0,
+      "description": "陸の材料を100回採集した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/10a585091501ee8e9d14b445642a7db9720f6e9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/281de077dd2d3bb82f414cbe8724151a6ace1729.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "Achievement_14230011",
+      "defaultvalue": 0,
+      "displayName": "デイヴ・ザ・考古学者",
+      "hidden": 0,
+      "description": "ユニホーナスの化石を完璧に復元した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/d2a7aed3d4c1421a5ddaeaa3a570a0ffaad4fb29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/c01c1b507027b7b4c7fceecfc2c3de3e350e866a.jpg",
+      "percent": "28.5"
+    },
+    {
+      "name": "Achievement_14230012",
+      "defaultvalue": 0,
+      "displayName": "ラフレシア",
+      "hidden": 0,
+      "description": "マリンカブルームで花を咲かせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/7db520e6b9e11b0f6c20116f8873b49f69ab0fd1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/1000da8cc78c1cc9a27f9a31df814141e19b4bd8.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "Achievement_14230013",
+      "defaultvalue": 0,
+      "displayName": "ジャングルガンのパワー",
+      "hidden": 0,
+      "description": "ジャングルガンの1タイプを最大まで改造した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/407b6eda4a8e0fa2e234bb2d1b543e97d8b8bdaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/b7c2db215182f6a99c7a832607a9e9ba0a5c02e4.jpg",
+      "percent": "28.9"
+    },
+    {
+      "name": "Achievement_14230014",
+      "defaultvalue": 0,
+      "displayName": "湖の暴君",
+      "hidden": 0,
+      "description": "巨大ワニのスーロンを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/2a29b01872327655d052982aafee8a9a3b80dbc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1868140/5d593d1dc195c6e561dcab8cad06473a41d4c148.jpg",
+      "percent": "34.6"
+    }
+  ]
+}

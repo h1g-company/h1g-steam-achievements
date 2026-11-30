@@ -1,0 +1,421 @@
+{
+  "appid": 2701660,
+  "wiki": "dq3_hd",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "ロトの勇者",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/3a09b8be2704d57e067ebfb64976638e24027324.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "いざ冒険の旅へ",
+      "hidden": 0,
+      "description": "フィールドに出た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/c70719acac33500bcd736b30a4dde3b0b259bdf8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "92.6"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "果てしなく広き世界",
+      "hidden": 0,
+      "description": "いざないのほこらから旅立った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/a9b2dbcf032338b9a009a8be654a6725586bbfc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "82.7"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "ゆるしてくれよ！ な！ な！",
+      "hidden": 0,
+      "description": "カンダタを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/cc22697d3688a82f0bad88c4de1add21f4165a00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "75.6"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "カギを狙う悪魔",
+      "hidden": 0,
+      "description": "ナイルのあくまを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/edbfa11e5b39678aa359ecb1aff70e62013a41fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "70.0"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "あばよ！",
+      "hidden": 0,
+      "description": "もう一度カンダタを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/7e354d7ba0f5f0f285958e4ee27471acdd30b958.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "66.4"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "そなたに　船を　あたえよう！",
+      "hidden": 0,
+      "description": "船を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/8e1909ecdf48b145b9c80b7283b41827a5ad5733.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "65.7"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "人喰らいの真実",
+      "hidden": 0,
+      "description": "やまたのおろちを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/f048c49dd2802f5597713ab64ab5ad068bada577.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "60.9"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "へその奥の戦い",
+      "hidden": 0,
+      "description": "ウォーロックを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/0ad1cb09f6feb5d705ea35313080a8a014a92804.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "59.7"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "幸福な亡者の楽園",
+      "hidden": 0,
+      "description": "よみのばんにんを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/5f7c9f17e5cdc54e460dc4dfd1cd9b08c61e37f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "59.8"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "真実を映す鏡",
+      "hidden": 0,
+      "description": "ボストロールを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/6eccdf39b6c08ced11a9700a603ae7199db727c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "58.9"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "火山の因縁",
+      "hidden": 0,
+      "description": "レヴナントを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/32118f52f15ef9f24c531148aed79bf1813eb866.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "57.2"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "ときはきたれり",
+      "hidden": 0,
+      "description": "ラーミアが復活した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/066535dfacbeb77b0dd48a881075701991940d14.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "56.4"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "魔王討伐",
+      "hidden": 0,
+      "description": "バラモスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/6ec6f032d4b94fc923b8ebc234fb49fc4490a064.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "54.3"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "アレフガルドの地",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/96620b28e82fa0731afc9a595b0c5880b98470bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "53.7"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "大地を創った者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/de98ad5a43ae6c8ed17dc9b348dff29ac607d13f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "魔の島へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/f5a59484854164ec670d83baf31eb83aa0a5e00d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "そして　伝説が　はじまった……！",
+      "hidden": 0,
+      "description": "エンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/dc714e3d8dc9416f1368f629bffd74e4836a23cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "魔物ハンター",
+      "hidden": 0,
+      "description": "討伐モンスターリストを全て埋めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/a1b5107d722ef97ddaaa9f1efbb673f36f929098.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "アイテムコレクター",
+      "hidden": 0,
+      "description": "アイテムを250種見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/5bc71e453d5a3d2a4c1a9250e84f5f69b1282bbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "36.3"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "呪文特技マスター",
+      "hidden": 0,
+      "description": "すべての呪文・特技を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/0d203d1f58ad806e8134f51f957504eb255e1e83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "さあ　受け取るがよい",
+      "hidden": 0,
+      "description": "金のメダルを手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/327521d8083de91dbfff6c7e916d98e49728d443.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "では……　さらばじゃ！！",
+      "hidden": 0,
+      "description": "しんりゅうの願い事をすべてかなえた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/76be3c75cab7e82d340a92270e91adb37dd4534e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "モンスターマスター",
+      "hidden": 0,
+      "description": "魔性の消えたモンスターをすべて保護した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/165e480eb5b4f3b77848cfeac9d13ea1ea4b8c85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "メダルコレクター",
+      "hidden": 0,
+      "description": "メダルおじさんから景品をすべて貰った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/b45c25c6486c46a3a664948a8af60f936bae3813.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "バトルロードチャンピオン",
+      "hidden": 0,
+      "description": "バトルロードSSSランクを制覇した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/8a08eb6ef53fd2d34703b27d75d9ebbbf065de99.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "バトルマスター",
+      "hidden": 0,
+      "description": "戦闘勝利回数が1000回になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/6628a18890fc1c13f82d19fce33838d9f840d65f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "キラキラハンター",
+      "hidden": 0,
+      "description": "フィールドのキラキラを100個回収した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/835fbb20545b27056d25028a656b04fd14df483d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "52.2"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "集めたゴールドの累計が100,000ゴールドを超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/1c89ab2f55092e6c787ff30106fd4ef5ad2a7aaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "59.6"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "宝箱ハンター",
+      "hidden": 0,
+      "description": "宝箱を100個あけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/f9c5ce001c183df4ef293221f78bd916ddb5da3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "メタル狩りの道",
+      "hidden": 0,
+      "description": "初めてメタルスライムかはぐれメタルを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/8c5cb2da3dced7a21a54d38c29b9396c4f910f30.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "65.1"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "転職ビギナー",
+      "hidden": 0,
+      "description": "初めて転職した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/4c895e64ea807bfe4bb0e056b023d18089410a01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "63.1"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "あーあ　よく寝た",
+      "hidden": 0,
+      "description": "ノアニールの呪いを解いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/3c5f8f904f4cf20d2b7f6bfe26a9c5802e549366.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "64.4"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "最高のカブト",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/cc0329a694c4ec72ba773b606871e132e6c5a04b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "伝説の剣",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/956ea83717b8c5c32430c604c3cc0d593dc5b73a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "43.8"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "おお！　わたしの　ともだち！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/1a12fc20a4d3a44e2ec055bf3f95026595dfe893.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "お前　好きだなあ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/277de480a4b4081ff70679296d015cd57cb003e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "神に選ばれしもの",
+      "hidden": 0,
+      "description": "けんじゃに転職した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/9ebca553362aa0c592d60db521f12b9c7db2294a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "58.3"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "酒場での出会い",
+      "hidden": 0,
+      "description": "初めてパーティに仲間を加えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/54d03554bf5819bac46f6324203eaba04e2f2628.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "93.1"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "がんばって　この国を　おさめてくれよ",
+      "hidden": 0,
+      "description": "ロマリア王から王位を譲られた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/1689340c92a771a959f3e1a6bbb14202a3067926.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "しんでしまうとは　なさけない！",
+      "hidden": 0,
+      "description": "初めて教会で復活した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/354d98844d9459e400e8e45e1872781009f9653d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "ピラミッドの秘宝",
+      "hidden": 0,
+      "description": "おうごんのつめをピラミッドの地下から持ち出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/7b8852fe26b860175481f702daf8d15d031e2b11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701660/fa206ed3a86ce97611c80d30a3f4218fb5488c1a.jpg",
+      "percent": "39.0"
+    }
+  ]
+}

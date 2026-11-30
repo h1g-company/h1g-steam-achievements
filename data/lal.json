@@ -1,0 +1,467 @@
+{
+  "appid": 2014380,
+  "wiki": "lal",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "id.achievement.ach000",
+      "defaultvalue": 0,
+      "displayName": "LIVE A LIVE",
+      "hidden": 0,
+      "description": "全ての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/e05ba6bb2d360d96dce82e8ca955aaf9194622eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/1b47f9b3353cfbcb2ea62b9d75f79f1af8dd59c1.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "id.achievement.ach001",
+      "defaultvalue": 0,
+      "displayName": "虚しき復讐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/bff26592fecd4b73923bb9552750e405a55a6f26.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/26a45eb6a19aac3705ac62e967e12dfcd1ea0ae5.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "id.achievement.ach002",
+      "defaultvalue": 0,
+      "displayName": "破滅する世界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/c74002209ba94adb333e4a14df9b5cb6dd3ae9f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/fadecd57a160eba4a7825d04127421852f90aa54.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "id.achievement.ach003",
+      "defaultvalue": 0,
+      "displayName": "無情の選択",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/343e03fb92df7345745593f1d61bcc8a78d8f0f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/49f6e5727fd7d4ad274713402ac1bf5261284c9d.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "id.achievement.ach004",
+      "defaultvalue": 0,
+      "displayName": "残された運命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/7b9ea0b2dc95d914b8751664a7147c5bbea1ee03.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/0874e6dc6172c8bfa63b22b5d356f7c8a01903e3.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "id.achievement.ach005",
+      "defaultvalue": 0,
+      "displayName": "それぞれの夜明け",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/43592349e0eec3bf44364d5824efa9b8bd915885.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/f0e684b803de889cb6ecc0eada7fc759c6ad9789.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "id.achievement.ach006",
+      "defaultvalue": 0,
+      "displayName": "陽気なヌシ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/9d54edb265757cb34c0eaa85d5d8166f3b78f3d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/0aa14fe0e978f7fbc50d5c940a5e92750875af71.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "id.achievement.ach007",
+      "defaultvalue": 0,
+      "displayName": "彷徨う古代神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/2372276fa458483ebb990fac5f03b3a698bbd3d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/f3781725d9046036188a49362a7ed6a222d666e2.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "id.achievement.ach008",
+      "defaultvalue": 0,
+      "displayName": "闇に住まう怪物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/abba3c3a0a51ed32cf3a146d4e38cc4ec3eec7aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/28cda3aae151e2c99a7e23f2d8eb1827bcd028f9.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "id.achievement.ach009",
+      "defaultvalue": 0,
+      "displayName": "死の予兆",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/fd0871fe5763a9d20dbb59182e2af08d1b7a4c86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/f5005d6006749ad1898809e6b36c160b88b95557.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "id.achievement.ach010",
+      "defaultvalue": 0,
+      "displayName": "異空間への誘い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/b53b437aa222f91d3287cd2cc5a854dcc7dba070.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/3c741e5ee65d7560de85be8ec028dfccce5c3ef9.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "id.achievement.ach011",
+      "defaultvalue": 0,
+      "displayName": "集う運命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/42e194d4a729c00dfc675e7c59509004fe972733.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/65e211df0f5d98fdfab7fdd5e2b7bf39bab381f6.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "id.achievement.ach012",
+      "defaultvalue": 0,
+      "displayName": "魔王山からの帰還",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/216ae22f54268634961459d881938f4c742890bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/ad99f359a22c2d892b9e3d36f81260d023028717.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "id.achievement.ach013",
+      "defaultvalue": 0,
+      "displayName": "合成の達人",
+      "hidden": 0,
+      "description": "原始編の合成屋でアイテムを10回合成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/47163e0572588bf942ee75f92a93ab2498f511ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/e9b90d5a4a0fc905656dd4cad4cd7e47c50db1b8.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "id.achievement.ach014",
+      "defaultvalue": 0,
+      "displayName": "鋭い眼",
+      "hidden": 0,
+      "description": "原始編の原人数当てクイズに正解した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/bd7bbbef53fdb045e16bd02a89b92d6beebb5af1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/b842e606c52486aa28efc563f459354d989f12f5.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "id.achievement.ach015",
+      "defaultvalue": 0,
+      "displayName": "キャプテンキューブ",
+      "hidden": 0,
+      "description": "SF編のキャプテンスクウェアで遊んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/e83d9d2679fdfb1a8fe69aa0c589266c1893d679.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/d07557b872ecb0cb2c860f47f77a17089aadf89c.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "id.achievement.ach016",
+      "defaultvalue": 0,
+      "displayName": "パスハッカー",
+      "hidden": 0,
+      "description": "SF編で初めてパワージャッキを使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/c96f0130ea993d340d0b972616a2a321c0d5171f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/8d1c72801865c1a547105d51343bb2c53d431b2f.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "id.achievement.ach017",
+      "defaultvalue": 0,
+      "displayName": "心に宿した奥技",
+      "hidden": 0,
+      "description": "功夫編で奥技を弟子に伝承した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/155ea66d6899c9d2d6b3fa0702e279cae1912298.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/3a3b8d836a30528813df964dad13cc343b11596b.jpg",
+      "percent": "38.8"
+    },
+    {
+      "name": "id.achievement.ach018",
+      "defaultvalue": 0,
+      "displayName": "悔いはなし",
+      "hidden": 0,
+      "description": "西部編でアニーに「アニーの日記」を渡した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/174dd2513754870506004a3b22896fe5a4f8736e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/02f40c531df1bcbaddeecf404f51e520a930c11d.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "id.achievement.ach019",
+      "defaultvalue": 0,
+      "displayName": "万全の態勢",
+      "hidden": 0,
+      "description": "西部編ですべての罠を仕掛けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/53c2b6478bc70bba9df113ea128d1a8d583a7641.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/f10be4871da36e50612408dcc9ece9e0817f5037.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "id.achievement.ach020",
+      "defaultvalue": 0,
+      "displayName": "負け知らず",
+      "hidden": 0,
+      "description": "現代編で6人の格闘家に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/215d50529e684b7dd19209a4890dc89db8e0dcc0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/61c85ac3b3ad2163a3187567cd1434dc5b38cc57.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "id.achievement.ach021",
+      "defaultvalue": 0,
+      "displayName": "世紀の大発明",
+      "hidden": 0,
+      "description": "近未来編で藤兵衛の発明で大成功を出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/8ae557f6cf63ff50f23dc3bfcccdb0ac871b53f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/9804b2995a43af92b0c5582c0eef16a4d3b32b55.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "id.achievement.ach022",
+      "defaultvalue": 0,
+      "displayName": "商売上手",
+      "hidden": 0,
+      "description": "近未来編のたい焼き屋でたい焼きを10000円で売った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/38377cea243e10ee074d93b0b9b52845f989318d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/862126f38ab949f6c2be6b0cc2f269d9da6eff25.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "id.achievement.ach023",
+      "defaultvalue": 0,
+      "displayName": "カラクリの仲間",
+      "hidden": 0,
+      "description": "幕末編で「カラクリ丸」を起動させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/bd678acf4e35ef0be33b5270ca9593086b829f24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/cbfcfd27ed6404c4020ef884ceac50d2f50eb1e6.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "id.achievement.ach024",
+      "defaultvalue": 0,
+      "displayName": "浪士と忍",
+      "hidden": 0,
+      "description": "幕末編で「囚われの男」を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/1a89d2146e9a56ab58483fcfb825918aa23ba670.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/d1ac06234b59b74c41c03970f3f7b45f496f9574.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "id.achievement.ach025",
+      "defaultvalue": 0,
+      "displayName": "本能の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/ec093566d3a30ebbd0fcb7cf44be590b758acb3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/ca72b45c194e6bd8d70bab32d65a00003b7ebf87.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "id.achievement.ach026",
+      "defaultvalue": 0,
+      "displayName": "知の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/39ea26a3fbe867355886e0d5b77eb4a38fa08b00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/03851ff42ddd74f3f981d93b078a73080757626f.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "id.achievement.ach027",
+      "defaultvalue": 0,
+      "displayName": "技の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/cd04320380b09343ea551a32f1c9d060bf459a79.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/efa443f6846a7b3ccb4938bf6f838e90298b6f7f.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "id.achievement.ach028",
+      "defaultvalue": 0,
+      "displayName": "時の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/ef203feef13e04bd36a955a442032e0d80a3c8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/9c1dcb8d2f0e02f8e879ad6e63799ca7acc2799c.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "id.achievement.ach029",
+      "defaultvalue": 0,
+      "displayName": "力の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/d8404aa407870f0e3fab05530277670d8e95b9a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/e1eb503e1af79d2b82fe0c16bd121c022124edc0.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "id.achievement.ach030",
+      "defaultvalue": 0,
+      "displayName": "心の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/d99b61af94f918b751a1fa281fc363de7469d096.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/d628cc8945f9415be8b0aba1143179e893a32640.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "id.achievement.ach031",
+      "defaultvalue": 0,
+      "displayName": "鍵の真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/9ae425d05feb664962300848338bcb2bfcfe8e45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/d4f21206c51e502c208949adc0650c90834a5257.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "id.achievement.ach032",
+      "defaultvalue": 0,
+      "displayName": "本能のままに",
+      "hidden": 0,
+      "description": "原始編のシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/860ad87384454ec724f31fe215cdd2bbe13fe0cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/03cbf9f4a70a09b9be29e5aab20eebb44eac30ab.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "id.achievement.ach033",
+      "defaultvalue": 0,
+      "displayName": "心を知るAI",
+      "hidden": 0,
+      "description": "SF編のシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/b3143fbd29b73e628c8026385048cd520928085a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/9716e24ffe166db4457d2af0c87d33b42e4c9d51.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "id.achievement.ach034",
+      "defaultvalue": 0,
+      "displayName": "受け継がれし技",
+      "hidden": 0,
+      "description": "功夫編のシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/c1b6972940a15ae72eb1ad509417e67928aa6c65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/cce6655dc631c4e20a13858f706f9d1416f0c7dd.jpg",
+      "percent": "38.6"
+    },
+    {
+      "name": "id.achievement.ach035",
+      "defaultvalue": 0,
+      "displayName": "鐘の鳴る時",
+      "hidden": 0,
+      "description": "西部編のシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/579f1762ae6721f0f6653b7a68e6960fb2f9d885.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/dd2c03f68bc28958c9620b597fdec18547251dc9.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "id.achievement.ach036",
+      "defaultvalue": 0,
+      "displayName": "最強への力",
+      "hidden": 0,
+      "description": "現代編のシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/8e3867658f307894268ada1b0ec346710229149e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/6e4d2c85b20b82bd03854fa25657f9045652f291.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "id.achievement.ach037",
+      "defaultvalue": 0,
+      "displayName": "心の叫び",
+      "hidden": 0,
+      "description": "近未来編のシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/6bdb862caa00016ffd8dcbed2d5cc0cd215c708e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/8633315d38307995df38b1aa14aaa902a3da3079.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "id.achievement.ach038",
+      "defaultvalue": 0,
+      "displayName": "夜明けの鍵",
+      "hidden": 0,
+      "description": "幕末編のシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/2ee04d38dbeba753a9f470966a036070e809cb89.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/bc589dc5352ccb8989678b2e6f08c8f4be2e4489.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "id.achievement.ach039",
+      "defaultvalue": 0,
+      "displayName": "憎しみの魔王オディオ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/0de68d50ffde7af6e3b9e859794ffede8ba56ff8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/86d9d9dd9acb8a9d9c0d1c86e6c63b27b75d3e0d.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "id.achievement.ach040",
+      "defaultvalue": 0,
+      "displayName": "生きる術",
+      "hidden": 0,
+      "description": "原始編で初めてニオイに触れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/9e10b583757e558fce8197895a2d9217aac7ef7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/d8fa54e8ee9bb2238632a2e62910a5d828fa1665.jpg",
+      "percent": "53.9"
+    },
+    {
+      "name": "id.achievement.ach041",
+      "defaultvalue": 0,
+      "displayName": "バリスタ体験",
+      "hidden": 0,
+      "description": "SF編で初めてコーヒーを淹れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/cf04c05dce4d5a0c90e8f60d1ebace7b49191ef0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/8d38e4c9d166942f5c50c41cba2a7f0cbefb00ce.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "id.achievement.ach042",
+      "defaultvalue": 0,
+      "displayName": "伝承の器",
+      "hidden": 0,
+      "description": "功夫編で弟子達に初めて修業をつけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/1f60a4654b463801103144ed23099e60ec48aac2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/4b0bd48335ef78d3b61eaf6f66d796d8521d41fe.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "id.achievement.ach043",
+      "defaultvalue": 0,
+      "displayName": "迎撃準備",
+      "hidden": 0,
+      "description": "西部編で罠を仕掛けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/051834c2c22c135382cf4d60782daff430fbf55e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/4fa055a7cc2aeb866b03a53fbbfa7b01cebe0430.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "id.achievement.ach044",
+      "defaultvalue": 0,
+      "displayName": "好敵手の技",
+      "hidden": 0,
+      "description": "現代編で相手の技を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/9b85b137013880cee59d6889b1cc6bd2c8db624a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/b37df550932aed827595f8807887ba15fede4092.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "id.achievement.ach045",
+      "defaultvalue": 0,
+      "displayName": "秘めた思い",
+      "hidden": 0,
+      "description": "近未来編で誰かの心を読んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/451f26263bb94f0f82581aad9f88a1e2b059effa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/f3dcfea27147819161e476a70f99a6fab0d37289.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "id.achievement.ach046",
+      "defaultvalue": 0,
+      "displayName": "忍びの道",
+      "hidden": 0,
+      "description": "幕末編で隠れ身の術を使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/e46db12226f8e70986301b8a8de6ea7558392345.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/a01604a817019e87a1a6fee187cf2d6e125b0bab.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "id.achievement.ach047",
+      "defaultvalue": 0,
+      "displayName": "打倒魔王！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/5b7c79337a9925e853a020ed9eafddeb5efd1a1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2014380/5e1e7eef5defe4b92854f7aa321adf549216633c.jpg",
+      "percent": "25.5"
+    }
+  ]
+}

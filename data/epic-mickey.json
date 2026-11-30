@@ -1,0 +1,397 @@
+{
+  "appid": 1522160,
+  "wiki": "epic-mickey",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Achievements.FullOfBeans",
+      "defaultvalue": 0,
+      "displayName": "元気いっぱい",
+      "hidden": 0,
+      "description": "最初の横スクロール・ステージをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/0ae60eaa634822baec1584d436990ea8d9d958f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "84.7"
+    },
+    {
+      "name": "Achievements.SmallWorld",
+      "defaultvalue": 0,
+      "displayName": "スモール・ワールド",
+      "hidden": 0,
+      "description": "マッド・クロックタワーをペイントまたは消す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/6428a3e719559f4db74c6044e4d2ed92a3b2a8bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "50.8"
+    },
+    {
+      "name": "Achievements.Hoarder",
+      "defaultvalue": 0,
+      "displayName": "コレクター",
+      "hidden": 0,
+      "description": "ミッキージャンク・マウンテンのプロジェクターを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/82077695f8feb7ab63213e1372f81f502e720ffe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "40.7"
+    },
+    {
+      "name": "Achievements.WorldOfTomorrow",
+      "defaultvalue": 0,
+      "displayName": "ワールド・オブ・トゥモロー",
+      "hidden": 0,
+      "description": "トゥモロー・シティーのプロジェクターを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/76d68d44ad24c0b288d00407db665e5ea16156cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "Achievements.SpinToWin",
+      "defaultvalue": 0,
+      "displayName": "回してみよう！",
+      "hidden": 0,
+      "description": "ピートトロニックをペイントまたは消す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/c99dbbd231526516a24362a9e1b39492601d3f22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "Achievements.OhTheClevernessOfMe",
+      "defaultvalue": 0,
+      "displayName": "自分のかしこさに驚いた！",
+      "hidden": 0,
+      "description": "ウェイスト・ランドの海賊のプロジェクターを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/afa81f7e2a3e9182fbc91209ff4ade05e441dcc2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "Achievements.TickTock",
+      "defaultvalue": 0,
+      "displayName": "チクタク",
+      "hidden": 0,
+      "description": "ロボット・フック船長をペイントまたは消す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/b4195260801f8a86ebcfceda5468ab763c708130.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "Achievements.ShowUsTheWayBack",
+      "defaultvalue": 0,
+      "displayName": "タマシイを目覚めさせる",
+      "hidden": 0,
+      "description": "ロンサム・マンションのプロジェクターを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/64e226d6b144fc20d4f24b45c8943cda519de4a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "Achievements.Caboom",
+      "defaultvalue": 0,
+      "displayName": "ドカーン！",
+      "hidden": 0,
+      "description": "マッド・ドクターの作戦を邪魔する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/f5389416c35b94102c9191258e88cd53bae56b36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "Achievements.Tentacular",
+      "defaultvalue": 0,
+      "displayName": "ショックしゅ",
+      "hidden": 0,
+      "description": "それぞれのハブを攻撃するブロットリングを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/fc78fc92da69489b1e683b39ae98a9fd329ac822.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "Achievements.ShadowOfTheBlot",
+      "defaultvalue": 0,
+      "displayName": "ブロットの影",
+      "hidden": 0,
+      "description": "ミッキージャンク・マウンテンの頂上でシャドー・ブロットを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/c8c98a1d8f4f6376b86cea85551f76f2bb5b1a23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "Achievements.HappyEndings",
+      "defaultvalue": 0,
+      "displayName": "ウェイスト・ランドからの脱出",
+      "hidden": 0,
+      "description": "ブロットの中から脱出して、ウェイスト・ランドを救う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/8dc08c586a5a835fb5239053034074ef1b5443c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "Achievements.MickanicallyGifted",
+      "defaultvalue": 0,
+      "displayName": "修理はおまかせ",
+      "hidden": 0,
+      "description": "グレムリン村地域の乗り物を3台修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/c700817a897ef32063d92bd3c1dfe691afa1c04a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "39.6"
+    },
+    {
+      "name": "Achievements.PhotoOp",
+      "defaultvalue": 0,
+      "displayName": "フォト・チャンス",
+      "hidden": 0,
+      "description": "フォト・モードを使ってお気に入りの一枚を保存する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/d468e88be0351cebe338be9edfddfda61e6be959.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "Achievements.Gawrsh",
+      "defaultvalue": 0,
+      "displayName": "オヒョ！ ",
+      "hidden": 0,
+      "description": "ロボット・グーフィーを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/30ce41bdc8c1f99e09b59de3e1eead1e1c194608.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "Achievements.OhGoodyGoody",
+      "defaultvalue": 0,
+      "displayName": "あら、よかったわ！",
+      "hidden": 0,
+      "description": "ロボット・デイジーを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/55b1531a8cfcefbb31ebab829bdf2838f67c7a4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "Achievements.AwPhooey",
+      "defaultvalue": 0,
+      "displayName": "グワッ！グワッ！",
+      "hidden": 0,
+      "description": "ロボット・ドナルドを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/371f945957e3710db60c2df62d3410fe140586d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "Achievements.HeavyHitter",
+      "defaultvalue": 0,
+      "displayName": "ヘビー・ヒッター",
+      "hidden": 0,
+      "description": "重り・スケッチをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/879d5f840fe668ed96fbdd442493b01612339ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "Achievements.CartoonChaos",
+      "defaultvalue": 0,
+      "displayName": "カートゥーン・カオス",
+      "hidden": 0,
+      "description": "テレビ・スケッチをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/56db1f5955207bfbdecaa0cc8a0e7c5bbdcf83a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "Achievements.TimeIsAnIllusion",
+      "defaultvalue": 0,
+      "displayName": "時間は錯覚",
+      "hidden": 0,
+      "description": "ウォッチ・スケッチをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/4a8a35fac271c6d7c10e81a32ddee773f4c0a217.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "Achievements.SuitUp",
+      "defaultvalue": 0,
+      "displayName": "お着換え！",
+      "hidden": 0,
+      "description": "初めてコスチュームを着る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/8b5594cda6acd6f6e1c213b4403142a0e7b9e31a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "Achievements.StreetCleaner",
+      "defaultvalue": 0,
+      "displayName": "街のせいそう",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/c857c553fb57e5b446dc85320fa73b69d389c9ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "Achievements.DialTone",
+      "defaultvalue": 0,
+      "displayName": "発信音",
+      "hidden": 0,
+      "description": "電話で3回間違い電話をかける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/8ae684f45773cc7fe29ab67cb4c69b819e45b8d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "Achievements.Eraser",
+      "defaultvalue": 0,
+      "displayName": "イレーサー",
+      "hidden": 0,
+      "description": "敵を50体消す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/76f890736b1193f1ecaf305533a96a36b5a54ad4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "Achievements.Painter",
+      "defaultvalue": 0,
+      "displayName": "ペインター",
+      "hidden": 0,
+      "description": "敵を50体ペイントする（仲間にする）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/91b93cb04a68ff4622e891263ce9152c60421aaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "Achievements.MickeyUncaged",
+      "defaultvalue": 0,
+      "displayName": "ミッキーの脱出劇",
+      "hidden": 0,
+      "description": "捕らえられたグレムリンを12体救出する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/34cb2ab51a2eec032be85f3bed374b63c2f48937.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "Achievements.Gilded",
+      "defaultvalue": 0,
+      "displayName": "ギルダと対戦",
+      "hidden": 0,
+      "description": "ギルダのベストタイムをすべてのレースで更新する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/35fcee8e6a30053cf3089bf580eb2b5803ced1f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "Achievements.ItsOverOneThousand",
+      "defaultvalue": 0,
+      "displayName": "1000以上だ！！！",
+      "hidden": 0,
+      "description": "Ｅチケットを1001枚集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/ea46e697e4e89d77f1aec8f535e377199d708506.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "53.7"
+    },
+    {
+      "name": "Achievements.RageRoom",
+      "defaultvalue": 0,
+      "displayName": "こわれもの",
+      "hidden": 0,
+      "description": "オブジェクトを100個壊す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/111c3f28a2b5ba05de541dda05db7bfd7026ba12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "71.3"
+    },
+    {
+      "name": "Achievements.BattleReady",
+      "defaultvalue": 0,
+      "displayName": "バトルの準備",
+      "hidden": 0,
+      "description": "ミッキーのハートを最高までアップグレードする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/401fc936eaa087e1db779dec3c71b85fd6d2ed35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "Achievements.ClumsyLifeguard",
+      "defaultvalue": 0,
+      "displayName": "おっちょこちょいなライフガード",
+      "hidden": 0,
+      "description": "イレーサーの中へ敵を10体落とす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/923cd761a7daeae22177165525bdeb2558757c80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "Achievements.SquareEyes",
+      "defaultvalue": 0,
+      "displayName": "四角い目",
+      "hidden": 0,
+      "description": "テレビ・スケッチを使って同時に5体のブロットリングの注意をひく",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/0394776e56e3ab2eb59b1833fe31e258898498e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "Achievements.Moviegoer",
+      "defaultvalue": 0,
+      "displayName": "映画マニア",
+      "hidden": 0,
+      "description": "フィルムを36個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/17ad61b0063ad21836324a4c7ea9875bd9941b6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "Achievements.FaultyMachinery",
+      "defaultvalue": 0,
+      "displayName": "故障した機械",
+      "hidden": 0,
+      "description": "全種類のビートルワークスを一度倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/ab586619da41b57c3e97d4c04dfcb565aab69250.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "Achievements.FeistyFriends",
+      "defaultvalue": 0,
+      "displayName": "元気な仲間",
+      "hidden": 0,
+      "description": "5体のブロットリングが同時にペイントされた状態にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/f517cdb89f2a0710e31adfa9403f5e8be65f30f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "56.1"
+    },
+    {
+      "name": "Achievements.GetOffMe",
+      "defaultvalue": 0,
+      "displayName": "離れて！",
+      "hidden": 0,
+      "description": "スピンアタックで敵を3体ノックバックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/867d0a499001e6841b70b24e557b343636ccc23d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "Achievements.GetAll",
+      "defaultvalue": 0,
+      "displayName": "マウスタスティック",
+      "hidden": 0,
+      "description": "すべての実績を解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/ac7d1bf7e42389748aa5e286957c989e57943225.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "Achievements.EpicJourney",
+      "defaultvalue": 0,
+      "displayName": "エピックな冒険",
+      "hidden": 0,
+      "description": "ペイントを使ってすべてのボスを倒し、すべてのロボットを修理する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/4e9ba286b7d56a4a4110182cd317126f5da6c432.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "Achievements.OutOfMyWay",
+      "defaultvalue": 0,
+      "displayName": "そこをどいて",
+      "hidden": 0,
+      "description": "イレーサーを使ってすべてのボスを倒し、すべてのロボットを解体された状態で放置する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/d7db898e28c34b142e24740772fd128a053172a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1522160/81c420329e84b6547b893eed61fdbbe97c614c48.jpg",
+      "percent": "3.4"
+    }
+  ]
+}

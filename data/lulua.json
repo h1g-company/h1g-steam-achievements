@@ -1,0 +1,508 @@
+{
+  "appid": 1045620,
+  "wiki": "lulua",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PLT_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "ルルアのアトリエ",
+      "hidden": 0,
+      "description": "すべてのトロフィーを取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/7e00e0a0776d68ee9e3fde14032c147f04e16379.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "EVENT_001",
+      "defaultvalue": 0,
+      "displayName": "初めての解読",
+      "hidden": 0,
+      "description": "初めて解読した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "69.0"
+    },
+    {
+      "name": "EVENT_002",
+      "defaultvalue": 0,
+      "displayName": "アルケミリドル",
+      "hidden": 0,
+      "description": "本の名前がアルケミリドルだと知った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "64.3"
+    },
+    {
+      "name": "EVENT_003",
+      "defaultvalue": 0,
+      "displayName": "目指せアーランド！",
+      "hidden": 0,
+      "description": "アーキュリスから旅立った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "62.5"
+    },
+    {
+      "name": "EVENT_004",
+      "defaultvalue": 0,
+      "displayName": "嵐を呼ぶ鳥",
+      "hidden": 0,
+      "description": "ヴィントシュトーネと出会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "EVENT_005",
+      "defaultvalue": 0,
+      "displayName": "思い出の錬金術",
+      "hidden": 0,
+      "description": "ロロナ、トトリ、メルルの思い出のアイテムを調合した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "EVENT_006",
+      "defaultvalue": 0,
+      "displayName": "頑張って調合！",
+      "hidden": 0,
+      "description": "初めて調合した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "80.4"
+    },
+    {
+      "name": "EVENT_007",
+      "defaultvalue": 0,
+      "displayName": "手品師と団長",
+      "hidden": 0,
+      "description": "謎の手品師と警備団団長に出会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "55.5"
+    },
+    {
+      "name": "EVENT_008",
+      "defaultvalue": 0,
+      "displayName": "青影と黒閃",
+      "hidden": 0,
+      "description": "トトリとステルクに助けてもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "EVENT_009",
+      "defaultvalue": 0,
+      "displayName": "新しい看板と",
+      "hidden": 0,
+      "description": "ルルアのアトリエが開店した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "52.6"
+    },
+    {
+      "name": "EVENT_010",
+      "defaultvalue": 0,
+      "displayName": "みんなでパーティー",
+      "hidden": 0,
+      "description": "みんなでパーティーをした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "42.3"
+    },
+    {
+      "name": "EVENT_011",
+      "defaultvalue": 0,
+      "displayName": "ＶＳぬし！！",
+      "hidden": 0,
+      "description": "海のぬしと戦った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "EVENT_012",
+      "defaultvalue": 0,
+      "displayName": "権限の移譲",
+      "hidden": 0,
+      "description": "スティアへの権限移譲に立ち会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "EVENT_013",
+      "defaultvalue": 0,
+      "displayName": "ふたりのルルア",
+      "hidden": 0,
+      "description": "別世界のルルアと出会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "EVENT_014",
+      "defaultvalue": 0,
+      "displayName": "バカンスへ行こう",
+      "hidden": 0,
+      "description": "みんなとバカンスを楽しんだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/c8ad524daf68fa435be5676d3f69559137cae4f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "EVENT_015",
+      "defaultvalue": 0,
+      "displayName": "最高のカレーを君に",
+      "hidden": 0,
+      "description": "育児院のみんなにカレーを作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "EVENT_016",
+      "defaultvalue": 0,
+      "displayName": "夜に悪魔は舞う",
+      "hidden": 0,
+      "description": "魔晶石を破壊した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "EVENT_017",
+      "defaultvalue": 0,
+      "displayName": "最強の決戦",
+      "hidden": 0,
+      "description": "オーレルに最強の剣を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "EVENT_018",
+      "defaultvalue": 0,
+      "displayName": "禁酒の誓い",
+      "hidden": 0,
+      "description": "酔ったピアニャに絡まれた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "EVENT_019",
+      "defaultvalue": 0,
+      "displayName": "海の守りを",
+      "hidden": 0,
+      "description": "海の安全祈願を目撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d717ca3aa49efd318bf9314425671ffff5b9ff1c.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "EVENT_020",
+      "defaultvalue": 0,
+      "displayName": "お母さんの味",
+      "hidden": 0,
+      "description": "ロロナのレシピノートをもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "36.3"
+    },
+    {
+      "name": "EVENT_021",
+      "defaultvalue": 0,
+      "displayName": "共に並び立って",
+      "hidden": 0,
+      "description": "ロロナとステルクが仲直りした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "EVENT_022",
+      "defaultvalue": 0,
+      "displayName": "子供と鎧と",
+      "hidden": 0,
+      "description": "黒鉄のベノンと共に子供たちを助けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "EVENT_023",
+      "defaultvalue": 0,
+      "displayName": "エーファと共に",
+      "hidden": 0,
+      "description": "エーファエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d717ca3aa49efd318bf9314425671ffff5b9ff1c.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "EVENT_024",
+      "defaultvalue": 0,
+      "displayName": "フィクスと旅の手品師",
+      "hidden": 0,
+      "description": "フィクスエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "EVENT_025",
+      "defaultvalue": 0,
+      "displayName": "オーレルと最強を求めて",
+      "hidden": 0,
+      "description": "オーレルエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "EVENT_026",
+      "defaultvalue": 0,
+      "displayName": "ピアニャと錬金術教室",
+      "hidden": 0,
+      "description": "ピアニャエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "EVENT_027",
+      "defaultvalue": 0,
+      "displayName": "ニコと新航路開拓船団",
+      "hidden": 0,
+      "description": "ニコエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "EVENT_028",
+      "defaultvalue": 0,
+      "displayName": "旅立ちの時",
+      "hidden": 0,
+      "description": "ロロナ＆ステルクエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "EVENT_029",
+      "defaultvalue": 0,
+      "displayName": "錬金術カレー開店！",
+      "hidden": 0,
+      "description": "カレーエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "EVENT_030",
+      "defaultvalue": 0,
+      "displayName": "忙しい日々",
+      "hidden": 0,
+      "description": "ノーマルエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "EVENT_031",
+      "defaultvalue": 0,
+      "displayName": "彼女の選択",
+      "hidden": 0,
+      "description": "トゥルーエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/260afa012b2301652ec92ff4197db8f4182ed7af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d717ca3aa49efd318bf9314425671ffff5b9ff1c.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "SYSTEM_001",
+      "defaultvalue": 0,
+      "displayName": "最強への道",
+      "hidden": 0,
+      "description": "戦闘レベルが最大に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/c8ad524daf68fa435be5676d3f69559137cae4f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "SYSTEM_002",
+      "defaultvalue": 0,
+      "displayName": "錬金術の極みへ",
+      "hidden": 0,
+      "description": "錬金術レベルが最大に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/c8ad524daf68fa435be5676d3f69559137cae4f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "SYSTEM_003",
+      "defaultvalue": 0,
+      "displayName": "解読完了！",
+      "hidden": 0,
+      "description": "アルケミリドルの白紙の章までをすべて解読した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/c8ad524daf68fa435be5676d3f69559137cae4f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "SYSTEM_004",
+      "defaultvalue": 0,
+      "displayName": "秘められたレシピ",
+      "hidden": 0,
+      "description": "アルケミリドルの隠されたページをすべて解読した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "SYSTEM_005",
+      "defaultvalue": 0,
+      "displayName": "大陸を股に掛ける少女",
+      "hidden": 0,
+      "description": "すべての採取地の踏破率を１００％にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/c8ad524daf68fa435be5676d3f69559137cae4f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "SYSTEM_006",
+      "defaultvalue": 0,
+      "displayName": "さらなる高みへ",
+      "hidden": 0,
+      "description": "品質５００以上のアイテム調合に成功した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/04c22e9619a4661c54be1cc85bd3f316d4d818de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "SYSTEM_007",
+      "defaultvalue": 0,
+      "displayName": "漢の魂を受け継ぐ者",
+      "hidden": 0,
+      "description": "剛力好漢シンボルを調合した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "SYSTEM_008",
+      "defaultvalue": 0,
+      "displayName": "これがわたしの必殺技！",
+      "hidden": 0,
+      "description": "すべての必殺技を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "SYSTEM_009",
+      "defaultvalue": 0,
+      "displayName": "絆を力に",
+      "hidden": 0,
+      "description": "すべてのプライマルアーツを発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "SYSTEM_010",
+      "defaultvalue": 0,
+      "displayName": "憧れを超えて",
+      "hidden": 0,
+      "description": "すべてのレシピを調合した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/260afa012b2301652ec92ff4197db8f4182ed7af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "BATTLE_001",
+      "defaultvalue": 0,
+      "displayName": "ルルアの答え",
+      "hidden": 0,
+      "description": "ヴィントシュトーネを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "BATTLE_002",
+      "defaultvalue": 0,
+      "displayName": "スティアを救った",
+      "hidden": 0,
+      "description": "ＧＸ３＿ＦＳを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "BATTLE_003",
+      "defaultvalue": 0,
+      "displayName": "並行世界を救った",
+      "hidden": 0,
+      "description": "ＧＸ３＿ＦＳ２を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/c8ad524daf68fa435be5676d3f69559137cae4f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "BATTLE_004",
+      "defaultvalue": 0,
+      "displayName": "大空に自由を",
+      "hidden": 0,
+      "description": "大空の支配者エドラを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "BATTLE_005",
+      "defaultvalue": 0,
+      "displayName": "絶空の脅威",
+      "hidden": 0,
+      "description": "絶空の王アデラーダを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "BATTLE_006",
+      "defaultvalue": 0,
+      "displayName": "悠久の時を超えし王",
+      "hidden": 0,
+      "description": "古の竜王を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "BATTLE_007",
+      "defaultvalue": 0,
+      "displayName": "消えた覇王の真実",
+      "hidden": 0,
+      "description": "忘れ去られし覇王を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "BATTLE_009",
+      "defaultvalue": 0,
+      "displayName": "強き者の証明",
+      "hidden": 0,
+      "description": "マシーナオブゴッドを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/260afa012b2301652ec92ff4197db8f4182ed7af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
+      "percent": "37.4"
+    }
+  ]
+}

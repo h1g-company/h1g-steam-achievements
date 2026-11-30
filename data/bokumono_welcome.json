@@ -1,0 +1,348 @@
+{
+  "appid": 2111170,
+  "wiki": "bokumono_welcome",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "E_ACHIEVE_INDEX_001",
+      "defaultvalue": 0,
+      "displayName": "はじまりの章がはじまる",
+      "hidden": 0,
+      "description": "はじまりの章がはじまり、「はじめましてのコロボックル」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/f911d82cdc0f6d073b51b4f9364125c30b2d47e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/54a412d48e2eb2480268454177f562c37fd85dd4.jpg",
+      "percent": "78.1"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_002",
+      "defaultvalue": 0,
+      "displayName": "たんじょうの章がはじまる",
+      "hidden": 0,
+      "description": "たんじょうの章がはじまり、「よちよち家族」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/419da1be6354dd9a75c1c42d665eb222fa650bdb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/896eff304892efa45372f3fe5ae8d0304b78a67d.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_003",
+      "defaultvalue": 0,
+      "displayName": "めぐみの章がはじまる",
+      "hidden": 0,
+      "description": "めぐみの章がはじまり、「てくてく家族」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/b0b80716bf36118949a19ff353b3c46e1962c3bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/0d9b8d31f175478a1c2e5b9dcde35f5e0a5ab037.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_004",
+      "defaultvalue": 0,
+      "displayName": "たわむれの章がはじまる",
+      "hidden": 0,
+      "description": "たわむれの章がはじまり、「はらんばんじょー家族」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/d41529b99a5ac12ce67c294c12c1d788b915bced.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/93067da188f7e151ddd9432bf4a37630784799a8.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_005",
+      "defaultvalue": 0,
+      "displayName": "たびだちの章がはじまる",
+      "hidden": 0,
+      "description": "たびだちの章がはじまり、「のほほん家族」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/b7d368a6f02de35f46fa6463357ef7e219f45d0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/fa31070ee970b49fa0cce7c1d15ab4a130e6de37.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_006",
+      "defaultvalue": 0,
+      "displayName": "たそがれの章がはじまる",
+      "hidden": 0,
+      "description": "たそがれの章がはじまり、「なかよし家族」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/2193e9f66d9bb70437a81ceaf9f6334d497a67cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/dcd114e002c9df24905680b6d9f59dac4775c9f3.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_007",
+      "defaultvalue": 0,
+      "displayName": "てんごくの章がはじまる",
+      "hidden": 0,
+      "description": "てんごくの章がはじまり、「ステキユートピア」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/338b216d27981a7c81d3822a2cf5992ac234d69a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/f2aa0dbe75effe3c612fcf896bc8a95206446f68.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_008",
+      "defaultvalue": 0,
+      "displayName": "はじめて動物か鳥の愛情度を最大にする",
+      "hidden": 0,
+      "description": "動物か鳥の愛情度をはじめて最大にし、「きらきらおめめ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/0b591af64c716c55e57b96e12fcda8d889aee605.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/34898b7de6396541fc9960e65216d806fd657179.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_009",
+      "defaultvalue": 0,
+      "displayName": "動物を合計8頭飼う",
+      "hidden": 0,
+      "description": "動物を合計8頭飼い、「ギュウギュウ広場」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/24b4d06e31352151a3d1e2cf346433da7387b696.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/6ca87ae83ae70a1d9df23d1e2e7fcb7248249e80.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_010",
+      "defaultvalue": 0,
+      "displayName": "鳥を合計8羽飼う",
+      "hidden": 0,
+      "description": "鳥を合計8羽飼い、「とりどりのゆとり」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/541a68afb56ff6f0809dbb63b44674e209899f84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/9ad1ef98a9644b65d9eea90a9f6d37b3d6f05b0e.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_011",
+      "defaultvalue": 0,
+      "displayName": "はじめて動物の子どもが生まれる",
+      "hidden": 0,
+      "description": "動物の子どもがはじめて生まれ、「ふわふわやわやわ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/5dd3b2ded69a6d907f622374254143194e25cf12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/c846a5323a9b85e51dd2119b8f581d7cb7f7a15e.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_012",
+      "defaultvalue": 0,
+      "displayName": "めずらしい作物を5種発見する",
+      "hidden": 0,
+      "description": "めずらしい作物を5種発見し、「へんてこヤサイ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/34fcc5b348369b1462c91ab7c39360f9bab52a78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/eadb7982bad2aa4d21cd43f6e51eb66f5e99a2bf.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_013",
+      "defaultvalue": 0,
+      "displayName": "めずらしい作物を20種発見する",
+      "hidden": 0,
+      "description": "めずらしい作物を20種発見し、「ヤサイなんでもはくぶつかん」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/d786389697c1c9d7c21881e18fb692dd3ae09b27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/d0cd8ad1e867c014a439eccc5eea83d034a769f9.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_014",
+      "defaultvalue": 0,
+      "displayName": "かわった作物を10種発見する",
+      "hidden": 0,
+      "description": "かわった作物を10種発見し、「ラッキーハカセ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/1f1fc7de658df7774b6d1c61b80d2850f418fb74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/fabeb19c0c86fec15955280630490d1cf0d45303.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_015",
+      "defaultvalue": 0,
+      "displayName": "かわった作物をすべて発見する",
+      "hidden": 0,
+      "description": "かわった作物をすべて発見し、「天才ハカセ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/918d46a256f0c189914304c081543f9d4474ee4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/ea40dddc504278823098d2ad9bbe356a26c31de7.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_016",
+      "defaultvalue": 0,
+      "displayName": "魚を5種手に入れる",
+      "hidden": 0,
+      "description": "魚を5種手に入れ、「おさかないっぱい」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/28cd8244026132ed24270510aeff5b8dd2b722b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/38fc34a1ba9bb2bf9283fc0fe4551e73f4dd44be.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_017",
+      "defaultvalue": 0,
+      "displayName": "魚を全種手に入れる",
+      "hidden": 0,
+      "description": "魚を全種手に入れ、「おさかなパラダイス」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/c4ef39ba22eb3cbdb4e4a34bd3fd3a2f279567d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/b46539215fd1cfa633fd961c84e58a723827c986.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_018",
+      "defaultvalue": 0,
+      "displayName": "金のオノを釣りあげる",
+      "hidden": 0,
+      "description": "金のオノを釣りあげ、「正直モノへのプレゼント」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/ce6b3f78218a2d55515f13e9e8af89a351e114f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/aa21a97d0758c2bcd415e035b57d48641ea4e48a.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_019",
+      "defaultvalue": 0,
+      "displayName": "伝説のツルギを釣りあげる",
+      "hidden": 0,
+      "description": "伝説のツルギを釣りあげ、「ツワモノのオーラ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/4f890d96b480505340f4125f4d7616917028feaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/ced2a74e30307ff19c73c3f998a531385c151a4b.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_020",
+      "defaultvalue": 0,
+      "displayName": "メッセージボトルを釣りあげる",
+      "hidden": 0,
+      "description": "メッセージボトルを釣りあげ、「ヒ・ミ・ツ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/ac6d739774b4e222ff2211d52ce265b831098327.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/b6cd29b9b927345da66c46057b213edcd4369e4b.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_021",
+      "defaultvalue": 0,
+      "displayName": "きんの発掘品を2種発掘する",
+      "hidden": 0,
+      "description": "きんの発掘品を2種発掘し、「お宝きらきら」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/619ff5291a8c225e0c5cb7d9b540a20689c2f0d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/528367b0d4aa4ea5e9cc8d35bd78f8a00179b3b8.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_022",
+      "defaultvalue": 0,
+      "displayName": "せきばんを5種発掘する",
+      "hidden": 0,
+      "description": "せきばんを5種発掘し、「むかしむかしのフルサトの味」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/c4ca1ed129a8c5cd53ffbc808933666d72c7b5f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/041201994fb59fb8963b701452774618c46f03a5.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_023",
+      "defaultvalue": 0,
+      "displayName": "料理を10種手に入れる",
+      "hidden": 0,
+      "description": "料理を10種手に入れ、「ほのかなニオイ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/a3b2887a7f7c1ae7a40697e9546b50372c064993.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/7add236bb2c968732beedc5d0f9af60eb939efdc.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_024",
+      "defaultvalue": 0,
+      "displayName": "料理を100種手に入れる",
+      "hidden": 0,
+      "description": "料理を100種手に入れ、「イブクロつかみマスター」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/77a930daf074bf2a060a63b7cbbb36dc92bea0a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/3620966853ced846865fc9cf3339ac9709afeefe.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_025",
+      "defaultvalue": 0,
+      "displayName": "おつかいを10回クリアする",
+      "hidden": 0,
+      "description": "おつかいを10回クリアし、「ヒーローみならい」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/d794457419ea2a05a89a60a63d6164a2eea47456.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/3e7237d8cb2f2a21f547bfc1d4b7efde1cb5f0e0.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_026",
+      "defaultvalue": 0,
+      "displayName": "おつかいを100回クリアする",
+      "hidden": 0,
+      "description": "おつかいを100回クリアし、「カリスマヒーロー」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/f2d676ff2cb26de6f252547c7a7f47a4fbc29e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/62a76ea641e7b4b8a53a4602e43f5f2b4dd5294b.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_027",
+      "defaultvalue": 0,
+      "displayName": "はじめてお墓みがきをする",
+      "hidden": 0,
+      "description": "墓磨きをはじめてプレイし、「かわいいてんとう虫」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/d9e7b1a2fd7a6f9ea1679d0e069ef760ff5a6343.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/0f33acec1fa6a44e14d2bf4bec27de61a8a017b3.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_028",
+      "defaultvalue": 0,
+      "displayName": "合計1万Gをかせぐ",
+      "hidden": 0,
+      "description": "合計1万Gをかせぎ、「ちいさなオサイフ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/7a254bf5fa5421cf2d26db89d3c8ef7fff72b59c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/a725c0bbc6bbd21fc8adef7643c1caa622f6922e.jpg",
+      "percent": "43.6"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_029",
+      "defaultvalue": 0,
+      "displayName": "合計10万Gをかせぐ",
+      "hidden": 0,
+      "description": "合計10万Gをかせぎ、「おおきなオサイフ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/ea69f6ae1580da9e567927085a268d82c4aa9c3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/f55b054cda4539d1230a28e513c67aaa8a2a07ac.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_030",
+      "defaultvalue": 0,
+      "displayName": "合計50万Gをかせぐ",
+      "hidden": 0,
+      "description": "合計50万Gをかせぎ、「オサイフぱんぱん」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/d98d1f134da50d6c2b89cc15b2ed4c140c7b3e61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/5fc73d8aab59b84bd7cfce0813e0823fe1880d3a.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_031",
+      "defaultvalue": 0,
+      "displayName": "牧場施設を10回建てる",
+      "hidden": 0,
+      "description": "牧場施設を10回建て、「スーパーハイパーウルトラ牧場」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/01bb855c9c0326215be99f4d72b96886a9eeb246.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/f32073b47663152cb3936929d5f0f502ed52f09d.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_032",
+      "defaultvalue": 0,
+      "displayName": "鏡を3回見る",
+      "hidden": 0,
+      "description": "鏡を3回見て、「おめかしコロボックル」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/1ccde77f551e37e5988c2f050f7f74558b6e814d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/a0db03c56680fc3aac4e96f54375ab6ec1c878fa.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_033",
+      "defaultvalue": 0,
+      "displayName": "レコードを7種手に入れる",
+      "hidden": 0,
+      "description": "レコードを7種手に入れ、「しっとりドーナッツ」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/56854ad5338327484e442c6306bd178359a5243a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/0eb1daa6ba7750cde7dc9965882723022d95cceb.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "E_ACHIEVE_INDEX_034",
+      "defaultvalue": 0,
+      "displayName": "女神の道具をすべて手に入れる",
+      "hidden": 0,
+      "description": "女神の道具をすべて手に入れ、「パンパカパーン！」のステキを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/76a822a75cf7f2172b0a2b4ec36155acac08b207.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2111170/3640c677be7b97c41f30e940a86a1847f0b39e0e.jpg",
+      "percent": "2.6"
+    }
+  ]
+}

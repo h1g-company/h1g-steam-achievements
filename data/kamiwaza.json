@@ -1,0 +1,458 @@
+{
+  "appid": 1924810,
+  "wiki": "kamiwaza",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "神業",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/19eab5fb3fb109c82b334de29fc72d23b111b532.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/9f5eb6c4efa79dda63a8c42dfb0f575ccbe2ad76.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "SUZUNA_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "静かな日々",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/fbdd813c6b20d7880c121f36a955b34a49842905.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/5122edab02c237abdfa75b4b2d05d308884c2a2c.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "BYAKUMON_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "表と裏の顔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/79159cd1b04ce3d44e46499dc6d92672cf2d25ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/d888cec2c61b327761c29f892091ab65fef1d5b3.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "AINOSUKE_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "墓前の面",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/634af9f51b28c9fca977179dfeb2390e92474a77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/925b33f5172c8abccf05b0dd1e4566e7cea09a04.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "SHIN_SUZUNA_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "盗みをもって善をなす",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/7bb785785b892ab0930fafdf08e1acbcb8ccbdf0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/a0a1b5b97f41533c6db216523d5ef1c6fc7feb0d.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "DEFEAT_ONATSU",
+      "defaultvalue": 0,
+      "displayName": "銀鴉衆 お夏",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/750a29851f7382bd8c64197b093aad8c1c32f994.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/ce0bc186c5d182a120ef24d1c29b425bffd79c2d.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "DEFEAT_KOMAJISHI",
+      "defaultvalue": 0,
+      "displayName": "銀鴉衆 狛獅子",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/0be965e8f8c32dab63aee844f8ec4e2f44eca15e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/bebc53ccd79020c0fda158818d32ba3996cc846a.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "DEFEAT_GINGITSUNE",
+      "defaultvalue": 0,
+      "displayName": "銀鴉衆 銀狐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/91614de6c47e030f98ef0b030d6703a56f7de950.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/0476093acae8ad3411412a9493ecaab5ad25f6d6.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "DEFEAT_OKASHIRA",
+      "defaultvalue": 0,
+      "displayName": "火付盗賊改役頭 天津",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/bc468b4d9680c06ddc18d2acf2ad4abf2295a903.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/421311b079f4f06a688fe69b2a61ce1ef64cb9af.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ENCOUNT_GOEMON",
+      "defaultvalue": 0,
+      "displayName": "伝説の大泥棒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/f6d50fc7ffda868833bda64062bba3b69baf40d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/9c628f8854e3d5143f5ba4e084df9384726e917e.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "SUZUNA_GET_BETTER",
+      "defaultvalue": 0,
+      "displayName": "元気な声",
+      "hidden": 0,
+      "description": "すずなの病を完治した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/a39f77932cd58e941f83b95efe45b0695c95d300.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/72a03cd2e2b60c5da5905ce896cf2dd5ac17560a.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "LEARN_STEAL_3",
+      "defaultvalue": 0,
+      "displayName": "盗み技の名人",
+      "hidden": 0,
+      "description": "おやっさんで盗み技を3つ習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/0bf7a326691d6d4dbe7336d20e66438001c9d623.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/b5aa2bb6fe6829a3da07bdb21096bac9dbbb635d.jpg",
+      "percent": "28.5"
+    },
+    {
+      "name": "LEARN_STEAL_ALL",
+      "defaultvalue": 0,
+      "displayName": "盗み技の達人",
+      "hidden": 0,
+      "description": "おやっさんで盗み技を全て習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/968750fa5ed85446773566888dca28d81f436eaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/2a78674c874cdc2c7e9eb2bad01c75379a7bd5ad.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "LEARN_HIDE_3",
+      "defaultvalue": 0,
+      "displayName": "隠れ技の名人",
+      "hidden": 0,
+      "description": "おやっさんで隠れ技を3つ習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/79a574187cfeca5dd11e6836fe95907c539bd490.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/af9d7fff1ddc132313a4320ed046fd6c6a3228bd.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "LEARN_HIDE_ALL",
+      "defaultvalue": 0,
+      "displayName": "隠れ技の達人",
+      "hidden": 0,
+      "description": "おやっさんで隠れ技を全て習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/8916c25001317bc3bcdc3157da162278b71c2bb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/5fdcd4f09f523a26c2148de19b35e8686d521761.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "GET_TOWEL_3",
+      "defaultvalue": 0,
+      "displayName": "手拭い探求 初級",
+      "hidden": 0,
+      "description": "新たな手拭いを3つ手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/2114570877a1a4354c9e4fa2f800efba221b5142.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/95504d4187a9921d4b56c4732be31ec315e50556.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "GET_TOWEL_8",
+      "defaultvalue": 0,
+      "displayName": "手拭い探求 上級",
+      "hidden": 0,
+      "description": "新たな手拭いを8つ手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/0021ee3d501e87222d303e9288fe1dc6d7995e1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/5989bcfeb05e2020e0bde057e10c489215f07533.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "GET_TOWEL_ALL",
+      "defaultvalue": 0,
+      "displayName": "手拭い探求 極み",
+      "hidden": 0,
+      "description": "全ての手拭いを手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/dc6dae9ef93998b398c45372fdfd6e27ca15e4e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/80ef07d67296eb032c9a18af997a473b6de67078.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "GET_FUROSHIKI_3",
+      "defaultvalue": 0,
+      "displayName": "風呂敷探求 初級",
+      "hidden": 0,
+      "description": "新たな風呂敷を3つ手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/45fc8930630ad457b10b51859c16764a062b3718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/03025d1304cd37dc1077a3c836e159a23fb46cac.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "GET_FUROSHIKI_8",
+      "defaultvalue": 0,
+      "displayName": "風呂敷探求 上級",
+      "hidden": 0,
+      "description": "新たな風呂敷を8つ手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/216156ccbf130900becc89866965bb44a5340071.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/bec22bf89e125d447a0a662414d41faeb12b63ee.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "GET_FUROSHIKI_ALL",
+      "defaultvalue": 0,
+      "displayName": "風呂敷探求 極み",
+      "hidden": 0,
+      "description": "全ての風呂敷を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/7da2ea7c4992f15007ac0f98c1c283ac4f015cd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/1e1917bb833e0ebe0bc784241c5e664509067878.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "NETA_FIRST",
+      "defaultvalue": 0,
+      "displayName": "駆出の盗人",
+      "hidden": 0,
+      "description": "初めてネタをこなした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/4dead07d1a743e067f53100183be92e6c38cb7cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/9e0b74db5fb736851250f77d5d8a5d8d9c53f048.jpg",
+      "percent": "53.9"
+    },
+    {
+      "name": "NETA_10",
+      "defaultvalue": 0,
+      "displayName": "出精の盗人",
+      "hidden": 0,
+      "description": "ネタを10回こなした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/0bfe74935115441895198e41a320320ad014c9e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/cc59f0d6fe63781a5c805fc8e1d60a0fb18b1055.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "NETA_30",
+      "defaultvalue": 0,
+      "displayName": "練達の盗人",
+      "hidden": 0,
+      "description": "ネタを30回こなした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/cf41541081790547dfac3c1d13135cd5170561a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/c53a360af6d074b99240491ec562530c05c5685e.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "MOTOJIME_800",
+      "defaultvalue": 0,
+      "displayName": "貢ぎ始め",
+      "hidden": 0,
+      "description": "元締めに800文貢いだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/1d93797a58bbdc9820926f2279dc067f0b3fd187.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/6e77c4e510db8ed50a8cec09d61fc75aecb6fce9.jpg",
+      "percent": "43.9"
+    },
+    {
+      "name": "MOTOJIME_35000",
+      "defaultvalue": 0,
+      "displayName": "貢ぎの道",
+      "hidden": 0,
+      "description": "元締めに35000文貢いだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/7eeb15af2327784f72f80f460b20f624736018dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/bcef9893b2277ac07c42fa20f09bb5cbcdfb35fd.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "MOTOJIME_100000",
+      "defaultvalue": 0,
+      "displayName": "貢ぎの先",
+      "hidden": 0,
+      "description": "元締めに100000文貢いだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/2b5aa3c087bf8e11d56db39ecad0bba170b7238c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/2ed8b3cd80ea89686c458b4c2d9617354cf3331d.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "POPULAR_100",
+      "defaultvalue": 0,
+      "displayName": "人気の義賊",
+      "hidden": 0,
+      "description": "人気が100に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/5f361e20cb781ff83a99654db2d45715a3a3d845.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/4ec84b871601836ec923abc4ae801e88e82fb679.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "GET_COLLECTION_25",
+      "defaultvalue": 0,
+      "displayName": "地元の収集家",
+      "hidden": 0,
+      "description": "盗品収集率が25%に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/72ddc8c089e3fb14d4ee81f1fb9e1acdc04a7451.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/43aca40312ca80e0e8e2e2a27afc14bb962ee9d8.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "GET_COLLECTION_50",
+      "defaultvalue": 0,
+      "displayName": "市中の収集家",
+      "hidden": 0,
+      "description": "盗品収集率50%に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/31a8d8591de213e98ba9509ccd056960ce3584bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/d3430f95af12aed119bef967616d6258860a42f9.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "GET_COLLECTION_100",
+      "defaultvalue": 0,
+      "displayName": "天下の収集家",
+      "hidden": 0,
+      "description": "盗品収集率100%に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/fad95a321193eec3ee6c7a5621ed94cc47248b9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/92c9ce254362c658f5438820c6f9c02e424aa1f6.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "UNLOCKING_USO",
+      "defaultvalue": 0,
+      "displayName": "クロガネの早業",
+      "hidden": 0,
+      "description": "「クロガネの錠前」を5秒以内に開錠した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/d92d9152d49cc43d5badb9014c2f2f31c3c1e63b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/cfe990a4ccdddc7ac7fef3f4be4a5da19b66cb31.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "UNLOCKING_NUSUTTO",
+      "defaultvalue": 0,
+      "displayName": "アカガネの早業",
+      "hidden": 0,
+      "description": "「アカガネの錠前」を6秒以内に開錠した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/0fc4c93be1702cbaa84b7156844237513e1bbe47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/7632589c7ed242c4a6eced81d3c4e9013ad823a9.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "UNLOCKING_GIZOKU",
+      "defaultvalue": 0,
+      "displayName": "シロガネの早業",
+      "hidden": 0,
+      "description": "「シロガネの錠前」を8秒以内に開錠した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/f2dedd3f9cf7ef7b76ac2b0ddeaec03543823d98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/f5d22b262dabb2f738f73520b5c899235caa2878.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "UNLOCKING_OODOROBO",
+      "defaultvalue": 0,
+      "displayName": "コガネの早業",
+      "hidden": 0,
+      "description": "「コガネの錠前」を10秒以内に開錠した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/409bcdde4b7c22388e4732d8896dfeca0ae399b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/402e89b34d76599aa3b37b71d0591378284885bf.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "GET_KUMOGAKURE_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "雲隠れの免状",
+      "hidden": 0,
+      "description": "「雲隠れの免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/b48887ebf7cd8d3afa36e86d779f93fc78615dc2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/30d583a7df71cb0a996ba84a1210e325b90ab36d.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "GET_STOIC_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "ストイック免状",
+      "hidden": 0,
+      "description": "「ストイック免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/8cd835e81235a21c3940eb423cb7f5069f6cb9fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/2a98d831238891ab25618994f60e3d92643e28b9.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "GET_OTOKOMAE_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "男前の免状",
+      "hidden": 0,
+      "description": "「男前の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/e60ec14e0366f7ab8f2c85e206b82ae0a754ddec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/9ac3c633f1f5f9626839ed42a9ee584f205e7551.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "GET_DAITANFUTEKI_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "大胆不敵の免状",
+      "hidden": 0,
+      "description": "「大胆不敵の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/d701146145d532b58ff77e7bd3944d08bcadcc61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/a42100d8a9e8932080cb1203d413f01aa0f6b253.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "GET_KAMINOTE_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "神の手の免状",
+      "hidden": 0,
+      "description": "「神の手の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/d36397afdee329453bae9cffa6adf2acd814e03a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/d1b1c16fb936739b3358346f1689a8a7002d7496.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "GET_INJA_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "隠者の免状",
+      "hidden": 0,
+      "description": "「隠者の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/c9f261f03c26028c2d28ad35329f4e62a05d41f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/f6c1b42ac78d411de14913bfe7bd1bbedd6fd3f9.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "GET_KIKIIPPATU_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "危機一髪の免状",
+      "hidden": 0,
+      "description": "「危機一髪の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/1443a08a066f9df59e24ff89c78fcc8c98d21e4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/903765513d47130c256a20ab10f105289b7c82bd.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "GET_KIMOTTAMA_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "肝っ玉の免状",
+      "hidden": 0,
+      "description": "「肝っ玉の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/8cb35d022ed85a914526f1a2794a1839b261a38c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/85bb3d313fa6c2292ece52a74df16ef3c58f3ce9.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "GET_JINGI_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "仁義の免状",
+      "hidden": 0,
+      "description": "「仁義の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/4dba8576def49083c1bf2a082ba640cba5b605fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/a0d5242cd2fdb68709489d4ef9d5d6b570c002fe.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "GET_SHUSENDO_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "守銭奴の免状",
+      "hidden": 0,
+      "description": "「守銭奴の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/3517f5bfd8573593a84d1c00cacbdd7b56aafe8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/e265b7a529e3053c106a4978588599ccd1ae31d1.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "GET_FURODOROBO_LICENSE",
+      "defaultvalue": 0,
+      "displayName": "風呂泥棒の免状",
+      "hidden": 0,
+      "description": "「風呂泥棒の免状」を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/725375d9ccfd40b201a089c2bbb7324799008a86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/d4979f118c911ff6ce2811ea1cae8bf67749b286.jpg",
+      "percent": "10.4"
+    }
+  ]
+}

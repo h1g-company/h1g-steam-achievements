@@ -1,0 +1,428 @@
+{
+  "appid": 606370,
+  "wiki": "romasaga2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "WATCHMAN_PURGE",
+      "defaultvalue": 0,
+      "displayName": "ウオッチマン討伐",
+      "hidden": 0,
+      "description": "ウオッチマンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "68.7"
+    },
+    {
+      "name": "FATHERS_WILL",
+      "defaultvalue": 0,
+      "displayName": "父の遺志を継いで",
+      "hidden": 0,
+      "description": "ジェラールが皇帝になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "62.3"
+    },
+    {
+      "name": "CITY_THIEF",
+      "defaultvalue": 0,
+      "displayName": "町の盗賊",
+      "hidden": 0,
+      "description": "シティシーフを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "45.8"
+    },
+    {
+      "name": "RUNIC_SCHOLAR",
+      "defaultvalue": 0,
+      "displayName": "フリーの術法研究員",
+      "hidden": 0,
+      "description": "フリーメイジを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "MASTERMIND_OF_WAR",
+      "defaultvalue": 0,
+      "displayName": "戦略の天才",
+      "hidden": 0,
+      "description": "軍師を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "ELITE_WARRIOR",
+      "defaultvalue": 0,
+      "displayName": "帝国のエリート戦士",
+      "hidden": 0,
+      "description": "インペリアルガードを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "PRIZE_INVENTION",
+      "defaultvalue": 0,
+      "displayName": "天才発明家の夢の結晶",
+      "hidden": 0,
+      "description": "コッペリアを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/9ab4d2753bc4bf803356257b4ee1896cd3c97dc8.jpg",
+      "percent": "29.1"
+    },
+    {
+      "name": "SELF_AWARE_AUTOMATON",
+      "defaultvalue": 0,
+      "displayName": "自我に目覚めた人形",
+      "hidden": 0,
+      "description": "コッペリアを皇帝にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "MARTIAL_ART_EXPERT",
+      "defaultvalue": 0,
+      "displayName": "体術のエキスパート",
+      "hidden": 0,
+      "description": "格闘家を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "49.6"
+    },
+    {
+      "name": "FRIEND_OF_MUS",
+      "defaultvalue": 0,
+      "displayName": "ムーとともに生きる者",
+      "hidden": 0,
+      "description": "サイゴ族を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "LONGIT_CORSAIR",
+      "defaultvalue": 0,
+      "displayName": "ロンギット海の荒くれ",
+      "hidden": 0,
+      "description": "武装商船団を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "AQUA_GUARD",
+      "defaultvalue": 0,
+      "displayName": "アクア湖の守り手",
+      "hidden": 0,
+      "description": "ネレイドを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "33.0"
+    },
+    {
+      "name": "FRIEND_OF_THE_SEA",
+      "defaultvalue": 0,
+      "displayName": "海とともに生きる者",
+      "hidden": 0,
+      "description": "海女を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "KNIGHT_OF_CUMBERLAND",
+      "defaultvalue": 0,
+      "displayName": "カンバーランドの聖騎士",
+      "hidden": 0,
+      "description": "ホーリーオーダーを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "STEPPE_FARER",
+      "defaultvalue": 0,
+      "displayName": "ステップの遊牧民",
+      "hidden": 0,
+      "description": "ノーマッドを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "DESERT_WARRIOR",
+      "defaultvalue": 0,
+      "displayName": "砂漠の戦士",
+      "hidden": 0,
+      "description": "デザートガードを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "SAVANNAH_CHASER",
+      "defaultvalue": 0,
+      "displayName": "サバンナの狩人",
+      "hidden": 0,
+      "description": "ハンターを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "GROUND_DWELLER",
+      "defaultvalue": 0,
+      "displayName": "地中で暮らすモグラ族",
+      "hidden": 0,
+      "description": "モールを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "LIZARD_OF_VOLCANO_ISLAND",
+      "defaultvalue": 0,
+      "displayName": "火山島に住むトカゲ族",
+      "hidden": 0,
+      "description": "サラマンダーを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "FOREST_WARRIORESS",
+      "defaultvalue": 0,
+      "displayName": "密林の女戦士",
+      "hidden": 0,
+      "description": "アマゾネスを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "WIND_MANIPULATOR",
+      "defaultvalue": 0,
+      "displayName": "風をあやつる民",
+      "hidden": 0,
+      "description": "イーリスを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "EASTERN_SWORDSMAN",
+      "defaultvalue": 0,
+      "displayName": "東方の剣豪",
+      "hidden": 0,
+      "description": "イーストガードを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "MAZE_MASTER",
+      "defaultvalue": 0,
+      "displayName": "迷宮に咲く華",
+      "hidden": 0,
+      "description": "忍者を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/9ab4d2753bc4bf803356257b4ee1896cd3c97dc8.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "EXORCIST",
+      "defaultvalue": 0,
+      "displayName": "鬼をはらいし者",
+      "hidden": 0,
+      "description": "陰陽師を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "FINAL_DUTY",
+      "defaultvalue": 0,
+      "displayName": "こころざしを継ぎし者",
+      "hidden": 0,
+      "description": "最終皇帝になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "SOUL_EATER",
+      "defaultvalue": 0,
+      "displayName": "魂を喰らう者",
+      "hidden": 0,
+      "description": "クジンシーを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/433c80dc0a9438acbdbd37907e2747f4f2aaefee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "55.3"
+    },
+    {
+      "name": "FOUL_PUPPETEER",
+      "defaultvalue": 0,
+      "displayName": "卑劣な人形遣い",
+      "hidden": 0,
+      "description": "ボクオーンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "36.1"
+    },
+    {
+      "name": "PROUD_FIGHTER",
+      "defaultvalue": 0,
+      "displayName": "誇り高き武人",
+      "hidden": 0,
+      "description": "ノエルを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "POWER_HUNGRY",
+      "defaultvalue": 0,
+      "displayName": "力を求めし者",
+      "hidden": 0,
+      "description": "ダンターグを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "32.1"
+    },
+    {
+      "name": "RULER_OF_THE_SEA",
+      "defaultvalue": 0,
+      "displayName": "大海の支配者",
+      "hidden": 0,
+      "description": "スービエを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "BEAUTY_QUEEN",
+      "defaultvalue": 0,
+      "displayName": "美しき女王",
+      "hidden": 0,
+      "description": "ロックブーケを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "LEADER_OF_THE_SEVEN",
+      "defaultvalue": 0,
+      "displayName": "七英雄のリーダー",
+      "hidden": 0,
+      "description": "ワグナスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/6292074ee80e7362eb9b0000b13ec2649426ca7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "30.2"
+    },
+    {
+      "name": "FORBIDDEN_MAGIC",
+      "defaultvalue": 0,
+      "displayName": "古代の禁術",
+      "hidden": 0,
+      "description": "冥術を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/78f3bdf66a7a04e3e009a13699fcface08eb24d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "HERO_OF_LEGEND",
+      "defaultvalue": 0,
+      "displayName": "語り伝えられる英雄",
+      "hidden": 0,
+      "description": "ゲームをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/78f3bdf66a7a04e3e009a13699fcface08eb24d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "GREAT_TREE_OF_AVALON",
+      "defaultvalue": 0,
+      "displayName": "アバロンの大樹",
+      "hidden": 0,
+      "description": "アバロンの木が最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/78f3bdf66a7a04e3e009a13699fcface08eb24d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "CRUSHING_MEMORY",
+      "defaultvalue": 0,
+      "displayName": "破の記憶",
+      "hidden": 0,
+      "description": "破の記憶を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/78f3bdf66a7a04e3e009a13699fcface08eb24d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "EVIL_MEMORY",
+      "defaultvalue": 0,
+      "displayName": "邪の記憶",
+      "hidden": 0,
+      "description": "邪の記憶を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/78f3bdf66a7a04e3e009a13699fcface08eb24d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "RUINED_MEMORY",
+      "defaultvalue": 0,
+      "displayName": "滅の記憶",
+      "hidden": 0,
+      "description": "滅の記憶を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/78f3bdf66a7a04e3e009a13699fcface08eb24d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "SINFUL_MEMORY",
+      "defaultvalue": 0,
+      "displayName": "罪の記憶",
+      "hidden": 0,
+      "description": "罪の記憶を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/78f3bdf66a7a04e3e009a13699fcface08eb24d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "OTHER_LEGEND",
+      "defaultvalue": 0,
+      "displayName": "もうひとつの英雄譚",
+      "hidden": 0,
+      "description": "最終皇帝以外でゲームをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/9f705567dcc8c3f9809ff86926965d83b29d026b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/9ab4d2753bc4bf803356257b4ee1896cd3c97dc8.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "SUCCESSOR",
+      "defaultvalue": 0,
+      "displayName": "受け継がれし想い",
+      "hidden": 0,
+      "description": "ヴィクトールに勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/9f705567dcc8c3f9809ff86926965d83b29d026b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "TERRIFYING_PRESENCE",
+      "defaultvalue": 0,
+      "displayName": "最も恐れられし者",
+      "hidden": 0,
+      "description": "ドレッドクィーンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/9f705567dcc8c3f9809ff86926965d83b29d026b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606370/8eff619a1e0192efc437ccee0c41164a0025b48a.jpg",
+      "percent": "11.3"
+    }
+  ]
+}

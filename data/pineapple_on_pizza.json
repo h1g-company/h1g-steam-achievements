@@ -1,0 +1,167 @@
+{
+  "appid": 2263010,
+  "wiki": "pineapple_on_pizza",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PLAY",
+      "defaultvalue": 0,
+      "displayName": "Play",
+      "hidden": 0,
+      "description": "Play.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/cc7e79bd4b657f86ecaf2b74fb9f61e037292cf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/e947d36aefc52c410ebbe7733ff9bee04386a3bc.jpg",
+      "percent": "97.9"
+    },
+    {
+      "name": "ESCAPE",
+      "defaultvalue": 0,
+      "displayName": "Escape",
+      "hidden": 0,
+      "description": "Get out of the island.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/13f6c6450c81b2de374c41a7299912497bf520a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/ca7bbfe93f5abad30ced7d1e5466dc3f2fd9e6e8.jpg",
+      "percent": "50.2"
+    },
+    {
+      "name": "THE_FLOOR_IS_LAVA",
+      "defaultvalue": 0,
+      "displayName": "The floor is lava",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/665719113889ded8cedee40c8d0d39a77feb663a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/a889302377740dbec021c23c1201d36b510029da.jpg",
+      "percent": "88.9"
+    },
+    {
+      "name": "BABY",
+      "defaultvalue": 0,
+      "displayName": "Baby",
+      "hidden": 0,
+      "description": "Approach the baby.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/3771ab6845b4b6aad71a3e5d8e030238a4928ae0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/fe1422d966128a98ffd2f9102143db2b4a09518f.jpg",
+      "percent": "58.5"
+    },
+    {
+      "name": "KIDS_PLAYING",
+      "defaultvalue": 0,
+      "displayName": "Kids playing",
+      "hidden": 0,
+      "description": "Approach the kids playing.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/6e21a79760781df4bd3cd3bdd604a8a634ad04d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/d90d3758d1336e507e842da8e2f48afd5357880a.jpg",
+      "percent": "56.8"
+    },
+    {
+      "name": "BENCH",
+      "defaultvalue": 0,
+      "displayName": "Bench",
+      "hidden": 0,
+      "description": "Approach the bench.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/dbd8eb525d601d3c1bb7afbf39c50d89dc71110e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/66414445207208108a747914e3e9f9e2eb899e61.jpg",
+      "percent": "52.6"
+    },
+    {
+      "name": "SKILLED_DANCER",
+      "defaultvalue": 0,
+      "displayName": "Skilled dancer",
+      "hidden": 0,
+      "description": "Approach the skilled dancer.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/4b1fd6ce361eb65a8578c416757ab91a04663cd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/5d452bc4aed351301d02d4613c0e57c640bc2bf3.jpg",
+      "percent": "53.7"
+    },
+    {
+      "name": "BIRD_FRIEND",
+      "defaultvalue": 0,
+      "displayName": "Bird friend",
+      "hidden": 0,
+      "description": "Approach the man feeding the birds.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/0bcb5b20c6f818a439dd73322d67f2fea7f9c8c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/7d8b1b219ad05afec8e1127885a4b4f637a25d5b.jpg",
+      "percent": "77.6"
+    },
+    {
+      "name": "PLANTATIONS",
+      "defaultvalue": 0,
+      "displayName": "Plantations",
+      "hidden": 0,
+      "description": "Walk through the corn plantations.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/b83c14b2f5cc07915cb3e1d2e9b5476166c541e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/abca32876c53e8837f693c27280ad22132de540f.jpg",
+      "percent": "81.7"
+    },
+    {
+      "name": "SAILBOAT",
+      "defaultvalue": 0,
+      "displayName": "Sailboat",
+      "hidden": 0,
+      "description": "Step onto a sailboat.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/35c770765743f6145365016179756c0df0f52eff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/e059e71ddd86d092bb8a3906c5fb52edb59e716e.jpg",
+      "percent": "70.3"
+    },
+    {
+      "name": "LIMBO",
+      "defaultvalue": 0,
+      "displayName": "Limbo",
+      "hidden": 0,
+      "description": "Ruin the limbo.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/378d4fe49d1337de7f9f896b96321de253397dde.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/6cec0143f55778529338d413ee74e548a475dca0.jpg",
+      "percent": "42.9"
+    },
+    {
+      "name": "STATUE",
+      "defaultvalue": 0,
+      "displayName": "Statue",
+      "hidden": 0,
+      "description": "Approach the statue.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/ab1936376ca7f0ded66be71cc28e6b82a21cfcd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/63267a64acfe627b25bb85c09b78e0ccfe2deeba.jpg",
+      "percent": "51.4"
+    },
+    {
+      "name": "CIRCLE",
+      "defaultvalue": 0,
+      "displayName": "Circle",
+      "hidden": 0,
+      "description": "Step inside the circle.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/30b34efaa1e040215659c9297b90322fc928461c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/19f5bc24feda1d0b19a6b222b7bc60f9bc7c04d9.jpg",
+      "percent": "73.6"
+    },
+    {
+      "name": "CLIFF",
+      "defaultvalue": 0,
+      "displayName": "Cliff",
+      "hidden": 0,
+      "description": "Approach the cliff.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/eb4f82855b3afe3f282ec9e69badac23bfff5ca9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/f6c47ce622070ce319c4503be6d7456604795fcf.jpg",
+      "percent": "61.9"
+    },
+    {
+      "name": "JUMP",
+      "defaultvalue": 0,
+      "displayName": "Jump",
+      "hidden": 0,
+      "description": "Jump from the cliff.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/6d44b8f9d078b199ff70a27ba2524dfdc21ed9d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/cd75b38e78c6774972061ba79cd90bf0cd6d41cc.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "TURTLE",
+      "defaultvalue": 0,
+      "displayName": "Turtle",
+      "hidden": 0,
+      "description": "Approach the turtle.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/946c69f266ecab00a74d06b2999f1e5c84bb37ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2263010/6012832b2ae7e3c12822fc60f7face84f98d75a4.jpg",
+      "percent": "69.2"
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "appid": 2089500,
+  "wiki": "hatena_ttoc",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ARRIVE_DEEP_LEVEL_4",
+      "defaultvalue": 0,
+      "displayName": "中層の足あと",
+      "hidden": 0,
+      "description": "中層に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/442a982c738b1585518b506100ab21c500d18f55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/16a304779dc0ff380ae1a621b303c10f17033c08.jpg",
+      "percent": "58.8"
+    },
+    {
+      "name": "ARRIVE_DEEP_LEVEL_8",
+      "defaultvalue": 0,
+      "displayName": "深層の足あと",
+      "hidden": 0,
+      "description": "深層に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/527b12e59e19ee9e43e1b891e978fde8d9885e2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/d3995d23f9a5e297cae81f39fd244bf0a6ebda65.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "ARRIVE_DEEP_LEVEL_13",
+      "defaultvalue": 0,
+      "displayName": "果ての足あと",
+      "hidden": 0,
+      "description": "最後の階に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/04b0cbb699bf5b71b50adcff88137362969f21b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/7f28bea8e77d71ac16812af52b2e0110a5982224.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "BELIEVE_PARADISE",
+      "defaultvalue": 0,
+      "displayName": "楽園はある",
+      "hidden": 0,
+      "description": "楽園を信じたルートでエンドロール",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/8c5b23d49b2716471f6507d0f34c0a52c83cde90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/212a9bea56d3f8f5621f9a503f84d7378fee187d.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "UNBELIEVE_PARADISE",
+      "defaultvalue": 0,
+      "displayName": "楽園なんてない",
+      "hidden": 0,
+      "description": "楽園を信じないルートでエンドロール",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/b2481dbe431eadba36f4a527713085729052c69a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/2ca83b86c1a41e9090553a4cea4429b4d73e456e.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "AWAKE_BARD",
+      "defaultvalue": 0,
+      "displayName": "バードの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/91bf886f388ed90c35e7aa1e7effbeedca8cc60a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/ac7bff9428d3e32d4bf6814c959ce42c31049644.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "AWAKE_MICO",
+      "defaultvalue": 0,
+      "displayName": "ミコの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/c683e208d3bfc39015cc14b2bb6cbe3158fdf571.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/63ebae62c9e07042348bb0c07afe6e4c9cfb93a0.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "AWAKE_NEED",
+      "defaultvalue": 0,
+      "displayName": "ニードの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/840c48066e5d6116e158a0ac9c3bd7e4466d0542.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/7d7091366a360c225b42cc07ebb67bd3f1ccf10c.jpg",
+      "percent": "53.8"
+    },
+    {
+      "name": "AWAKE_USAN",
+      "defaultvalue": 0,
+      "displayName": "ウサンの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/f8289191d619a6fd79a016aea5cc014d435f700a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/75cd31bea85b54d98b06418d94f131a7dffc328c.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "AWAKE_FIST",
+      "defaultvalue": 0,
+      "displayName": "フィストの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/db9f38c2a0fe79b865f8ef746804f57de4c83c38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/03225b90e3c9eae6709f47ed89882626ee545890.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "AWAKE_LOVE",
+      "defaultvalue": 0,
+      "displayName": "ラブの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/5e55018cb0d37613e17e32be35c02d1be67cd340.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/dded9f913e005d64618a08ef63ca96ddb9674c96.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "AWAKE_EAGLE",
+      "defaultvalue": 0,
+      "displayName": "イーグルの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/a46c43752fea409186b9e985ebecb58a22228d5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/84fe318765210c44d34156acfef73aa9dd7b5b5c.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "AWAKE_GABU",
+      "defaultvalue": 0,
+      "displayName": "ガブの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/dc2bfc9404adee28cc0cdcddb0c08d6025ab8c69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/a84492fd0b91a900690a22420ac2e06e726f3aa6.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "AWAKE_SISTER",
+      "defaultvalue": 0,
+      "displayName": "シスターの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/a0ac541122c8acb7275772fa1601cad046927497.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/6f15e392edb26d19a9ae0beb3a177a06bf549aca.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "AWAKE_ENIGMA",
+      "defaultvalue": 0,
+      "displayName": "エニグマの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/458ab9c179e7a608fc5eff827edefc7d48bb214c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/1b7ed8dfdf906a7e6935f50bcb1206689a46f4c8.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "AWAKE_WAN",
+      "defaultvalue": 0,
+      "displayName": "ワンの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/24dbcb9c33ed724e428656afb59a382039068531.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/bac21aa27fc6ed46116a273a60c7216a423e6d74.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "AWAKE_HOUND",
+      "defaultvalue": 0,
+      "displayName": "ハウンドの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/7db57b81aa91015fce02f27669a9165e0f701842.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/200db53e57372152ac5565ca11d325a6f4f06fcb.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "AWAKE_SHELL",
+      "defaultvalue": 0,
+      "displayName": "ヴェールの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/cb2b245f588cb22a5eddec5edb0c33866737f826.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/d03125c6f0f2664def1f440918f5b392d43ecfa3.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "AWAKE_SMILE",
+      "defaultvalue": 0,
+      "displayName": "スマイルの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/387893ae16e82b2f3804cb1d3df3182b50038308.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/ea2b7c2dcc199696b14b7692a2c252419267f610.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "AWAKE_SEE",
+      "defaultvalue": 0,
+      "displayName": "アイの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/20a9628eca56bcda69a29c5b3dfd019f099f7437.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/aeb295be499503640c6898e54ffbe7b375fe907e.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "AWAKE_MEOW",
+      "defaultvalue": 0,
+      "displayName": "ミャウの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/88ae2a8e35d50c2556fd3cc11064d5ae9d155f8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/ec567fa26978fcf1d1bb77670af7771d3fdabb4a.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "AWAKE_LANG",
+      "defaultvalue": 0,
+      "displayName": "ランランの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/d4fe31800d2ab5898188b4d80445c75d0d639fc6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/2c4511ed9225ae9261cf25f3739364eb4761917a.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "AWAKE_SHIN",
+      "defaultvalue": 0,
+      "displayName": "シンシンの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/b08d550d47f1cdb8db0d054c068e106eb39f98c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/3dabacea9ff7d748083751930859288edf8bb00c.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "AWAKE_BOSE",
+      "defaultvalue": 0,
+      "displayName": "イシの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/013fc6618c3cebd3ab0e86d91a29318fdcd3c843.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/48f396859a6b527910c90bd39efe2f010916401c.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "AWAKE_SMELL",
+      "defaultvalue": 0,
+      "displayName": "フラワーの覚醒",
+      "hidden": 0,
+      "description": "覚醒イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/ac27ed239dfcc7dd2171342dad6c8698a94a69da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/075013acbd5ee72e9437bdc53b386c8ae0b0fc66.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "COLLECT_PHYSIC",
+      "defaultvalue": 0,
+      "displayName": "コレクター剣士",
+      "hidden": 0,
+      "description": "剣士カードをコンプ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/1b87d21ee17e86a04cc94eeaae1161362ca50dd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/4e3eda791ecd4ed9c93cc6f7bc2b46a2e12c63aa.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "COLLECT_MAGIC",
+      "defaultvalue": 0,
+      "displayName": "コレクター魔法",
+      "hidden": 0,
+      "description": "魔法カードをコンプ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/566499cc9245a16b7f741d5636824a472d0b733d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/11404fa263df9933139778bef97311eac83f59ea.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "COLLECT_DIVINE",
+      "defaultvalue": 0,
+      "displayName": "コレクター神技",
+      "hidden": 0,
+      "description": "神技カードをコンプ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/d736e12b298df607204c85e28d6e2a579729fd4c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/89e980eaeac31c27fe1c4b68179c14291492a129.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "COLLECT_ENEMY",
+      "defaultvalue": 0,
+      "displayName": "コレクター敵",
+      "hidden": 0,
+      "description": "エネミーカードを全部コンプ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/005224ebc6689d4399e98359cf2d7dd42ad89aa0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/939e47afb9d17ee4c6e131ccf5f70bc8f09bf95a.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "COLLECT_CHILD",
+      "defaultvalue": 0,
+      "displayName": "コレクター子ら",
+      "hidden": 0,
+      "description": "子らのカードを全部コンプ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/d0882d70476c40e6ba706841396d766f15973934.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/b60f238eb998b19dc2a361c4fe1cc2bd538d46fb.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "COLLECT_HAND",
+      "defaultvalue": 0,
+      "displayName": "コレクター手札",
+      "hidden": 0,
+      "description": "手札カードをコンプ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/c9e2d5e95fbb6f19d80fbb4a8d8fc81868255df5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/a9bd532fba388fb061b1f82771fff8ff26f38c20.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "COMPLETE_BLESSING",
+      "defaultvalue": 0,
+      "displayName": "祝福あれ",
+      "hidden": 0,
+      "description": "全ての集落祝福をコンプ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/06bb3157bbb24ca5952e10d348173b206dca7a29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/fda990b482f81529fba618e733ae842fd0caa1ea.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "DEFEAT_REAPER",
+      "defaultvalue": 0,
+      "displayName": "死を恐れぬ者",
+      "hidden": 0,
+      "description": "死神を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/dabb79f91dc7b648707ba3bc882a9683ed852958.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/c02fdb3cb87a0eb1d943069d12e3b5a079aeed19.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "COMBO_PHYSIC",
+      "defaultvalue": 0,
+      "displayName": "物理の達人",
+      "hidden": 0,
+      "description": "物理カードの連撃MAXを達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/7f3a3a5f10318160a1a3acfc5232626154c585f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/d7206d2bcd151512ce9e076273d6ae2db682dbda.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "CHARGE_MAGIC",
+      "defaultvalue": 0,
+      "displayName": "魔法の達人",
+      "hidden": 0,
+      "description": "魔法カードのチャージMAXを達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/952c40d2e4a40396dc0dbfd790c8711461ba0b1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/dfe350b0ed181a2cea3f647a9cc6876b1d2d97e3.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "CONNECT_DIVINE",
+      "defaultvalue": 0,
+      "displayName": "神技の達人",
+      "hidden": 0,
+      "description": "神技カードの繋ぎMAXを達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/6b094ffaf5718dd419c564cfdf27b9c17b35bcf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/adf7888bc2921cd5faab4cb3de48f4ad89d6bf5f.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "UNLOCK_VILLAGE",
+      "defaultvalue": 0,
+      "displayName": "塔の観察者",
+      "hidden": 0,
+      "description": "集落に隠された全ての解説を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/a59591a5a3a8eba7c8c0580d6441c5c4b4c9bf01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/c63e7ff01addc481fa91cd12ddf266ca94e9ec6c.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "BREAD_HOLD",
+      "defaultvalue": 0,
+      "displayName": "パンを愛する者",
+      "hidden": 0,
+      "description": "集落のパンの所持数が100を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/a41ad0c156ec44de3cbe1064acdd090cb4edcff4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/66b3c57215261338e10b43deee74c4ee30fa4b7f.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "HELL_BARD",
+      "defaultvalue": 0,
+      "displayName": "バードでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/cc1a931e8be362b5c71eb12a9493f7a09807078f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/1bebc2768ce0a05e5f15eb8c4756f6983236ea8a.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_MICO",
+      "defaultvalue": 0,
+      "displayName": "ミコでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/f9915d2837025a5a405bd3ee57a48445110e99d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/1eefb637a171b3e70c323d73c173686d61a59c6c.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_NEED",
+      "defaultvalue": 0,
+      "displayName": "ニードでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/ffdf08fe5991731a05f5491bbe6abc134879801e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/c17b38919a13e06519cef25e9c6e74192f97d353.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_USAN",
+      "defaultvalue": 0,
+      "displayName": "ウサンでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/af22915e85ff392e57a2504394e49bfea29f6787.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/396e89cdc4fdfab253e565a2f12db439a685b8d8.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_FIST",
+      "defaultvalue": 0,
+      "displayName": "フィストでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/e3ac17cb2d76f91f04ccf3f3113662182736d103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/655cb5f114c2e30850e49d645351699df3b82fad.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "HELL_LOVE",
+      "defaultvalue": 0,
+      "displayName": "ラブでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/e0085648a64f366553db837334b9de3a97e92332.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/41af8addf29fadb0282118df42684d2b31d00994.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HELL_EAGLE",
+      "defaultvalue": 0,
+      "displayName": "イーグルでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/261c34586d0ff5a9e77a28d84321f24269354c73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/73f3b4cbdb40008ed138711769af394dde50dc3a.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HELL_GABU",
+      "defaultvalue": 0,
+      "displayName": "ガブでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/3f0658736b2a6b24b373a34cc4d5ecc4b3a25a23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/106ee0a59fc7c5c50d2433258c26a50511a5b156.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_SISTER",
+      "defaultvalue": 0,
+      "displayName": "シスターでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/6f29563c4ffa79eb61a8fefeeb335347e951c98a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/f4ad305b64c3769848fce612dd34114b9514386f.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HELL_ENIGMA",
+      "defaultvalue": 0,
+      "displayName": "エニグマでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/c23d27a14bfc00244ce203a575c00f5a9ecc440d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/7773b7550a40b1561b2d4fc3913eda8ea74ea6cf.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HELL_WAN",
+      "defaultvalue": 0,
+      "displayName": "ワンでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/888dea95b6087ceb0c6d55ebad1556fbac9dee5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/e2a0fc18f9ff1e3d80677f6a20c72db0e2977423.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_HOUND",
+      "defaultvalue": 0,
+      "displayName": "ハウンドでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/2571b1365f97157088c0cbabaeaf39e9b94a9234.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/a0d9a1fcd84e91b64e377c5237af8ce5aeaa4f51.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HELL_SHELL",
+      "defaultvalue": 0,
+      "displayName": "ヴェールでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/d9e97d956c9a37ba22e3257b962572ed3302e66e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/36edcb0bdc7db1bbd4c158456b07618917d7edee.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_SMILE",
+      "defaultvalue": 0,
+      "displayName": "スマイルでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/fe340d710bc38f501b96c804b8f5e863a28b7c50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/2ae95e9871d677a29b68b100a55dab76cff544da.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_SEE",
+      "defaultvalue": 0,
+      "displayName": "アイでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/47b2ef69e01e9081443ddede62b9932f1ef907f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/85a570f5705ba440968c9ac375fb70c9146f64a2.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_MEOW",
+      "defaultvalue": 0,
+      "displayName": "ミャウでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/938ed2b95f6153f91c6a2e2b35c8f78ab7abb8b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/fb17f822272a9074b3bea48ebd05410a8a7ccb49.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HELL_LANG",
+      "defaultvalue": 0,
+      "displayName": "ランランでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/35129815b8c4b2932c10ad553d80099b9f2c7d7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/6b74bd1c5906f19610f5c52bcd88b7be7974d5a8.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HELL_SHIN",
+      "defaultvalue": 0,
+      "displayName": "シンシンでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/37bfb1d9fd1f090374729ab6c7081bb6143baf60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/0d0728107e5c662470253e35d5e139e95b2a4203.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "HELL_BOSE",
+      "defaultvalue": 0,
+      "displayName": "イシでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/2f4f7c3dea0dbf020482166524958a1508bf33bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/11222dc4a31c7ca1f75459ec920f5aa8b177ec1a.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "HELL_SMELL",
+      "defaultvalue": 0,
+      "displayName": "フラワーでHELL",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/85d29b4c14d0c3719db7c655cb572df5ada5b44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2089500/6dc7fe278fba17eb3f52f31dd95042b7704bab0d.jpg",
+      "percent": "0.6"
+    }
+  ]
+}

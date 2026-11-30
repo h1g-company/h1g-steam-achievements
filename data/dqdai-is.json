@@ -1,0 +1,368 @@
+{
+  "appid": 1895810,
+  "wiki": "dqdai-is",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_01",
+      "defaultvalue": 0,
+      "displayName": "大冒険の果て",
+      "hidden": 0,
+      "description": "全ての実績を入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/535a0060b0b83321525d3568fb715286b481efe3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/8c0542482291ca0b5c4a3e998d1073c12fbaf45a.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACH_02",
+      "defaultvalue": 0,
+      "displayName": "勇者の軌跡",
+      "hidden": 0,
+      "description": "絆の記憶を全種類集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/d48a605c6424d014f91604e7f3a0c148b45c57d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/6a7b6c845fe354da3a0680af0f05e06ad22cd51d.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACH_03",
+      "defaultvalue": 0,
+      "displayName": "記憶の深淵",
+      "hidden": 0,
+      "description": "記憶の神殿を踏破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/7f5ba84a208bdb8a785a09f822c00a16f810f6b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/c78ba310340cea135d1db0f60b9b08cc21235701.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACH_04",
+      "defaultvalue": 0,
+      "displayName": "奇跡の記憶",
+      "hidden": 0,
+      "description": "記憶の神殿を1人編成で踏破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/6145aa306c8c80cb297ff6672b0d6ebafe1bd85b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/1e4cd79137e0e7c4dbc9be0938ef782d1e1a61e0.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "ACH_05",
+      "defaultvalue": 0,
+      "displayName": "極大消滅呪文（メドローア）",
+      "hidden": 0,
+      "description": "極大消滅呪文（メドローア）で大魔王バーンを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/b064181f307fb28609b3ebf6112a1104041448e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/75383e4659552bcf49edb0cf09faa9504f863d32.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACH_06",
+      "defaultvalue": 0,
+      "displayName": "世界を救う勇者たち",
+      "hidden": 0,
+      "description": "フリークエスト含めたストーリーモードを全てクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/fe6dbde26836cb550ffa9ba38474683a06475c0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/335ffab8f8d8a9a9936513504e254545f7c61e76.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACH_07",
+      "defaultvalue": 0,
+      "displayName": "魔軍司令への挑戦",
+      "hidden": 0,
+      "description": "チャレンジモードの1章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/45eaa53dcd2cc9fe0be9399e8435387f92e449ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/9d7ad7b57e92958d2072567959ed91d4d3188591.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "ACH_08",
+      "defaultvalue": 0,
+      "displayName": "百獣魔団への挑戦",
+      "hidden": 0,
+      "description": "チャレンジモードの2章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/bfd97fd61b58f9d605f12f7cdd4ef984a59ab816.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/b174e5ef13aee9e829fdcca28a9d7fb4b33bfc8d.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACH_09",
+      "defaultvalue": 0,
+      "displayName": "不死騎団への挑戦",
+      "hidden": 0,
+      "description": "チャレンジモードの3章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/b9c9390b7cd1e143dc4f5cc5247b031fa7bba6f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/3391125b11059872a5e242965450fbbf4e2830dd.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACH_10",
+      "defaultvalue": 0,
+      "displayName": "氷炎魔団への挑戦",
+      "hidden": 0,
+      "description": "チャレンジモードの4章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/3d3dbcf1d398cc0576491f17a3254bbf4b7ca2ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/4357d9d92547788b573f8f20ab3130f0c3b1bb2e.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "ACH_11",
+      "defaultvalue": 0,
+      "displayName": "超竜軍団への挑戦",
+      "hidden": 0,
+      "description": "チャレンジモードの5章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/5785a45c3d1bf1e9483c716f9cd72a44fcfd6172.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/3fd92c756a2ef6b997f138f78405cf6143089d4c.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACH_12",
+      "defaultvalue": 0,
+      "displayName": "妖魔学士への挑戦",
+      "hidden": 0,
+      "description": "チャレンジモードの6章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/8813720899a81b347448e44099ec8f55f533736a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/3a6b614597c6ec0efb0d46dfc51e8d76e328a316.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "ACH_13",
+      "defaultvalue": 0,
+      "displayName": "鬼岩城への挑戦",
+      "hidden": 0,
+      "description": "チャレンジモードの7章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/543ff8a5f960b0beb1c69decb723f06f3b6158a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/cd18a7bf885aee830cadfb8f0127a0944b4cf01a.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "ACH_14",
+      "defaultvalue": 0,
+      "displayName": "ベテラン探索者",
+      "hidden": 0,
+      "description": "記憶の神殿の地下12階の決意の部屋に到着する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/eb9a6a6319b0283da27ee2c893c87b4f8ba6787d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/3d742ed91188cfd8b06e6c9b9b84f23784c08b6f.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ACH_15",
+      "defaultvalue": 0,
+      "displayName": "技を極めし者",
+      "hidden": 0,
+      "description": "いずれかの特技・呪文のレベルを最大Lvにする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/78ce4ed8b4f5a384c43463d10803cab3b4648e4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/f1c95f95802bdf68929b592bd2687d85d8a9850a.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ACH_16",
+      "defaultvalue": 0,
+      "displayName": "記憶の語り部",
+      "hidden": 0,
+      "description": "いずれかの絆の記憶のレベルを最大Lvにする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/1b886429f41dbb8bc97750e86196f8718f7c8675.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/c7af2851eb765866ea01d518931667396e0419ec.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACH_17",
+      "defaultvalue": 0,
+      "displayName": "ゴールドの稼ぎ頭",
+      "hidden": 0,
+      "description": "ゴールドを累計で50000G獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/e9dac3807d7a9deae0e8eff97b87e70edf91c1fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/c1e8d3041c0ea70517e657180f4c639111e2084f.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "ACH_18",
+      "defaultvalue": 0,
+      "displayName": "琥珀収集家",
+      "hidden": 0,
+      "description": "記憶の琥珀を累計で20000個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/dc137cd725fc8b965eacd32bcc4c2709db234cf9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/7115fb9345559e0484ed267e2b5566504ccdeda9.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "ACH_19",
+      "defaultvalue": 0,
+      "displayName": "大冒険への旅立ち",
+      "hidden": 0,
+      "description": "ストーリーモードの1章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/bb09f41649c1520a9e83aeab831193322b221a3f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/adb8e289976bf38f47c818c0cd014c1f8edd1bc1.jpg",
+      "percent": "74.7"
+    },
+    {
+      "name": "ACH_20",
+      "defaultvalue": 0,
+      "displayName": "小さな勇者たち",
+      "hidden": 0,
+      "description": "ストーリーモードの2章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/b7eaa3d84c3224ba15d2c433db40e2fff0326de3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/3dfb469b7fdf6179aa507cde666d58082af8f0ff.jpg",
+      "percent": "51.0"
+    },
+    {
+      "name": "ACH_21",
+      "defaultvalue": 0,
+      "displayName": "決着の瞬間",
+      "hidden": 0,
+      "description": "ストーリーモードの3章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/c63173e9f03eb5f2bea8ff50569dce04d33a1910.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/fa8fe177ea62eb8df62240002dc24180f7775860.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "ACH_22",
+      "defaultvalue": 0,
+      "displayName": "いま、すべてを斬る…！！！",
+      "hidden": 0,
+      "description": "ストーリーモードの4章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/151b6ac5b4f9e1a2de6297222d993ef0eebc5bdc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/075b9e9774149433d66a091be36a116541416ea1.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "ACH_23",
+      "defaultvalue": 0,
+      "displayName": "竜（ドラゴン）の血",
+      "hidden": 0,
+      "description": "ストーリーモードの5章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/fe5b069d7e19cbac9ffc2f9b97c401459be89565.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/d8d99651dae1348382a0d9992465ba8af6b4b217.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "ACH_24",
+      "defaultvalue": 0,
+      "displayName": "一瞬にすべてを…！！！",
+      "hidden": 0,
+      "description": "ストーリーモードの6章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/6f6ca7ac649c427142d77667b0bcc84567efd1ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/d576729ba6d8e826e24d91b246c26e37b1f52ea8.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "ACH_25",
+      "defaultvalue": 0,
+      "displayName": "決戦！！鬼岩城！！！",
+      "hidden": 0,
+      "description": "ストーリーモードの7章をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/ec69dac21386e68ec41b5113240d495f67b87f08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/f124eaff9c6a452b5ba8d073749823c940a0121f.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "ACH_26",
+      "defaultvalue": 0,
+      "displayName": "記憶への挑戦",
+      "hidden": 0,
+      "description": "記憶の神殿のボーナスミッションを30回クリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/b61ef16fa6c88d74eb4d87395c7d5b5dfe25f2eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/7724cbc46d15fed78930c3c65a9a5c8d52735199.jpg",
+      "percent": "30.5"
+    },
+    {
+      "name": "ACH_27",
+      "defaultvalue": 0,
+      "displayName": "お宝マイスター",
+      "hidden": 0,
+      "description": "記憶の神殿で宝箱を10回開ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/e0f6a80e604183976829870dee355627cc9b3af4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/309d5bd6cb3b203e1bfc4acf47166b0efe4bef53.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACH_28",
+      "defaultvalue": 0,
+      "displayName": "天下無双",
+      "hidden": 0,
+      "description": "敵を200体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/04ff89ebfdccbff0068c0531543136d0e8687eae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/2e04c74f7b1f84003dd909b94c0a317b077dd0dc.jpg",
+      "percent": "53.5"
+    },
+    {
+      "name": "ACH_29",
+      "defaultvalue": 0,
+      "displayName": "メタルハンター",
+      "hidden": 0,
+      "description": "メタルスライムを10体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/3a70672820664335fd8920cbe8b6fd35f990d458.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/f63ce23025d85b5584b0b6e799a9d6839c903935.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "ACH_30",
+      "defaultvalue": 0,
+      "displayName": "竜（ドラゴン）の騎士",
+      "hidden": 0,
+      "description": "不思議な力、または竜闘気（ドラゴニックオーラ）を20回発動する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/0488d4738260edb099e8e44e86daeb25de986367.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/2b94568410005256d0e424852efffbec0fd111e0.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "ACH_31",
+      "defaultvalue": 0,
+      "displayName": "魔界に伝わりし戦士",
+      "hidden": 0,
+      "description": "鎧化（アムド）を20回発動する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/dbdf541031bb127406dbe50883897ff431249604.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/2a66549e6a05e71e738d5e048520d0e10602bad7.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "ACH_32",
+      "defaultvalue": 0,
+      "displayName": "回避マスター",
+      "hidden": 0,
+      "description": "ジャスト回避を30回成功する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/adeb87c9c7e9220c625c62e7fc42e52ddf38f05f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/1996a3e29456d67a7b3d0533e374029f7b885151.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "ACH_33",
+      "defaultvalue": 0,
+      "displayName": "ガードマスター",
+      "hidden": 0,
+      "description": "ジャストガードを10回成功する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/b449ba47b384d7f09adad44afcdd256a25f606f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/64f220f8ec46762afc696e2bf9ff42f1c3d6f2b0.jpg",
+      "percent": "26.2"
+    },
+    {
+      "name": "ACH_34",
+      "defaultvalue": 0,
+      "displayName": "究極の戦士",
+      "hidden": 0,
+      "description": "いずれかのキャラレベルを最大Lvにする（記憶の神殿での最大レベルは対象外）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/8a4697033b46dd3b6a9810c60e7dbefc9a4f96d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/4b272ea618dd7841b17ebb309b0a19e0758a86bc.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACH_35",
+      "defaultvalue": 0,
+      "displayName": "…傷つき迷える者たちへ…",
+      "hidden": 0,
+      "description": "1回全滅する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/8ffc0ffdfc68765cff21000bb00dac21e7ce4588.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/7c5498438a9b88097f2eb5f59f51b53cfafe216b.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "ACH_36",
+      "defaultvalue": 0,
+      "displayName": "暴れん坊",
+      "hidden": 0,
+      "description": "箱やタルなどを累計で100個壊す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/1a2884a315d96f396cc1a83c1ef3b1ebe14ab10a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1895810/29863f25264d24332448fd129f8ad9fa4dc075d3.jpg",
+      "percent": "34.2"
+    }
+  ]
+}

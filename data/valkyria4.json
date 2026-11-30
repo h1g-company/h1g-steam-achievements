@@ -1,0 +1,368 @@
+{
+  "appid": 790820,
+  "wiki": "valkyria4",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_ID_000",
+      "defaultvalue": 0,
+      "displayName": "戦場のヴァルキュリア",
+      "hidden": 0,
+      "description": "全ての実績を獲得済み",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/e157e391f2f6e674053fc3ad01ae266117ccba87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_001",
+      "defaultvalue": 0,
+      "displayName": "大戦の英雄",
+      "hidden": 0,
+      "description": "すべての勲章を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/d01f24a8d0ca56843cff8be12a5ea10754fc1c3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_002",
+      "defaultvalue": 0,
+      "displayName": "ジークヴァル会戦",
+      "hidden": 0,
+      "description": "4章をクリアし、ジークヴァル会戦に勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_003",
+      "defaultvalue": 0,
+      "displayName": "雪中行軍",
+      "hidden": 0,
+      "description": "7章をクリアし、巡洋艦センチュリオンと合流した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_004",
+      "defaultvalue": 0,
+      "displayName": "海上要塞",
+      "hidden": 0,
+      "description": "11章をクリアし、海上要塞を突破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/78efe1b64964102cc649c66619c8a16b6f59cfff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_005",
+      "defaultvalue": 0,
+      "displayName": "守りたいもの",
+      "hidden": 0,
+      "description": "15章をクリアし、ヴォルツとクライマリアを撃退した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_006",
+      "defaultvalue": 0,
+      "displayName": "覚悟と決断",
+      "hidden": 0,
+      "description": "17章をクリアし、終戦を迎えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_007",
+      "defaultvalue": 0,
+      "displayName": "想い",
+      "hidden": 0,
+      "description": "18章をクリアし、ベルガーの野望を阻止した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/d01f24a8d0ca56843cff8be12a5ea10754fc1c3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_008",
+      "defaultvalue": 0,
+      "displayName": "戦火の青春",
+      "hidden": 0,
+      "description": "レイリィとの誓いを果たした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_009",
+      "defaultvalue": 0,
+      "displayName": "エース撃破",
+      "hidden": 0,
+      "description": "初めて敵エースユニットを撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_010",
+      "defaultvalue": 0,
+      "displayName": "エースキラー",
+      "hidden": 0,
+      "description": "敵エースユニットを15体撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_011",
+      "defaultvalue": 0,
+      "displayName": "デストロイヤー",
+      "hidden": 0,
+      "description": "敵ユニットを1000体撃破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_012",
+      "defaultvalue": 0,
+      "displayName": "決死の救助",
+      "hidden": 0,
+      "description": "瀕死の味方を10回救出した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_013",
+      "defaultvalue": 0,
+      "displayName": "手記の完成",
+      "hidden": 0,
+      "description": "すべてのイベントを閲覧した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/d01f24a8d0ca56843cff8be12a5ea10754fc1c3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_014",
+      "defaultvalue": 0,
+      "displayName": "新たな一面",
+      "hidden": 0,
+      "description": "初めて隊員断章をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_015",
+      "defaultvalue": 0,
+      "displayName": "E小隊集結",
+      "hidden": 0,
+      "description": "すべての隊員が入隊した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_016",
+      "defaultvalue": 0,
+      "displayName": "千里の道も一歩から",
+      "hidden": 0,
+      "description": "初めて研究開発所で開発を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "66.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_017",
+      "defaultvalue": 0,
+      "displayName": "兵器マニア",
+      "hidden": 0,
+      "description": "すべての歩兵装備を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_018",
+      "defaultvalue": 0,
+      "displayName": "新生ハーフェン号",
+      "hidden": 0,
+      "description": "ハーフェン号が重戦車の状態となるまで開発を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_019",
+      "defaultvalue": 0,
+      "displayName": "最強の戦車部隊",
+      "hidden": 0,
+      "description": "すべての戦車装備を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_020",
+      "defaultvalue": 0,
+      "displayName": "連邦の秘密兵器",
+      "hidden": 0,
+      "description": "すべての艦体開発を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_021",
+      "defaultvalue": 0,
+      "displayName": "仲間との語らい",
+      "hidden": 0,
+      "description": "初めてサロンでオーダーを習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "55.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_022",
+      "defaultvalue": 0,
+      "displayName": "指揮官の鑑",
+      "hidden": 0,
+      "description": "すべてのオーダーを習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_023",
+      "defaultvalue": 0,
+      "displayName": "出世街道",
+      "hidden": 0,
+      "description": "いずれかの隊員の階級が「伍長」になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "52.2"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_024",
+      "defaultvalue": 0,
+      "displayName": "ベテラン兵士",
+      "hidden": 0,
+      "description": "いずれかの兵科が「猟兵」になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "39.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_025",
+      "defaultvalue": 0,
+      "displayName": "歴戦の勇",
+      "hidden": 0,
+      "description": "いずれかの兵科が「精鋭猟兵」になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/563d6296baa78b81249d259a88cab39e31cc37e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_026",
+      "defaultvalue": 0,
+      "displayName": "レンジャーの憧れ",
+      "hidden": 0,
+      "description": "すべての兵科のレベルが最大になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/56c416f7de7920a322b0a3595341cca4aaaf5c56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_027",
+      "defaultvalue": 0,
+      "displayName": "百万長者",
+      "hidden": 0,
+      "description": "累計入手金額が1,000,000DCTを超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_028",
+      "defaultvalue": 0,
+      "displayName": "優秀な指揮官",
+      "hidden": 0,
+      "description": "初めてミッションをSランクでクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "80.5"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_029",
+      "defaultvalue": 0,
+      "displayName": "連邦の誇る精鋭",
+      "hidden": 0,
+      "description": "20個のミッションをSランクでクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/9be0472cf943215cc03cf99d76a0fb3224d80665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_030",
+      "defaultvalue": 0,
+      "displayName": "帝国が最も恐れる部隊",
+      "hidden": 0,
+      "description": "すべてのミッションをSランクでクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/d01f24a8d0ca56843cff8be12a5ea10754fc1c3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_031",
+      "defaultvalue": 0,
+      "displayName": "ダメージコントロール",
+      "hidden": 0,
+      "description": "瀕死者を出さずに10回ミッションをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_032",
+      "defaultvalue": 0,
+      "displayName": "陸海連携作戦",
+      "hidden": 0,
+      "description": "シップオーダーを15回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_033",
+      "defaultvalue": 0,
+      "displayName": "私に続け！",
+      "hidden": 0,
+      "description": "直接指揮を15回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/78efe1b64964102cc649c66619c8a16b6f59cfff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_034",
+      "defaultvalue": 0,
+      "displayName": "全軍傾聴！",
+      "hidden": 0,
+      "description": "オーダーを15回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_035",
+      "defaultvalue": 0,
+      "displayName": "最後の勇気",
+      "hidden": 0,
+      "description": "ブレイブを15回発生させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
+      "percent": "4.1"
+    }
+  ]
+}

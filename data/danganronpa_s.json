@@ -1,0 +1,376 @@
+{
+  "appid": 1691970,
+  "wiki": "danganronpa_s",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "DANGANRONPA forever",
+      "hidden": 0,
+      "description": "すべての実績を手に入れる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/28e8e0b6d53335442f0e57c4cfc124a1c01a5a3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/ea1178c3bac1a71869b21a1dea2c2e17177b743f.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "ジャバウォック島へようこそ",
+      "hidden": 0,
+      "description": "ジャバウォック島へようこそをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "79.9"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "モノキッドのカケラ",
+      "hidden": 0,
+      "description": "10人以上キャラクターを育成してモノキッドの希望をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "モノスケのカケラ",
+      "hidden": 0,
+      "description": "20人以上キャラクターを育成してモノスケの希望をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "モノダムのカケラ",
+      "hidden": 0,
+      "description": "30人以上キャラクターを育成してモノダムの希望をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "モノファニーのカケラ",
+      "hidden": 0,
+      "description": "40人以上キャラクターを育成してモノファニーの希望をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "モノタロウのカケラ",
+      "hidden": 0,
+      "description": "50人以上キャラクターを育成してモノタロウの希望をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "卒業なんてしたくない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "Re：ジャバウォック島へようこそ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "思い出の写真",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/744be07857a382ad29672fe6909960ce865a256a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "希望ヶ峰学園の新人",
+      "hidden": 0,
+      "description": "キャラクターを1人育成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "61.6"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "サイコポップ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/744be07857a382ad29672fe6909960ce865a256a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "サイコトロピカル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4a59f9463361b1979006ba08c60d0b7af950c167.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/09cf45246d8af2e5f76de313ee0eb68d0f8599c0.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "コトダマアクション",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/744be07857a382ad29672fe6909960ce865a256a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "サイコクール",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4a59f9463361b1979006ba08c60d0b7af950c167.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/09cf45246d8af2e5f76de313ee0eb68d0f8599c0.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "超高校級ザッツオール",
+      "hidden": 0,
+      "description": "全てのキャラクターカードを入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/e4e06e86a4a967b16b8d8fc6b369c506b8d22415.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/ecb4b932cee6793b13c9103201f752cd90d8c485.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "収集家",
+      "hidden": 0,
+      "description": "全てのプレゼントを入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/744be07857a382ad29672fe6909960ce865a256a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "最初の試練",
+      "hidden": 0,
+      "description": "バトルモードで階層10をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "頂きへの到達",
+      "hidden": 0,
+      "description": "バトルモードで階層100をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/744be07857a382ad29672fe6909960ce865a256a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "更なる高みへ…",
+      "hidden": 0,
+      "description": "バトルモードで階層150をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4a59f9463361b1979006ba08c60d0b7af950c167.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "限界突破",
+      "hidden": 0,
+      "description": "バトルモードで階層200をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/789f51d17ef6c7aa096e4aac34c3e01484a8572b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/48ffdcc0d97a91724ea8bc2e453e5b9c9019e0ba.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "準備中…",
+      "hidden": 0,
+      "description": "バトルモードで装備を1種類生成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "フルアーマー！",
+      "hidden": 0,
+      "description": "バトルモードでパーティー全員が全て装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/744be07857a382ad29672fe6909960ce865a256a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "コンプ癖",
+      "hidden": 0,
+      "description": "バトルモードで装備を全種類生成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/789f51d17ef6c7aa096e4aac34c3e01484a8572b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/48ffdcc0d97a91724ea8bc2e453e5b9c9019e0ba.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "では、張り切っていきましょう！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/744be07857a382ad29672fe6909960ce865a256a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "生存証明",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4a59f9463361b1979006ba08c60d0b7af950c167.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "モノケモノ・トラ撃破！",
+      "hidden": 0,
+      "description": "初めて2番目の島を解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "62.3"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "モノケモノ・ヘビ撃破！",
+      "hidden": 0,
+      "description": "初めて3番目の島を解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "モノケモノ・トリ撃破！",
+      "hidden": 0,
+      "description": "初めて4番目の島を解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "モノケモノ・ウマ撃破！",
+      "hidden": 0,
+      "description": "初めて最後の島を解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "モノケモノ・ヒト撃破！",
+      "hidden": 0,
+      "description": "初めて育成モードでモノケモノ・ヒトを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4a59f9463361b1979006ba08c60d0b7af950c167.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/a8ee4168ae7f9f400997dee2f7de26a78c43a020.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "11037",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/f437c4ba4183529f228932764ea1393d9a9a2db4.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "守神・ジャバウォック撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/e4e06e86a4a967b16b8d8fc6b369c506b8d22415.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/48ffdcc0d97a91724ea8bc2e453e5b9c9019e0ba.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "何が出るかな？",
+      "hidden": 0,
+      "description": "モノモノマシーンを10回まわす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "水着で集合！",
+      "hidden": 0,
+      "description": "モノモノヤシーンを10回まわす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "51.9"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "富豪の遊び",
+      "hidden": 0,
+      "description": "黄金のモノモノマシーンを10回まわす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/2c5032d8d25cd26c959dd4ae1584830ed44ba485.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "誰かとの思い出",
+      "hidden": 0,
+      "description": "誰かのイベントを全て閲覧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/7d3f53dea47edc6ad25477deb21694f44d98b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4838c9e4096a44de1eb6d6cd4a755f17a274cb41.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "みんなとの思い出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/4a59f9463361b1979006ba08c60d0b7af950c167.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691970/09cf45246d8af2e5f76de313ee0eb68d0f8599c0.jpg",
+      "percent": "1.9"
+    }
+  ]
+}

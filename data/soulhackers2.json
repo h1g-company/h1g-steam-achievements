@@ -1,0 +1,478 @@
+{
+  "appid": 1777620,
+  "wiki": "soulhackers2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_0",
+      "defaultvalue": 0,
+      "displayName": "ソウルハッカーズ2",
+      "hidden": 0,
+      "description": "全ての実績を解除し、「ソウルハッカーズ2」を遊び尽くした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/48d82f32b767451b0451f75234e06ac65a5aae6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/105080561426bfe79bdc490b88f0034754811343.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "ソウルハック",
+      "hidden": 0,
+      "description": "アロウにソウルハックした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "91.9"
+    },
+    {
+      "name": "ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "アロウの記憶",
+      "hidden": 0,
+      "description": "ソウル・マトリクスに発生した異常を取り除いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "65.9"
+    },
+    {
+      "name": "ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "長いお別れ",
+      "hidden": 0,
+      "description": "中央地区放棄路線に待ち受ける敵を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "起死回生の一手",
+      "hidden": 0,
+      "description": "緒崎ホープタワーに待ち受ける敵を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "無窮の彼方へ",
+      "hidden": 0,
+      "description": "リンゴと仲間の旅立ちを見届けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/1f8a61b54ab526afdfed61e8718b1b92330ee309.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/4a8fd6f89d4c790a69cf5ce3824241d3ec4f6911.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "楽園追放",
+      "hidden": 0,
+      "description": "Aionと人の新たな歴史が始まるのを見届けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/1f8a61b54ab526afdfed61e8718b1b92330ee309.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/4a8fd6f89d4c790a69cf5ce3824241d3ec4f6911.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "くつろぎの一時",
+      "hidden": 0,
+      "description": "パーソナルイベントを体験した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "59.6"
+    },
+    {
+      "name": "ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "友情は人生の酒である",
+      "hidden": 0,
+      "description": "パーソナルイベントを40種類以上体験した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "サマナーたちの過去",
+      "hidden": 0,
+      "description": "仲間たち全員のビジョンクエストを1種類以上クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "現在と過去が紡ぐもの",
+      "hidden": 0,
+      "description": "誰かのソウル・マトリクスの第4層を攻略した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "魂の迷宮の超越者",
+      "hidden": 0,
+      "description": "誰かのソウル・マトリクスの第5層を攻略した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/d5ffc3f33f21485fe49e422c4b7ff43757e73530.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/eb413efffcaa09dea782538810e3f2efb2f8f58d.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "噂の召喚師",
+      "hidden": 0,
+      "description": "リクエスト（Aionオーダーを含む）を3件以上クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
+      "percent": "63.6"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "伝説の召喚師",
+      "hidden": 0,
+      "description": "リクエスト（Aionオーダーを含む）を85件以上クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/550a49edc4a9cbe69abee7bb08342a6daed08419.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/eb413efffcaa09dea782538810e3f2efb2f8f58d.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "斬撃ビギナー",
+      "hidden": 0,
+      "description": "エネミーシンボルを10体以上ダウンさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/b708ca9e2c71f7f9c3aad0cc99fe7dfd7922e178.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/eed1288610446cf5dc6eea7612bf7bf4fac616ef.jpg",
+      "percent": "73.9"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "斬撃マスター",
+      "hidden": 0,
+      "description": "エネミーシンボルを50体以上ダウンさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/9448d0653c881610e3523adb1d366d6877d7d88a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/14d3a6294da5e5a0480b59ea48680347e038ed76.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "探索ビギナー",
+      "hidden": 0,
+      "description": "ダンジョンでポータルを4個以上開放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/cf012421f228ac53bb4b77b6db0cd963809c67b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7e399acc5eca322ff5d670db4c0c925208256e29.jpg",
+      "percent": "67.7"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "探索マスター",
+      "hidden": 0,
+      "description": "ダンジョンでポータルを70個以上開放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/9448d0653c881610e3523adb1d366d6877d7d88a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/c16d2738efdd6649da823f286a317581cb5d8a5d.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "ちゃんとやってるー？",
+      "hidden": 0,
+      "description": "探索に出た仲魔と15回以上話した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/b708ca9e2c71f7f9c3aad0cc99fe7dfd7922e178.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7e399acc5eca322ff5d670db4c0c925208256e29.jpg",
+      "percent": "70.7"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "いつもありがとね",
+      "hidden": 0,
+      "description": "探索に出た仲魔と70回以上話した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/9448d0653c881610e3523adb1d366d6877d7d88a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/c16d2738efdd6649da823f286a317581cb5d8a5d.jpg",
+      "percent": "53.5"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "サバト開宴",
+      "hidden": 0,
+      "description": "サバトを発動させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "91.0"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "ヴァルプルギスの夜",
+      "hidden": 0,
+      "description": "スタックを10個以上消費してサバトを発動させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "魑魅魍魎を統べる魔女",
+      "hidden": 0,
+      "description": "サバトを100回以上発動させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "50.0"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "デストロイヤー",
+      "hidden": 0,
+      "description": "敵に1ヒットで1000以上のダメージを与えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "卓越した采配",
+      "hidden": 0,
+      "description": "コマンダースキルを使った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "百戦錬磨の司令塔",
+      "hidden": 0,
+      "description": "コマンダースキルを全種類使った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/2f3b3c45175a27e79b02697ad3de5a8bf9a513bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/634f98a3ddc8b4cd4ac3ed0149f3417686474570.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "4体以上の敵を同時に倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "62.1"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "タクティカルキル",
+      "hidden": 0,
+      "description": "反射ダメージによって敵を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "機先を制す",
+      "hidden": 0,
+      "description": "ボーナスアタックを10回以上発動させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "64.9"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "大物食い",
+      "hidden": 0,
+      "description": "リスキーエネミーとのバトルに勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "バウンティハンター",
+      "hidden": 0,
+      "description": "レアエネミーとのバトルに勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "58.3"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "ハードコアハッカー",
+      "hidden": 0,
+      "description": "難易度HARD以上で最後の敵を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3fe837475f374a3aa7150788e2ac2d4d6d2d1147.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/20ba6714bc3890f7c8d0712fc3d50a657b946da9.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "匠の仕事",
+      "hidden": 0,
+      "description": "COMP SMITHで改造を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "72.2"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "タタラたん担",
+      "hidden": 0,
+      "description": "COMP SMITHで改造を150種類以上行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3fe837475f374a3aa7150788e2ac2d4d6d2d1147.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/634f98a3ddc8b4cd4ac3ed0149f3417686474570.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "仲魔からの贈り物",
+      "hidden": 0,
+      "description": "仲魔からのギフトを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "85.4"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "貢がせ体質",
+      "hidden": 0,
+      "description": "仲魔からのギフトを30回以上入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7f853aa6f04619fbd68671abeb302b509ad7ce2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/dfac86af680bd30993907dab1950da54f8ebfe0e.jpg",
+      "percent": "39.8"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "禁断のショウ",
+      "hidden": 0,
+      "description": "2身合体を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/c9d2d6fd3f3441133a43f8b87986db7ede4f9017.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/4dde9abfc3da35113b34b2537ce9480672c4eb44.jpg",
+      "percent": "59.2"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "神語りのショウ",
+      "hidden": 0,
+      "description": "特殊合体を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/87c43eab1c4f4b518e19375dcb7cfeb43d13e2bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/4dde9abfc3da35113b34b2537ce9480672c4eb44.jpg",
+      "percent": "50.3"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "御魂たちのショウ",
+      "hidden": 0,
+      "description": "御魂合体を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/c9d2d6fd3f3441133a43f8b87986db7ede4f9017.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/4dde9abfc3da35113b34b2537ce9480672c4eb44.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "大盛況",
+      "hidden": 0,
+      "description": "合体を30回以上行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/c9d2d6fd3f3441133a43f8b87986db7ede4f9017.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/4dde9abfc3da35113b34b2537ce9480672c4eb44.jpg",
+      "percent": "32.2"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "君じゃないとダメなんだ",
+      "hidden": 0,
+      "description": "メギドラオンを持つピクシーを作成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/c9d2d6fd3f3441133a43f8b87986db7ede4f9017.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/4dde9abfc3da35113b34b2537ce9480672c4eb44.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "悪魔全書完成",
+      "hidden": 0,
+      "description": "悪魔全書の登録率を100%にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/c05cf640c963e8e7e4d6fcaa4db25e9b3c82aef0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/5dc9dd55bf3a7576a38e602526778b538f351638.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "物欲の申し子",
+      "hidden": 0,
+      "description": "すべてのショップ・自販機で買い物をした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/b03943f618a45fd217c6eed5f7df0397c1a2e76b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/11b3614a94281d87256d61c6089250f63dfe18d3.jpg",
+      "percent": "29.2"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "見えざる神の手",
+      "hidden": 0,
+      "description": "買い物・COMP改造・悪魔合体・悪魔全書で200万円以上消費した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/b03943f618a45fd217c6eed5f7df0397c1a2e76b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/11b3614a94281d87256d61c6089250f63dfe18d3.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "初めての食事",
+      "hidden": 0,
+      "description": "ミールを体験した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/b03943f618a45fd217c6eed5f7df0397c1a2e76b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/11b3614a94281d87256d61c6089250f63dfe18d3.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "体があってよかった！",
+      "hidden": 0,
+      "description": "30種類以上のミールを体験した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/e8a700cbf62a89958c726f5ba6128666e4ca3272.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/9f0474a63cdd28362668c8976ab873360bc11a97.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "好奇心旺盛",
+      "hidden": 0,
+      "description": "街の通行人に50回以上話しかけた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/b03943f618a45fd217c6eed5f7df0397c1a2e76b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/a507e44642c70b4e2096f44b3221b17e2700a7dc.jpg",
+      "percent": "49.7"
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "appid": 3103780,
+  "wiki": "drapline",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Breath_Change",
+      "defaultvalue": 0,
+      "displayName": "心機一転",
+      "hidden": 0,
+      "description": "ブレスを変化させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/c6df0d5e64a8f022346ae236f61d07094af0e08e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/d130bc219cd29e3829b9bcf99db6a5f65bb1da86.jpg",
+      "percent": "86.8"
+    },
+    {
+      "name": "Synergy_1",
+      "defaultvalue": 0,
+      "displayName": "みっつずつ",
+      "hidden": 0,
+      "description": "Lv.1のシナジーを発動させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/a547748821ab9f3a06598b89efc4ddb271b93537.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/df0eee8f6ad61e3aa7328815099d31a5ea5515d2.jpg",
+      "percent": "90.2"
+    },
+    {
+      "name": "Synergy_2",
+      "defaultvalue": 0,
+      "displayName": "さらなる力",
+      "hidden": 0,
+      "description": "Lv.2のシナジーを発動させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/0b8eec6728d9f7f8c95e980fe59c910519fe2e49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/ac24600b42838f91ca69a4efbd24c6422dec117c.jpg",
+      "percent": "84.5"
+    },
+    {
+      "name": "Synergy_3",
+      "defaultvalue": 0,
+      "displayName": "プロフェッショナル",
+      "hidden": 0,
+      "description": "Lv.3のシナジーを発動させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/742ae6f6e7aa3185176a4652e8fcb57f7f3cc4ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/5614f2b2caa83fd2e7346c860e73259870f2be23.jpg",
+      "percent": "67.0"
+    },
+    {
+      "name": "Adored",
+      "defaultvalue": 0,
+      "displayName": "あいされドラゴン",
+      "hidden": 0,
+      "description": "神竜が「あいされ」な雰囲気になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/0a14c22611fd6709d184f4a62548b410d923433a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/9edb541cbb4dd6177050a4210ecb07b288c07553.jpg",
+      "percent": "63.2"
+    },
+    {
+      "name": "Chill",
+      "defaultvalue": 0,
+      "displayName": "のんびりドラゴン",
+      "hidden": 0,
+      "description": "神竜が「のんびり」な雰囲気になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/d54cf9b544f747c2454d76b2245229816f413c41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/a039951d3b73109f4a31de2e5ed9f675ffdef882.jpg",
+      "percent": "55.7"
+    },
+    {
+      "name": "Mischievous",
+      "defaultvalue": 0,
+      "displayName": "やんちゃドラゴン",
+      "hidden": 0,
+      "description": "神竜が「やんちゃ」な雰囲気になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/6307cc6258bc69448262c0f029da2c4b4633f220.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/2da87e20b800f0365163c20556617635f2e0bd38.jpg",
+      "percent": "45.3"
+    },
+    {
+      "name": "Reserved",
+      "defaultvalue": 0,
+      "displayName": "ひかえめドラゴン",
+      "hidden": 0,
+      "description": "神竜が「ひかえめ」な雰囲気になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/79d28ad5c965f6e1804539e76932cf73b357207a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/5dc15947d5ea36f4b3681909e95c7a46854e3fb0.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "Defeated_Cham",
+      "defaultvalue": 0,
+      "displayName": "チャム突破",
+      "hidden": 0,
+      "description": "災竜チャムを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/ce92edace26e32bf93dc9c782dad8427b16ccc21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/8b0ec110f4388f1588bcbb2d408d43d93af725e3.jpg",
+      "percent": "77.0"
+    },
+    {
+      "name": "Defeated_Thunder",
+      "defaultvalue": 0,
+      "displayName": "サンダー突破",
+      "hidden": 0,
+      "description": "災竜サンダーを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/aa298199b07eb27b31c48502b8957d7a991db7ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1f0a088dde9b30ce808056c210d95a0fd28f65e6.jpg",
+      "percent": "76.8"
+    },
+    {
+      "name": "Defeated_Noir",
+      "defaultvalue": 0,
+      "displayName": "ノワール突破",
+      "hidden": 0,
+      "description": "災竜ノワールを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/f22a7ea3579b909f57de8cb5b5c6ec9b79085833.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/2057a371536371b4fbe694429a6d1f0e9c1369fb.jpg",
+      "percent": "71.6"
+    },
+    {
+      "name": "Defeated_Labryn",
+      "defaultvalue": 0,
+      "displayName": "ラブリュン突破",
+      "hidden": 0,
+      "description": "災竜ラブリュンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/b7810ffbb10f07c041a51d46541baa7dd277d7ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/f94aca089cb35f9acbc591581d3d14037b54e128.jpg",
+      "percent": "71.5"
+    },
+    {
+      "name": "Defeated_Gemina",
+      "defaultvalue": 0,
+      "displayName": "ジェミナ突破",
+      "hidden": 0,
+      "description": "災竜ジェミナを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1bad922ff30492040aba1680ebdad9220f1630bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/76d0085ec286cdccc7e8ac259b0b909f54e95ae5.jpg",
+      "percent": "67.2"
+    },
+    {
+      "name": "Defeated_Moon",
+      "defaultvalue": 0,
+      "displayName": "ムーン突破",
+      "hidden": 0,
+      "description": "災竜ムーンを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/8161bd5731c58ffc79b6ed6daf0d8354efe23006.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1a6a616fc76b116a4fe87a8cf7e78158e8791219.jpg",
+      "percent": "66.5"
+    },
+    {
+      "name": "HP_S",
+      "defaultvalue": 0,
+      "displayName": "6ケタ！",
+      "hidden": 0,
+      "description": "HPがSに到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/330978b2d0fb519bf8235c426d582c778b55b236.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/12ae95047ff849b425448fad5f6e6708953e091f.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "STR_S",
+      "defaultvalue": 0,
+      "displayName": "筋肉は全てを解決する",
+      "hidden": 0,
+      "description": "STRがSに到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/79d9b2a896c31b4bf90b317f3300e7047e6f5d7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/ed9097c54b34e2b285b7e17c0066450ab974f0ed.jpg",
+      "percent": "51.8"
+    },
+    {
+      "name": "VIT_S",
+      "defaultvalue": 0,
+      "displayName": "鋼鉄より硬い鱗",
+      "hidden": 0,
+      "description": "VITがSに到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/33072fef697125c8bceb3e92bc5859f8fcb649ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/a30ecddeed601e679facfda57913fd5dd8fc61e8.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "INT_S",
+      "defaultvalue": 0,
+      "displayName": "天才児",
+      "hidden": 0,
+      "description": "INTがSに到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/31d3ad1270c7b1696b39ce35a2e2604a8ed7e087.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/9f350be8b3963140b3e34eaefc303ab310aa548c.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "RES_S",
+      "defaultvalue": 0,
+      "displayName": "溶岩の中でも平気",
+      "hidden": 0,
+      "description": "RESがSに到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/74ae2165373f6099ae62ecd1907844a9b2e0229f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/5f732e3c14c299a1a3a3ccaeb043c7ed1b79e35c.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "AGI_S",
+      "defaultvalue": 0,
+      "displayName": "超音速",
+      "hidden": 0,
+      "description": "AGIがSに到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/f4ff973185ec40814e8e4b3b2a6093b09781ea50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/7092238ab642e2d6a24be61152e27ca0822c2c11.jpg",
+      "percent": "44.4"
+    },
+    {
+      "name": "Confectionery_Box",
+      "defaultvalue": 0,
+      "displayName": "大人の土下座の力",
+      "hidden": 0,
+      "description": "菓子折りで賠償を回避する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/7638cc70db76505777cd641da1baff4987bf0c87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/98178441a347bb1171f21acf6c63375dbf8b1404.jpg",
+      "percent": "49.6"
+    },
+    {
+      "name": "Investment",
+      "defaultvalue": 0,
+      "displayName": "投資家",
+      "hidden": 0,
+      "description": "沈没船のサルベージで30000G以上得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1e0fd690021fd79c46afb87562d86a9cf051c482.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/5777e87fb919b9cfa144f6344fe4e4c496ddf338.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "False_Invoice",
+      "defaultvalue": 0,
+      "displayName": "カモ",
+      "hidden": 0,
+      "description": "架空の請求書にお金を払った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/78cade0a7b6510ff189adb7df67a7c5cb8151048.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/96b668f9fd62dddefd1a26936e7eac645340f460.jpg",
+      "percent": "65.1"
+    },
+    {
+      "name": "No_Debt",
+      "defaultvalue": 0,
+      "displayName": "立派な大人",
+      "hidden": 0,
+      "description": "借金がない状態でゲームクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/daad3039310f3a5d3ca16258429470bae19fa9af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/892afcf940c8084471dfd7d3d7ba5fed60033a19.jpg",
+      "percent": "73.6"
+    },
+    {
+      "name": "Ate_the_Villager",
+      "defaultvalue": 0,
+      "displayName": "あ…",
+      "hidden": 0,
+      "description": "村人を食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/bec7822d85a1f5808fc2c5e84270b8e289b6d24d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/2dee3b57b56d1f17a38fd6346018d2703e7ef518.jpg",
+      "percent": "56.2"
+    },
+    {
+      "name": "Clear_DoT_1",
+      "defaultvalue": 0,
+      "displayName": "静かになった世界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/681440cc3a60d1c6a5f150d1d1b2edca36952b44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/50141ede81f2020cce39be53a6b4989846a833f3.jpg",
+      "percent": "81.5"
+    },
+    {
+      "name": "Defeated_Morgentiana",
+      "defaultvalue": 0,
+      "displayName": "新たな災い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/76a009c0b233a23df18e4a92014856e8ed20a28f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/889a771723fad2e063ec3aecb6850c98270f0e40.jpg",
+      "percent": "28.9"
+    },
+    {
+      "name": "Sealed_by_Morgentiana",
+      "defaultvalue": 0,
+      "displayName": "参りました…",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/dfbead4c4a4f24a9a8952e5c04660da049caf9d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/15a5927533b11d189c2aa413661025a69683cb73.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "Wild_Game_Over",
+      "defaultvalue": 0,
+      "displayName": "身近なごちそう",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/4cc0ab87dc9e4dd42879dda1f88bcece240bd780.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/ea8b0db73bce932e01db8efee716d831cf921a9c.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "Debt_Game_Over",
+      "defaultvalue": 0,
+      "displayName": "ご利用は計画的に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/b243e3cc31d563e81402a9d36ff24b11acec46cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/7c6b5f754dfb1566a287b3190fedacd15cb64a6c.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "Defeated_Octanya",
+      "defaultvalue": 0,
+      "displayName": "オクターニャ突破",
+      "hidden": 0,
+      "description": "海の悪神オクターニャを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/2377001427e1a8a57553cd7febeed1e39fc585b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/4c145ef38ed6f68ebb9afa4d9ccfd44ba6b3476d.jpg",
+      "percent": "45.6"
+    },
+    {
+      "name": "Storm_Game_Over",
+      "defaultvalue": 0,
+      "displayName": "新たな災い？",
+      "hidden": 0,
+      "description": "神竜が嵐のLvをMAXまで上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/d30bf0ecb4621c3f8a0d78cc5ab500e89536c000.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1fc0c21c2775a370a97b5da3bc53bd0df721cb60.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "Ate_the_Fairy",
+      "defaultvalue": 0,
+      "displayName": "容赦なし",
+      "hidden": 0,
+      "description": "妖精さんを食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/0a47db6d6e37886d493bdd46cbabd3db2bec1983.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/00c1ae3fd76438659d1bb29d13fd6a5a455f5bcc.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "Shield_Max",
+      "defaultvalue": 0,
+      "displayName": "慎重すぎ",
+      "hidden": 0,
+      "description": "シールドを最大値まで溜めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/ebb60223c1795d3d94657db9e0fa249bb0ebd314.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/38e8a427e8a3edf92f785b25c526220946a69da0.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "Wind_Blade_30000",
+      "defaultvalue": 0,
+      "displayName": "あとはまかせた",
+      "hidden": 0,
+      "description": "風の剣の威力が30,000以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/aed700a9c31d256e2906aabe4257dcf5adb7b7d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/77ec397f2d14acb252047276a99fd813c3f8fe94.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "Defeated_Rabuu",
+      "defaultvalue": 0,
+      "displayName": "ヌーヌ・ラブー突破",
+      "hidden": 0,
+      "description": "大海獣ヌーヌ・ラブーを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/b64d19c2e66b0ced450ef487337cac4477f956fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/5ff1d290b7ba0de01b8587fc36758b3bdfba99bf.jpg",
+      "percent": "44.9"
+    },
+    {
+      "name": "Defeated_Meteor",
+      "defaultvalue": 0,
+      "displayName": "隕石突破",
+      "hidden": 0,
+      "description": "隕石を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1ee488376cd6638fc5f5ce0485c180e36515abf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/9572c51eae5a624cdb531fa0cf49deea90b7cf47.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "Steady",
+      "defaultvalue": 0,
+      "displayName": "しっかりドラゴン",
+      "hidden": 0,
+      "description": "神竜が「しっかり」な雰囲気になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1857c2d7ff2e19762ac0055d96bca44e871a84f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/9c88b6e20f67a81c7b6acc6d9301226bef27b0b4.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "Whimsical",
+      "defaultvalue": 0,
+      "displayName": "きまぐれドラゴン",
+      "hidden": 0,
+      "description": "神竜が「きまぐれ」な雰囲気になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/b1ac196776ee750dd53fdc3725c381c9ba13b59f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/0a06e40df96a9668eb18867137e5f2a66ea6dba7.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "Clear_DoT_2",
+      "defaultvalue": 0,
+      "displayName": "ビギナー卒業",
+      "hidden": 0,
+      "description": "「HARD Lv.2」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/281cd0b13f98edc430d7ea06314d69660d030621.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/ffdf8f59bb9511aae30657ce95630acf4f1b79a1.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "Clear_DoT_5",
+      "defaultvalue": 0,
+      "displayName": "神竜を導く者",
+      "hidden": 0,
+      "description": "「HARD Lv.5」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/78f379f85c08d42a0da67ac138a2675ad48898db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/583e835a04847569fca57446cb32f981e2dadb22.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "Clear_DoT_9",
+      "defaultvalue": 0,
+      "displayName": "星に選ばれし者",
+      "hidden": 0,
+      "description": "「HARD Lv.9」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/c077ef2283ab568e14f8d2bc14d4baac03752eda.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/38cc6c8cc7e08794b76768cf3cc9aabc44d9f475.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "Damage_100000",
+      "defaultvalue": 0,
+      "displayName": "山をも砕く",
+      "hidden": 0,
+      "description": "一撃で与えたダメージが10万を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/47b22255ea3d942f5123e8f77b70be6c6ae486a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/cb6a256f59bf8fe876646eccbf1a353ec7986dcb.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "Fragments_Cham",
+      "defaultvalue": 0,
+      "displayName": "毒の神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/c3c351c26a583880b634921f3e6943f59681cade.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/205a226fc8150678278734b26ed73a033a110a41.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "Fragments_Thunder",
+      "defaultvalue": 0,
+      "displayName": "雷の神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1fc801920650dc596f3e3a0157907520c8e7abdd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/4b983c849a22ca188d1acb4ac71aa2edcc1cdab4.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "Fragments_Noir",
+      "defaultvalue": 0,
+      "displayName": "呪いの神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/e4443fcc7b51cc3e0c368ef34c1c2fad33c69952.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1fa9fc33516f1ec51d5db84760f6d07d0f230fca.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "Fragments_Labryn",
+      "defaultvalue": 0,
+      "displayName": "力の神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/2103ce3aa64c9270bd1d6c48d2d287cf627929e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/d5cab0b3de73a6437fdf7dadc0ea3d1c29afc596.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "Fragments_Gemina",
+      "defaultvalue": 0,
+      "displayName": "奇術の神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/4167d1a07de22a9ade3cb3cc86052a9c7c6a1abd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/8449631d359a5f44407c01a641de2d919ed459a9.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "Fragments_Moon",
+      "defaultvalue": 0,
+      "displayName": "眠りの神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/534332b125b96884f29927a55e993c5bd9f59e9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/60d1f451362ab7801f92371dceadfa33a0dbda1e.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "Defeated_Dorothy",
+      "defaultvalue": 0,
+      "displayName": "ドロシー突破",
+      "hidden": 0,
+      "description": "災竜ドロシーを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/7b512b9ebce572e1fda0011aaca5e74316e1f1dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/d3dcef56ee8ddbcca6b40433354e9bf8dab47de8.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "Fragments_Dorothy",
+      "defaultvalue": 0,
+      "displayName": "花の神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/c346df2ea3268b0a39402a8cd96789b7f317c565.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/aa0c698c0d581e36f50ff264fb9799d39a24d39a.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "Friendship_Morgentiana",
+      "defaultvalue": 0,
+      "displayName": "竜族の戦士",
+      "hidden": 0,
+      "description": "モルゲンティアナと最高に仲良くなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/4d5d2f9887dd528671eca74ccf196c8e3c346be0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/31cac40ad540f0b979c59af71e264ba089db8c4e.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "Friendship_Toly",
+      "defaultvalue": 0,
+      "displayName": "ハーピーの農家",
+      "hidden": 0,
+      "description": "トリーと最高に仲良くなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/55dae13f3ae55337353b5564b357d61a74ac9104.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/2c51818b4aea0b48cd122fa6786c4c7d6fd67356.jpg",
+      "percent": "30.8"
+    },
+    {
+      "name": "Friendship_Arches",
+      "defaultvalue": 0,
+      "displayName": "ワーウルフのハンター",
+      "hidden": 0,
+      "description": "アーチスと最高に仲良くなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/aa06273df7c3af69a78f0c9c844f514cd413fb65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/f7ed781a82475c636c947f85f13a8c11531aceb2.jpg",
+      "percent": "35.4"
+    },
+    {
+      "name": "Friendship_Knot",
+      "defaultvalue": 0,
+      "displayName": "サメ魚人の漁師",
+      "hidden": 0,
+      "description": "ノットと最高に仲良くなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/467680f94d15e7597d1f29239fec6a73684f91c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/bfab40643165441e658128946e5f8d83555b1b56.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "Friendship_Martha",
+      "defaultvalue": 0,
+      "displayName": "オーガの鍛冶屋",
+      "hidden": 0,
+      "description": "マーサと最高に仲良くなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/f8f9c503dad8f58d5a675f7945ea255ba1ca6008.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/5af749a9ec84280f87dbcc2bc3a2444bb7c42081.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "Friendship_Quin",
+      "defaultvalue": 0,
+      "displayName": "スケルトンの薬剤師",
+      "hidden": 0,
+      "description": "クインと最高に仲良くなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/bafce49493fd3260d8c9e182c75aa5dcd1c49c83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/d6a44b8bd1fc5a90fbe279e0ccae2cddc58e9f4a.jpg",
+      "percent": "20.9"
+    },
+    {
+      "name": "Friendship_Ulupica",
+      "defaultvalue": 0,
+      "displayName": "マンドラゴラの歌姫",
+      "hidden": 0,
+      "description": "ウルピカと最高に仲良くなった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/86a0adcacc87127d6e7a74037ff498e3a688a88b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/136c85d4f0da0d443666f45949c462b15eccca3c.jpg",
+      "percent": "29.9"
+    },
+    {
+      "name": "Defeated_Melty",
+      "defaultvalue": 0,
+      "displayName": "メルティ突破",
+      "hidden": 0,
+      "description": "災竜メルティを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/047620347c786b1044e56242f3b0ecbdc596171d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/b05b9b2acdb543644bf300bb199e777d3e49f92f.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "Defeated_Fracta",
+      "defaultvalue": 0,
+      "displayName": "フラクタ突破",
+      "hidden": 0,
+      "description": "災竜フラクタを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/1e3b8fe94dcf5af94eefc473f3668f2d69369512.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/a671956a0555eb03274674a1bad7c46447af728d.jpg",
+      "percent": "36.5"
+    },
+    {
+      "name": "Fragments_Melty",
+      "defaultvalue": 0,
+      "displayName": "炎の神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/41494572e3024bc0c5cc16e6fb06112b6bf8451d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/d64dec5924b0dabc84f20f91704c4d0b4ff3dc01.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "Fragments_Fracta",
+      "defaultvalue": 0,
+      "displayName": "理の神竜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/643ea8ac6a5bf31b383a17ba4849d1f0d0af6ee4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/caf0bf0ee9f3ce43ee23c52749007258e92be3f9.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "DD_Unlock",
+      "defaultvalue": 0,
+      "displayName": "新たな可能性",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/64b86a53ce0beb2983304e290c4cfd8b5bbde512.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/2b661045266ed5f156ddb0ac986a91b667349c52.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "Defeated_Kurya",
+      "defaultvalue": 0,
+      "displayName": "クーリャ突破",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/4b91e91ae4a1c1ee106078fb4e2d4efd227297fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/7a50e635f7d04fd9cc7e94304e53fef6829a6f64.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "3_Friends",
+      "defaultvalue": 0,
+      "displayName": "みんなで勝とう",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/66cbc09e016d68afdddfde1e2654cf392c379fbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/12d43bdb4c97560a4c9472362b693af910ba7310.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "Clear_DD_1",
+      "defaultvalue": 0,
+      "displayName": "DRAPLINE",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/a584f380f15bbba29bfa31ef9ae2700527e80e1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3103780/27d422b2bb8d4b069e668d849bf3395516d50d17.jpg",
+      "percent": "27.1"
+    }
+  ]
+}

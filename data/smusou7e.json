@@ -1,0 +1,482 @@
+{
+  "appid": 322520,
+  "wiki": "smusou7e",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "Empires",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/0dbc835dac9c2a099f2cc78e5eb588882fb5e5aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "SHURASEIHA",
+      "defaultvalue": 0,
+      "displayName": "修羅制覇",
+      "hidden": 0,
+      "description": "難易度「修羅」でいずれかのシナリオをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/516a62a6ff03d5bf8c169d261ef5d73d24b295df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "AMATANOJINSEIWOHETE",
+      "defaultvalue": 0,
+      "displayName": "数多の人生を経て",
+      "hidden": 0,
+      "description": "すべての生き様を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/dc7c2cbf64e72b3c46a50fa6636b0b5244dee686.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "JINSEINOSENPAI",
+      "defaultvalue": 0,
+      "displayName": "人生の大先輩",
+      "hidden": 0,
+      "description": "すべての称号を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/6315f10b94b240568576ed9ff7ed4a610ab1c3fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "BUKIHOUKO",
+      "defaultvalue": 0,
+      "displayName": "武器宝庫",
+      "hidden": 0,
+      "description": "武器を100種以上購入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/0bb4183ced8e2dff72e26a10bb0b8227e056cf82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "JYUNBIBANTAN",
+      "defaultvalue": 0,
+      "displayName": "準備万端",
+      "hidden": 0,
+      "description": "装備アイテムを30種以上所有した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/9eb92d7b53c3c21f20a654d82de44e2bf98803a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "MUSOUNOSAKIHE",
+      "defaultvalue": 0,
+      "displayName": "無双の先へ",
+      "hidden": 0,
+      "description": "エディット武将を操作して、すべての無双武将を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/ff577c2c0b01c40b00a0dbb6af04655aa907b636.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "CHIBOUBANMETSU",
+      "defaultvalue": 0,
+      "displayName": "知謀万滅",
+      "hidden": 0,
+      "description": "秘計のみでの累計撃破数が10000以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/9c6c549ec50c004a9604d619a1fde0734d450e34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "GUNRYAKUMOURA",
+      "defaultvalue": 0,
+      "displayName": "軍略網羅",
+      "hidden": 0,
+      "description": "すべての軍略コマンドを1回以上実行した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/7163fc3d9690ba9e195f5b23263446981fb4a6df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "KODAKUSAN",
+      "defaultvalue": 0,
+      "displayName": "子だくさん",
+      "hidden": 0,
+      "description": "子供の累計人数が5人以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/d36b1362dd03020b533a936fde64c3f88f3c4c2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "MUSOUDAIKOKKA",
+      "defaultvalue": 0,
+      "displayName": "無双大国家",
+      "hidden": 0,
+      "description": "プレイヤーの地位が君主、または放浪軍頭領のときに、すべての無双武将を配下にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/e55702dbb52205713c342d90c4a87556158c8dc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "TAKINIWATARUJINSEI",
+      "defaultvalue": 0,
+      "displayName": "多岐にわたる人生",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/1d3ffba7ece6b3b42883d1a8b4ff1123f58eccfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "CYAKUSHITANJYOU",
+      "defaultvalue": 0,
+      "displayName": "嫡子誕生",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/88508336ad76c5f087c4d02a58323bd529cefe35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "53.6"
+    },
+    {
+      "name": "ARATANARUEIYUU",
+      "defaultvalue": 0,
+      "displayName": "新たなる英雄",
+      "hidden": 0,
+      "description": "エディット武将でいずれかのエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/8b4f62d448e14c57b7e4555610a38547bc9ef8c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "IROKOIZATA",
+      "defaultvalue": 0,
+      "displayName": "色恋沙汰",
+      "hidden": 0,
+      "description": "初めて告白された、または告白した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/2eb3298c64d53923de5ae3a1264143f4df90c3d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "60.9"
+    },
+    {
+      "name": "TOUENNOCHIKAI",
+      "defaultvalue": 0,
+      "displayName": "桃園の誓い",
+      "hidden": 0,
+      "description": "初めて義兄弟ができた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/63efb776aab37b0b54e8788c36b15fa2fe77accc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "62.4"
+    },
+    {
+      "name": "HIYOKURENRI",
+      "defaultvalue": 0,
+      "displayName": "比翼連理",
+      "hidden": 0,
+      "description": "初めて結婚した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/6332bc09919ca809d56c168047b992c42bf60a50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "58.7"
+    },
+    {
+      "name": "KEISYOUSYA",
+      "defaultvalue": 0,
+      "displayName": "継承者",
+      "hidden": 0,
+      "description": "初めて君主の地位を継承した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/44eb63b0330f32a3be78cfb44697cf5dd3c2e8ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "KANKOKUNOKI",
+      "defaultvalue": 0,
+      "displayName": "幹国之器",
+      "hidden": 0,
+      "description": "初めて君主になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/c36ed3fd05a31b7c0265ee9f896ae7c1a0337d1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "DAIBATTEKI",
+      "defaultvalue": 0,
+      "displayName": "大抜擢",
+      "hidden": 0,
+      "description": "在野から大将軍/軍師として登用された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/3ffd6da8a711bf8b8fcfa88b676d7ff8e5f0d525.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "MUHONNIN",
+      "defaultvalue": 0,
+      "displayName": "謀反人",
+      "hidden": 0,
+      "description": "謀反を起こして君主の座に就いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/9e91d096c067634812149f88a68ded1d2332b8da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "YABOUNOHAJIMARI",
+      "defaultvalue": 0,
+      "displayName": "野望の始まり",
+      "hidden": 0,
+      "description": "初めて勢力を旗揚げした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/32980d38e7b02a89541afcc940ddeb0dda0a9136.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "MIUCHIKOKKA",
+      "defaultvalue": 0,
+      "displayName": "身内国家",
+      "hidden": 0,
+      "description": "義兄弟、配偶者、子供だけから成る勢力を形成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/27006cb7501f7c29bcf87d2cf29951f4f124b924.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "HANKOTSUNOSOU",
+      "defaultvalue": 0,
+      "displayName": "反骨の相",
+      "hidden": 0,
+      "description": "軍略コマンド「裏切り」を実行した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/81189c8cb118e4c4b0674ccde085bea2386716e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "KENCHIKUKA",
+      "defaultvalue": 0,
+      "displayName": "建築家",
+      "hidden": 0,
+      "description": "初めて施設を建築した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/16462b4732a527946c8993e54a65d83a0c1ecb68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "64.4"
+    },
+    {
+      "name": "HIKEISOSHI",
+      "defaultvalue": 0,
+      "displayName": "大秘計阻止",
+      "hidden": 0,
+      "description": "敵の準備中の大規模秘計を阻止した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/a09930f4e07bf733d557c74970189e2e815e0452.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "58.6"
+    },
+    {
+      "name": "SHIKITANNOU",
+      "defaultvalue": 0,
+      "displayName": "四季堪能",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/45ea51c72e83089dafe2a6b47823a556516efeee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "66.6"
+    },
+    {
+      "name": "MENJYUUHUKUHAI",
+      "defaultvalue": 0,
+      "displayName": "面従腹背",
+      "hidden": 0,
+      "description": "初めて配下武将に転籍された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/5ad9c5a735b0fb483df5682070c2562985f16261.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "MOKUHYOUTASSEISYA",
+      "defaultvalue": 0,
+      "displayName": "目標達成者",
+      "hidden": 0,
+      "description": "一度の戦闘で4つの戦功目標を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/5b57529e6e4fc7b4323f8c078b99af33143df1cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "69.7"
+    },
+    {
+      "name": "GAISHUUISSYOKU",
+      "defaultvalue": 0,
+      "displayName": "鎧袖一触",
+      "hidden": 0,
+      "description": "総兵力の9割以上を残して戦闘に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/012eec67a3f9c0705f4638932e20ff5065112169.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "77.6"
+    },
+    {
+      "name": "HAJIMETENOIRAI",
+      "defaultvalue": 0,
+      "displayName": "初めての依頼",
+      "hidden": 0,
+      "description": "初めて依頼をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/fd7bcb38a0d9a1c1b3c092f11d98360f9621b177.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "72.5"
+    },
+    {
+      "name": "DAITANHUTEKI",
+      "defaultvalue": 0,
+      "displayName": "大胆不敵",
+      "hidden": 0,
+      "description": "単身で敵地に乗り込んで武将を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/6ef37c49d5b7eeb4681ce75291a83066ba5676a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "TENKOUHENKA",
+      "defaultvalue": 0,
+      "displayName": "天候変化",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/7f500755123cfb0971d6e899da5a0f834af30753.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "JISAKUSYUUKETSU",
+      "defaultvalue": 0,
+      "displayName": "自作集結",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/44c710e4a5cb9f49005b5a40cfef3d4976b9149c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "SAKURYAKUKA",
+      "defaultvalue": 0,
+      "displayName": "策略家",
+      "hidden": 0,
+      "description": "秘計を100回以上使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/f22e862e8dd32fb819467a4d31f9889749c3a843.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "GUNSHISYUUNIN",
+      "defaultvalue": 0,
+      "displayName": "軍師就任",
+      "hidden": 0,
+      "description": "初めて軍師に就任した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/42211cccf128b419841d469a6e1e915ec9989a50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "DAISYOUGUNSYUUNIN",
+      "defaultvalue": 0,
+      "displayName": "大将軍就任",
+      "hidden": 0,
+      "description": "初めて大将軍に就任した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/4f9fe0724987657b1ba6f8f7aa386a501b0755fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "SYOURINOKAZEGAHUKU",
+      "defaultvalue": 0,
+      "displayName": "勝利の風が吹く",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/415cc64de06e27b2f0e131e60faa131c4745ed01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "KAKEDASHISEIRYAKUKA",
+      "defaultvalue": 0,
+      "displayName": "駆け出し政略家",
+      "hidden": 0,
+      "description": "初めて政略目標を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/daf8617f06858e53b90969199694531d22937aae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "70.5"
+    },
+    {
+      "name": "DAIKOKKA",
+      "defaultvalue": 0,
+      "displayName": "大国家",
+      "hidden": 0,
+      "description": "自勢力の武将数が20人に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/d2177f7327b4c339bee5f209f8824a565bb227ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "67.8"
+    },
+    {
+      "name": "KYOTENSEIATSU",
+      "defaultvalue": 0,
+      "displayName": "拠点制圧",
+      "hidden": 0,
+      "description": "一度の戦闘で拠点を10回以上制圧した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/bb0679d189f87012151e7ff6696814bc8b801fcf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "ONKOUTOKUJITSU",
+      "defaultvalue": 0,
+      "displayName": "温厚篤実",
+      "hidden": 0,
+      "description": "人徳が「至善」になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/4bf565fce28ff3caee4d15a52ebb4c4a35e9ee1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "48.3"
+    },
+    {
+      "name": "GANCYUUMUJIN",
+      "defaultvalue": 0,
+      "displayName": "眼中無人",
+      "hidden": 0,
+      "description": "人徳が「極悪」になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/c0178d65247100b7593ef2f24b1c8a70ba70306f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "SHINRAIWOKIZUKU",
+      "defaultvalue": 0,
+      "displayName": "信頼を築く",
+      "hidden": 0,
+      "description": "依頼戦を達成して、君主との友好を深めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eec31286b7aec9a0d088612ca67af11e9358eaea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ZESSEINOBIBOU",
+      "defaultvalue": 0,
+      "displayName": "絶世の美貌",
+      "hidden": 0,
+      "description": "一度の人生で3人以上の武将から告白された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/bc8ccec3391b600d12f49b0f308075cd607e3e6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "KENCHIKUJYUKURENSYA",
+      "defaultvalue": 0,
+      "displayName": "建築熟練者",
+      "hidden": 0,
+      "description": "同じ施設を6つ建設した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/fde746c13d14511a6df080408fdae838a60339cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "TAISETSUNAOKURIMONO",
+      "defaultvalue": 0,
+      "displayName": "大切な贈り物",
+      "hidden": 0,
+      "description": "初めて武器や装備アイテムを贈呈された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/e428a5d6ab6c46dc9552cd917ae76b5abc81705b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "54.5"
+    },
+    {
+      "name": "SYOUSUUSEIEI",
+      "defaultvalue": 0,
+      "displayName": "少数精鋭",
+      "hidden": 0,
+      "description": "味方兵力が敵兵力よりも一定以上少ない状態で戦闘に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/a117903fbeed3dbdd658d1d6448cd12a82203e57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322520/eb7d91fd14745116281bdb0dedf71b9d47e2a449.jpg",
+      "percent": "35.1"
+    }
+  ]
+}

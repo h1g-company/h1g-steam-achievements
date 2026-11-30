@@ -1,0 +1,438 @@
+{
+  "appid": 1259790,
+  "wiki": "puyopuyotetris2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ID_01_AllRulePlayed",
+      "defaultvalue": 0,
+      "displayName": "アーケードせいは",
+      "hidden": 0,
+      "description": "ドリームアーケードの6ルール(とことんいがい)を全て遊んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "ID_02_WonKnockoutPast03",
+      "defaultvalue": 0,
+      "displayName": "かちぬき3人ぬき",
+      "hidden": 0,
+      "description": "いずれかのかちぬきモードで3人ぬきした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "ID_03_WonKnockoutPast05",
+      "defaultvalue": 0,
+      "displayName": "かちぬき5人ぬき",
+      "hidden": 0,
+      "description": "いずれかのかちぬきモードで5人ぬきした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "ID_04_WonKnockoutPast10",
+      "defaultvalue": 0,
+      "displayName": "かちぬき10人ぬき",
+      "hidden": 0,
+      "description": "いずれかのかちぬきモードで10人ぬきした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "ID_05_AllTokoPuyoRulePlayed",
+      "defaultvalue": 0,
+      "displayName": "とことんぷよせいは",
+      "hidden": 0,
+      "description": "とことんのぷよぷよ3ルールを全て遊んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ID_06_AllTokoTetoRulePlayed",
+      "defaultvalue": 0,
+      "displayName": "とことんテトせいは",
+      "hidden": 0,
+      "description": "とことんのテトリス3ルールを全て遊んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ID_07_ClearAdventure",
+      "defaultvalue": 0,
+      "displayName": "エンディングとうたつ",
+      "hidden": 0,
+      "description": "アドベンチャーでエンディングをさいごまで見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ID_08_WonLeagueMatch01",
+      "defaultvalue": 0,
+      "displayName": "全世界パズルリーグ勝利",
+      "hidden": 0,
+      "description": "全世界パズルリーグでたいせん相手に勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "ID_09_WonClubMatch",
+      "defaultvalue": 0,
+      "displayName": "クラブで勝利",
+      "hidden": 0,
+      "description": "クラブでたいせん相手に勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "ID_10_AdventureAchievement50",
+      "defaultvalue": 0,
+      "displayName": "アドベンチャー50%",
+      "hidden": 0,
+      "description": "アドベンチャーのたっせいどを50%以上にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/35d36bbeb25433c713b8d46a3a2ff9531b0395d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ID_11_WonKnockoutPast15",
+      "defaultvalue": 0,
+      "displayName": "かちぬき15人ぬき",
+      "hidden": 0,
+      "description": "いずれかのかちぬきモードで15人ぬきした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/b2a2eaabe5507b78052959f1ce574df03529deb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ID_12_AdventureAchievement70",
+      "defaultvalue": 0,
+      "displayName": "アドベンチャー70%",
+      "hidden": 0,
+      "description": "アドベンチャーのたっせいどを70%以上にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/b2a2eaabe5507b78052959f1ce574df03529deb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "ID_13_WonLeagueMatch10",
+      "defaultvalue": 0,
+      "displayName": "全世界パズルリーグ10勝",
+      "hidden": 0,
+      "description": "全世界パズルリーグで10勝した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/b2a2eaabe5507b78052959f1ce574df03529deb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ID_14_AdventureAchievement100",
+      "defaultvalue": 0,
+      "displayName": "アドベンチャー100%",
+      "hidden": 0,
+      "description": "アドベンチャーのたっせいどを100%にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/837a2338995111400713a35aa2106592fe0a96c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/ec756da62efba7e1e36cb21bbe2572c8f7bc5f25.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ID_15_PuyoErase1000",
+      "defaultvalue": 0,
+      "displayName": "ぷよ1000個消し",
+      "hidden": 0,
+      "description": "1000ぷよ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "43.8"
+    },
+    {
+      "name": "ID_16_PuyoErase10000",
+      "defaultvalue": 0,
+      "displayName": "ぷよ10000個消し",
+      "hidden": 0,
+      "description": "10000ぷよ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "ID_17_Puyo3Chain100",
+      "defaultvalue": 0,
+      "displayName": "3連鎖100回たっせい",
+      "hidden": 0,
+      "description": "3連鎖以上を100回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "ID_18_Puyo4Chain100",
+      "defaultvalue": 0,
+      "displayName": "4連鎖100回たっせい",
+      "hidden": 0,
+      "description": "4連鎖以上を100回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "ID_19_Puyo5Chain100",
+      "defaultvalue": 0,
+      "displayName": "5連鎖100回たっせい",
+      "hidden": 0,
+      "description": "5連鎖以上を100回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ID_20_Puyo6Chain100",
+      "defaultvalue": 0,
+      "displayName": "6連鎖100回たっせい",
+      "hidden": 0,
+      "description": "6連鎖以上を100回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "ID_21_PuyoAllErase50",
+      "defaultvalue": 0,
+      "displayName": "全消し50回たっせい",
+      "hidden": 0,
+      "description": "全消しを50回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "ID_22_PuyoAllErase100",
+      "defaultvalue": 0,
+      "displayName": "全消し100回たっせい",
+      "hidden": 0,
+      "description": "全消しを100回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ID_23_Puyo3ColorErase",
+      "defaultvalue": 0,
+      "displayName": "3色同時消し",
+      "hidden": 0,
+      "description": "3色同時消しを決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "ID_24_Puyo4ColorErase",
+      "defaultvalue": 0,
+      "displayName": "4色同時消し",
+      "hidden": 0,
+      "description": "4色同時消しを決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/e4ddbbb491a98fe688a5ce8c16be9e64c6f5d894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ID_25_PuyoErase50000",
+      "defaultvalue": 0,
+      "displayName": "ぷよ50000個消し",
+      "hidden": 0,
+      "description": "50000ぷよ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/3b9628005375a0734cab6cdc090d08193fdf38cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ID_26_Puyo7Chain150",
+      "defaultvalue": 0,
+      "displayName": "7連鎖150回たっせい",
+      "hidden": 0,
+      "description": "7連鎖以上を150回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/3b9628005375a0734cab6cdc090d08193fdf38cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ID_27_PuyoAllErase150",
+      "defaultvalue": 0,
+      "displayName": "全消し150回たっせい",
+      "hidden": 0,
+      "description": "全消しを150回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/3b9628005375a0734cab6cdc090d08193fdf38cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ID_28_PuyoErase100000",
+      "defaultvalue": 0,
+      "displayName": "ぷよ100000個消し",
+      "hidden": 0,
+      "description": "100000ぷよ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/04537badd74f1fd1f2d043fbcd983943f704c667.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/67957f3a73a79a5cdb8505ff4b475c8430f0c815.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ID_29_TetoMinoErase1000",
+      "defaultvalue": 0,
+      "displayName": "ミノ1000個消し",
+      "hidden": 0,
+      "description": "1000ミノ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "76.2"
+    },
+    {
+      "name": "ID_30_TetoMinoErase10000",
+      "defaultvalue": 0,
+      "displayName": "ミノ10000個消し",
+      "hidden": 0,
+      "description": "10000ミノ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "ID_31_TetoTETRISx50",
+      "defaultvalue": 0,
+      "displayName": "TETRIS50回たっせい",
+      "hidden": 0,
+      "description": "TETRISを50回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "43.8"
+    },
+    {
+      "name": "ID_32_TetoTETRISx100",
+      "defaultvalue": 0,
+      "displayName": "TETRIS100回たっせい",
+      "hidden": 0,
+      "description": "TETRISを100回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "ID_33_TetoB2Bx25",
+      "defaultvalue": 0,
+      "displayName": "B2B25回たっせい",
+      "hidden": 0,
+      "description": "Back to Backを25回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "ID_34_TetoB2Bx50",
+      "defaultvalue": 0,
+      "displayName": "B2B50回たっせい",
+      "hidden": 0,
+      "description": "Back to Backを50回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ID_35_Teto5REN",
+      "defaultvalue": 0,
+      "displayName": "5RENたっせい",
+      "hidden": 0,
+      "description": "5REN決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "ID_36_Teto8REN",
+      "defaultvalue": 0,
+      "displayName": "8RENたっせい",
+      "hidden": 0,
+      "description": "8REN決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "ID_37_TetoPERFECT1",
+      "defaultvalue": 0,
+      "displayName": "パーフェクト1回たっせい",
+      "hidden": 0,
+      "description": "Perfect Clearを1回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "ID_38_TetoPERFECT3",
+      "defaultvalue": 0,
+      "displayName": "パーフェクト3回たっせい",
+      "hidden": 0,
+      "description": "Perfect Clearを3回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/adb4822dc3ef706af684be32d7dc667f34d071b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ID_39_TetoMinoErase50000",
+      "defaultvalue": 0,
+      "displayName": "ミノ50000個消し",
+      "hidden": 0,
+      "description": "50000ミノ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/06d412dbe6228edff8ca91c6002d8e52aff8cf36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ID_40_TetoTETRISx200",
+      "defaultvalue": 0,
+      "displayName": "TETRIS200回たっせい",
+      "hidden": 0,
+      "description": "TETRISを200回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/06d412dbe6228edff8ca91c6002d8e52aff8cf36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "ID_41_TetoB2Bx100",
+      "defaultvalue": 0,
+      "displayName": "B2B100回たっせい",
+      "hidden": 0,
+      "description": "Back to Backを100回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/06d412dbe6228edff8ca91c6002d8e52aff8cf36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "ID_42_TetoMinoErase100000",
+      "defaultvalue": 0,
+      "displayName": "ミノ100000個消し",
+      "hidden": 0,
+      "description": "100000ミノ消した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/49199360f1b6597bedc872d0b90f64aa240782e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/994286487de58fb5883863597f300e7f154070db.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "ID_00_AllGet",
+      "defaultvalue": 0,
+      "displayName": "全トロフィー獲得",
+      "hidden": 0,
+      "description": "全てのトロフィーを手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/d849c6b9d812f1037a42cb2522e3b919c7e286d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1259790/83abf03f71a7880ff0671cb6ebe067f3c0e3da74.jpg",
+      "percent": "0.3"
+    }
+  ]
+}

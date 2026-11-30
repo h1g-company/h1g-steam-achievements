@@ -1,0 +1,408 @@
+{
+  "appid": 1928870,
+  "wiki": "minecraft-legends",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "1",
+      "defaultvalue": 0,
+      "displayName": "光のもとに希望あり",
+      "hidden": 0,
+      "description": "ナイト ビーコン基地を破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/9b4b7e3f2d68a29dff2f8a92c9475af87648486c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/f78d24e06f00ae4bf3edca70522369ed8c1a413e.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "2",
+      "defaultvalue": 0,
+      "displayName": "追われる身になる",
+      "hidden": 0,
+      "description": "ビーストを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/72bb06dd3ca3256eddbf57b1c7e0237b3d3ea633.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/18cbceedcd4464ce31882eea66332f6d96af358e.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "3",
+      "defaultvalue": 0,
+      "displayName": "故障中",
+      "hidden": 0,
+      "description": "アンブレイカブルを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/4597d56df583871a39b3129630e6c8d53fee9ca7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/4d464eedc5c1698ff183056e757c8e0246e1333d.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "4",
+      "defaultvalue": 0,
+      "displayName": "手に負えなかった",
+      "hidden": 0,
+      "description": "デバウアーを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/115e309f03a7024a1a6332ec39330a42799cd196.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/5c8c1a6e5d23843f9d9a1091b1511ce669da3891.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "5",
+      "defaultvalue": 0,
+      "displayName": "オーバーワールドの守護者",
+      "hidden": 0,
+      "description": "グレートホッグを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/2937abb7ffdb2f7b8b9f8e971f9d9611c1ee62f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/605eb1d602afe8ef4577c04795ab72ca7394989e.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "6",
+      "defaultvalue": 0,
+      "displayName": "オシャレに乗りこなせ",
+      "hidden": 0,
+      "description": "1 つの世界ですべての乗り物に乗る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/80fbe8482e024847df52a41e664373dd143e2609.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/44eaeedea4f966e3ce8bfd65878ee9993c63cb0a.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "7",
+      "defaultvalue": 0,
+      "displayName": "変化は人生の醍醐味",
+      "hidden": 0,
+      "description": "1 つの世界で運命の泉にすべての改善構造物を建設する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/e639c38daf4b507ba46f5d99abfae7ef8ff0812f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/3a56d6ac742f5617c1d1877c95e992448ca9e082.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "8",
+      "defaultvalue": 0,
+      "displayName": "協力",
+      "hidden": 0,
+      "description": "協力プレイのゲームをプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/41320ed02fabab94b9904ca04353cfd5470f50c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/0c77f97d0d98821a65f58f5177741243ed4d609f.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "9",
+      "defaultvalue": 0,
+      "displayName": "ここから自分の村が見える",
+      "hidden": 0,
+      "description": "1 つの世界でバウンスキャップでバフされた状態のまま 20 分過ごす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/fbb519ac979a01b9ce44d66e9eff23ad6e486022.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/13856b0790fdbaf592199651b60acf4b08faddf5.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "10",
+      "defaultvalue": 0,
+      "displayName": "伝説のヒーロー",
+      "hidden": 0,
+      "description": "レジェンダリーのキャンペーンをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/0083308189895f454d9027210b5b8f0e5877b4a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/73346e3fb7ee81c4f865c7799115a89fad7a3c60.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "11",
+      "defaultvalue": 0,
+      "displayName": "ブルドーザー",
+      "hidden": 0,
+      "description": "7 分以内に基地を破壊しよう!",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/0fc2b1386f751666a342cbb9bb6e23735e906ca2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/d833cffc12ed45193528a0ca115101f274526236.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "12",
+      "defaultvalue": 0,
+      "displayName": "イヤッホー!",
+      "hidden": 0,
+      "description": "大きなくちばしまたは輝くカブトムシで 30 秒間連続してグライドする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/b6330736d31a47c7348a55d15a218541de77847e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/44e22ecb0f879184660ab297d11a4e3a8a688913.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "13",
+      "defaultvalue": 0,
+      "displayName": "リソース補給",
+      "hidden": 0,
+      "description": "1 つの世界で 5 つのアレイ チェストを開く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/3bf918a5ae3798ced4488de3a063b2dd64096ef6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/620f761c3374db65ecffab6a575b5d3e2f2ea6e9.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "14",
+      "defaultvalue": 0,
+      "displayName": "剣の道",
+      "hidden": 0,
+      "description": "対戦モードで他のプレイヤーを剣で倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/3805dda063bf5a6260e741eb87861b14ab668d16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/2a3ecd339d16b3c3c81acfeb805e47339fc6dd8e.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "15",
+      "defaultvalue": 0,
+      "displayName": "傷跡の治療",
+      "hidden": 0,
+      "description": "1 つの世界で 20,000 個の暗黒石ブロックを除去する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/08232b7493f2418bef88aeb49baf3c4e978b0bb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/36a527d3a21c974588cc040d36e0b140d4c33c3a.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "16",
+      "defaultvalue": 0,
+      "displayName": "ブタには構えない",
+      "hidden": 0,
+      "description": "1 つの世界で 1,000 体のピグリンを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/316d58b8f754c0ffcb1395afb558ca4d5c405fc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/4dc5e3b65a94655dc82024bee768b668bcb2bb51.jpg",
+      "percent": "49.0"
+    },
+    {
+      "name": "17",
+      "defaultvalue": 0,
+      "displayName": "これってネザーウォート製?",
+      "hidden": 0,
+      "description": "1 つの世界で 250 軒のピグリンの建物を破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/bb4b0857804a5f7d1fc9c1385b62a38e7b8a163d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/5bfc400707f6ecb7cb011647fdbef3b4654c26c4.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "18",
+      "defaultvalue": 0,
+      "displayName": "ネイルバイター",
+      "hidden": 0,
+      "description": "対戦モードで自分の本拠地の残り HP が 10% 未満の状態のまま敵を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/dd36f82667b350ff386799ebb5bbbf5c636075e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/ccb0637ac02e23cad63a9bde6b54f28fd04d7111.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "19",
+      "defaultvalue": 0,
+      "displayName": "穀物列車に乗って",
+      "hidden": 0,
+      "description": "1 つの世界でスピード小麦でバフされた状態のまま 2 分過ごす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/683b7d644cbb7451c3b643bfd9ad591ad6608378.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/74e07bd83625b674a209ca9cb8278ad8371856f8.jpg",
+      "percent": "57.0"
+    },
+    {
+      "name": "20",
+      "defaultvalue": 0,
+      "displayName": "わくわくするような新しい友達",
+      "hidden": 0,
+      "description": "クリーパーとの同盟を結ぶ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/7251d0548fd6b2442fddc27bca329a2b2b55e349.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/085968940424c1786171a5bf590cf16496a1c3b8.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "21",
+      "defaultvalue": 0,
+      "displayName": "不自然な狙い",
+      "hidden": 0,
+      "description": "スケルトンとの同盟を結ぶ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/08fe88b65db86290a5062fa5b17b3be505341249.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/978a2f0a733bbe27c5ec1f0f59b8664887eb97cb.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "22",
+      "defaultvalue": 0,
+      "displayName": "その花が本当に大好きみたい",
+      "hidden": 0,
+      "description": "ゾンビとの同盟を結ぶ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/7373c3cb18797e5be0cc019c3d9ba6e6341061d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/7f9fa803d79fc39bce4c3cf09aeec06d95fdb56b.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "23",
+      "defaultvalue": 0,
+      "displayName": "印象的なギフト",
+      "hidden": 0,
+      "description": "チュートリアルをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/9a69c0979f54957a3c534aa49839cff8b34eae55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/9f0c25875a0c1a54f1165a4f573d8cfbdb5dbb93.jpg",
+      "percent": "84.5"
+    },
+    {
+      "name": "24",
+      "defaultvalue": 0,
+      "displayName": "大きなブロックを持ち出せ",
+      "hidden": 0,
+      "description": "互いの攻撃範囲内に 3 つのホスト タワーを建設する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/aeab77b925f3f7636f1aa2a601c038974dbd777d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/6dcfe6725e055a9c91816e79e4b03ab42f6f085e.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "25",
+      "defaultvalue": 0,
+      "displayName": "オールスター キャスト",
+      "hidden": 0,
+      "description": "1 つの世界ですべての「最初の」を集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/38d5cb47ec8c759ba40e57d47b064c16ea172895.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/d3d28822c337c5baf610cf1d7062ed31f3cb56d5.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "26",
+      "defaultvalue": 0,
+      "displayName": "オーバーワールドの賞金首",
+      "hidden": 0,
+      "description": "1 つの世界で 1,000 個の木と石、125 個の鉄、石炭、レッドストーン、ダイヤモンドを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/9821617847b3b6914ba52aa1e54bbf082ffa0603.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/2d271c871a6779ea3c9febafd37d3d1eedd955ba.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "27",
+      "defaultvalue": 0,
+      "displayName": "炎を捧げよ",
+      "hidden": 0,
+      "description": "対戦モードで 30 分以内に 2,400 個のラピスを集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/259b41b325ec0b3603aecb2e524293a7166197b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/d6337b8d63111f3457ce34cb9543b4a59ebe0388.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "28",
+      "defaultvalue": 0,
+      "displayName": "旗の専門家",
+      "hidden": 0,
+      "description": "1 つの世界でバナー ビューから 25 回命令を出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/c0ceb6c801830a556585a9682cac4edf6078c405.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/6c932cfe257cfb2415edaee42ab8ae1cda3d66ff.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "29",
+      "defaultvalue": 0,
+      "displayName": "ドカーンと一発",
+      "hidden": 0,
+      "description": "1 つの世界でバナー ビューからクリーパーに 10 回の個別命令を出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/66d12102ebb97d755b5844691a88c61f9c659d2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/1ffdb6391935e6cf1e9ba185d8950e8d12f89283.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "30",
+      "defaultvalue": 0,
+      "displayName": "全力",
+      "hidden": 0,
+      "description": "80 体のモブからなる軍隊に命令を出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/97bfb2e07f8c3475380a0ac5ce7420986da1bdaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/c19e0bd886b090abcfaaf6fd01a99d4fc30b2ea7.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "31",
+      "defaultvalue": 0,
+      "displayName": "ふれあい動物園",
+      "hidden": 0,
+      "description": "1 つの世界で全種類の動物をなでなでする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/d1b793a19950dda9d62c8e5394d4d470647d9cbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/c98c2e7a9c3340d812a109103ddb1e4a48aa6b36.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "32",
+      "defaultvalue": 0,
+      "displayName": "ウィッチなお仕事",
+      "hidden": 0,
+      "description": "1 つの世界で 50 人のウィッチをスポーンさせる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/b615976fcab5875b354bc8e9b27ba2692686c21f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/c83611a0bb6799648bf0320346d440bc626011a8.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "33",
+      "defaultvalue": 0,
+      "displayName": "大釜愛好家",
+      "hidden": 0,
+      "description": "1 つの世界で大釜を 10 個作成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/2e0eba738f910db0a1574e3757fd2835010f3a8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/7cba130538620d120dc09b7481d1b3fbb2b9b255.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "34",
+      "defaultvalue": 0,
+      "displayName": "興味なし",
+      "hidden": 0,
+      "description": "1 つの世界でピグリン ヘリコプターを 10 機破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/d0e2e3093ce0caf10c8718af6859a3bf2f2baaf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/4294e916588496831fa5b5a63aa8a8a665a4df05.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "35",
+      "defaultvalue": 0,
+      "displayName": "カンカンいうのを止めろ",
+      "hidden": 0,
+      "description": "1 つの世界で打楽器ピグリンを 10 体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/b6fbc1e2e3824c26fad87fe88a1490e4044e5989.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/be596cdbbb5afe8cf7c0c1e5b47da8f3f9bc83f6.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "36",
+      "defaultvalue": 0,
+      "displayName": "両生類",
+      "hidden": 0,
+      "description": "1 つの世界で 10 分間カエルの乗り物に乗って泳ぐ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/aa17d7ad7b6ce3daf37928a88bc38b2780f689ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/d20d8b9a3721a1b87593928b251d1af124b439c7.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "37",
+      "defaultvalue": 0,
+      "displayName": "最大の防御は... 防御しないこと。",
+      "hidden": 0,
+      "description": "壁とゲートを無効にした状態で、プレイヤー 2 人以上のカスタム対戦ゲームで勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/ecd0583dee97edd80fbbc340e5b04c20d0d7e6a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/0b7041ad81f175142cca5ab823c6429a0667a20c.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "38",
+      "defaultvalue": 0,
+      "displayName": "一歩リード",
+      "hidden": 0,
+      "description": "テクノロジーをアンロックし、2 つ以上の初期リソースがある状態で、プレイヤー 2 人以上のカスタム対戦ゲームで勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/40f81c31aaa4c8c29c70d238ddb7e32274f296ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/7700bcfb2cd8a6cf014151c7211c6835fb59a81e.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "39",
+      "defaultvalue": 0,
+      "displayName": "ピッグ (リン) さんの飛ぶ頃に",
+      "hidden": 0,
+      "description": "ノックバック値 200% 以上でカスタム キャンペーンを制覇する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/2aee543f2d2c830585602e50c28ca02935c6d7a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/a84619fa5292a627bac6829d0fefa3cadfcd3e23.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "40",
+      "defaultvalue": 0,
+      "displayName": "エリトラの羨望",
+      "hidden": 0,
+      "description": "重力値 60% 以下かつハイジャンプを有効にしてカスタム キャンペーンを制覇する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/121d2078162c3b2306916bf7f670eda5c85be062.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1928870/d724ba1c267db618a57c070e89122bf55c3c933a.jpg",
+      "percent": "0.6"
+    }
+  ]
+}

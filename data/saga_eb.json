@@ -1,0 +1,456 @@
+{
+  "appid": 2085000,
+  "wiki": "saga_eb",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "御堂の旅の終わり",
+      "hidden": 0,
+      "description": "御堂でクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c25542ddc15ed15a69e3aa7fa62da92cb08066f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/5090a01402c659c38a0d7c1554a9d4596b58128c.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "アメイヤの旅の終わり",
+      "hidden": 0,
+      "description": "アメイヤでクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c523dbf07d60768dec85a1e17f6debeee896cfbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/288d1879aeea95fbac5806bdf3e72f4c5426a654.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "シウグナスの旅の終わり",
+      "hidden": 0,
+      "description": "シウグナスでクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/9319ba73ed557f55d2588d5652b0bacc02f1fecb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/fffa627da9c1b911889bf7cef158920e1756ba73.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "ボーニーとフォルミナの旅の終わり",
+      "hidden": 0,
+      "description": "ボーニーとフォルミナでクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/9ba7a05ee4db74d3c287f32ddd345d35eca2e6e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1d4cf16fc325ecd6f3c2bbb66a02c8a9f0a708b.jpg",
+      "percent": "29.1"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "ディーヴァ ナンバー５の旅の終わり",
+      "hidden": 0,
+      "description": "ディーヴァ ナンバー５でクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/d763cd9b6c528f15a4904a2456c10e5da8767167.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/a7c52dd26fde69fdfb1a5f66a9ad82d487406dc2.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "新たなる出会い",
+      "hidden": 0,
+      "description": "初めて仲間がパーティに参加した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/eb699c7bd60e13c78b0521490363504c71e95dff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/77740b275a9a2a0c089cc81a618f4675bcbf6095.jpg",
+      "percent": "86.0"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "もっと歩きたかった",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "ミヤコ市での旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "プールクーラでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "ヨミでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "マーレ・ノストラムでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "43.4"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "コスモスでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "サンクでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "コルディセップでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "44.4"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "アヴァロンでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "48.1"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "デルタベースでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "カマラでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "グレロンでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "67.8"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "クロウレルムでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "プロヴィデンスでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "ヴェルミーリオでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "45.4"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "ブライトホームでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "45.7"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "キャピトルシティでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "グレートツリーでの旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "連接領域での旅の証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/89ddf269734a041af2f072eeac0efee5e6fe4a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/60fc0eeb6282ef4d41946b435ebd275d69744295.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "真の究極を知る者よ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "究極を明かし者よ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "初めてのひらめき",
+      "hidden": 0,
+      "description": "初めて技をひらめいた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "81.7"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "ロールが変わった！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "ロールをおぼえた！",
+      "hidden": 0,
+      "description": "初めてロールを習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "82.6"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "心を一つに",
+      "hidden": 0,
+      "description": "初めて連携を発動した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "94.1"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "初めてのオーバードライブ",
+      "hidden": 0,
+      "description": "初めてオーバードライブが発動した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "88.0"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "初めての独壇場",
+      "hidden": 0,
+      "description": "初めて独壇場が発動した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "82.1"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "初めての試練",
+      "hidden": 0,
+      "description": "初めて試練を達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "72.4"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "初めての修行",
+      "hidden": 0,
+      "description": "初めて修行した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "65.6"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "歴戦の勇者",
+      "hidden": 0,
+      "description": "100種の敵に勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "絆を力に",
+      "hidden": 0,
+      "description": "100回連携が発動した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "64.8"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "再連携の達人",
+      "hidden": 0,
+      "description": "100回オーバードライブが発動した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "まだ一つ目だ",
+      "hidden": 0,
+      "description": "一つの技を究めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "42.9"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "交換の達人",
+      "hidden": 0,
+      "description": "トレードを100回した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "試練の達人",
+      "hidden": 0,
+      "description": "試練ランクが最高になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "やったね極めたよ",
+      "hidden": 0,
+      "description": "いずれかの能力値が99になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "技の達人",
+      "hidden": 0,
+      "description": "全てのひらめき技を使った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "最高の戦術家",
+      "hidden": 0,
+      "description": "全ての陣形で戦って勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "壮大なる道草",
+      "hidden": 0,
+      "description": "100種の装備品を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/594eba9fe275b43db86c8da7c924d54c4012444b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/c1a117fe807f1da04967e68653e01ecfbef6c72a.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "三角形の世界",
+      "hidden": 0,
+      "description": "初めてのリトグラムを遊んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/6944a107090a032c39d9a0ffff480ee5a93d7ab0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/a088bdd9d0103ab96645162d780260b0587543bc.jpg",
+      "percent": "81.4"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "続・三角形の世界",
+      "hidden": 0,
+      "description": "リトグラムで初めて特定配置の問題を解いた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/6944a107090a032c39d9a0ffff480ee5a93d7ab0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2085000/a088bdd9d0103ab96645162d780260b0587543bc.jpg",
+      "percent": "63.6"
+    }
+  ]
+}

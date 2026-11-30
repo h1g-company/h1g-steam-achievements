@@ -1,0 +1,498 @@
+{
+  "appid": 2239550,
+  "wiki": "wd_legion",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "WDLegion_Ach_1",
+      "defaultvalue": 0,
+      "displayName": "すばらしい新世界",
+      "hidden": 0,
+      "description": "「ウェストミンスター作戦」をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/e3c2f546382528b33b788450b6223a50ccb4c944.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/4ef33ebcbe46e2ba26dc5f73b4c7d91c2a8d3073.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "WDLegion_Ach_2",
+      "defaultvalue": 0,
+      "displayName": "未来は明るい",
+      "hidden": 0,
+      "description": "404のストーリーラインを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/e9de27d7728f936c8993a091504f1e21cc9aafa7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/a5160359b0c68abfcf4411aa7bae6a3a2423bf46.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "WDLegion_Ach_3",
+      "defaultvalue": 0,
+      "displayName": "女王様、万歳",
+      "hidden": 0,
+      "description": "ケリーのストーリーラインを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/cc9f7279ef939365a9e77831694205ffff149b74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/6eecdeb73b7fc53c5f392c73769fe49b0c4acc77.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "WDLegion_Ach_4",
+      "defaultvalue": 0,
+      "displayName": "ハッカー、仕立屋、兵士、スパイ",
+      "hidden": 0,
+      "description": "SIRSのストーリーラインを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/e175d0bcd8465fc52b71bec6f2cb66080ba72493.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/f499f94cb104b13baf882c6228b2e45f9e08238c.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "WDLegion_Ach_5",
+      "defaultvalue": 0,
+      "displayName": "善良な者たちが何もしないとき",
+      "hidden": 0,
+      "description": "アルビオンのストーリーラインを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/4c37dc575b0e8b4903687082954cf254fa5e0dce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/6d57f1dd5ff731ed6ae88f5c7984c1461f4f19ab.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "WDLegion_Ach_6",
+      "defaultvalue": 0,
+      "displayName": "分裂すれば倒れる",
+      "hidden": 0,
+      "description": "デッドセックのストーリーラインを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/4becf1afc56e1fbf3c3f42ecc9e4878c0a054398.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/14518e735c639e038ac92d714f46a03c625a1cf4.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "WDLegion_Ach_7",
+      "defaultvalue": 0,
+      "displayName": "うまく逃げたもの",
+      "hidden": 0,
+      "description": "「バグリーを捜索中」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/c30bfc4e784a8f6ed6bd8ac5012b52f9202486ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/0a4549da055f0ef5da96a3e413bc5a62309597b7.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "WDLegion_Ach_8",
+      "defaultvalue": 0,
+      "displayName": "間一髪",
+      "hidden": 0,
+      "description": "「心境の変化」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/d2e75ad61237b6ea1640d85dce8770a322ba0df9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/f577b74b0971e2c16e03f546f4887bdc7c4fe6c4.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "WDLegion_Ach_10",
+      "defaultvalue": 0,
+      "displayName": "我が家",
+      "hidden": 0,
+      "description": "「最高のもてなし」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/42a863f066bb8c073135355645e6c6588eeddd23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/8f85fe80cfc5d618e0de364c6a4f820321bf644b.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "WDLegion_Ach_11",
+      "defaultvalue": 0,
+      "displayName": "みんなのイギリス",
+      "hidden": 0,
+      "description": "「公園と再生」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/542ee0656f498572cf1ab4ce8f22a33c92b990d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/80206cad6f7f1bcf611666f6473015b10c891fe5.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "WDLegion_Ach_12",
+      "defaultvalue": 0,
+      "displayName": "復讐は忘れたころに",
+      "hidden": 0,
+      "description": "復讐ミッションを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/d883a9f88ffb382705f842db5463b759d9cc691b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/bfea0551ffe40ed6ba0d0223550ad1a3d7c978f2.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "WDLegion_Ach_13",
+      "defaultvalue": 0,
+      "displayName": "友達作り",
+      "hidden": 0,
+      "description": "「出動」完了後にキャンペーンモードで工作員を採用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/bc38575938e4456cb86d80a93ea3593feb818abd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/290a524353ad4b574ee05f60616e42cc0941be49.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "WDLegion_Ach_15",
+      "defaultvalue": 0,
+      "displayName": "立ち上がれ",
+      "hidden": 0,
+      "description": "1つの地区を反抗的にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/fc93bc040819936f54eef8cd013b51c5d383ab1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/46bda267b49f3be024628125cd395607c32314bc.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "WDLegion_Ach_16",
+      "defaultvalue": 0,
+      "displayName": "ロンドンを取り戻せ",
+      "hidden": 0,
+      "description": "全ての地区を反抗的にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/42caa1f63a16c9df1cb76886abe80aab4d37595a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/daa60218342df0e504bd286f04a2242c43bdaf0c.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "WDLegion_Ach_17",
+      "defaultvalue": 0,
+      "displayName": "起き上がるな",
+      "hidden": 0,
+      "description": "デッドセックの敵を倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/01dbc02c869e4633291516e0791eecdcb9616d15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/5c28be48ecd6c15a85143ea51e1b8e84271b711d.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "WDLegion_Ach_18",
+      "defaultvalue": 0,
+      "displayName": "あらゆる立場の人たち",
+      "hidden": 0,
+      "description": "職業の異なる工作員20人のチームを持つ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/9a4270cc883a47a6d79985862f7910453b4ce61e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/1b5abdb7142f7d7845f1b13daa2ffe5560ffabe6.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "WDLegion_Ach_19",
+      "defaultvalue": 0,
+      "displayName": "メタゲーミング",
+      "hidden": 0,
+      "description": "ビデオゲームデザイナーを採用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/d1eee924044f09570d630be455a74a289aebee81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/d7ba230c62980fe4ffad3e234746f0ff4f9c0295.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "WDLegion_Ach_20",
+      "defaultvalue": 0,
+      "displayName": "最後の最後まで",
+      "hidden": 0,
+      "description": "プロの殺し屋でステルステイクダウンを5回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/f5b46082689427d5aff1a4338f8de14d4c5c254a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/8d0687301080050c7e41532caf373901c775fb9a.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "WDLegion_Ach_21",
+      "defaultvalue": 0,
+      "displayName": "舞い降りる死",
+      "hidden": 0,
+      "description": "ダイブ爆弾でアルビオンの警備員を5人倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/7086e9b43e4fe375f441a05a18665c16674d3cee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/2d0d54f49693acff16a8a994495990c647493864.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "WDLegion_Ach_22",
+      "defaultvalue": 0,
+      "displayName": "蜂だけはよしてくれ",
+      "hidden": 0,
+      "description": "ビースワームでアルビオンの警備員を10人無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/f5d79b04ae5574cf8b50872bf2989434a0fc1b97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/6873d0ad8047b745d91697d11b88ec320b518708.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "WDLegion_Ach_23",
+      "defaultvalue": 0,
+      "displayName": "惑星をハッキングしろ",
+      "hidden": 0,
+      "description": "一度に8個のターゲットをハッキングする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/20bae8af96f9405d82ac1f5d44d525d5641d9f4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/e05ab687923f1db58ec682b780d5dd70c3a1a64b.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "WDLegion_Ach_24",
+      "defaultvalue": 0,
+      "displayName": "ステアでなくシェイクで",
+      "hidden": 0,
+      "description": "スパイウォッチのガジェットでアルビオンの警備員5人の武器を一度に無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/3752869d55fb4a0571aa815cd8b2aa1cca9076c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/2f90e825b145f9adf94e11175ae0801bedf61092.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "WDLegion_Ach_25",
+      "defaultvalue": 0,
+      "displayName": "民衆に力を",
+      "hidden": 0,
+      "description": "フォロワーにアルビオンの警備員を合計3人無力化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/9649f8221863897b83488146bff47abdf9f03981.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/28824a54641bfa22ed42f87d17cc927fa88feeb1.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "WDLegion_Ach_26",
+      "defaultvalue": 0,
+      "displayName": "あの人たちみたいにペイントして…",
+      "hidden": 0,
+      "description": "ペイントボールガンのヘッドショットでクラン・ケリーのメンバーを5回気絶させろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/0ef3723367c62934d6755ef2f5ad66dc8014c267.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/c7e325ab428f0a894d4ad0782632d00d1697a2e6.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "WDLegion_Ach_27",
+      "defaultvalue": 0,
+      "displayName": "厳しく罰せよ",
+      "hidden": 0,
+      "description": "逮捕テイクダウンを5回使う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/eb2f7f1e6c61519323f16b6b93ba8891f8110888.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/79b6a765bdceb3d887e0dc5b29cf0d13f54c8ae1.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "WDLegion_Ach_28",
+      "defaultvalue": 0,
+      "displayName": "ロイヤルツアー",
+      "hidden": 0,
+      "description": "バッキンガム宮殿の立入禁止エリアに近衛兵を装って入る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/c3bbcca2c2be1b482ba757d6b86de89a4177af69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/47e5d2cb537e75f81658499d5b6f6edc8d26996d.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "WDLegion_Ach_29",
+      "defaultvalue": 0,
+      "displayName": "どこに行ったかわかるまい！",
+      "hidden": 0,
+      "description": "銅像のエモートで追跡レベル5から逃げ延びる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/4bcdd81e8becc0d1cf137d15a2979bc1f39a894f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/261f49579a80526d24ab33a99a2b049b6f344fca.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "WDLegion_Ach_30",
+      "defaultvalue": 0,
+      "displayName": "代表レベル",
+      "hidden": 0,
+      "description": "リフティングの中級の目標1を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/5985299d989ef0b0ad79863ad284ef721da9d364.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/10a1b0897543c7eb3d08b4c15ed39bafeebeaf41.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "WDLegion_Ach_31",
+      "defaultvalue": 0,
+      "displayName": "ブルズアイ",
+      "hidden": 0,
+      "description": "全てのダーツのロケーションでダーツのゲームを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/106f60f6b7d9969f1eb46b448119c9b2803db689.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/f0ada23f2ff15b97393ac8514540fa954f40c190.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "WDLegion_Ach_32",
+      "defaultvalue": 0,
+      "displayName": "最高傑作",
+      "hidden": 0,
+      "description": "全てのストリートアートのロケーションでストリートアートを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/7d53e479dd0e39301888c1581acae26ee9116fd5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/9c2704155ad85e24b10705eb2241658245331c1e.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "WDLegion_Ach_33",
+      "defaultvalue": 0,
+      "displayName": "乾杯",
+      "hidden": 0,
+      "description": "全ての酒場で1回以上酒を飲む",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/e6511c1e720b862a4fd9e2cb69f2215fa1a7661f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/89256fa1ef556f6c844f7fa7da08d8275914dcd4.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "WDLegion_Ach_34",
+      "defaultvalue": 0,
+      "displayName": "デッドセックデリバリー",
+      "hidden": 0,
+      "description": "パーセルフォックスの配達ミッションを20個完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/776fafe4dd1d1a3ba4ed04f14fa2ed3daa52f2f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/987b39a457d9a0bc3b1e89ed929c6c1156d314bb.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "WDLegion_Ach_35",
+      "defaultvalue": 0,
+      "displayName": "見た目が命",
+      "hidden": 0,
+      "description": "武器スキンを購入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/36c96ad5fac6b72081c5f6430b8cd6deb248d777.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/bfe53d6c4a620482e92ef9beb9222a062c3f1e10.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "WDLegion_Ach_36",
+      "defaultvalue": 0,
+      "displayName": "愛車のペイント",
+      "hidden": 0,
+      "description": "車両ペイントを購入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/d1e4bb3bb0a4e1ff4308477ddeec5141570bc40f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/4f08ed088e56a26ec8e0bcd7e659c9f7dbf95bb7.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "WDLegion_Ach_37",
+      "defaultvalue": 0,
+      "displayName": "新しい服",
+      "hidden": 0,
+      "description": "キャンペーンモードで衣料品に100000 ETOを使う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/528767e753d0383a9ea276c1999266d572f22151.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/d4e4009381ee042292381a453cd99afca83f81f1.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "WDLegion_Ach_38",
+      "defaultvalue": 0,
+      "displayName": "完全装備",
+      "hidden": 0,
+      "description": "キャンペーンモードの全てのアップグレードを解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/1a1c3755b845641e0c14a1421c0044e6be53510c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/5d1af522ccb4d7a211f089a70860023a4510c338.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "WDLegion_Ach_39",
+      "defaultvalue": 0,
+      "displayName": "いつでも撃ってやる",
+      "hidden": 0,
+      "description": "キャンペーンまたはオンラインの全ての武器アップグレードを購入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/54d0bd0c4c6ee4b703996debea750e64a1c83365.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/7bf287b2eba1e7628872690bbc08f880a4869c6d.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "WDLegion_Ach_40",
+      "defaultvalue": 0,
+      "displayName": "声の記録",
+      "hidden": 0,
+      "description": "音声ログを50個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/c4435548592dd736d67aa0d39cd05e8173427ede.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/8e5b286be59f4dcc3c00d03e063f2c4c1349c370.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "WDLegion_Ach_41",
+      "defaultvalue": 0,
+      "displayName": "収集マニア",
+      "hidden": 0,
+      "description": "遺物を15個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/18b85d13f1927ff2a4b88e934c0c05858707a6cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/6623b1e1b46d4829d0de99f073c226884b7f646c.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "WDLegion_Ach_42",
+      "defaultvalue": 0,
+      "displayName": "皮切り",
+      "hidden": 0,
+      "description": "「目標確保」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/cb2ef3c5161ff1db8cc53839fb39a7e14bada002.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/c3b24e0cfcb73c6e23fd7487cfa4923647b32dc8.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "WDLegion_Ach_43",
+      "defaultvalue": 0,
+      "displayName": "予期せぬ展開",
+      "hidden": 0,
+      "description": "「キツネ狩り」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/2827894b024c39c68e4da6ba791a8d6a39a511c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/999c949b32163a5d9bd4b360468b3ba36b19523d.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "WDLegion_Ach_44",
+      "defaultvalue": 0,
+      "displayName": "幸せ大家族",
+      "hidden": 0,
+      "description": "「対面」を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/b10bbda0a7ea286ded46567d27c5a842f97e4b3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/4ffb72c8ad3224483be30ac0b2b48c6e15a91e5b.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "WDLegion_Ach_45",
+      "defaultvalue": 0,
+      "displayName": "完全装備2.0",
+      "hidden": 0,
+      "description": "拡張パック「ブラッドライン」の全てのアップグレードを解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/01e25ae9c7143da04bceeef67e3b306122dc60f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/2bd23bf4f32f323dbeff67af3d331cb836f8eb3b.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "WDLegion_Ach_46",
+      "defaultvalue": 0,
+      "displayName": "欲張り屋",
+      "hidden": 0,
+      "description": "拡張パック「ブラッドライン」のデータドライブファイルの50%を集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/6a439ba3de5e263ae3e3426eb9127decfa6d7e5d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/104c7b8d35b83cef9916e8d00346c9248e162d71.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "WDLegion_Ach_47",
+      "defaultvalue": 0,
+      "displayName": "レジスタンス万歳",
+      "hidden": 0,
+      "description": "コニーのレジスタンスミッションを全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/ccbe004e05bd16b4dc1d02d5f281bccbecac8f25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/73f4db17ab1907ac39538703fdfe6c17373d97c1.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "WDLegion_Ach_48",
+      "defaultvalue": 0,
+      "displayName": "社会奉仕",
+      "hidden": 0,
+      "description": "アンヘルのレジスタンスミッションを全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/0930c42a4e89900de4648e61b44c1abdade7c518.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/e614bb45a116b03afa930ef2ff26144c1d2466ba.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "WDLegion_Ach_49",
+      "defaultvalue": 0,
+      "displayName": "オフレコ",
+      "hidden": 0,
+      "description": "クレアのレジスタンスミッションを全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/8b76a1d23dc033649fbb857ab85755f99acc492e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/45bf909dac42a8264c9079872154620afc066786.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "WDLegion_Ach_50",
+      "defaultvalue": 0,
+      "displayName": "需要と供給",
+      "hidden": 0,
+      "description": "フレディのレジスタンスミッションを全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/22f2ab4bf8ce4f48f0f97d4d98dce0e2873dc827.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/27f5aa561f1535effbf8e78cdf1d51fe8fd65731.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "WDLegion_Ach_51",
+      "defaultvalue": 0,
+      "displayName": "デッドセックよ、永遠なれ",
+      "hidden": 0,
+      "description": "レジスタンスモードで全てのキャンペーンミッションを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/f731a43882b37c9568f63da67342e3859e2eeadd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2239550/0db23b9f7a9d3911a5791d8b78634f1d453146c6.jpg",
+      "percent": "0.5"
+    }
+  ]
+}

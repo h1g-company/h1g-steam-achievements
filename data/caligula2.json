@@ -1,0 +1,489 @@
+{
+  "appid": 1933740,
+  "wiki": "caligula2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_01",
+      "defaultvalue": 0,
+      "displayName": "Caligula2",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/5cb5e10502f1e627fc3fbb4eab672d138d439af7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACH_02",
+      "defaultvalue": 0,
+      "displayName": "ようこそリドゥへ",
+      "hidden": 0,
+      "description": "リグレットからの呼びかけに答えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "89.5"
+    },
+    {
+      "name": "ACH_03",
+      "defaultvalue": 0,
+      "displayName": "新しい日常の始まり",
+      "hidden": 0,
+      "description": "序章をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/df13225b7b5bcb3216df42c55cb6f38eadf57ce9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "83.7"
+    },
+    {
+      "name": "ACH_04",
+      "defaultvalue": 0,
+      "displayName": "さあ帰宅部活動開始だ",
+      "hidden": 0,
+      "description": "帰宅部としての活動を開始する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "ACH_05",
+      "defaultvalue": 0,
+      "displayName": "幻想の表裏",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "ACH_06",
+      "defaultvalue": 0,
+      "displayName": "憧れのままに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "ACH_07",
+      "defaultvalue": 0,
+      "displayName": "一途な努力",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "38.3"
+    },
+    {
+      "name": "ACH_08",
+      "defaultvalue": 0,
+      "displayName": "釣り合わない天秤",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "ACH_09",
+      "defaultvalue": 0,
+      "displayName": "欲張りな選択",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "34.3"
+    },
+    {
+      "name": "ACH_10",
+      "defaultvalue": 0,
+      "displayName": "心の動かし方",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "ACH_11",
+      "defaultvalue": 0,
+      "displayName": "望みの果てに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a188b31ae885b768bf5986400ec905d81a61f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "30.5"
+    },
+    {
+      "name": "ACH_12",
+      "defaultvalue": 0,
+      "displayName": "リドゥでのやりなおし",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/59a8bf43f35c79f37c0fceb7a992f88d78afe7c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "ACH_13",
+      "defaultvalue": 0,
+      "displayName": "心の奥に",
+      "hidden": 0,
+      "description": "帰宅部の誰かのキャラクターエピソードを完遂した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/fab7c734223ad2acd6134ed897524a285061ce94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "ACH_14",
+      "defaultvalue": 0,
+      "displayName": "それぞれの想い",
+      "hidden": 0,
+      "description": "帰宅部全員のキャラクターエピソードを完遂した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/fab7c734223ad2acd6134ed897524a285061ce94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACH_15",
+      "defaultvalue": 0,
+      "displayName": "世界の裏側へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/2a4d2f0cf177483240d0561895aff5997a4085a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "ACH_16",
+      "defaultvalue": 0,
+      "displayName": "住みやすい世界",
+      "hidden": 0,
+      "description": "友達が100人超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/e4478689798b0b61afb7b9334d3e70203db8211a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "39.0"
+    },
+    {
+      "name": "ACH_17",
+      "defaultvalue": 0,
+      "displayName": "心地よい世界",
+      "hidden": 0,
+      "description": "因果系譜を完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/e4478689798b0b61afb7b9334d3e70203db8211a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "ACH_18",
+      "defaultvalue": 0,
+      "displayName": "幸せな世界",
+      "hidden": 0,
+      "description": "リドゥに存在する全ての人々と親密度★になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/e04afe28c87b1edcc29672b2923e07a21ef77a0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACH_19",
+      "defaultvalue": 0,
+      "displayName": "親切な人",
+      "hidden": 0,
+      "description": "個人クエストをはじめてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/e4478689798b0b61afb7b9334d3e70203db8211a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "ACH_20",
+      "defaultvalue": 0,
+      "displayName": "世話焼き上手",
+      "hidden": 0,
+      "description": "個人クエストを全てクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/e04afe28c87b1edcc29672b2923e07a21ef77a0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACH_21",
+      "defaultvalue": 0,
+      "displayName": "禁断の補習授業",
+      "hidden": 0,
+      "description": "禁断の補習授業をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "ACH_22",
+      "defaultvalue": 0,
+      "displayName": "学食の中心で、愛を叫ぶ",
+      "hidden": 0,
+      "description": "学食の中心で、愛を叫ぶをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "ACH_23",
+      "defaultvalue": 0,
+      "displayName": "書け！楯高新聞部",
+      "hidden": 0,
+      "description": "書け！楯高新聞部をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "ACH_24",
+      "defaultvalue": 0,
+      "displayName": "VSハスラーズ",
+      "hidden": 0,
+      "description": "VSハスラーズをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "ACH_25",
+      "defaultvalue": 0,
+      "displayName": "バイトリーダーの圧制政治",
+      "hidden": 0,
+      "description": "バイトリーダーの圧制政治をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "ACH_26",
+      "defaultvalue": 0,
+      "displayName": "リグレットはお好き？",
+      "hidden": 0,
+      "description": "リグレットはお好き？をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "ACH_27",
+      "defaultvalue": 0,
+      "displayName": "茂みの王子様",
+      "hidden": 0,
+      "description": "茂みの王子様をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "ACH_28",
+      "defaultvalue": 0,
+      "displayName": "恋するオメガ星雲",
+      "hidden": 0,
+      "description": "恋するオメガ星雲をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "ACH_29",
+      "defaultvalue": 0,
+      "displayName": "ナースのお勤め",
+      "hidden": 0,
+      "description": "ナースのお勤めをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ACH_30",
+      "defaultvalue": 0,
+      "displayName": "クスリ売りの青年",
+      "hidden": 0,
+      "description": "クスリ売りの青年をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACH_31",
+      "defaultvalue": 0,
+      "displayName": "取り持ち上手",
+      "hidden": 0,
+      "description": "グループクエストを全てクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/66f8359219a2f78b2a09c45ef4c902940d38b468.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "ACH_32",
+      "defaultvalue": 0,
+      "displayName": "チャット上手",
+      "hidden": 0,
+      "description": "WIREの話題を全て入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a340224f886660af149edcaf1e40b569661590fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACH_33",
+      "defaultvalue": 0,
+      "displayName": "WIREの達人",
+      "hidden": 0,
+      "description": "WIREを一定数送信した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/a340224f886660af149edcaf1e40b569661590fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "ACH_34",
+      "defaultvalue": 0,
+      "displayName": "はじめての運試し",
+      "hidden": 0,
+      "description": "はじめてふくびきにチャレンジした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/7974ca5e5b155070972b3b28ddc995df5ab6fea0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "ACH_35",
+      "defaultvalue": 0,
+      "displayName": "キィとの取引",
+      "hidden": 0,
+      "description": "はじめてキィショップでキィポイントを使って取引をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/59a8bf43f35c79f37c0fceb7a992f88d78afe7c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "ACH_36",
+      "defaultvalue": 0,
+      "displayName": "魂の返還",
+      "hidden": 0,
+      "description": "はじめてスティグマを換金した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/59a8bf43f35c79f37c0fceb7a992f88d78afe7c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "29.1"
+    },
+    {
+      "name": "ACH_37",
+      "defaultvalue": 0,
+      "displayName": "キィポイント収集家",
+      "hidden": 0,
+      "description": "キィポイントが累計1万ptになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/f6e2d03455cc8d3cf7e108c8548eac3bdcd503d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "ACH_38",
+      "defaultvalue": 0,
+      "displayName": "解放された歌姫",
+      "hidden": 0,
+      "description": "キィが全てのスキルを習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/e084c5fb7ba12e1a4dc22dfa9542fb44fe9ab529.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "ACH_39",
+      "defaultvalue": 0,
+      "displayName": "器用な部長",
+      "hidden": 0,
+      "description": "主人公がパッシブスキルを50種類以上習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/0bca581c84d4d0392cd0423c215db038207fb8af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "ACH_40",
+      "defaultvalue": 0,
+      "displayName": "背後からの襲撃",
+      "hidden": 0,
+      "description": "はじめて不意打ちが成功した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "72.1"
+    },
+    {
+      "name": "ACH_41",
+      "defaultvalue": 0,
+      "displayName": "不意打ち名人",
+      "hidden": 0,
+      "description": "不意打ちを50回以上成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "41.8"
+    },
+    {
+      "name": "ACH_42",
+      "defaultvalue": 0,
+      "displayName": "渾身の一撃",
+      "hidden": 0,
+      "description": "オーバードーズスキルをはじめて使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "67.2"
+    },
+    {
+      "name": "ACH_43",
+      "defaultvalue": 0,
+      "displayName": "自分たちの領域",
+      "hidden": 0,
+      "description": "フロアージャックをはじめて使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/74fef570234c15227bb9957cc48f2d7e10f83bc5.jpg",
+      "percent": "81.5"
+    },
+    {
+      "name": "ACH_44",
+      "defaultvalue": 0,
+      "displayName": "対応の達人",
+      "hidden": 0,
+      "description": "カウンターを100回以上成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "ACH_45",
+      "defaultvalue": 0,
+      "displayName": "連携の達人",
+      "hidden": 0,
+      "description": "RISKBREAKを100回以上成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "39.6"
+    },
+    {
+      "name": "ACH_46",
+      "defaultvalue": 0,
+      "displayName": "守護の達人",
+      "hidden": 0,
+      "description": "ガードを50回以上成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "ACH_47",
+      "defaultvalue": 0,
+      "displayName": "追撃の達人",
+      "hidden": 0,
+      "description": "派生を200回以上成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "ACH_48",
+      "defaultvalue": 0,
+      "displayName": "常勝無敗",
+      "hidden": 0,
+      "description": "バトルに200回以上勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/04fbdad2d550af9c1a056174f6b759a5a9369ba6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "ACH_49",
+      "defaultvalue": 0,
+      "displayName": "キィの歌声",
+      "hidden": 0,
+      "description": "全てのキィの楽曲を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/01d8a41d980a2feb3a961c2ba243cd969b10fd35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933740/b13edebd862a1267901cce87839727ae2056896f.jpg",
+      "percent": "7.6"
+    }
+  ]
+}

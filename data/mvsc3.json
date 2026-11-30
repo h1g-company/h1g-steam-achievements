@@ -1,0 +1,478 @@
+{
+  "appid": 357190,
+  "wiki": "mvsc3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "グレイテストヒーロー",
+      "hidden": 0,
+      "description": "全ての実績を手に入れろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/b757b766b193302d246dabf8ca4200388632c649.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/86eb8f516c506b2713b3cf26cd4776df46f04421.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "グレイトヒーロー",
+      "hidden": 0,
+      "description": "「SINGLE」で全てのエンディングを見ろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a29eaff208a78482d909de6cc851a97e5cccd611.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/9353453c34829e2948fd660eeef929656df06b92.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "ハイパーヒーロー",
+      "hidden": 0,
+      "description": "「SINGLE」を最高難度でクリアしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/ae93662dba2e060aff26ea42ca2d96b3797f4a12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/7a0fb7080669739a551d91e91fee3c77e2e0727b.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "アンハートヒーロー",
+      "hidden": 0,
+      "description": "「SINGLE」をノーコンティニューでクリアしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/501ac587f01ccaa9f4fbe7bd1693c98089a639e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/e9ba5f7ae7f0e15c98d6d067eb2a6439840eb9fb.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "タクティカルウォリア",
+      "hidden": 0,
+      "description": "シングルスコアで400000を達成しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/c8606bcaf98faee74283ce3c8b1e003c69a0308e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/0a28002d9f0323bed01ddfc202de81c46f80884e.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "ワイズマン",
+      "hidden": 0,
+      "description": "シングルスコアで500000を達成しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/68ed1149775e28b902a9350da8a09b442ec49e72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/300a523fe9ff7706a865863a4ae71168c7443d50.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "グッドヒーロー",
+      "hidden": 0,
+      "description": "「MISSION」で、ミッションを120個クリアしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/fe1ddc2478ee860d528a3108f1a7240e6c2bd321.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a1121d863c9ad6a3949930b4cdc1a6979af84c97.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "ナイスヒーロー",
+      "hidden": 0,
+      "description": "「MISSION」で、ミッションを240個クリアしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/3c3feab9ea04c4b508e9624b78c48ec7c0c2a9a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/5ef852b941903ac7a31a18745305a987cc251715.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "クールヒーロー",
+      "hidden": 0,
+      "description": "「MISSION」で、ミッションを480個クリアしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/9c022677518367ffad589001d729aba56a9cec33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/5d32e4c68281e93d3b543e9723c1967c4e66ea2c.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "ビューティフルヒーロー",
+      "hidden": 0,
+      "description": "実戦で、ビューティフルなコンボをきめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/cc6cce9c886929e8dcded1863dacf9ae4c457a92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/7a870dd0fc82b98c002fa0195d88be5d5255ae23.jpg",
+      "percent": "63.0"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "アンキャニーヒーロー",
+      "hidden": 0,
+      "description": "実戦で、アンキャニーなコンボをきめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a53d962aab33d2afc5168f503f2ddcc7964d8bac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/7a894123cd867133947c497684a4cafb7761621c.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "グラトニーヒーロー",
+      "hidden": 0,
+      "description": "実戦で、消費ゲージ数1000本を達成しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/f112925b354f20fe8024b82c2c0a1241259f1c00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/cc58ae27459c023c0a98e6d3489054f81e3dc62d.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "アイアンヒーロー",
+      "hidden": 0,
+      "description": "実戦で、ガードを100回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/c606847d02530d08b6cf513d05162eac91e7ba56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/0371c2ae4770c0c3a5183c037b76bddd56f2ca52.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "マッスルリペルラー",
+      "hidden": 0,
+      "description": "実戦で、アドバンシングガードを100回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/0fbd6bf8faeb20c29b00f4563cd6cfe27f962471.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a2fc89ab63077b81b62ec18ea6760e284b3f5f55.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "クロスアタッカー",
+      "hidden": 0,
+      "description": "実戦で、ヴァリアブルアシストを100回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/f10bbff8fabdf6b9ccb71dc14f68b3b664e1e6c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/16357bb1c7ebc68ddd104dbe2cbea1d3ae9aeb2c.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "ラピッドファイアラー",
+      "hidden": 0,
+      "description": "実戦で、ファーストアタックを50回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/53b0e210038eae72ec0b615401cd4519b27bd907.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/d6fb67b7134a0b4b14e64a0ee5fccc03102ec6a2.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "ハリケンバニッシャー",
+      "hidden": 0,
+      "description": "実戦で、スナップバックを50回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/305f1e2eab139139def7b1a59e86720f6bc94356.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/601025df0c489e86290772209184309d40f410d0.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "ブラザーセイバー",
+      "hidden": 0,
+      "description": "実戦で、ヴァリアブルカウンターを50回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/88f12c8c26f2d400a7bec58ae537e3cd976db701.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/5cef5fee21e29a092027b7fe145b74fd6ca1c7fc.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "ラストスタンダー",
+      "hidden": 0,
+      "description": "実戦で、X-ファクターを50回使用しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/51874114e509521b081bb803fc8a0aa0b14a765f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/64651942d445708947de4021be25325615bd2f6c.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "エアノッカー",
+      "hidden": 0,
+      "description": "実戦で、チームエリアルコンボを50回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/37c37a61f81d087fce601efd549b7e90d81d089f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/9abf0e8fd5747401c10e821b88bbaad2caaf67cd.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "アサルトシューター",
+      "hidden": 0,
+      "description": "実戦で、チームエリアルカウンターを30回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/e38e6ade087f59d7d67cdf0d5d31319dfb9a6683.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/bb165318cbe6a675154ddc08b7a86dd70a811ff4.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "スタイリッシュストライカー",
+      "hidden": 0,
+      "description": "実戦で、ハイパーコンボでのフィニッシュを30回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/3418a9d2d4528ade08ba6f58ded6a118552f9dc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/5f978e73a8d3e22344027724de6bae8a7802f0e1.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "ギャラクティックスマッシャー",
+      "hidden": 0,
+      "description": "実戦で、ヴァリアブルコンビネーションでのフィニッシュを30回きめろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/4a588b9d253a860e8cb044d7a9a4606e0e4a6099.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/4c0e74b09482861a0e8a9d3f5ca8b2fe5b29e70d.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "スキルフルヒーロー",
+      "hidden": 0,
+      "description": "「OFFLINE MODE」を5時間以上プレイしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/b543bec1fe4e8320e4fda7520c1d717b988e28af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/5362e9bb18b61775a3c6207194f76d43348ab1df.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "コンバットリーダー",
+      "hidden": 0,
+      "description": "「OFFLINE MODE」を30時間以上プレイしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/ee716a1c004914c691425f73f1dd966f3eeb6ac0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/4ad657940383913b740d3469d404c008cf558748.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "レギュラーヒーロー",
+      "hidden": 0,
+      "description": "「NETWORK MODE」を5時間以上プレイしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/cf85d2a17f48288595c351191441221689f3b2d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/8dabbdb39f0f860b80d0c416983de8dd847cd16d.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "グローバルリーダー",
+      "hidden": 0,
+      "description": "「NETWORK MODE」を30時間以上プレイしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/9e8d58eccf8a7046d17927f38d5978e6b987f934.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/0cac90e2a63aa4f2a93feddb8a43598c92217123.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "ニューヒーロー",
+      "hidden": 0,
+      "description": "オンライン対戦を経験しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/7270f08e1beabd10ae6b63911166f5d57f3fe334.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/49d24aa1d12b044247f86b70fa867b631024e50c.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "チャレンジャー",
+      "hidden": 0,
+      "description": "オンライン対戦を100回行え。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/35f9b689f019d303b3016e955c531bed4eb71e4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/0480af8852594d00746927f6801b00be6f40acb5.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "インドミタブルウォリア",
+      "hidden": 0,
+      "description": "オンライン対戦を200回行え。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/cd72ee7b0dd9b4419f5998af1b6eb1f4089caff6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/cf87ba57462cbb411f073df35fe18659ff9bef21.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "ワンダリングウォリア",
+      "hidden": 0,
+      "description": "オンライン対戦を300回行え。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/0382755b8defb49dd3e3c6e14ef4f53a96b3ff21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/3239782ba7a584dd9cb64f00290c23c70ee642db.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "グロースヒーロー",
+      "hidden": 0,
+      "description": "オンライン対戦で、全キャラクターとの試合を経験しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/e03ddfe366855fb8ee1ba88b47c7efaca4efa9d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a4c758053685aa8721c62b3661e696c68c58f153.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "マイティーファイター",
+      "hidden": 0,
+      "description": "オンライン対戦で、控えのキャラクターを使用せず、1人で相手チームを蹴散らせ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/044db65bfb3e37aeefe02b092a4ec77422886c6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/c167c76a39caf0bbbe89a9ab89b2652d39a67b47.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "クレイジーアタッカー",
+      "hidden": 0,
+      "description": "オンライン対戦で、1度もガードを使わずに勝利しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/984da198bc80450bc6d9ed5d5b937de754dac9da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/dd238a9739164b7c9392d327126414796f25e06e.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "プライムヒーロー",
+      "hidden": 0,
+      "description": "第4階級の段位「Fighter」を超えろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/69591fa6c7cd4927c8fca5630b77521911753977.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a525fa791c4417af76bb7106d41b4064dec819f5.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "ブレイブヒーロー",
+      "hidden": 0,
+      "description": "第8階級の段位「6th」クラスを超えろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/981a9587b74f3583441fb7af041dd7c398651dfa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/b1174ad4280519185cd9770a66a08ac7226f3eca.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "エキスパート",
+      "hidden": 0,
+      "description": "「RANKED MATCH」で、10勝しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a3f702e292d44d964736062e301b0d6216e0be13.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a90bf8803df040e759b901b9326a862424b96996.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "ウォーロック",
+      "hidden": 0,
+      "description": "「RANKED MATCH」で、50勝しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/52da214fdc06cd3e33ffc146fc4873d1909ae06c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/88ba70b2fae5618b397f226a662943734d44c92e.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "バトルマシン",
+      "hidden": 0,
+      "description": "「RANKED MATCH」で、100勝しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/c97e55a35f295c5357e5ef75843bd5d4eb4857c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/fd7f2f78af25a940101c740acffb7460e21c46d7.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "ストロングヒーロー",
+      "hidden": 0,
+      "description": "「RANKED MATCH」で3連勝しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/3b5a292f65a0334c091a52f3475a8e4903b3fe32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/cddaaa7834c36b835bbd301295d570e89c8737a8.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "ヒロイックチャンピオン",
+      "hidden": 0,
+      "description": "「RANKED MATCH」で5連勝しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/a8ceee0d1a1346265cf5094fabbf1e3c909b0b6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/d66c91634ca05a60dfcb7bc601e08d1d0ec17826.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "レジェンダリーチャンピオン",
+      "hidden": 0,
+      "description": "「RANKED MATCH」で10連勝しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/3500046f456dca6929083d678e425e613ede8722.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/829bb92d0cba3f2b2c18d7c783a2d6e031d4ba0f.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "ノービスヒーロー",
+      "hidden": 0,
+      "description": "5000PPを達成しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/93f1bcf98f76dc1fa7c62f8fcdfb5c8c2fa7b9fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/65a2a681f123778d5c6c8db4f81fc3f760a240fe.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "メジャーヒーロー",
+      "hidden": 0,
+      "description": "30000PPを達成しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/75f3eb08e899c355c37ace8fd17e77f8a9e92a0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/f9aa832416b0b99b86ce3b7cbaef275e4cea2cbe.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "レジェンドヒーロー",
+      "hidden": 0,
+      "description": "100000PPを達成しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/4d004dc2b14ebaac7715f61aa41f08e1068cf81b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/d449a812f86a3ee9964512c3930a763abe5f0030.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "ドミネイトヒーロー",
+      "hidden": 0,
+      "description": "「GALLERY MODE」をコンプリートしろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/1a45ff43c993b89d86780be5f6c00346f714e30d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/420ecc5fd777763903f0574d4158fb5740b9a3e3.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "トラベルヒーロー",
+      "hidden": 0,
+      "description": "全ステージで試合を経験しろ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/b96bb0279d2acfa3d35b7b4a677771df71f75853.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/357190/5cca3544f59455bb2cc2799bf58880d4afe4278d.jpg",
+      "percent": "10.8"
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "appid": 454650,
+  "wiki": "dbx2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "闘いの幕開け！",
+      "hidden": 0,
+      "description": "強襲ラディッツ編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/7bda4414590752c1fc80dd324b2f19ef57934bf2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ad6b9f7c3fc2059f448becae16abc95e93c2cf20.jpg",
+      "percent": "81.4"
+    },
+    {
+      "name": "ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "よみがえるサイヤ人伝説！",
+      "hidden": 0,
+      "description": "脅威のサイヤ人編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/1fe6df10990c996224b2c47397b7d8f97675fd93.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/a469639f44d930f3cf54ba6cf8f8354e60d8bfa6.jpg",
+      "percent": "58.7"
+    },
+    {
+      "name": "ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "激戦の夜明け…",
+      "hidden": 0,
+      "description": "乱戦ナメック星編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/804a33b72ad0389d8614ba09a929c0b75242a73d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/59b356ada6c2227df162fa5170510dff274e2c0d.jpg",
+      "percent": "55.2"
+    },
+    {
+      "name": "ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "フリーザの秘密兵器！",
+      "hidden": 0,
+      "description": "激突・ギニュー特戦隊編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c48b30c3f20d88aee1acb9d678cec65ea62442ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/eec1b36cab098120f64f00551b01c1b7da2cd7bb.jpg",
+      "percent": "51.7"
+    },
+    {
+      "name": "ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "目覚めろ伝説の戦士…",
+      "hidden": 0,
+      "description": "宇宙の帝王編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ee21091ca249b5468716afa55f6caa1ffeb755ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/f284a32f56ea13e33c226781b2a39c40e2fbaabe.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "最強を継ぐ者…",
+      "hidden": 0,
+      "description": "激闘・人造人間編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c609fe953b53228592c0451d5bea5c1bbfdf9a15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/969b27013217b59131a03df69541ac565563cd96.jpg",
+      "percent": "44.0"
+    },
+    {
+      "name": "ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "魂よ永遠に",
+      "hidden": 0,
+      "description": "絶望の未来編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ab795e037a2081b17bcb8a53e0485a0f87c7ea3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/574bdd3dad7e6f08b6f1c39f10f14eb8af23ed2f.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "未来をつかめ！！",
+      "hidden": 0,
+      "description": "決戦・魔人ブウ編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/7c1445ee7950c11a49b94b852706b847695cbb71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c092a8c1c788e9db7a17a02010f5f4bec6ee33cf.jpg",
+      "percent": "39.0"
+    },
+    {
+      "name": "ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "決着！神と神",
+      "hidden": 0,
+      "description": "破壊神の怒り編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ccdcbb7fc46645d1adffc3647fe323c709d1d21d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/4dfbf5369492fafaa99461ec0e04cf951726629a.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "絶望ふたたび！",
+      "hidden": 0,
+      "description": "復活の帝王編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/839cc86bc22e2e7dc41624ac95fdee6736427fb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/5669073db38b3a3aed444b93f4f575c53967969d.jpg",
+      "percent": "35.9"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "もっと強く！！夢は超でっけえ",
+      "hidden": 0,
+      "description": "エンディングを見た！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/e91ebcc2b553fef3a4a6bd2318b27e343f003526.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/b2da4a4ffa2f27f85d21af0096dc40e5b4e8a8a2.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "放たれた運命 絶望への反抗！！",
+      "hidden": 0,
+      "description": "知られざる歴史編をクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/7a235998bb9fbef41b56e55e35c812edbc011b1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/4495b4826ad13eaa907360aef8a91128d0769f26.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "さぁ…始めようかっ！！！",
+      "hidden": 0,
+      "description": "初級クラスを合格した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ead3c7e98af5b242ee88f11d80563182328166dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/e58ceb92f1fcc8eff7748c11daab0563fbb724f9.jpg",
+      "percent": "49.1"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "このオレを超えることはできぬ！！",
+      "hidden": 0,
+      "description": "改級クラスを合格した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/7da5a5a4a24720dda5236b974a56d0c10ced3d8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/d8cbdb7538205288e6559a95c43f71d61801dafa.jpg",
+      "percent": "36.1"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "あなた次の破壊神になりませんか？",
+      "hidden": 0,
+      "description": "超級クラスを合格した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/4dad240f1d2e244011590e0c6f6ebe39155cab34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/a85578cf6ddc888d0cf3feb017d7cd5e1afe2201.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "サンキュー！！ドラゴンボール！！！",
+      "hidden": 0,
+      "description": "ドラゴンボールを７つ集めて神龍を呼び出した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/a94b8baaa97fc00958fee5eb1b7fcb13fcc04bbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/640d8574addf72bbdb584f1aa65d462a64d5717e.jpg",
+      "percent": "30.2"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "オレは貴様を倒す者だッ！！",
+      "hidden": 0,
+      "description": "全てのキャラクターとそのバリエーションが使用可能になった！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/6391f13db75dec9cc3c78bbe6268f00bb71323e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/218cfa0b2650d66ac26cc968e3dcd550ee532973.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "ビシッ",
+      "hidden": 0,
+      "description": "ステージセレクトで選択できる全てのステージに行った！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/b649ed1d3650d2de7bcb926c328a8cec7faeb487.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/fbda3616425d0a5e99ca75e05644a1b5e5cc670e.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "わたしのウォーミングアップを手伝ってくれるかな？",
+      "hidden": 0,
+      "description": "オンライン対戦に参加した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/51cd6292ce5e0886ccfc0cc2f95e35116f9bfe4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/8e1f2dc4cc0ab09bd758ce7da0208f4327af6eb6.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "よっしゃーーっ！！！",
+      "hidden": 0,
+      "description": "オンライン対戦で7勝した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/511d5b51b668f05caa21c1be3b24243a4e3d70e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/0bf84ff704800ed6beda7f70e607923242f1558b.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "長い長い闘いの歴史のなかでも2番目に強かった…",
+      "hidden": 0,
+      "description": "エンドレスバトルで7勝した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/5535ff21fa010063610c790f343246bb66b93075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/55cefc65982ad3d4765d7cc8a94f5da1d1ddb800.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "その程度の戦闘力では今のオレの相手にはなれないぜ！",
+      "hidden": 0,
+      "description": "パラレルクエストの達成率が50%以上になった！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/7357b6aea906169812514a2e312212d082e09ac6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/1d34aa9a82fe2f968cc54f14a8b620d28160218b.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "オラをここまでさせたのはおめぇが魔人ブウに続いて二人目だ！",
+      "hidden": 0,
+      "description": "全てのパラレルクエストをクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/53613872dc6789c31c9965b06988c6d6fc4644ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/d9a6db5c310dd317b0261191a6942f7824142666.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "オレがやらなきゃ誰がやる！",
+      "hidden": 0,
+      "description": "エキスパートミッションを7回クリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/3b0763eb2281906955c1122355fc17126641bb43.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/3f8d0cd015664863b7dcc9d4720fcfb6fbcb9816.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "おめえはホントに世界の救世主かもな！！！！",
+      "hidden": 0,
+      "description": "全てのエキスパートミッションをクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/a0f34011e504b8bc8764de24b473902d9c7f0cb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/6f83b391c4d37df5f26aeee84854ca322a410d27.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "にどと現れぬであろう 最強の魔人の誕生だ",
+      "hidden": 0,
+      "description": "魔人を誕生させた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/5c7f39db40d0e3c5cc5e60a9a7bc564dba30da2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/88ccfd542c625386f53fd1bf5d2891bf4d37821e.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "オレがオレじゃなくなる！！",
+      "hidden": 0,
+      "description": "魔人を変化させた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/e35ceb19934b1307c1c5be18ced96dbbd5cabf87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/68ba42e4e33912d7c1e3273a03fdf1bb9651a88d.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "ボクの下で働いてみる気はないか？",
+      "hidden": 0,
+      "description": "フリーザ軍に入隊した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/b75f15ccec827ef8d9055bf61f1b9ec7538335b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/97ed034c547ac6e947e9eb90a4fc36e622a68b20.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "あなたをフリーザ軍の最高司令官にしてあげます",
+      "hidden": 0,
+      "description": "フリーザ軍の右腕になった！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/74e8edf875b65d1f22dae8e01a4abb64c6fb396c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/46357307385fdf378d375e40396b799e4e4a1b8e.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "その力を起こしてさしあげましょう",
+      "hidden": 0,
+      "description": "能力強化を解放した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/2b251f7936f3fea9ea911fe3031b9fefecb18f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/e28474036b0b38123284016df9e0221ea7fbb9f0.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "タッカラプト ポッポルンガ プピリットパロ",
+      "hidden": 0,
+      "description": "神龍の願い事を強化した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/b155e6162d9dc5af0eee8381764feae0b9982ac1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/cac62c2e9d19492eae86a838bcca61e72032fc06.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "だまってこいつを右の耳につけてくれ！！",
+      "hidden": 0,
+      "description": "QQバンを作成した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/a0cdd75abbcb5992f8e44671cbcecde70e9ce343.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c3f6f774620667366cf2929764af8e4bf733f181.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "おまえがナンバー1だ！！",
+      "hidden": 0,
+      "description": "ベジータに認められた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/be30c618ac967274c54c83fc08eb8e00b4621e3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/6482e2fc65f800ae927ab54e1d9b769a18f77b2d.jpg",
+      "percent": "35.8"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "きゅうにハラが…！！",
+      "hidden": 0,
+      "description": "サタンからSP報酬をもらった！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/43bd5edccf5d6d21d3e2314ad217acf83a670ca0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c221b6bd4a98876fc503c7947f531187297b1f32.jpg",
+      "percent": "38.6"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "この世に悪がある限り！正義の怒りが炎と燃える！",
+      "hidden": 0,
+      "description": "グレートサイヤマンの弟子となって全ての悪を倒した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/b4a0409934dbfa6039e4676be874862020e03146.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/19e2aa53592b3a1558e3a92895525f2935e8126b.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "こっちだ ウスノロ…",
+      "hidden": 0,
+      "description": "巨大な時の裂け目で種族毎に習得できる覚醒技を全て習得した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/19c01b972d16c428123e93a64b7135ef654408de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/21d43d6a874bb720d59202c389f9300223fa734a.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "大地よ 海よ 空よ そして生きているすべてのみんな",
+      "hidden": 0,
+      "description": "技を半分集めた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/1431f8f1f469c41cb2c80472c4a06637f522f7d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ebec2875b61004c2c336522470370428d86aa77d.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "地球をなめるなよ……！！",
+      "hidden": 0,
+      "description": "装備を半分集めた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/e31ad0504ee606cc59b05b977800db9b7cdbe73a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/15b01d555e44f3ec14ab0849d4d290b307b563ca.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "この肉体が滅んでも！！オレの意思を継ぐ者が必ず立ちあがり…そして",
+      "hidden": 0,
+      "description": "通り名を半分集めて、通り名リストを確認した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ca46fe9080ffe01a3b05406274a50c4801a1213e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/145c2fae0eaaa09e7e14f4c4c0e039aa0ca95c98.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "たった1日で1年間の修業ができる所へ…",
+      "hidden": 0,
+      "description": "チャレンジクエストを全てクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/bb45560b759164c83e4e86429597e9a6d7fe0fe8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/953c641b301fa8abed02603724be34ea5b296cf4.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "ママを大切にしろよ…",
+      "hidden": 0,
+      "description": "洗脳状態に陥った味方を助けた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/6731832aedbb2d02464e048b9e0d012c00e332d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/fd30a5c9f73a4cfd91bc89e222fe382d21cfa4f1.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "またな！",
+      "hidden": 0,
+      "description": "超気弾を押し返すのに成功した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/79e4e8c87fc7a0e8889d3c938195b4544818fce3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/ac65279bde352459b7ff30f82ef916e5fbd8467a.jpg",
+      "percent": "43.0"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "スキップスキップランラララン♪",
+      "hidden": 0,
+      "description": "クリリンの修業を10回クリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/61bf8edf5c84a96caa9a6deaa9ca79c3eb090bbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/35f917a5306cf568f42f12b09dfdb47f1b0cae71.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "ホントにあの石か～？ちょっとかしてみろよ",
+      "hidden": 0,
+      "description": "ヤムチャの修業を10回クリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/7157c4226270ff1b1ccd2730620a3af65d7a7970.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/38f1c7166606e7b19eadad58c2ed2a15e34c77e8.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "場所じゃなくて人を思いうかべるんだ",
+      "hidden": 0,
+      "description": "全ての転送先を解放した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/2945eacfafc75b890cc19241f21f571ac14ecdae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/782c0b95911f64155aef7264da5c26f33a97b582.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "ハロー！",
+      "hidden": 0,
+      "description": "カメハウスにお邪魔した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/9b00f055e7808c1c29f7b23c0fea3fe00190dee0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/aff3b0c03ecb687c3b1fc025146ef2c8061d5f81.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "ひとり用のポッドでか？",
+      "hidden": 0,
+      "description": "フロートに乗った！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/4ec9034ac78fb4d724caf976e72709b5a757424d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/648bd7fa72b3a8131466dd1894a8d9c602c2d447.jpg",
+      "percent": "78.4"
+    },
+    {
+      "name": "ACHIEVEMENT_48",
+      "defaultvalue": 0,
+      "displayName": "超サイヤ人ゴッドのパワーを持ったサイヤ人の超サイヤ人なんだな～",
+      "hidden": 0,
+      "description": "LVを80まで上げた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/4e8300614c465e3bf9e08640c9817607c76f6ca4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/e42b116cf9439847764b1d95587d2cda6f886c1f.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "ACHIEVEMENT_49",
+      "defaultvalue": 0,
+      "displayName": "きさまといた数カ月 わるくなかったぜ…",
+      "hidden": 0,
+      "description": "先生全員との授業を修了した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/192a2d067256b9831dde5e15a97b4070591542af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/13f25d80c075ec59a193457020e04f910a8cb77a.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0",
+      "defaultvalue": 0,
+      "displayName": "バイバイ ゼノバースワールド",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/baa93c0ba63c257d8ef1ddcc4da86f55e40c71d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/b6c5d6bd18c3bbf7dd2e4f7d1beac02d2fdd8789.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "ACHIEVEMENT_50",
+      "defaultvalue": 0,
+      "displayName": "超サイヤ人ブルーの力に界王拳の上乗せだ！",
+      "hidden": 0,
+      "description": "LV99になったことを褒め称えられた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/25e03e4ecf2a91249d69ddc8db9ba3f7fb842978.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/72820f4b85027d7014bc520eda6e0ab34e42fa99.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ACHIEVEMENT_51",
+      "defaultvalue": 0,
+      "displayName": "これが最新の超サイヤ人ブルーだ",
+      "hidden": 0,
+      "description": "ヒーローコロシアムで使用するフィギュアを70種類集めたことを褒め称えられた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c3bb6d6858922cfdd2251491ceb60f74efec1268.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/6ca6432950e16ea1cadf128c884b1e0bbd512abd.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "ACHIEVEMENT_52",
+      "defaultvalue": 0,
+      "displayName": "この痛みが また わたしを強くする！",
+      "hidden": 0,
+      "description": "パラレルクエスト(No.113～No.117)を全てクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/03bc0bd588dab1c699e3f7244fa33e57e844c5e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/dd8d703752413a144ed6a568252455d5282068f2.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACHIEVEMENT_53",
+      "defaultvalue": 0,
+      "displayName": "わたしは 神の正義に従うまで",
+      "hidden": 0,
+      "description": "ザマスの授業を全て修了した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/685ab4ae016bf9fa4809ddf8b653616b90a43be6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/6c805ccdf51a27a82164f07e70df75122f37bebe.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_54",
+      "defaultvalue": 0,
+      "displayName": "のんびり殺すとする…常に背後に気をつけろ",
+      "hidden": 0,
+      "description": "パラレルクエスト(No.113～No.117)を全てZランクでクリアした！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/5ee95342162d1f092ad34711a9717ede0a189ea2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/1dc09cf5b13263ae9358a384a76de4280f5daee0.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVEMENT_55",
+      "defaultvalue": 0,
+      "displayName": "It Was a Good Fight. I Have...No Regrets...",
+      "hidden": 0,
+      "description": "Finished all stories and Free Battles in the Hero Colosseum.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/07001ffc6d4f8a41e2cc589ad393999fd6ddfc2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c6f79dd0b3e3dfa82414d53bc77dcb64bbb940e9.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "ACHIEVEMENT_56",
+      "defaultvalue": 0,
+      "displayName": "Everyone, Lend Me Your Power!",
+      "hidden": 0,
+      "description": "Learned a Dual Ultimate Attack from all instructors (excluding Hit, Bojack, and Zamasu).",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/f1cd32d9486a94a645633c12d8d065afe896e6f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/68c48c746e08979ec169b98fd321e9a272cc91be.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACHIEVEMENT_57",
+      "defaultvalue": 0,
+      "displayName": "And This...is Vegito Blue!",
+      "hidden": 0,
+      "description": "Transformed into a Super Saiyan God Super Saiyan.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/7d3e89a7bb3547a1468a5ef9db6d7e582affbe1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/5365b818c1ecb79593c868872e16b9e71bef7017.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "ACHIEVEMENT_58",
+      "defaultvalue": 0,
+      "displayName": "How About This Color? Is it not Beautiful?",
+      "hidden": 0,
+      "description": "Complete Parallel Quests 118 to 122.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/3b325bb70ec011ba7642073a2f49d425d6e415dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/dbd43f5e32742c4f293904678c5a5c6120d2a63e.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ACHIEVEMENT_59",
+      "defaultvalue": 0,
+      "displayName": "Revere Him! Praise Him!",
+      "hidden": 0,
+      "description": "Completed both timelines in the Extra Story.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/40163c8d8456829414c465b0e26d55779fc7be49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/9859d13a92b798d56f735106eba2db4a709288c8.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHIEVEMENT_60",
+      "defaultvalue": 0,
+      "displayName": "I'm Only Gonna Get Stronger!",
+      "hidden": 0,
+      "description": "Acquired nickname: ∞",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/c91fbc2049b08fb9627dc1d9f32691ecd49dfbc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/454650/3f4c67d409d17988f215ff5b333a066d30309b9a.jpg",
+      "percent": "1.4"
+    }
+  ]
+}

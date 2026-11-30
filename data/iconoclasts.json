@@ -1,0 +1,114 @@
+{
+  "appid": 393520,
+  "wiki": "iconoclasts",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "FEATURE_CREEP",
+      "defaultvalue": 0,
+      "displayName": "機能過多",
+      "hidden": 0,
+      "description": "カスタムを作成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/d09c945b956c1da6965c3375b78f88aadd68b1a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/84b1d418b6c8d2cd929a9e4ec7c845ff9ab918c0.jpg",
+      "percent": "76.3"
+    },
+    {
+      "name": "PARRYING_MECHANIC",
+      "defaultvalue": 0,
+      "displayName": "レンチさばき",
+      "hidden": 0,
+      "description": "レンチで攻撃を跳ね返す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/d09c945b956c1da6965c3375b78f88aadd68b1a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/84b1d418b6c8d2cd929a9e4ec7c845ff9ab918c0.jpg",
+      "percent": "80.1"
+    },
+    {
+      "name": "COLORING_AGENT",
+      "defaultvalue": 0,
+      "displayName": "発色",
+      "hidden": 0,
+      "description": "あるエージェントの襲撃から生き延びる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/d09c945b956c1da6965c3375b78f88aadd68b1a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/84b1d418b6c8d2cd929a9e4ec7c845ff9ab918c0.jpg",
+      "percent": "52.8"
+    },
+    {
+      "name": "PEARLY_GATES",
+      "defaultvalue": 0,
+      "displayName": "天国の門",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/d09c945b956c1da6965c3375b78f88aadd68b1a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/84b1d418b6c8d2cd929a9e4ec7c845ff9ab918c0.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "PITCH_BLACK",
+      "defaultvalue": 0,
+      "displayName": "漆黒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/d09c945b956c1da6965c3375b78f88aadd68b1a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/84b1d418b6c8d2cd929a9e4ec7c845ff9ab918c0.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "LIFE_EXPERIENCE",
+      "defaultvalue": 0,
+      "displayName": "実体験",
+      "hidden": 0,
+      "description": "ゲームをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/d09c945b956c1da6965c3375b78f88aadd68b1a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/84b1d418b6c8d2cd929a9e4ec7c845ff9ab918c0.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "PSYCHOPOMPS",
+      "defaultvalue": 0,
+      "displayName": "魂を導く者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/1b1c1fe19d35c972ef650936ac03acaba6f7f72e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/33e420370e59a8a7d5f62ed9350bc53d9804aaaa.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "MELODRAMA",
+      "defaultvalue": 0,
+      "displayName": "メロドラマ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/1b1c1fe19d35c972ef650936ac03acaba6f7f72e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/33e420370e59a8a7d5f62ed9350bc53d9804aaaa.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "MULTITOOL",
+      "defaultvalue": 0,
+      "displayName": "万能ツール",
+      "hidden": 0,
+      "description": "すべてのカスタムを作成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/1b1c1fe19d35c972ef650936ac03acaba6f7f72e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/33e420370e59a8a7d5f62ed9350bc53d9804aaaa.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "BEAUCOUP_BOOTY",
+      "defaultvalue": 0,
+      "displayName": "宝の山",
+      "hidden": 0,
+      "description": "1度のプレイですべての宝箱を開ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/1b1c1fe19d35c972ef650936ac03acaba6f7f72e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/33e420370e59a8a7d5f62ed9350bc53d9804aaaa.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ONE_HIT_WONDER",
+      "defaultvalue": 0,
+      "displayName": "一発屋",
+      "hidden": 0,
+      "description": "チャレンジモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/fb73fec3e058f0c002d7327387fd82a41ae1606f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393520/f8e0a914ce705c5fddc4d2f53beb1eaa97a65e1b.jpg",
+      "percent": "2.4"
+    }
+  ]
+}

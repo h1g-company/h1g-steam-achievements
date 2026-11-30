@@ -1,0 +1,372 @@
+{
+  "appid": 2752180,
+  "wiki": "datekaname",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "000",
+      "defaultvalue": 0,
+      "displayName": "伊達鍵は眠らない",
+      "hidden": 0,
+      "description": "全てのトロフィーを取得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/95f7916d50abfaa5a7ff3556c5d7dfe11698d61b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "16.8"
+    },
+    {
+      "name": "001",
+      "defaultvalue": 0,
+      "displayName": "披星戴月",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/59f146cf52aa7b3a217ae2e80782a6e8560eb101.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "94.9"
+    },
+    {
+      "name": "002",
+      "defaultvalue": 0,
+      "displayName": "呉牛喘月",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/0c73510c553bf106c44a84b9f4b0e191f57d233b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "82.9"
+    },
+    {
+      "name": "003",
+      "defaultvalue": 0,
+      "displayName": "日省月試",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/64149468c18a5e4672c24c66f9ae80173b37b0e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "80.4"
+    },
+    {
+      "name": "004",
+      "defaultvalue": 0,
+      "displayName": "鏡花水月",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/bc043ca5809a32c110a78562a634827ce2a8fd3f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "73.7"
+    },
+    {
+      "name": "005",
+      "defaultvalue": 0,
+      "displayName": "舌端月旦",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/551a9cdde5f1fe7d6ddaa1a8dbed2670ba5c4253.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "72.0"
+    },
+    {
+      "name": "006",
+      "defaultvalue": 0,
+      "displayName": "年災月殃",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/23bee5a88b2584d4186ec9ede2fd240963fa1ff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "70.0"
+    },
+    {
+      "name": "007",
+      "defaultvalue": 0,
+      "displayName": "落月屋梁",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/4a0400fa0c2716830dc91fca6972d7735626b7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "67.8"
+    },
+    {
+      "name": "008",
+      "defaultvalue": 0,
+      "displayName": "風月玄度",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/b896a8107f9a9df5df3374709115aeb4b888cc57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "66.6"
+    },
+    {
+      "name": "009",
+      "defaultvalue": 0,
+      "displayName": "光風霽月",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/644ac8c47f793209ee0243f711325e13a009213e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "65.2"
+    },
+    {
+      "name": "010",
+      "defaultvalue": 0,
+      "displayName": "Decadent Knell",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/4df6ebe795743c55168c2484070aa949879ca516.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "81.2"
+    },
+    {
+      "name": "011",
+      "defaultvalue": 0,
+      "displayName": "Destructive Knowledge",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/436b8342a23c54edada6dd37003df15fdff3b228.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "72.8"
+    },
+    {
+      "name": "012",
+      "defaultvalue": 0,
+      "displayName": "Distortional Knighthood",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/4aab1c4b5c9960c87966aa18b7b955e8580038e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "67.2"
+    },
+    {
+      "name": "013",
+      "defaultvalue": 0,
+      "displayName": "脱出成功：【超古代文明】からの脱出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/b6d4a69c9f93bea388b4a490f1cd60557db05306.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "89.4"
+    },
+    {
+      "name": "014",
+      "defaultvalue": 0,
+      "displayName": "脱出成功：【呪術】からの脱出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/2c54c21972a6229b7e059ff38caf1d5c67be7fc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "77.7"
+    },
+    {
+      "name": "015",
+      "defaultvalue": 0,
+      "displayName": "脱出成功：【異世界への誘い】からの脱出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/2d87776b8db006ec5b50c3edd179b6b89b404488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "70.3"
+    },
+    {
+      "name": "016",
+      "defaultvalue": 0,
+      "displayName": "脱出成功：【存在しない駅】からの脱出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/e725f6a300f4257b68e3deee4da65788727232a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "68.4"
+    },
+    {
+      "name": "017",
+      "defaultvalue": 0,
+      "displayName": "親友",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/56f9fda919428178bb09e7d2c6062f82b5c5d132.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "66.6"
+    },
+    {
+      "name": "018",
+      "defaultvalue": 0,
+      "displayName": "あれれ～　おかしいぞ～？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/afcb1928b7581bf7e1a5687b08c21365801b04a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "80.0"
+    },
+    {
+      "name": "019",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＣ：なにかが足りない…",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/b7c1bfea52102a82b8106ae0c0aca5dc9e8b0424.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "020",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＵ：ABIS指揮官 左岸瞳",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/47eacc828a50b1815a9b57fbc9d910e4cb676fa7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "66.1"
+    },
+    {
+      "name": "021",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＬ：おいでよ熱海",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/41c71d6509b94440920b5bdb3ca4c4a24f0f3189.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "61.5"
+    },
+    {
+      "name": "022",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＭ：テレビっ子",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/72eb0a0d87d76f642a9e5606efdecd0d70a31656.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "43.3"
+    },
+    {
+      "name": "023",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＩ：Psyncer密着24時",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/efd30bebcac1e8cb7f094e8dc1171ff51e680e82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "024",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＮ：タマたんの予言",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/bfa0728b7b397b7e9ccc3e17a8c9c2cc59a7f1d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "025",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＡ：迷惑系Psyncer",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/ab2fc871cef1836d8e7feaab074d005e78a6057b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "026",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＴ：Please don't touch Psync machine.",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/7aae778fbfb8a50e5982f5b6f93279f3fc849ac6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "63.6"
+    },
+    {
+      "name": "027",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＥ：2000 YEARS LATER",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/b502daf1efbb67c93547eaaae50989fc8261ca46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "028",
+      "defaultvalue": 0,
+      "displayName": "アナザーエンドＸ：CULMINATE!!!!!!!!!!",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/786232c3113082b5587436ab0c75a7fa4b53b9e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "029",
+      "defaultvalue": 0,
+      "displayName": "人物ファイルコレクター",
+      "hidden": 0,
+      "description": "『人物』ファイルを全部集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/2c608907b20f42db64af1163221694fe75143691.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "65.0"
+    },
+    {
+      "name": "030",
+      "defaultvalue": 0,
+      "displayName": "補記ファイルコレクター",
+      "hidden": 0,
+      "description": "『補記』ファイルを77種以上集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/03bfb518fc9f2b46197cefcd5720a7814a840e98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "65.2"
+    },
+    {
+      "name": "031",
+      "defaultvalue": 0,
+      "displayName": "豆知識ファイルコレクター",
+      "hidden": 0,
+      "description": "『豆知識』ファイルを全部集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/90d42b2cf737f1c6844e0f65c21b532c01b3907d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "39.8"
+    },
+    {
+      "name": "032",
+      "defaultvalue": 0,
+      "displayName": "夢アルバムコレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/55d2079c8141003d1cd5f998e50f4197ed7a6f57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "033",
+      "defaultvalue": 0,
+      "displayName": "ノベルコレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/2384a8c6feb39419493585c9735e5bdddcb48f1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "20.9"
+    },
+    {
+      "name": "034",
+      "defaultvalue": 0,
+      "displayName": "アナザーアナザーエンドコレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/639f2f0c696ef0a18b8cd94f3111dfd2adb7226b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "035",
+      "defaultvalue": 0,
+      "displayName": "もう覚えた。彼の名はカニザだ。",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/716fa1f05bca6baaf8916d034f8beb6326f82c71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "43.4"
+    },
+    {
+      "name": "036",
+      "defaultvalue": 0,
+      "displayName": "I Love Boss.",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/6b15615d3b91c5d7c479b7504f0117bacc5b20a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "037",
+      "defaultvalue": 0,
+      "displayName": "透けべな男",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/d26d07e9409859993c41dac2c7a9ddd56017a728.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "60.6"
+    },
+    {
+      "name": "038",
+      "defaultvalue": 0,
+      "displayName": "Erohon Otakus Save the World",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/3f94d5594dea4780cf41766838b99120b46eaadc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "039",
+      "defaultvalue": 0,
+      "displayName": "起死回生のどじょうすくい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/320bc5d94ccf2662b7d8e14ee5ae1f211c737bae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2752180/79c7beaa2f9863192171955e60670eaab1efaf5b.jpg",
+      "percent": "26.7"
+    }
+  ]
+}

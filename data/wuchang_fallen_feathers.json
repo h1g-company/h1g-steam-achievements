@@ -1,0 +1,383 @@
+{
+  "appid": 2277560,
+  "wiki": "wuchang_fallen_feathers",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_PLATINUM_01_F",
+      "defaultvalue": 0,
+      "displayName": "ウツロノハネ",
+      "hidden": 0,
+      "description": "すべての実績を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/8bcde58bb307d5ad8de9329c938691b74cceeac8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/1b3b469702d1c639fc97df42ff823aba4033bde5.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ACH_GOLDEN_01_F",
+      "defaultvalue": 0,
+      "displayName": "まるで夢のよう",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/b8d69727faab776dc6fa904ed3199e936e6b776e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/8734ad26f4ca63f3eb939c3f517725b1224415dc.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "ACH_SILVER_01_F",
+      "defaultvalue": 0,
+      "displayName": "僰人の継承者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/60e4ed372580b8c541e34a059956b6876af1cc9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/130fc52efed859b39734f8742510c8bca1720722.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "ACH_SILVER_02_F",
+      "defaultvalue": 0,
+      "displayName": "定めなき命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/0eb2c39683811e85d655e09417aec83423f2d7aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/a363a22a0d28fe90e37def3d48b3daf458212a72.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACH_SILVER_03_F",
+      "defaultvalue": 0,
+      "displayName": "薬を育む者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/e84e5ee51a52ed9845351a474658a706b667b9b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/ef89b8c67b47e69cd97777f5c860dcf5c733ac6b.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "ACH_SILVER_04_F",
+      "defaultvalue": 0,
+      "displayName": "才能あふれし者",
+      "hidden": 0,
+      "description": "すべての「謎」に正解した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/90f1dbd9c228875d0ee910408c3d31789c12cdf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/e72702a5c75f127e717db052b5f69ac2ca6dae70.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "ACH_SILVER_05_F",
+      "defaultvalue": 0,
+      "displayName": "伝説の収集者",
+      "hidden": 0,
+      "description": "すべての武器を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/2d7825acd9a93ea084c5f13136dcf023da0623a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/3142c047734dde2b4f2eb37e464d487958f6ffb8.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "ACH_SILVER_06_F",
+      "defaultvalue": 0,
+      "displayName": "玉佩の収集家",
+      "hidden": 0,
+      "description": "すべての「玉佩」を見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/b4990dae32b2d34f32a431746e3e1e2b0439bf29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/5c7811d92b6d5a078e124565654242de33814c05.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "ACH_SILVER_07_F",
+      "defaultvalue": 0,
+      "displayName": "「戦帥」紅嵐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/c75e2ba8ce2342e0e155e272f361270bccb17739.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f41cfc58e515a71b461a8eb5f21ac3039fda8b2a.jpg",
+      "percent": "53.6"
+    },
+    {
+      "name": "ACH_SILVER_08_F",
+      "defaultvalue": 0,
+      "displayName": "「千秋の孤勇」趙雲の英魂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/08a2051c713cc6f321816cb7c423c4391269e6b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/0ac5585ae90bcd1eb7f4168d8431724e17f8c22e.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "ACH_SILVER_09_F",
+      "defaultvalue": 0,
+      "displayName": "「完璧なる花嫁」方霊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/049100de7582b14713c91b22b4bcd9d8fc700bfa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/244998e557e31c9b0a0ccd3c88807985a504ecfb.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "ACH_SILVER_10_F",
+      "defaultvalue": 0,
+      "displayName": "「大西王」張献忠の執念",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/1f7976046b29055850738df7b08d0b63b89fa0e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f8fc8695173ebeb5fd3f8ecfd2d23de3237eb3ba.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "ACH_SILVER_11_F",
+      "defaultvalue": 0,
+      "displayName": "「真龍なる皇帝」朱由検の執念",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/710c83a09ba8e5f62361c15b0be3b27ec38b5eb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/6afea0ddcb8a623b59cc53653b1592631dd5ce01.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "ACH_SILVER_12_F",
+      "defaultvalue": 0,
+      "displayName": "「羽を乞う者」玄陽子",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/aa91243ce485f77d75a0226b051e1e33592e586c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/0b76e257038c57ca7c039c34d4db5f76b90d1168.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "ACH_SILVER_13_F",
+      "defaultvalue": 0,
+      "displayName": "執念の心魔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/5022831cbedfdc10e1eabb89f3fc4a6ba17baa93.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/641ef8846c895ea156b3742a072945f2599aa974.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "ACH_SILVER_14_F",
+      "defaultvalue": 0,
+      "displayName": "「白家の怨児」白克虜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/01b8137bc49264376b6595ad187eb7997d023ed7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/3c94ba421dc78f6a091a8e731282e054845daf52.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "ACH_COPPER_01_F",
+      "defaultvalue": 0,
+      "displayName": "潤う羽露",
+      "hidden": 0,
+      "description": "羽露瓶を最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/bb2c3b26860e5c21b98c41c191048720952eab7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f72c28468802e554c7a565462ecc1adc6eebb90f.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "ACH_COPPER_02_F",
+      "defaultvalue": 0,
+      "displayName": "水脈を呼ぶ者",
+      "hidden": 0,
+      "description": "羽露瓶を最大まで浄化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/c44817706181d1c2401bd4857bf6cd413b17ca35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/53a676df5c50f94e53b1ac40dfd15339980e636c.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "ACH_COPPER_03_F",
+      "defaultvalue": 0,
+      "displayName": "切磋琢磨",
+      "hidden": 0,
+      "description": "いずれかの武器を最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/8e8e411294f548342333db97c114710187320e34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/6fc823b16d40238d837f838a3e4e6538772df77a.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "ACH_COPPER_04_F",
+      "defaultvalue": 0,
+      "displayName": "初の奉仕",
+      "hidden": 0,
+      "description": "初めて厨子に血を奉納した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/7a55cb9af26eaa8876e9bfcd82637ca9fa7b09c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/dc6fee82be2bbba608455e55d0f4d550792de438.jpg",
+      "percent": "94.3"
+    },
+    {
+      "name": "ACH_COPPER_10_F",
+      "defaultvalue": 0,
+      "displayName": "才能の片鱗",
+      "hidden": 0,
+      "description": "いずれかの流派スキルを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/8916f60952cb785f6fa7c3a12062dceced4849aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/8c4709a89a093a59dfb7abea9b6faa01f3c53d0f.jpg",
+      "percent": "98.3"
+    },
+    {
+      "name": "ACH_COPPER_13_F",
+      "defaultvalue": 0,
+      "displayName": "「墓泥棒の首領」人喰い托鉢",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/80d8c730419ae83a64692d530dd755ccb0f7f75e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/ec8655c6a06c65b85105d24dc29e26bb30bf6832.jpg",
+      "percent": "72.9"
+    },
+    {
+      "name": "ACH_COPPER_14_F",
+      "defaultvalue": 0,
+      "displayName": "「猛毒の脚」大蚰蜒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/514a62e9e965257ffcdda510c4af040b1f1194a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/084220f7f36f21e792a1911212d984bb155e3521.jpg",
+      "percent": "59.2"
+    },
+    {
+      "name": "ACH_COPPER_15_F",
+      "defaultvalue": 0,
+      "displayName": "「人喰い妖女」陸紅柳",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/472b4f466b2332063f52b61a63c2ee17ad6f7276.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/9e84cf173ab1a4a4281179bd25da0068e5d8563e.jpg",
+      "percent": "54.9"
+    },
+    {
+      "name": "ACH_COPPER_16_F",
+      "defaultvalue": 0,
+      "displayName": "「蘇る妖樹」縛魂樹",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/d800210455203dc5eb85c77feb05134dad673e81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/30752c5d87337512ddba6e1eb6d9b7191c478bef.jpg",
+      "percent": "56.8"
+    },
+    {
+      "name": "ACH_COPPER_17_F",
+      "defaultvalue": 0,
+      "displayName": "「羽化せし祭司」禄秉璋",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/c9e7809d0741b5ff7a314d564229e8d70307547e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/3c34cd574e5a3b26bf77993f300daf9feeaa5557.jpg",
+      "percent": "66.2"
+    },
+    {
+      "name": "ACH_COPPER_18_F",
+      "defaultvalue": 0,
+      "displayName": "「定北将軍」艾能奇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/1ef3698fefecccc31aa5ea379c180fa58671d618.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/a75896cdd1b2b1da05ec9cd50d945496e6c1c599.jpg",
+      "percent": "47.6"
+    },
+    {
+      "name": "ACH_COPPER_19_F",
+      "defaultvalue": 0,
+      "displayName": "「大明督軍」劉承恩",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/69e0e0e0f9fc74f2752e708e9b8642ed29504262.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/ce8a4bce87f24ae8fee80140b823f4f173143d39.jpg",
+      "percent": "47.6"
+    },
+    {
+      "name": "ACH_COPPER_20_F",
+      "defaultvalue": 0,
+      "displayName": "「夜夫人」黄嫣",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/3b152e99b6121c984bb94886435a92dff15572ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/720da3903518e7f72e36637635e18748892d4144.jpg",
+      "percent": "45.3"
+    },
+    {
+      "name": "ACH_COPPER_21_F",
+      "defaultvalue": 0,
+      "displayName": "「撫南将軍」劉文秀",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f18cd4059adc60dfe19596223c956701924736cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/c78b92c52b37310585735ef52e141f44c5fecd18.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "ACH_COPPER_22_F",
+      "defaultvalue": 0,
+      "displayName": "僰人の古巫",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/4e660fe897fee0706977eb17239fa10e29f92640.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/68fff81615d8280c62aa0908776dce798af4ec47.jpg",
+      "percent": "41.3"
+    },
+    {
+      "name": "ACH_COPPER_23_F",
+      "defaultvalue": 0,
+      "displayName": "「朱羽」紅嵐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/e6d410ef4b15055cd37247e10dc863509fd6e20c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f57a81fe2a027f24dd1a918a3875dce6c5ff8ed6.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "ACH_COPPER_24_F",
+      "defaultvalue": 0,
+      "displayName": "僰人の巫祝",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/495d9f4efb71830818287c02b6877a4f46a42e1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/62fefaa9f43bfd0b0fdf6a3c6580522132989540.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "ACH_COPPER_25_F",
+      "defaultvalue": 0,
+      "displayName": "来たれ友よ",
+      "hidden": 0,
+      "description": "助っ人NPCを一度召喚した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/137861a27ebf4aee06547508dba3655a7e777b89.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/879c0743769e9f4a819de93910d4423f4120dcac.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "ACH_COPPER_26_F",
+      "defaultvalue": 0,
+      "displayName": "数え切れぬ収穫",
+      "hidden": 0,
+      "description": "タケノコの妖精を20体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/d97b3f38d65c545f87f00bef964bcb52e9e25fef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/ada597a820b1d1b450a28f1a167f5b66e2756def.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "ACH_COPPER_27_F",
+      "defaultvalue": 0,
+      "displayName": "心魔誅滅",
+      "hidden": 0,
+      "description": "6人の心魔を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/24dc58fce7e3dc746daa2ebe627fdecfc700664a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f335ab6dfebb0f8c2483d45049d9b1d2fdd863c2.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "ACH_COPPER_33_F",
+      "defaultvalue": 0,
+      "displayName": "見抜く眼",
+      "hidden": 0,
+      "description": "御言葉が刻まれた扉を全て見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/0383f42e04b567b85e10ba081c3c8afc4400d815.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f9c22c0ffa59ec723c1c16a3c9b99f2e89c4d10e.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "ACH_COPPER_34_F",
+      "defaultvalue": 0,
+      "displayName": "百聞百見",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f729c4aa87bc9d66ee957c997c80ac2b4cdf0231.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/b84a5ecc5aaa0d11787fe0622924629cbf0297b1.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "ACH_COPPER_35_F",
+      "defaultvalue": 0,
+      "displayName": "墓荒らしの常連客",
+      "hidden": 0,
+      "description": "呉剛の商品をすべて解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/7aa1dd56449eda6681ab354c9478d1829e13566b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/9f3831c26ae102bd62a135b6535195c61ff69ee6.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "ACH_COPPER_36_F",
+      "defaultvalue": 0,
+      "displayName": "心を込めれば通ず",
+      "hidden": 0,
+      "description": "すべての厨子を解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/58d3cf388d54270513d93f446b2dc988af85c41b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/ecc5d7c242225cac73ceff7497c794f0c7ad83a1.jpg",
+      "percent": "14.3"
+    }
+  ]
+}

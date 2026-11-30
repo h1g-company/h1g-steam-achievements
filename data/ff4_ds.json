@@ -1,0 +1,588 @@
+{
+  "appid": 312750,
+  "wiki": "ff4_ds",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "com.square_enix.ff4_achievement001",
+      "defaultvalue": 0,
+      "displayName": "お買い上げありがとう",
+      "hidden": 0,
+      "description": "ニューゲームを行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/a9e6a14d774a955896abb8ab9f1437a9fc59cfd1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/a9e6a14d774a955896abb8ab9f1437a9fc59cfd1.jpg",
+      "percent": "92.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement058",
+      "defaultvalue": 0,
+      "displayName": "トレーニング完了！",
+      "hidden": 0,
+      "description": "トレーニングルームで全員と話した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/b2bb419f68b61896e70d8a138ecc6b680e63d21b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/b2bb419f68b61896e70d8a138ecc6b680e63d21b.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement002",
+      "defaultvalue": 0,
+      "displayName": "任務達成？",
+      "hidden": 0,
+      "description": "ミストの村に到着した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/34d9f9f4530151446e8ded075ee91cdc0b954ba8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/34d9f9f4530151446e8ded075ee91cdc0b954ba8.jpg",
+      "percent": "64.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement003",
+      "defaultvalue": 0,
+      "displayName": "強襲！",
+      "hidden": 0,
+      "description": "ダムシアン城に到着した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/8196c1adb0fd81401eeb256a1561a4f6d3c0caff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/8196c1adb0fd81401eeb256a1561a4f6d3c0caff.jpg",
+      "percent": "51.1"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement004",
+      "defaultvalue": 0,
+      "displayName": "勇気",
+      "hidden": 0,
+      "description": "カイポで襲撃してきたサハギンを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/dc847358f1cecb389b2ec13e6d3d62e952dcd392.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/dc847358f1cecb389b2ec13e6d3d62e952dcd392.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement005",
+      "defaultvalue": 0,
+      "displayName": "大爆発！",
+      "hidden": 0,
+      "description": "マザーボムを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/d856487b809799b1c2f5fa56ec22de185f21729a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/d856487b809799b1c2f5fa56ec22de185f21729a.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement006",
+      "defaultvalue": 0,
+      "displayName": "また1人…",
+      "hidden": 0,
+      "description": "リヴァイアサンに遭遇し遭難した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/5a998514d5881dc75431afc501186611c6938457.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/5a998514d5881dc75431afc501186611c6938457.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement007",
+      "defaultvalue": 0,
+      "displayName": "フシュルルル…",
+      "hidden": 0,
+      "description": "スカルミリョーネを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/88fb346c1b6c3870a46614731dda9abc477a10b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/88fb346c1b6c3870a46614731dda9abc477a10b0.jpg",
+      "percent": "41.3"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement008",
+      "defaultvalue": 0,
+      "displayName": "クカカカカ…",
+      "hidden": 0,
+      "description": "カイナッツォを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/6453ba0f93fed8071e9cf9c41d31a89555ccdbe2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/6453ba0f93fed8071e9cf9c41d31a89555ccdbe2.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement009",
+      "defaultvalue": 0,
+      "displayName": "音楽が戦士を救う",
+      "hidden": 0,
+      "description": "ダークエルフを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/62af10f7f2cda18f8a61d8814a9cf794c241eb55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/62af10f7f2cda18f8a61d8814a9cf794c241eb55.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement010",
+      "defaultvalue": 0,
+      "displayName": "デルタアタック破り",
+      "hidden": 0,
+      "description": "メーガス三姉妹を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/9a75a54b27c7a80aad0e7951b153ed152ef6c582.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/9a75a54b27c7a80aad0e7951b153ed152ef6c582.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement011",
+      "defaultvalue": 0,
+      "displayName": "ほっほっほほほ…",
+      "hidden": 0,
+      "description": "バルバリシアを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/d15d8427976493bf07b342093da4fe27918397ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/d15d8427976493bf07b342093da4fe27918397ce.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement012",
+      "defaultvalue": 0,
+      "displayName": "キャーホッホッホッ",
+      "hidden": 0,
+      "description": "カルコブリーナを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/1616c50634d95dc42a3766238ae48475fba726f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/1616c50634d95dc42a3766238ae48475fba726f8.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement013",
+      "defaultvalue": 0,
+      "displayName": "ヒャヒャヒャ…",
+      "hidden": 0,
+      "description": "ルゲイエを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/3ad68cb92ce17f838425dd272e7fbcd9bfedbd75.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/3ad68cb92ce17f838425dd272e7fbcd9bfedbd75.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement014",
+      "defaultvalue": 0,
+      "displayName": "回復してやろう",
+      "hidden": 0,
+      "description": "ルビカンテを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4b5e4d60409c44db33490521e1bd38708901545a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4b5e4d60409c44db33490521e1bd38708901545a.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement015",
+      "defaultvalue": 0,
+      "displayName": "迫り来る壁",
+      "hidden": 0,
+      "description": "デモンズウォールを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/fe16df8a08164b2a740b497a7786f7b3373d8574.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/fe16df8a08164b2a740b497a7786f7b3373d8574.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement016",
+      "defaultvalue": 0,
+      "displayName": "大いなるまばゆき船",
+      "hidden": 0,
+      "description": "魔導船で月へ行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/5b64991e474ea2c6e7f9ccc89e63220097d8f076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/5b64991e474ea2c6e7f9ccc89e63220097d8f076.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement017",
+      "defaultvalue": 0,
+      "displayName": "力を合わせて",
+      "hidden": 0,
+      "description": "四天王を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/8c38df752835c4502ca364f9a597c86300867585.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/8c38df752835c4502ca364f9a597c86300867585.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement018",
+      "defaultvalue": 0,
+      "displayName": "システム停止",
+      "hidden": 0,
+      "description": "制御システムを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/cb10029d5c77704da3e3981cb455ce054fb70f6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/cb10029d5c77704da3e3981cb455ce054fb70f6f.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement019",
+      "defaultvalue": 0,
+      "displayName": "母なる大地に",
+      "hidden": 0,
+      "description": "クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/eb3ed2d0bf28e979a8e4fcf17699d6aa05a2dea2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/eb3ed2d0bf28e979a8e4fcf17699d6aa05a2dea2.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement020",
+      "defaultvalue": 0,
+      "displayName": "激闘を制した者",
+      "hidden": 0,
+      "description": "ハードモードでクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/d5dd82dd227153e689ffd17547460854a803c091.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/d5dd82dd227153e689ffd17547460854a803c091.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement021",
+      "defaultvalue": 0,
+      "displayName": "大地を2度救った男",
+      "hidden": 0,
+      "description": "２周目をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4617132f423e1e2f9e30d5fad4953bc164b9536d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4617132f423e1e2f9e30d5fad4953bc164b9536d.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement022",
+      "defaultvalue": 0,
+      "displayName": "生まれ変わった姿",
+      "hidden": 0,
+      "description": "エクスカリバーを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/baac16be76636e906f597d7003419d3fc08fdc24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/baac16be76636e906f597d7003419d3fc08fdc24.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement023",
+      "defaultvalue": 0,
+      "displayName": "封印解除",
+      "hidden": 0,
+      "description": "ラグナロク、ホーリーランス、ムラサメ、マサムネ、リボンを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/365ad3df55e5dd0fa61ba72c108cb30c66c06dd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/365ad3df55e5dd0fa61ba72c108cb30c66c06dd3.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement024",
+      "defaultvalue": 0,
+      "displayName": "苦難の果てに",
+      "hidden": 0,
+      "description": "アダマンアーマーを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/1569c5d96520ad0763e980a5fa7fde623d62dd69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/1569c5d96520ad0763e980a5fa7fde623d62dd69.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement025",
+      "defaultvalue": 0,
+      "displayName": "たまねぎ剣士",
+      "hidden": 0,
+      "description": "オニオン系の装備品を全て入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/eae13c6ca858e720da6a5153f45b5d4e904e6cdc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/eae13c6ca858e720da6a5153f45b5d4e904e6cdc.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement026",
+      "defaultvalue": 0,
+      "displayName": "デカントはじめました",
+      "hidden": 0,
+      "description": "デカントアビリティを1個入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/91fb0150b1811e90a893ae1d365b445c8fd70874.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/91fb0150b1811e90a893ae1d365b445c8fd70874.jpg",
+      "percent": "59.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement027",
+      "defaultvalue": 0,
+      "displayName": "デカント修行中",
+      "hidden": 0,
+      "description": "デカントアビリティを20個入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4776247ca439cb9cc658f534aebcd0af5d604fbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4776247ca439cb9cc658f534aebcd0af5d604fbc.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement028",
+      "defaultvalue": 0,
+      "displayName": "デカント極めました",
+      "hidden": 0,
+      "description": "デカントアビリティを全て入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/60ab235b1ad82e0e7457379cb2e40393e1413de8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/60ab235b1ad82e0e7457379cb2e40393e1413de8.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement029",
+      "defaultvalue": 0,
+      "displayName": "見習い召喚士",
+      "hidden": 0,
+      "description": "召喚獣を1つ習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4e9e8d9d78b20efdba7073e137b9ba712e7986bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4e9e8d9d78b20efdba7073e137b9ba712e7986bd.jpg",
+      "percent": "60.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement030",
+      "defaultvalue": 0,
+      "displayName": "マニアック召喚士",
+      "hidden": 0,
+      "description": "隠し召喚獣を全て習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4cdc853a0b9c9d48fd911bd87f16df28c92158d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/4cdc853a0b9c9d48fd911bd87f16df28c92158d6.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement031",
+      "defaultvalue": 0,
+      "displayName": "マスター召喚士",
+      "hidden": 0,
+      "description": "隠しを除く召喚獣を全て習得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/83ae0b7a58cec681f1f7d8bd942d49ec86227744.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/83ae0b7a58cec681f1f7d8bd942d49ec86227744.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement032",
+      "defaultvalue": 0,
+      "displayName": "悠久の旅人",
+      "hidden": 0,
+      "description": "マップを全て踏破した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/bdab1ba819278736069808212e9b3d657b7f2185.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/bdab1ba819278736069808212e9b3d657b7f2185.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement033",
+      "defaultvalue": 0,
+      "displayName": "ウサギ追いし",
+      "hidden": 0,
+      "description": "ネミングウェイのイベントを全て行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/e4c7cc489b4a953a1cb94d5e35e58da5403f40a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/e4c7cc489b4a953a1cb94d5e35e58da5403f40a9.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement034",
+      "defaultvalue": 0,
+      "displayName": "血塗られし道を行く",
+      "hidden": 0,
+      "description": "セシル（暗黒騎士）のレベルが15まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/8cf1fab883cdf2d0db6768c0145e5b5f6c45ee2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/8cf1fab883cdf2d0db6768c0145e5b5f6c45ee2a.jpg",
+      "percent": "56.3"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement035",
+      "defaultvalue": 0,
+      "displayName": "屍をかき分けて",
+      "hidden": 0,
+      "description": "セシル（暗黒騎士）のレベルが20まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/c6318eb52d59e7c914967b593d1193ec50fc46a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/c6318eb52d59e7c914967b593d1193ec50fc46a5.jpg",
+      "percent": "48.7"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement036",
+      "defaultvalue": 0,
+      "displayName": "闇に身を沈めて",
+      "hidden": 0,
+      "description": "セシル（暗黒騎士）のレベルが25まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/63b33502721c12a5f44cec3c115877cba24444ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/63b33502721c12a5f44cec3c115877cba24444ad.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement037",
+      "defaultvalue": 0,
+      "displayName": "光の指す方へ",
+      "hidden": 0,
+      "description": "セシル（パラディン）のレベルが10まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/0407fb3f407c46bb0e4ee0feaa6f92a846ec7034.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/0407fb3f407c46bb0e4ee0feaa6f92a846ec7034.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement038",
+      "defaultvalue": 0,
+      "displayName": "光とともに歩む",
+      "hidden": 0,
+      "description": "セシル（パラディン）のレベルが20まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/9c387b2eff3dc2e876a4966409fe16179fba5dfa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/9c387b2eff3dc2e876a4966409fe16179fba5dfa.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement039",
+      "defaultvalue": 0,
+      "displayName": "この手に光を集めて",
+      "hidden": 0,
+      "description": "セシル（パラディン）のレベルが30まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/466e50a97dbaa9be5af57e98861178f765536ab4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/466e50a97dbaa9be5af57e98861178f765536ab4.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement040",
+      "defaultvalue": 0,
+      "displayName": "世界を照らす光となれ",
+      "hidden": 0,
+      "description": "セシル（パラディン）のレベルが50まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/3b63f3bf9eecec2d49d7e31b5c0571b130e4d478.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/3b63f3bf9eecec2d49d7e31b5c0571b130e4d478.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement041",
+      "defaultvalue": 0,
+      "displayName": "光に包まれた聖騎士",
+      "hidden": 0,
+      "description": "セシル（パラディン）のレベルが70まで上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/57607792251f4fe9dfa2c2c619d09390aad51d66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/57607792251f4fe9dfa2c2c619d09390aad51d66.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement042",
+      "defaultvalue": 0,
+      "displayName": "ポケットに納まらない",
+      "hidden": 0,
+      "description": "ギルが10000まで貯まった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/0d531ccbe254db0c668ff9381da35bbd26788138.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/0d531ccbe254db0c668ff9381da35bbd26788138.jpg",
+      "percent": "42.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement043",
+      "defaultvalue": 0,
+      "displayName": "袋がパンパンだ",
+      "hidden": 0,
+      "description": "ギルが50000まで貯まった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/19c74f57bd75f2eca0837e873c7f18e25f17afed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/19c74f57bd75f2eca0837e873c7f18e25f17afed.jpg",
+      "percent": "32.1"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement044",
+      "defaultvalue": 0,
+      "displayName": "宝箱が壊れそう",
+      "hidden": 0,
+      "description": "ギルが200000まで貯まった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/fe2ce0afee57a5664d017c9771251c9c20dda976.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/fe2ce0afee57a5664d017c9771251c9c20dda976.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement045",
+      "defaultvalue": 0,
+      "displayName": "金庫を用意しよう",
+      "hidden": 0,
+      "description": "ギルが500000まで貯まった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/2881ab62bf31c60439f1a2512a637f59cd134820.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/2881ab62bf31c60439f1a2512a637f59cd134820.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement046",
+      "defaultvalue": 0,
+      "displayName": "ブロンズハンター",
+      "hidden": 0,
+      "description": "モンスターを100匹討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/471284285b2964e2e2f8e7439742a5a9d2adb270.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/471284285b2964e2e2f8e7439742a5a9d2adb270.jpg",
+      "percent": "55.8"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement047",
+      "defaultvalue": 0,
+      "displayName": "シルバーハンター",
+      "hidden": 0,
+      "description": "モンスターを500匹討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/63016bdbf89ca38994f0545ca3501676c7cbc04e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/63016bdbf89ca38994f0545ca3501676c7cbc04e.jpg",
+      "percent": "39.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement048",
+      "defaultvalue": 0,
+      "displayName": "ゴールドハンター",
+      "hidden": 0,
+      "description": "モンスターを1000匹討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/1756dce9c3ddde93c50fcf2374c89e65cff4994f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/1756dce9c3ddde93c50fcf2374c89e65cff4994f.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement049",
+      "defaultvalue": 0,
+      "displayName": "プラチナハンター",
+      "hidden": 0,
+      "description": "モンスターを2000匹討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/c34bbd70e9bd77f8ad32c0c5e6b5c1338627e6b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/c34bbd70e9bd77f8ad32c0c5e6b5c1338627e6b4.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement050",
+      "defaultvalue": 0,
+      "displayName": "知りたがり",
+      "hidden": 0,
+      "description": "モンスター図鑑のコンプリート率が10%に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/247d406a05002aa1e63d56d7dd0b617a99fc4f40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/247d406a05002aa1e63d56d7dd0b617a99fc4f40.jpg",
+      "percent": "50.8"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement051",
+      "defaultvalue": 0,
+      "displayName": "分かってきた",
+      "hidden": 0,
+      "description": "モンスター図鑑のコンプリート率が30%に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/e85f0185d8ddc3211f73902541d37b0410771e98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/e85f0185d8ddc3211f73902541d37b0410771e98.jpg",
+      "percent": "33.8"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement052",
+      "defaultvalue": 0,
+      "displayName": "モンスター通",
+      "hidden": 0,
+      "description": "モンスター図鑑のコンプリート率が60%に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/da4e4b4d50c1ec476c5e7dac63f3f023d4fa00ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/da4e4b4d50c1ec476c5e7dac63f3f023d4fa00ae.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement053",
+      "defaultvalue": 0,
+      "displayName": "すべてを知る者",
+      "hidden": 0,
+      "description": "モンスター図鑑のコンプリート率が100%に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/43278b32c51e4d4da1c032afdb9ca2036ea732c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/43278b32c51e4d4da1c032afdb9ca2036ea732c8.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement054",
+      "defaultvalue": 0,
+      "displayName": "さらに力を合わせて",
+      "hidden": 0,
+      "description": "ゲリュオンを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/3061359060f8031bb2807a22c70cc680d32806a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/3061359060f8031bb2807a22c70cc680d32806a7.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement055",
+      "defaultvalue": 0,
+      "displayName": "システム完全停止",
+      "hidden": 0,
+      "description": "プロトバブイルを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/daa6b285d4cae60563ffbd95f1ae9c3cfb6e618d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/daa6b285d4cae60563ffbd95f1ae9c3cfb6e618d.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement056",
+      "defaultvalue": 0,
+      "displayName": "開発者の友達",
+      "hidden": 0,
+      "description": "開発室にいる全ての人に話しかけた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/777362f2ef56f10797eecf570eded4012cdabd47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/777362f2ef56f10797eecf570eded4012cdabd47.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "com.square_enix.ff4_achievement057",
+      "defaultvalue": 0,
+      "displayName": "キングオブＦＦ４",
+      "hidden": 0,
+      "description": "全ての達成項目をコンプリートした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/72b57fff278617e02283c9efaf9aafb9d3760b9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312750/72b57fff278617e02283c9efaf9aafb9d3760b9f.jpg",
+      "percent": "1.9"
+    }
+  ]
+}

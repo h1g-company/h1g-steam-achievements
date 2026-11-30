@@ -1,0 +1,325 @@
+{
+  "appid": 814380,
+  "wiki": "sekiro",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH00",
+      "defaultvalue": 0,
+      "displayName": "隻狼",
+      "hidden": 0,
+      "description": "全ての実績を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/5b4b096ea3b03a5d9cb1367e53d85dd4a4300dc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACH01",
+      "defaultvalue": 0,
+      "displayName": "死闘の果て",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/99a3f76eb4e25f821826575f361a0b8ec4de718e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "ACH02",
+      "defaultvalue": 0,
+      "displayName": "葦名の縦横",
+      "hidden": 0,
+      "description": "全てのマップに到達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/3ff93d2915cfc175d391eeebc1780c68d0054b98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "ACH03",
+      "defaultvalue": 0,
+      "displayName": "忍義手の極み",
+      "hidden": 0,
+      "description": "全ての義手忍具を限界まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/183b69eaa3f8c8901a41c05959c9793f51e7d6dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/b5883cbaab97e3066a74b91b6dde756d1313905d.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "ACH04",
+      "defaultvalue": 0,
+      "displayName": "技の極み",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/81b2ef0f9c0a93ca1bcfc2ef3ad67a7001daaa2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "ACH05",
+      "defaultvalue": 0,
+      "displayName": "義手忍具の全て",
+      "hidden": 0,
+      "description": "全ての義手忍具を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/e34d6e8365208a04c04ad63977c1ce39a26afe64.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "ACH06",
+      "defaultvalue": 0,
+      "displayName": "忍殺忍術の全て",
+      "hidden": 0,
+      "description": "全ての忍殺忍術を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/b8ca679e7fc6df38774f5c34263b15ace8962989.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "ACH07",
+      "defaultvalue": 0,
+      "displayName": "身体力の極み",
+      "hidden": 0,
+      "description": "身体力を限界まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/5789e9de2d292b9879077751ccc2a49144fdf3b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "ACH08",
+      "defaultvalue": 0,
+      "displayName": "傷薬瓢箪の極み",
+      "hidden": 0,
+      "description": "「傷薬瓢箪」を限界まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/923bc3ee8b204785cde4f5e28b659d92e62be97e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACH09",
+      "defaultvalue": 0,
+      "displayName": "不死断ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/4185b74c93880d4a7f4cb2cbf5da43a6d5fb78c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "ACH10",
+      "defaultvalue": 0,
+      "displayName": "人返り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/288a3e720f48d16075fb4dd5cec62cfbb20aff66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "ACH11",
+      "defaultvalue": 0,
+      "displayName": "竜の帰郷",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/ad8d0504734739a55f5d06b48f9549a89a1055d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "ACH12",
+      "defaultvalue": 0,
+      "displayName": "修羅",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/48258656a18fa18e31e3baa2924cdfe2fe485354.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACH13",
+      "defaultvalue": 0,
+      "displayName": "剣聖　葦名一心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/7f9f10c8cba6bad80a5ed7ad438a1fed87be9c31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "ACH14",
+      "defaultvalue": 0,
+      "displayName": "免許皆伝",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/8c173e958703416e9ae3346b00f6da3ffcd49509.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "38.8"
+    },
+    {
+      "name": "ACH15",
+      "defaultvalue": 0,
+      "displayName": "瑠璃の強化",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/a6faa89a572614285bfa35e9417bc8afd102df27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "ACH16",
+      "defaultvalue": 0,
+      "displayName": "拝刀",
+      "hidden": 0,
+      "description": "九郎より「楔丸」を拝刀した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/4f2088f8818ec2eb60119b3cd3a9213509bab46d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "93.9"
+    },
+    {
+      "name": "ACH17",
+      "defaultvalue": 0,
+      "displayName": "忍義手",
+      "hidden": 0,
+      "description": "忍義手を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/2a664af0026dcd3489d7f60122e232f241889cde.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "89.6"
+    },
+    {
+      "name": "ACH18",
+      "defaultvalue": 0,
+      "displayName": "供養の衆",
+      "hidden": 0,
+      "description": "供養衆と出会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1ab3511c9c603e5f059a447d9d1b860be681f255.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "ACH19",
+      "defaultvalue": 0,
+      "displayName": "回生",
+      "hidden": 0,
+      "description": "はじめて「回生」で蘇った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1fa9f3969c2e07bc44b9607031b10572dc7d8275.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/b5883cbaab97e3066a74b91b6dde756d1313905d.jpg",
+      "percent": "85.4"
+    },
+    {
+      "name": "ACH20",
+      "defaultvalue": 0,
+      "displayName": "鬼庭形部雅孝",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/d43f8eeed11aa7bb34e293a0304b9be2ff566ea6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "ACH21",
+      "defaultvalue": 0,
+      "displayName": "まぼろしお蝶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/f567afafa39c997eb10b29b11de0449133c04159.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/b5883cbaab97e3066a74b91b6dde756d1313905d.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "ACH22",
+      "defaultvalue": 0,
+      "displayName": "葦名弦一郎",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1705624523d452f8ca2142e7e92f5817b2ddc18f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "ACH23",
+      "defaultvalue": 0,
+      "displayName": "獅子猿",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/cbb98bfdc6c3b06d643f82debdfe7f85332c800e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "39.8"
+    },
+    {
+      "name": "ACH24",
+      "defaultvalue": 0,
+      "displayName": "獅子猿、死なず断ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/01b6b0035544f52b00da5f7dedb2830b8ba4e236.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "ACH25",
+      "defaultvalue": 0,
+      "displayName": "見る猿、聞く猿、言う猿、",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/25826bc23b98cd5c508186df0ffa4f366fa40d91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "ACH26",
+      "defaultvalue": 0,
+      "displayName": "大忍び　梟",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/5193764fa7fc7e1cae6efd0188235aecf645714e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "ACH27",
+      "defaultvalue": 0,
+      "displayName": "父越え",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/f27a15e2d29a4ed244e33c7b423dc0fbcf554ea6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "ACH28",
+      "defaultvalue": 0,
+      "displayName": "破戒僧",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/d458b5fd1f5008946abfdf648ad446bedc5e5c25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/b5883cbaab97e3066a74b91b6dde756d1313905d.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "ACH29",
+      "defaultvalue": 0,
+      "displayName": "拝涙",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/ed01dca1fb4a7679debb6fc46ca2758e9167e3f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "ACH30",
+      "defaultvalue": 0,
+      "displayName": "葦名一心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/5db0731e9df3de9b5eebfe24bca954a82fdb1416.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACH31",
+      "defaultvalue": 0,
+      "displayName": "怨嗟の鬼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/11baf3a1dcacb21bc8fe13f1ef2680fb517294ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "ACH32",
+      "defaultvalue": 0,
+      "displayName": "ぬしの白蛇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/eb13395291644f15a725ee88fac202c0dc06ff37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "ACH33",
+      "defaultvalue": 0,
+      "displayName": "ぬしの色鯉",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/2de71a2408d54a007edc335cfcac2f5e5ee9bb46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814380/1333e81b9077adcf22aba20b783d4bcc59e0232b.jpg",
+      "percent": "22.8"
+    }
+  ]
+}

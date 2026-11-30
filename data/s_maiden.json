@@ -1,0 +1,388 @@
+{
+  "appid": 1952250,
+  "wiki": "s_maiden",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "SAMURAI MAIDEN -サムライメイデン-",
+      "hidden": 0,
+      "description": "すべてのトロフィーを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/89ee806dadcc3fa9d5c5d85ca4079eb5b83f2c5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "調律の巫女",
+      "hidden": 0,
+      "description": "全難易度ですべての戦場を「極伝」でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/fbd0c4497f5f39ddf776b6e6d33b45b400293abc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "難易度「普」、制覇！",
+      "hidden": 0,
+      "description": "難易度「普」の物語をすべてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/9781544433645b0a429421f4a3381fb7dd4b71b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/08601c15464c87ef613cbdf65110261d86d5bbcc.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "難易度「難」、制覇！",
+      "hidden": 0,
+      "description": "難易度「難」の物語をすべてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/4f090bc21df7b98500406e7200f556bd1175681d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "難易度「魔」、制覇！",
+      "hidden": 0,
+      "description": "難易度「魔」の物語をすべてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/0c1a11801cac72a9f49dad12fed59d5c90254d35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "依夜ちゃんと二人きり",
+      "hidden": 0,
+      "description": "難易度「普」の依夜の泡沫空間をすべてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/cce592c5e4c9bf7e99d2bb90436fdc05dd7558da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "刃鋼さんと二人きり",
+      "hidden": 0,
+      "description": "難易度「普」の刃鋼の泡沫空間をすべてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/cd3696b75833affd51f5cb059da484b7044dcbf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "狐美魅ちゃんと二人きり",
+      "hidden": 0,
+      "description": "難易度「普」の狐美魅の泡沫空間をすべてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/adb13c290abf9fcab579ea07d0e267ab99cf8798.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "初めての武器強化",
+      "hidden": 0,
+      "description": "はじめて武器を強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/c5d5456f0adf03f257b40c8c7ce6de0b65406ab1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "67.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "刀の達人",
+      "hidden": 0,
+      "description": "紬のすべての武器を最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/3d9aee704e4c52d00e22914e468b939ca5358bf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "苦無の名手",
+      "hidden": 0,
+      "description": "依夜のすべての武器を最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/24e0a61094490e0128915d80729460a6372e186e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "鉄甲の巧者",
+      "hidden": 0,
+      "description": "刃鋼のすべての武器を最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/c7a8f08c60f2ac51be935ba546b227b2d9abd9a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "槌の老練家",
+      "hidden": 0,
+      "description": "狐美魅のすべての武器を最大まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/05396e5594d5ce374b72b2f6740ddb173f292eff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "忍具・爆弾！",
+      "hidden": 0,
+      "description": "爆弾を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/5fc3d86242415bd1cc68b7c095fed818dec19d36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "忍具・時限爆弾！",
+      "hidden": 0,
+      "description": "時限爆弾を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/31a3665c055839fbe341c51dc7419c5283875285.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "78.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "忍具・変わり身人形！",
+      "hidden": 0,
+      "description": "変わり身人形を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/3920ab342a8fae6c398591f26f6debb031fdf74b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "忍具・地雷！",
+      "hidden": 0,
+      "description": "地雷を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/48534396b866c7bc1547fece07aa4dc5ba7c624a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "忍具・回復壺！",
+      "hidden": 0,
+      "description": "回復壺を使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/ead6d03b7f9e54be94206eebcb459aa77d530738.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "初めての思い出",
+      "hidden": 0,
+      "description": "アルバムでいずれかの思い出を解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/dfe4cb17f8c070b7cc54d247606b1a28afecae1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "62.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "依夜ちゃんとの思い出",
+      "hidden": 0,
+      "description": "依夜のすべての思い出を解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/1c9aade3792933dd379398ce2f71b3fd093cbf48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "刃鋼さんとの思い出",
+      "hidden": 0,
+      "description": "刃鋼のすべての思い出を解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/910f9bb7a6c4f32fe05fd767b999488a2f481125.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "狐美魅ちゃんとの思い出",
+      "hidden": 0,
+      "description": "狐美魅のすべての思い出を解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/8747f7bc7f5bd878ea5b98db72793fae93670ebc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "冥界での記憶",
+      "hidden": 0,
+      "description": "すべての記憶の欠片を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/3ad8906edc592096ec8da95daa42605025eaa488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "忍技・燕花火！",
+      "hidden": 0,
+      "description": "依夜の「忍技・壱(燕花火)」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/23a2bc9780d87d7e765f1609a01a5d64625f694c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/08601c15464c87ef613cbdf65110261d86d5bbcc.jpg",
+      "percent": "89.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "忍技・雷拳射出！",
+      "hidden": 0,
+      "description": "刃鋼の「忍技・壱(雷拳射出)」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/2b70b98e47f813bfdb70ada25f50c76e8275a241.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/08601c15464c87ef613cbdf65110261d86d5bbcc.jpg",
+      "percent": "86.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "忍技・氷突襲撃！",
+      "hidden": 0,
+      "description": "狐美魅の「忍技・壱(氷突襲撃)」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/9f0f55ea778605b6733493db6a12d70e96a3f766.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "82.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "依夜の忍術、発動！",
+      "hidden": 0,
+      "description": "依夜の「忍術」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/9b658eca7d0ed1405d825262c4c496bfc82ce85b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "78.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "刃鋼の忍術、発動！",
+      "hidden": 0,
+      "description": "刃鋼の「忍術」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/09f1b41b56c9d3e4713e15f45351739ad727c741.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "60.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "狐美魅の忍術、発動！",
+      "hidden": 0,
+      "description": "狐美魅の「忍術」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/034b8f21f279a56de3f926145ac84c9e0b8aa5c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "依夜ちゃんと……",
+      "hidden": 0,
+      "description": "依夜との「口憑けの術」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/cb7bf851e81fa483f255748b0ecdee2b0d38073a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "刃鋼さんと……",
+      "hidden": 0,
+      "description": "刃鋼との「口憑けの術」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/02fdce81318cf969677952c957abd49307156e82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "狐美魅ちゃんと……",
+      "hidden": 0,
+      "description": "狐美魅との「口憑けの術」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/25e32d070c92ee705c3b3503ea35a9b0e24e96f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "門下生",
+      "hidden": 0,
+      "description": "敵を合計1000体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/7e53c10ddc604d922b490d20e3c8fdec65e33c45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "師範",
+      "hidden": 0,
+      "description": "敵を合計5000体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/c89b798289e50a9e43cbc20a9e99a36fc6de4c7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "剣豪",
+      "hidden": 0,
+      "description": "敵を合計15000体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/9a5bea5e56be4bfc723519b7a73be09610f8b626.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "甲斐の虎、討伐！",
+      "hidden": 0,
+      "description": "武田信玄を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/89b1b75c70d0e793db469b7d1114d9f0ac99c02c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "29.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "越後の龍、討伐！",
+      "hidden": 0,
+      "description": "上杉謙信を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/bb19b0c9d9e56459dde6c0d6c498c4d4106c3533.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/08601c15464c87ef613cbdf65110261d86d5bbcc.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "魔王、討伐！",
+      "hidden": 0,
+      "description": "魔王を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/ff03d7e8715b241c1bf7bcbb022eceb7262bca9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1952250/258f49cb9af78baa347423791e59b7f6dd1347ea.jpg",
+      "percent": "14.7"
+    }
+  ]
+}

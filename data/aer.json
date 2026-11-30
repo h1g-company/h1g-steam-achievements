@@ -1,0 +1,208 @@
+{
+  "appid": 331870,
+  "wiki": "aer",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "INTRO_FINISHED",
+      "defaultvalue": 0,
+      "displayName": "トンネルの奥に差す光",
+      "hidden": 0,
+      "description": "崩れ落ちる洞窟を脱出する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/5344b31c8e94002087ba2c943cfcc219f7d01262.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "75.8"
+    },
+    {
+      "name": "WEST_FINISHED",
+      "defaultvalue": 0,
+      "displayName": "現世の楽園",
+      "hidden": 0,
+      "description": "夕暮れの聖域をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/d2c279ac63231addfc19d37571f5ed4dcaaba68c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "EAST_FINISHED",
+      "defaultvalue": 0,
+      "displayName": "知識の力",
+      "hidden": 0,
+      "description": "記録保管所をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/f1c7b598469189e0d4cffa69f6d7a00e52a5f623.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "NORTH_FINISHED",
+      "defaultvalue": 0,
+      "displayName": "凍てつく霊廟",
+      "hidden": 0,
+      "description": "修道院をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/4409ba095f1059f0f6bd15025e1221ff951edac5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "GAME_FINISHED",
+      "defaultvalue": 0,
+      "displayName": "平衡",
+      "hidden": 0,
+      "description": "ゲームをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/79353f365b4558807aa61e6ec2df0cb23a4ce6fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "FOUND_MAMBA",
+      "defaultvalue": 0,
+      "displayName": "過去の鳴き声",
+      "hidden": 0,
+      "description": "古代のランバを見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/f11a2eede5dea140ed4b54f03ec9b260a72c3b12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "TALK_TO_SPIRIT_ANIMALS",
+      "defaultvalue": 0,
+      "displayName": "精霊との調和",
+      "hidden": 0,
+      "description": "すべてのスピリットアニマルの声を聞く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/3713e4f8a25bb93e3c3a85b9b3a9c887d945c05f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "COMPLETED_MAP",
+      "defaultvalue": 0,
+      "displayName": "測量家",
+      "hidden": 0,
+      "description": "マップの全エリアを踏破する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/00ed79592d680e2dfebb194f094b6cbf0d0605a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "LAMBABY_LOVE",
+      "defaultvalue": 0,
+      "displayName": "ママ？",
+      "hidden": 0,
+      "description": "羊の子の愛情を受ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/54f06bf9db3f84ea3fd2244fdf448ca1919562a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "FOUND_ERIN",
+      "defaultvalue": 0,
+      "displayName": "かくれんぼ",
+      "hidden": 0,
+      "description": "姿を消したエリンを見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/b4fff076e5c0036f8c6ef340abb2e1c5b60ea4e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "FOUND_CRAB_ISLAND",
+      "defaultvalue": 0,
+      "displayName": "招かれざる客",
+      "hidden": 0,
+      "description": "クラブアイランドを見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/d62f78d8d80f5b9e9bb71b8e5414a0dd6f091646.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "FOUND_BIG_SKELETON",
+      "defaultvalue": 0,
+      "displayName": "獣の腹の中",
+      "hidden": 0,
+      "description": "古き獣の骨を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/ac74a4a3e5cc6b860bb6ed9995b3738c45c4a2c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "FOUND_RIFT_CAVE",
+      "defaultvalue": 0,
+      "displayName": "深淵を覗く眼差し",
+      "hidden": 0,
+      "description": "断裂カルトの住居を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/da206d6e1f8a0edfd4e63c53a209f9360f4d7daa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "FOUND_BATTLEFIELD",
+      "defaultvalue": 0,
+      "displayName": "追悼",
+      "hidden": 0,
+      "description": "古代の戦場を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/192ec136d9a1efdb042e42123dfe664f12144519.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "FOUND_STONE_MAP",
+      "defaultvalue": 0,
+      "displayName": "石に刻まれて",
+      "hidden": 0,
+      "description": "石に彫られた地図を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/0db5e96a0012eee98142708040117192e960a3de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "FOUND_BIRDSHRINE",
+      "defaultvalue": 0,
+      "displayName": "コンドルコーポ",
+      "hidden": 0,
+      "description": "巨大な鳥の神殿を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/7869c9fd18a063d7ec0de35509c3f2332a7d846c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "FOUND_FOX_STATUE",
+      "defaultvalue": 0,
+      "displayName": "石の尾",
+      "hidden": 0,
+      "description": "狐の像を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/38ea08b179f147a0bc853f48e7b7329a8c996df3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "FOUND_DEER_STATUE",
+      "defaultvalue": 0,
+      "displayName": "石の角",
+      "hidden": 0,
+      "description": "鹿の像を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/ad82750604a2120af17cf1d110c5877b8636635b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "FOUND_CRANE_STATUE",
+      "defaultvalue": 0,
+      "displayName": "石の翼",
+      "hidden": 0,
+      "description": "鶴の像を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/72dad073d1ecd6acbe9796648f53b934f8d927d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "DOWN_THE_WELL",
+      "defaultvalue": 0,
+      "displayName": "広がる波紋",
+      "hidden": 0,
+      "description": "井戸に足を踏み入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/18ec6ddf5bf726b21b17f79e731b124eb137b0b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331870/dde3a1ae713f7f6b23d2124ccdb3dc3e989bc924.jpg",
+      "percent": "13.4"
+    }
+  ]
+}

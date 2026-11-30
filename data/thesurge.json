@@ -1,0 +1,637 @@
+{
+  "appid": 378540,
+  "wiki": "thesurge",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ID_ACHIEV_48",
+      "defaultvalue": 0,
+      "displayName": "「The Surge」",
+      "hidden": 0,
+      "description": "すべてのトロフィーを解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/324f0e47f623f795ccabf8d12533601617e55ae1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/11dbf3c4920117ce0a36bc7ce67be78b134c3987.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ID_ACHIEV_01",
+      "defaultvalue": 0,
+      "displayName": "P.A.X",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/d56f156081fe7e80a0c29889d3c9440292a22836.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/659c40c708651561fb933509d70d2974d6a100b6.jpg",
+      "percent": "51.1"
+    },
+    {
+      "name": "ID_ACHIEV_02",
+      "defaultvalue": 0,
+      "displayName": "ファイアバグ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/d55f0779cc56d4aa56422aadffdeea0a2dc5437e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/c56a19a976539593c5a273e7beae0b0267cd950e.jpg",
+      "percent": "31.5"
+    },
+    {
+      "name": "ID_ACHIEV_03",
+      "defaultvalue": 0,
+      "displayName": "ビッグシスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/048bbe78c79e543d66d6b8f62b46c60a097ac9c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/0a05aafb60c4e0c6920aa7da2c811bb2db4e2a01.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "ID_ACHIEV_04",
+      "defaultvalue": 0,
+      "displayName": "ブラックケルベロス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/ec5d9da02c6ecff394741ef43a6f20743c63d273.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/4f1faeb0c3e01419831f98becfddf33ec3e86abb.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "ID_ACHIEV_05",
+      "defaultvalue": 0,
+      "displayName": "優れた新世界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/56e31027b11c48df27001132f0edb01c775fb26b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/4e1f0bf00afe2d1d1a3dec0df585cb1427893dc3.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ID_ACHIEV_06",
+      "defaultvalue": 0,
+      "displayName": "人類のために",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/d0609ad233d985bfd4a1644cebe949988783432e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/353800812339eae9857f21f181212dd347152a91.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "ID_ACHIEV_07",
+      "defaultvalue": 0,
+      "displayName": "アイル・ビー・バック",
+      "hidden": 0,
+      "description": "初めて死亡した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/a17df9745a3385b981ac98fb02f8fabe361780f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/a5f4da9ca3bd19cd3b24ffb6df58cce1712ab0a2.jpg",
+      "percent": "85.3"
+    },
+    {
+      "name": "ID_ACHIEV_08",
+      "defaultvalue": 0,
+      "displayName": "自分の足で立つ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/314dddae53ea7bb049f2824b35b695b5bdc7fcd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/5587cae02d5eeb3dd9ae4abd431b3cf319643f01.jpg",
+      "percent": "92.3"
+    },
+    {
+      "name": "ID_ACHIEV_09",
+      "defaultvalue": 0,
+      "displayName": "すまない、落としてしまった",
+      "hidden": 0,
+      "description": "死亡後に失ったテックスクラップを見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/dac1b89742a091c25a6b8fd2bb1a1bbe4b68936d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/29dc0388e3e9fd06dc66dd28d996ea21c601f137.jpg",
+      "percent": "79.9"
+    },
+    {
+      "name": "ID_ACHIEV_10",
+      "defaultvalue": 0,
+      "displayName": "聞いてください",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/d3f9c639f2e150c81effc499188d82bdfd37242f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/af2358f0b51399fba238c09bc20a8a667bbcf149.jpg",
+      "percent": "50.3"
+    },
+    {
+      "name": "ID_ACHIEV_11",
+      "defaultvalue": 0,
+      "displayName": "ビデオ・スターの悲劇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/fea41b2914ad7223359acb05dc37275d4255f76a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/5c2124bbe30faf6cbc622af66f0c8578857cc39d.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "ID_ACHIEV_12",
+      "defaultvalue": 0,
+      "displayName": "ギアアップ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/2b4878fb01efcbe1effbfcf8f48f39253ca7b90a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/e5f94242cebce0b1c6f296649671d944cb256e01.jpg",
+      "percent": "22.7"
+    },
+    {
+      "name": "ID_ACHIEV_13",
+      "defaultvalue": 0,
+      "displayName": "監視者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/c0b40cb99e0ca723e7caf6f2cd3c15e42f476c08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/7e4e162362843e490ab1d6751961e406ac0567bd.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ID_ACHIEV_14",
+      "defaultvalue": 0,
+      "displayName": "ここの責任者は？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/143d59090f99a5f0b92696111327199d6049c370.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/8fb1362d5c12b5123e106b054278f248e44ad832.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "ID_ACHIEV_15",
+      "defaultvalue": 0,
+      "displayName": "チューリングテスト",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/ba49d88bd3447a14ecde11652c07e39d1db44a2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/13cda5c7c0ee70d46f52e2d4eb566be48922b29e.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ID_ACHIEV_16",
+      "defaultvalue": 0,
+      "displayName": "装着せよ、新たな自分",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/46cf05fc917281afde4f881ae0dcc933a2487b1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/c9e85eb299933a5d709af68fa888d49c1119ef69.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ID_ACHIEV_17",
+      "defaultvalue": 0,
+      "displayName": "夜のサングラス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/c90e0689feb9521c85701808181608512f030178.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/8bdef707d6a1354342acc66ad88030ec48968765.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "ID_ACHIEV_18",
+      "defaultvalue": 0,
+      "displayName": "薬売り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/a92bd517db65503d8b8d89829eacbf905adee138.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b913b32fc9394d0337f05cafb233155102ce9850.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "ID_ACHIEV_19",
+      "defaultvalue": 0,
+      "displayName": "メルトダウン",
+      "hidden": 0,
+      "description": "製錬機を5つすべて破壊した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6355575f809e882f723970489f8cd5cec2e4121e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b6db46c19f58de5491df6144e050393d1758cd74.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "ID_ACHIEV_20",
+      "defaultvalue": 0,
+      "displayName": "リピーター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/12fff7b3855899d212bf666d766ecb53d46a220e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/9b92a26c4e686b0e0bfcb8d73058bba372e27098.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "ID_ACHIEV_21",
+      "defaultvalue": 0,
+      "displayName": "ここは通さない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/e94c3ea487e49a1c9fbf92d70b95a798ae29c34e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6ff98fc29e71cc95fb44a0adb308d5efa408d761.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "ID_ACHIEV_22",
+      "defaultvalue": 0,
+      "displayName": "優れた道具",
+      "hidden": 0,
+      "description": "ナノコアのクラフト用コンポーネントを使って武器をアップグレードした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/dbb9996390cf52c3c2ffa708926ecd35f315c61d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/fe4cb842478c5a149ad2a36eda928db890458264.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ID_ACHIEV_23",
+      "defaultvalue": 0,
+      "displayName": "マン・オブ・スティール",
+      "hidden": 0,
+      "description": "ナノコアのクラフト用コンポーネントを使ってギアセットをすべてアップグレードした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6ed0d303121da83d99d26fb35abaa7a3801601a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/5ec1d158e3ef90ce70cb21398cc87bd65fbb0fd7.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "ID_ACHIEV_24",
+      "defaultvalue": 0,
+      "displayName": "コアパワー",
+      "hidden": 0,
+      "description": "コアパワー80を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/34b369fa66ab778475fa3b361167e6999ebbb6f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/f7e3c8b4d54c39484ab1f5f8703dc66df5d091cb.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "ID_ACHIEV_25",
+      "defaultvalue": 0,
+      "displayName": "義務",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/141d1be262b0f813889f78d59f5e0cef9ad31b9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b7412abe50dff16aa20ac93489a4c873d29be467.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "ID_ACHIEV_26",
+      "defaultvalue": 0,
+      "displayName": "機械に宿る魂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/f37bc25a6d0177445d09f80dff6a0928770384e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/ad91203151cd707af511f66006e5f4df982dff0a.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ID_ACHIEV_27",
+      "defaultvalue": 0,
+      "displayName": "白ウサギを追いかけて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/181cf3d24cb015d990028773de2807b9ad85f341.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/0b42225e1fe411e7868fec00abb1592237b944d3.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ID_ACHIEV_28",
+      "defaultvalue": 0,
+      "displayName": "初出勤",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/abe7391e2779e57dad66edb4704c68261418acf9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/8dcc92abb1c2e53cf531fdd9fdf08833ddd78133.jpg",
+      "percent": "81.2"
+    },
+    {
+      "name": "ID_ACHIEV_29",
+      "defaultvalue": 0,
+      "displayName": "解放",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/bb321c5ca0b4227aeb35ff51da3e98db47e0ffb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/caaba29db8fa9773ab3aefab847ba68bbb502439.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "ID_ACHIEV_30",
+      "defaultvalue": 0,
+      "displayName": "怒れるドローン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/7a514eceebef9bd5b769334f7035978a84a5ee0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/4a72d4dca5d407fe098a6a0c750e4b79b247299d.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "ID_ACHIEV_31",
+      "defaultvalue": 0,
+      "displayName": "進化論",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/bb899813c44196af40bd0f6fd74f395e31dba8fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/0d801a8669698688925ca8b1dd08e22afa65d666.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ID_ACHIEV_32",
+      "defaultvalue": 0,
+      "displayName": "食肉店の勘定書",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/80e55a811360fbbfeebb8bf95e060fc9b42a93c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/2fb922f462af7555238b7ed0c1889cd48f510ac2.jpg",
+      "percent": "63.6"
+    },
+    {
+      "name": "ID_ACHIEV_34",
+      "defaultvalue": 0,
+      "displayName": "何でも屋",
+      "hidden": 0,
+      "description": "すべてのタイプの武器の熟練度がレベル5になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/3789308c7eb09ae535f13efdde117c805655ea3e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/5071dbe1c9d2641dd8a282f5afb692bcad2d246e.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "ID_ACHIEV_35",
+      "defaultvalue": 0,
+      "displayName": "最重要指名手配",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/e71eca6ada9ed6e29c55b031e20ce42db3f6a33e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6d7c5692b3905aa7a3b1cbb4aa6679837b46cdba.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "ID_ACHIEV_36",
+      "defaultvalue": 0,
+      "displayName": "異端者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/909cd8ff9941ed67ce8cb402dfccf123891fa998.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/76f434a22c467278bf805a3c32716e706be375aa.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "ID_ACHIEV_37",
+      "defaultvalue": 0,
+      "displayName": "ブルーライトだ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b300bcfa09d67b5f69e5a7a060abed934cdffb60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/fb115fa1b620691d4f5dfed3296272fdf85057a0.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "ID_ACHIEV_38",
+      "defaultvalue": 0,
+      "displayName": "君に決めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/41fe621027970649646f076d14541a9bb162b864.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/bcd8e5e6039299aa862c267277b6eb857ff2d0c2.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "ID_ACHIEV_39",
+      "defaultvalue": 0,
+      "displayName": "ホモ・マキナリス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/73396c0f2d09e02449bbe5c4a03601bdebe60278.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/51fee3e843997a39fd3d4a9d5eeba2265fe5f074.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "ID_ACHIEV_40",
+      "defaultvalue": 0,
+      "displayName": "君のだったっけ？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/eda5b3bc440f619b1fe15d6ceaff6cb1fae4b2a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/9ddbeb4dc07a06f6fd0cb3077f394f86b329812b.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "ID_ACHIEV_41",
+      "defaultvalue": 0,
+      "displayName": "番犬",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/41cd7d1fa5e3a89f3e26d1ad26e824e3b2142995.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/ad21c30c2262e3f1c2381818fda6c2eee96b806a.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "ID_ACHIEV_42",
+      "defaultvalue": 0,
+      "displayName": "失うものは何もない",
+      "hidden": 0,
+      "description": "50,000テックスクラップ以上持ち歩いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/8cee142e8966436bddae51c97a06d8d7f37ffb50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/14ab740d10a5320ee6d82211184e59ce3b85bf9b.jpg",
+      "percent": "26.2"
+    },
+    {
+      "name": "ID_ACHIEV_43",
+      "defaultvalue": 0,
+      "displayName": "自信過剰",
+      "hidden": 0,
+      "description": "20,000テックスクラップ以上持ち歩いている状態でボスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/a79ebfbb3ec96c9825a39187c2a280d4a188c560.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/8f5c7c8606d5c8da87f812a845cf11ccdff1837d.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ID_ACHIEV_44",
+      "defaultvalue": 0,
+      "displayName": "ゴリアテ",
+      "hidden": 0,
+      "description": "ゴリアテのギアセットをすべて獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/0dd161a64442a547c69ee7a3e6c153292d47db80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/261de2502d00391344101f7db3d7ed8b7533f2f9.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "ID_ACHIEV_45",
+      "defaultvalue": 0,
+      "displayName": "オペレーター",
+      "hidden": 0,
+      "description": "オペレーターのギアセットをすべて獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/f3c077387c222b76379a94e1a43e3802b6925fa3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/d4cd8a73cadbfcb0e89da10c5ce9f30bc03deeaa.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "ID_ACHIEV_46",
+      "defaultvalue": 0,
+      "displayName": "センチネル",
+      "hidden": 0,
+      "description": "センチネルのギアセットをすべて獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/76d61fe917ef245345fb45d05e711d9378510569.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/d5e9f0776900eabbb8c65acc256a297e0190ba88.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "ID_ACHIEV_47",
+      "defaultvalue": 0,
+      "displayName": "嗅ぎ回るもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6cc7f1f1827b5ddad88d137a42fb3ebc1b5fbc56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/4d388a25da2cfc92cdda1b6cdd430dafbeb2a38d.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ID_ACHIEV_49",
+      "defaultvalue": 0,
+      "displayName": "隊長ヘルヴィグ",
+      "hidden": 0,
+      "description": "捜索救助隊長ヘルヴィグを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/f5b1794503924a970f3707c76039941229a2839e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/15643edac10c5fd09006328db1288ee6e35c50f6.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ID_ACHIEV_50",
+      "defaultvalue": 0,
+      "displayName": "カーボンキャット",
+      "hidden": 0,
+      "description": "カーボンキャットを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/44ae9e90ef75de8aff68f28a2c110f12eb460df6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/ba5b1cc5d1f78207eae1ddb9961e5b00d53a07a0.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ID_ACHIEV_51",
+      "defaultvalue": 0,
+      "displayName": "カーボンキャット VS アイアンマウス",
+      "hidden": 0,
+      "description": "アイアンマウスでカーボンキャットを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/e2a1a3de1743e0b29362b46215c3b963bbce47b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/e4c3d06c5272e4203653803c735a7cfbaaddd340.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ID_ACHIEV_52",
+      "defaultvalue": 0,
+      "displayName": "ドレスアップ",
+      "hidden": 0,
+      "description": "マスコットヘッドを4つ、すべて集めて作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/858f1540beb6e00006766d50956b06ab404cfac5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/1a512e1b489c52538cc8bb598582113aac60ceac.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ID_ACHIEV_53",
+      "defaultvalue": 0,
+      "displayName": "新しいギア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/20ef634018ac22f54978fe8fe44fb89a0146f4d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/f40918279addf76f166a39ad7bad81193f89d776.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ID_ACHIEV_54",
+      "defaultvalue": 0,
+      "displayName": "マーチはおしまい",
+      "hidden": 0,
+      "description": "ポップコーンパレードのマスコットを全員殺した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/c171e2c0ed8db6bee35ead64fb1304dc587f4fea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b4d0fb2583eb232fecd97b909e477b84554c3183.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "ID_ACHIEV_55",
+      "defaultvalue": 0,
+      "displayName": "聞き上手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6694b6ddbae5eaa6f4dfa71ea207d980aa797f60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b656d382249910ec84e0137df5a2684ea136bb05.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ID_ACHIEV_56",
+      "defaultvalue": 0,
+      "displayName": "ラスティーラット",
+      "hidden": 0,
+      "description": "ラスティーラットを救った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/cd2168a5f0b7a1cbc3811f1b60ca1cf4c4b3d87a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6319f78cbcb16b8de8d9fdfbcde36c8418f823ee.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ID_ACHIEV_57",
+      "defaultvalue": 0,
+      "displayName": "3-2-1",
+      "hidden": 0,
+      "description": "ラスティースプリングタワーをアンロックした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/1fa258ebd8d0ff226144335ddd6c8710f48f218c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/87da1ae5af4de45cab28ebf7b5d7fe48b4b07085.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "ID_ACHIEV_58",
+      "defaultvalue": 0,
+      "displayName": "これは現実か？",
+      "hidden": 0,
+      "description": "プロジェクト・リゾルブ・センターでネットワークを再起動するのを達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/a0e5a27132e593ebf226e28ae52d745f8d556dae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/fe09c52cc199f6d3895956302f9075ddc3c13d7a.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ID_ACHIEV_59",
+      "defaultvalue": 0,
+      "displayName": "片腕の盗賊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b3ac261871772f4be1f0d52f8397fab157f9ddfc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/9d8e157458d5a5b86053a179687f682205704d7c.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ID_ACHIEV_60",
+      "defaultvalue": 0,
+      "displayName": "こだわりの手口",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/f1cecfb4c413d5f6a683a1e6cf140b2b180a1bf1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/75b7d0c94a96d9afa3d7f923cfb6a7ea829008ad.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ID_ACHIEV_61",
+      "defaultvalue": 0,
+      "displayName": "エピソードキング",
+      "hidden": 0,
+      "description": "全てのエピソードをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/14f2a8b6e6bbc5b3893b9d7b27ad1c80fed66db6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/2776a18cd3dc66522cfdda39d55ecb3a52ef8a0b.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ID_ACHIEV_62",
+      "defaultvalue": 0,
+      "displayName": "カウボーイファッション",
+      "hidden": 0,
+      "description": "フロンティアギアのセットを全て作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/a355d7929f2cbcb8446e79191d7db241febf3c85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/6988c04da63a3ac0399b83b93c51f342c0b6e71a.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ID_ACHIEV_63",
+      "defaultvalue": 0,
+      "displayName": "抗争準備",
+      "hidden": 0,
+      "description": "フロンティア武器を全て集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/1fb6d06538b31e08427910552ec3edd3fe8cb754.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/60bf69e58c93c5fae67666401c0e6fdfef6ea585.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ID_ACHIEV_64",
+      "defaultvalue": 0,
+      "displayName": "輝くカウボーイ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/ac8fc533f2195d9f259f50238b53e616230d39df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/93a4a51b2f0c057e1374caf24292c886f3230429.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ID_ACHIEV_65",
+      "defaultvalue": 0,
+      "displayName": "通信断絶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/cc998e79a253a5b3aa6da565e49b298328b98f42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/3761d28755e7d8e322233856367882395cdc05ef.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ID_ACHIEV_66",
+      "defaultvalue": 0,
+      "displayName": "蓄音機愛好家",
+      "hidden": 0,
+      "description": "実験施設でオーディオログを7つ全て集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/0cdaa5ba27292cc832a292c2f91fa55adf18d710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/525032788cf8d4078bb92b89faebfffa130f7630.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ID_ACHIEV_67",
+      "defaultvalue": 0,
+      "displayName": "墓荒らし",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/432306eee79e8afaae507e6760f147e9619264c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/2d9f85de75cc31c846748c96bd925986f049cb81.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ID_ACHIEV_68",
+      "defaultvalue": 0,
+      "displayName": "リスクチェック",
+      "hidden": 0,
+      "description": "モディファイヤーを最低1種有効にしてエピソードをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/b2cb866f3d190f6ecfbbf6aa9c8a24f604168f7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/378540/67d871ea3942d2186a8c5b06dba46f1cadb43cff.jpg",
+      "percent": "7.2"
+    }
+  ]
+}

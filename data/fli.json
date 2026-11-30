@@ -1,0 +1,453 @@
+{
+  "appid": 2993780,
+  "wiki": "fli",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_0000",
+      "defaultvalue": 0,
+      "displayName": "ファンタジーライフ",
+      "hidden": 0,
+      "description": "すべての実績を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/8304f624e1380ff8759710735ee6a22d3b133a71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/f723ee81cf325ef53d58a71f55bf49c2eeb7755b.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0001",
+      "defaultvalue": 0,
+      "displayName": "Hello, past world!",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "97.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0002",
+      "defaultvalue": 0,
+      "displayName": "1000年ぶりだね",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "82.0"
+    },
+    {
+      "name": "ACHIEVEMENT_0003",
+      "defaultvalue": 0,
+      "displayName": "バカでっかーい！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "81.7"
+    },
+    {
+      "name": "ACHIEVEMENT_0004",
+      "defaultvalue": 0,
+      "displayName": "エドワード救出作戦開始",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "79.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0005",
+      "defaultvalue": 0,
+      "displayName": "ザ・デグトロイヤー！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "74.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0006",
+      "defaultvalue": 0,
+      "displayName": "ごちそうさまでした。",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "68.1"
+    },
+    {
+      "name": "ACHIEVEMENT_0007",
+      "defaultvalue": 0,
+      "displayName": "ニコイチなカンケイ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "60.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0008",
+      "defaultvalue": 0,
+      "displayName": "荒ぶる機械人形",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "ACHIEVEMENT_0009",
+      "defaultvalue": 0,
+      "displayName": "歯狂いのギア完成",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "43.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0010",
+      "defaultvalue": 0,
+      "displayName": "時の勇者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/0d95448058498eb62d6473cf326cd8982b54355c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0011",
+      "defaultvalue": 0,
+      "displayName": "白いほっかむりの少女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0012",
+      "defaultvalue": 0,
+      "displayName": "ルーキーハンター",
+      "hidden": 0,
+      "description": "モンスターを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "96.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0013",
+      "defaultvalue": 0,
+      "displayName": "強敵撃破",
+      "hidden": 0,
+      "description": "ボスモンスターを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "67.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0014",
+      "defaultvalue": 0,
+      "displayName": "メガトンな一撃",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "63.1"
+    },
+    {
+      "name": "ACHIEVEMENT_0015",
+      "defaultvalue": 0,
+      "displayName": "素材収集家",
+      "hidden": 0,
+      "description": "採取に成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "84.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0016",
+      "defaultvalue": 0,
+      "displayName": "エクセレントな腕前",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "82.0"
+    },
+    {
+      "name": "ACHIEVEMENT_0017",
+      "defaultvalue": 0,
+      "displayName": "素材の目利きに自信アリ",
+      "hidden": 0,
+      "description": "ボス採取物からの採取に成功した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "65.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0018",
+      "defaultvalue": 0,
+      "displayName": "クラフトワーカー",
+      "hidden": 0,
+      "description": "アイテムを制作した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "81.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0019",
+      "defaultvalue": 0,
+      "displayName": "極上の出来栄え",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "63.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0020",
+      "defaultvalue": 0,
+      "displayName": "ベジフルエンサー",
+      "hidden": 0,
+      "description": "むじん販売所でお礼の手紙を受け取った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "35.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0021",
+      "defaultvalue": 0,
+      "displayName": "お客様、お目が高い！",
+      "hidden": 0,
+      "description": "ギャラリーの品に買い手がついた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0022",
+      "defaultvalue": 0,
+      "displayName": "もうひとつのライフ 始めました",
+      "hidden": 0,
+      "description": "はじめてライフを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "93.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0023",
+      "defaultvalue": 0,
+      "displayName": "すべてのライフ 始めました",
+      "hidden": 0,
+      "description": "すべてのライフを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0024",
+      "defaultvalue": 0,
+      "displayName": "駆け出してゆこう",
+      "hidden": 0,
+      "description": "いずれかのライフでかけだしランクになった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "91.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0025",
+      "defaultvalue": 0,
+      "displayName": "あんたがマスター！",
+      "hidden": 0,
+      "description": "いずれかのライフでマスターランクになった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0026",
+      "defaultvalue": 0,
+      "displayName": "えいゆうの素質",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0027",
+      "defaultvalue": 0,
+      "displayName": "パーフェクトプレイヤー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/0d95448058498eb62d6473cf326cd8982b54355c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ACHIEVEMENT_0028",
+      "defaultvalue": 0,
+      "displayName": "技術習得",
+      "hidden": 0,
+      "description": "スキルボードでスキルを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "84.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0029",
+      "defaultvalue": 0,
+      "displayName": "ガチャダン探検家",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "51.0"
+    },
+    {
+      "name": "ACHIEVEMENT_0030",
+      "defaultvalue": 0,
+      "displayName": "ガチャダン探究者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0031",
+      "defaultvalue": 0,
+      "displayName": "最高の相棒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "60.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0032",
+      "defaultvalue": 0,
+      "displayName": "女神様も太鼓判",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0033",
+      "defaultvalue": 0,
+      "displayName": "こいつはタマゲた！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "79.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0034",
+      "defaultvalue": 0,
+      "displayName": "賑やかな島",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "ACHIEVEMENT_0035",
+      "defaultvalue": 0,
+      "displayName": "お悩み解決",
+      "hidden": 0,
+      "description": "みんなからのお願いをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "85.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0036",
+      "defaultvalue": 0,
+      "displayName": "アドリブ対応",
+      "hidden": 0,
+      "description": "エリアチャレンジをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "67.1"
+    },
+    {
+      "name": "ACHIEVEMENT_0037",
+      "defaultvalue": 0,
+      "displayName": "イマジナリーフレンド",
+      "hidden": 0,
+      "description": "幻影仲間と10回旅をした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "ACHIEVEMENT_0038",
+      "defaultvalue": 0,
+      "displayName": "システム・オールグリーン",
+      "hidden": 0,
+      "description": "ハグラムビルドのすべての機能を解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "50.6"
+    },
+    {
+      "name": "ACHIEVEMENT_0039",
+      "defaultvalue": 0,
+      "displayName": "考古学者の面目躍如",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "29.8"
+    },
+    {
+      "name": "ACHIEVEMENT_0040",
+      "defaultvalue": 0,
+      "displayName": "ツアーコンダクター",
+      "hidden": 0,
+      "description": "いずれかの島で、掲示板の体験データをコンプリートした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0041",
+      "defaultvalue": 0,
+      "displayName": "精霊さんみーつけた！",
+      "hidden": 0,
+      "description": "バカデッカーナ大陸に埋まっているリーフナーをみつけた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "67.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0042",
+      "defaultvalue": 0,
+      "displayName": "こんがり焼けた至高の一品",
+      "hidden": 0,
+      "description": "こんがりジューシーな特別な武器を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACHIEVEMENT_0043",
+      "defaultvalue": 0,
+      "displayName": "タイムカプセル",
+      "hidden": 0,
+      "description": "武器か道具を熟成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/dcefd0e32d10de489b3e62d10782129187d4c075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACHIEVEMENT_0044",
+      "defaultvalue": 0,
+      "displayName": "千載ののちに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0045",
+      "defaultvalue": 0,
+      "displayName": "時の一振り",
+      "hidden": 0,
+      "description": "伝説の素材を使って特別な装備を作った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/7344703c81410b2ca5900f7b5bf861d595b05a39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "ACHIEVEMENT_0046",
+      "defaultvalue": 0,
+      "displayName": "真なる輝き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/0d95448058498eb62d6473cf326cd8982b54355c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2993780/ed1b7cb6281905df130433f950a16c393077f045.jpg",
+      "percent": "12.4"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "appid": 2401970,
+  "wiki": "gyakutenkenji",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "RG_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "逆転の来訪者",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事　１話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/f74144e26afe16e18908b58c41e42b2f81f9aa6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/b1ffdddb6924dee87b2c20ea9b1e23a83298b9f7.jpg",
+      "percent": "78.8"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "逆転エアライン",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事　２話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/07b6e23db1d6086fa1039b33f151234684821835.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/998e92c753706841c3f17bcc71f0b563e201aaff.jpg",
+      "percent": "71.3"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "さらわれる逆転",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事　３話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/19a272cd0e90f5b9f3bcada4682841a330c4e3a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/a08820fce6d9a2ecf231766fe84b063c3e3f5951.jpg",
+      "percent": "63.7"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "過ぎ去りし逆転",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事　４話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/8879acb05c7af487797acebbee1dc791dbfba501.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/25e4a70f51a625320ea87d16f6aef4f568118140.jpg",
+      "percent": "57.9"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "燃え上がる逆転",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事　５話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/88a9e5129081b4aa777268a95729722dc26f9bd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/6f42e9aef1a570fba43fc476ab3a2f2c520524e6.jpg",
+      "percent": "51.3"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "逆転の標的",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事２　１話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/b50be701e85aeae6a8f4e1911f46dd13444d3a1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/8deb715a0da6875df9d88fe055b6ba4c0d156170.jpg",
+      "percent": "48.3"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "獄中の逆転",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事２　２話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/1f7143813f71b1c89e13937221d574fc9d8ab621.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/8826e541249a2b606bb9caa6543aea081e7f6cdd.jpg",
+      "percent": "43.6"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "受け継がれし逆転",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事２　３話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/540ad4bb89bd656f400be8ff53dd7f209bc31b29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/334287d0f8fd4ce77856a30b74868d6849d976cb.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "忘却の逆転",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事２　４話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/76fac353fac167b558038f16b09406961b2c5671.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/88ef0925393871398fcce633028e52e00b783fd7.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "大いなる逆転",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず逆転検事２　５話をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/551ef46c22b3f76949e000bb4f049e9fe9c9c48d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/12f438add85fb767a798640c9e62795f823dd180.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_WORN",
+      "defaultvalue": 0,
+      "displayName": "使い込まれた手帳",
+      "hidden": 0,
+      "description": "ギャラリーの全てのコンテンツを解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/b418bc7ae3ad204f8cc75f950b07c4a8770d4411.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/f12a93f79c5f95b3d23eb879dff35ecf52b29bd8.jpg",
+      "percent": "29.6"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_WAY",
+      "defaultvalue": 0,
+      "displayName": "私のやり方",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず初めて「ロジック」をまとめることに成功した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/36109b67dd8c8babfc136986900d17d5f4217ea9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/e22542112b6447a4862b66262d4c167057095990.jpg",
+      "percent": "91.6"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_OBJ",
+      "defaultvalue": 0,
+      "displayName": "検事席より異議あり！",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず追究で初めて「つきつける」を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/e80a6f7dd335b3bc787fa55b6e8b597b52ffbd27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/09084c2840a8bf1f49d924ca96cd0884a59527dc.jpg",
+      "percent": "86.4"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_CHECK",
+      "defaultvalue": 0,
+      "displayName": "チェックメイト",
+      "hidden": 0,
+      "description": "ストーリーモードを使用せず初めて「ロジックチェス」を完了した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/f216b6e464e3d6d4df8c84c7acd560902a775db2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/ea38f32c286bb9ff47e53635d8e0b207ba131bba.jpg",
+      "percent": "51.9"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_NEW",
+      "defaultvalue": 0,
+      "displayName": "心機一転",
+      "hidden": 0,
+      "description": "キャラクター表示設定を「モダン」に変更したうえでゲームをプレイ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/013dc2cd3b981f3aa3040ae6d8d7beb5781a06b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/61b42291d0a20aae26aba21d9ef4412eea4fc666.jpg",
+      "percent": "91.1"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_HERE",
+      "defaultvalue": 0,
+      "displayName": "なるほど、ここだ！",
+      "hidden": 0,
+      "description": "天野河 光が見つかった直後に正門前の橋まで移動して見覚えのある人たちを見た（逆転検事・３話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/02715875c481fe580dd743afbf6508099dce9a60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/461d7d6802a942d0a41ab455bd820896c9dad744.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_THERE",
+      "defaultvalue": 0,
+      "displayName": "なるほど、そこだ！",
+      "hidden": 0,
+      "description": "空き地の裏口を２回調べて見覚えのある人たちを見た（逆転検事２・５話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/28f465432ea36d3d7313bfe6640808c63ca19aa3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/5ba84e18a247e1bb813f446fb3c42e27ce6c05e7.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_LADDER",
+      "defaultvalue": 0,
+      "displayName": "キャタツとハシゴ",
+      "hidden": 0,
+      "description": "キャタツとハシゴの話を全て聞いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/36f1a5a4fc59b28e3593259228b12fd49d6e525f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/3e29ba8cc7ce4a5e0a02749d585ef3806e393932.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_FRIEND",
+      "defaultvalue": 0,
+      "displayName": "そこに友情はあったか",
+      "hidden": 0,
+      "description": "廊下でイトノコ刑事に「リョウ」の由来について聞いた（逆転検事・１話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/e71837ce4a46b76fb28c6b76d127c61a5021bd4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/7ddd31c058c9ff0bbcd2b9dfbcc94f6a7bea5bb0.jpg",
+      "percent": "56.4"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_PASSION",
+      "defaultvalue": 0,
+      "displayName": "検事のプライベート",
+      "hidden": 0,
+      "description": "イトノコ刑事と行動中に機内の御剣の席を調べた（逆転検事・２話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/0301b7fb7cb93c71ddde5b8034bf0815a31899d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/394f14e69353dd6ae02fac8489b50545d5f28615.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_DADDY",
+      "defaultvalue": 0,
+      "displayName": "タイホくんのパパ",
+      "hidden": 0,
+      "description": "バンドーランドの正門前でタイホくんの生みの親と出会った（逆転検事・３話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/3709a4271bf910d50c6a8f932782ebfcc75e5c3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/765b4a01159e333af24693c2147c50fe147e3e35.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_PROMISE",
+      "defaultvalue": 0,
+      "displayName": "約束ノートのつづき",
+      "hidden": 0,
+      "description": "美雲に「約束ノート」をつきつけた（逆転検事・４話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/aa88511d7dbb9f74e6ecf069504299256fbb30a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/5c6b0e4236f2b47222f02048b8014dd9552bc9b9.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_BENCH",
+      "defaultvalue": 0,
+      "displayName": "それぞれの立場",
+      "hidden": 0,
+      "description": "裁判所内の検事・弁護士・裁判長の席をすべて調べた（逆転検事・４話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/4d619779b5c1da7c6c186bc98205b030a0c01f49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/3cb456296040342495890bde45497c9ee133daa1.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_SAY",
+      "defaultvalue": 0,
+      "displayName": "狼子、曰く！",
+      "hidden": 0,
+      "description": "ロウ捜査官とダイカイ像の剣と盾を調べた（逆転検事・５話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/27e2544b26904e423a128f1495408fbb0cbe9813.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/c7d1b5f72e778a1d718176bbb1c66bb9902ca719.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_MEM",
+      "defaultvalue": 0,
+      "displayName": "忘れられない事件",
+      "hidden": 0,
+      "description": "客席左側の奥にある看板を調べた（逆転検事２・１話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/b983578d572e7ba3a9dcbbcb58b10f7ef743a1e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/54cabdd3dc0e46e11b3bf1df027efe772e555c59.jpg",
+      "percent": "35.4"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_EDU",
+      "defaultvalue": 0,
+      "displayName": "後輩指導",
+      "hidden": 0,
+      "description": "一柳検事の証言をゆさぶってすべて訂正させた（逆転検事２・２話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/613f396fc46e97ad9d6f3794851b634b60205f24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/cdc40839373b704282ba8894adf78686639873b7.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_LIKE",
+      "defaultvalue": 0,
+      "displayName": "ミツルギ親子",
+      "hidden": 0,
+      "description": "御剣 怜侍と御剣 信それぞれでティーポットを調べた（逆転検事２・３話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/a69664ecc42e76040ca644a38af6998040224943.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/fbe55c983e7bea75f2577bbc07c81a57d8bc8645.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_GLASS",
+      "defaultvalue": 0,
+      "displayName": "めがね合戦",
+      "hidden": 0,
+      "description": "倉庫で宝月 茜に留学先の近況について聞いた（逆転検事２・４話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/3b850011ecbc2396295e34791ca792a177034bb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/05521f8fe42b2885209b57b889ff34089d0e7683.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_FAILURE",
+      "defaultvalue": 0,
+      "displayName": "ひどいッス御剣検事",
+      "hidden": 0,
+      "description": "一柳検事とのロジックチェスで言ってはいけないことを言った（逆転検事２・５話）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/ebd119f0f4743eeea5b11aa4fc60a38ebadacbbd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/71d4b67f815d8d6a272380d39b9d211d761923b3.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "RG_ACHIEVEMENT_ALL",
+      "defaultvalue": 0,
+      "displayName": "逆転検事1&2 御剣セレクション",
+      "hidden": 0,
+      "description": "すべての勲章を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/756ef80bed9bdc30015fdd190332f26dc37cbc90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2401970/9e99d32590e983a8db24e8f9ce80eed3c88ed722.jpg",
+      "percent": "12.8"
+    }
+  ]
+}

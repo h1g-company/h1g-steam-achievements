@@ -1,0 +1,298 @@
+{
+  "appid": 1271620,
+  "wiki": "umihara-bazooka",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_000",
+      "defaultvalue": 0,
+      "displayName": "海腹川背 BaZooKa!",
+      "hidden": 0,
+      "description": "海腹川背 BaZooKa!　のすべてのトロフィーを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/af700c597e880b867b2a54ac9d3aa738c783cc7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/6e199807aecf7d88a68c962838ed14347577ae43.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ACHIEVEMENT_001",
+      "defaultvalue": 0,
+      "displayName": "ワールド１制覇",
+      "hidden": 0,
+      "description": "ワールド１のボスを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/9a9a5aacb7672235cc8c0eb8e26cf85d38302f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/f8e88972528dc9fd6be03e83d959781448466d01.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "ACHIEVEMENT_002",
+      "defaultvalue": 0,
+      "displayName": "ワールド２制覇",
+      "hidden": 0,
+      "description": "ワールド２のボスを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/9a9a5aacb7672235cc8c0eb8e26cf85d38302f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/f48f44cae31bbe39e3d58d0b06021fbb81388a59.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "ACHIEVEMENT_003",
+      "defaultvalue": 0,
+      "displayName": "ワールド３制覇",
+      "hidden": 0,
+      "description": "ワールド３のボスを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/9a9a5aacb7672235cc8c0eb8e26cf85d38302f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/f8e88972528dc9fd6be03e83d959781448466d01.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "ACHIEVEMENT_004",
+      "defaultvalue": 0,
+      "displayName": "ワールド４制覇",
+      "hidden": 0,
+      "description": "ワールド４のボスを倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/9a9a5aacb7672235cc8c0eb8e26cf85d38302f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/f8e88972528dc9fd6be03e83d959781448466d01.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "ACHIEVEMENT_005",
+      "defaultvalue": 0,
+      "displayName": "ふみっ",
+      "hidden": 0,
+      "description": "チャレンジモードで二段ジャンプでダメージを与えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/f0f03e371db61caa91d6f8a8f2eb0e6e452fc2f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/870aefc1bb76d0841f59944b6e8595591273e061.jpg",
+      "percent": "58.2"
+    },
+    {
+      "name": "ACHIEVEMENT_006",
+      "defaultvalue": 0,
+      "displayName": "BaZooKaer",
+      "hidden": 0,
+      "description": "チャレンジモードで「バズーカ」をはじめて撃った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/f0f03e371db61caa91d6f8a8f2eb0e6e452fc2f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/870aefc1bb76d0841f59944b6e8595591273e061.jpg",
+      "percent": "72.0"
+    },
+    {
+      "name": "ACHIEVEMENT_007",
+      "defaultvalue": 0,
+      "displayName": "ウミハラカワセ",
+      "hidden": 0,
+      "description": "カワセでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "54.5"
+    },
+    {
+      "name": "ACHIEVEMENT_008",
+      "defaultvalue": 0,
+      "displayName": "シルビィ",
+      "hidden": 0,
+      "description": "シルビィでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "ACHIEVEMENT_009",
+      "defaultvalue": 0,
+      "displayName": "ギン",
+      "hidden": 0,
+      "description": "ギンでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "ACHIEVEMENT_010",
+      "defaultvalue": 0,
+      "displayName": "ドナ・ド・シュタイン",
+      "hidden": 0,
+      "description": "女王さまでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "21.1"
+    },
+    {
+      "name": "ACHIEVEMENT_011",
+      "defaultvalue": 0,
+      "displayName": "ナタ・デ・コットン（Fresh!)",
+      "hidden": 0,
+      "description": "コットン（Fresh!）でゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "ACHIEVEMENT_012",
+      "defaultvalue": 0,
+      "displayName": "ナタ・デ・コットン（オリジン）",
+      "hidden": 0,
+      "description": "コットン（Origin）でゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/4954454dd3302e7888ede2e464d3ee41ab94eac1.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "ACHIEVEMENT_013",
+      "defaultvalue": 0,
+      "displayName": "アプリ・ケ・パンプキン",
+      "hidden": 0,
+      "description": "アプリでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "ACHIEVEMENT_014",
+      "defaultvalue": 0,
+      "displayName": "江美子ちゃん",
+      "hidden": 0,
+      "description": "江美子でゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ACHIEVEMENT_015",
+      "defaultvalue": 0,
+      "displayName": "横山埜鼓",
+      "hidden": 0,
+      "description": "ノッコでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACHIEVEMENT_016",
+      "defaultvalue": 0,
+      "displayName": "ルフィー",
+      "hidden": 0,
+      "description": "ルフィーでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACHIEVEMENT_017",
+      "defaultvalue": 0,
+      "displayName": "マリン",
+      "hidden": 0,
+      "description": "マリンでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "ACHIEVEMENT_018",
+      "defaultvalue": 0,
+      "displayName": "ピア",
+      "hidden": 0,
+      "description": "ピアでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "ACHIEVEMENT_019",
+      "defaultvalue": 0,
+      "displayName": "ダイチ",
+      "hidden": 0,
+      "description": "ダイチでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ACHIEVEMENT_020",
+      "defaultvalue": 0,
+      "displayName": "テンコ",
+      "hidden": 0,
+      "description": "テンコでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACHIEVEMENT_021",
+      "defaultvalue": 0,
+      "displayName": "ナナ",
+      "hidden": 0,
+      "description": "ナナでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "ACHIEVEMENT_022",
+      "defaultvalue": 0,
+      "displayName": "ルシーナ",
+      "hidden": 0,
+      "description": "ルシーナでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "ACHIEVEMENT_023",
+      "defaultvalue": 0,
+      "displayName": "スズナ",
+      "hidden": 0,
+      "description": "スズナでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/4954454dd3302e7888ede2e464d3ee41ab94eac1.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "ACHIEVEMENT_024",
+      "defaultvalue": 0,
+      "displayName": "ドズル",
+      "hidden": 0,
+      "description": "ドズルでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "ACHIEVEMENT_025",
+      "defaultvalue": 0,
+      "displayName": "アリエル・シンクレア",
+      "hidden": 0,
+      "description": "アリエル・シンクレアでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "ACHIEVEMENT_026",
+      "defaultvalue": 0,
+      "displayName": "ソニックキャット",
+      "hidden": 0,
+      "description": "ソニックキャットでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACHIEVEMENT_027",
+      "defaultvalue": 0,
+      "displayName": "ポチ",
+      "hidden": 0,
+      "description": "ポチでゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "ACHIEVEMENT_028",
+      "defaultvalue": 0,
+      "displayName": "千羽烏月",
+      "hidden": 0,
+      "description": "烏月でゲーム（チャレンジモード）を開始した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/348deac0b47e3dd69224e8226c9328042b9bf46c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1271620/2eab7eb2d0fb0f2bc4a73dc7ae6c974b9b8a4eee.jpg",
+      "percent": "20.0"
+    }
+  ]
+}

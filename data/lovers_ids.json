@@ -1,0 +1,288 @@
+{
+  "appid": 252110,
+  "wiki": "lovers_ids",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "AchievementFinishTutorial",
+      "defaultvalue": 0,
+      "displayName": "愛ってなんだろう",
+      "hidden": 0,
+      "description": "チュートリアルを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/43347317bb834bb41b64f7d9eba3d3e4a3718310.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/331477b8bb92f338f98d60547659828273a50b47.jpg",
+      "percent": "64.6"
+    },
+    {
+      "name": "AchievementFinishLevel2P",
+      "defaultvalue": 0,
+      "displayName": "はじめてのデート",
+      "hidden": 0,
+      "description": "2 プレイヤーモードのレベルをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/7b4acdeb6ba1a3c1eaac231256f8c3af13cd627e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/b1b635a6c6b2bff86d745c20575f19bcbff6a900.jpg",
+      "percent": "51.6"
+    },
+    {
+      "name": "AchievementFinishLevel1P",
+      "defaultvalue": 0,
+      "displayName": "スペース マンの親友",
+      "hidden": 0,
+      "description": "スペース ペットの手を借りてレベルをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/4fa208c9ed9b326fcea83e24b08ac5da9e43ea65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/dd816c435d0fd7c5957d949dbc90919779a99fd1.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "AchievementDefeatUrsaMajor",
+      "defaultvalue": 0,
+      "displayName": "くまパンチ",
+      "hidden": 0,
+      "description": "おおぐま座を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/adc0009b3bf4b35835c0de03847ce229773be9b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/089c4004865caaae079e09b4e60dccfc162eca6f.jpg",
+      "percent": "34.1"
+    },
+    {
+      "name": "AchievementDefeatCetus",
+      "defaultvalue": 0,
+      "displayName": "バイバイ",
+      "hidden": 0,
+      "description": "くじら座を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/38fef23609709a5728022a40531a3838c8187a7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/7bdf58179b7c4a8676be20e88e9cb165039e1dc7.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "AchievementDefeatOrion",
+      "defaultvalue": 0,
+      "displayName": "熱唱",
+      "hidden": 0,
+      "description": "オリオン座を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/a939c0cd39371178a0b561db7d755de9b51a60c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/5a5768a57b97ce4683ab009bd85cf018a6dc61cb.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "AchievementDefeatKingCepheus",
+      "defaultvalue": 0,
+      "displayName": "愛の勝利",
+      "hidden": 0,
+      "description": "ケフェウス座を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/c22b5e09c939f96ca39b56fbc86d6dc99b52a370.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/53a2f8d3592cac392b411af0c416cf718c854743.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "AchievementRemoveAllFogFromLevel",
+      "defaultvalue": 0,
+      "displayName": "空気洗浄",
+      "hidden": 0,
+      "description": "戦場の霧をすべて消してレベルを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/ab81d9747a42e9763f9f796bb3b99f629ff515be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/c125f7969b45e0171f0ea098fdb9fccab9f57329.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "AchievementFinishLevelNoDamage",
+      "defaultvalue": 0,
+      "displayName": "完璧なデート",
+      "hidden": 0,
+      "description": "ダメージを受けずにレベルを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/b174cba65d6179382c78e7625e69ccf8661c9fdd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/704a2cce713726dd31bd207d1e1eace7b3bb1db5.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "AchievementFinishLevelWithoutCrossingPaths",
+      "defaultvalue": 0,
+      "displayName": "バイ菌",
+      "hidden": 0,
+      "description": "パートナーと会わずにレベルを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/a192f0fd1c8a39ccc39941574bda742acc019ea6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/92020261d7829bf1f4019ec5f7c76507643e9011.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "AchievementAllSlotsFilledInUpgradedShip",
+      "defaultvalue": 0,
+      "displayName": "おめかし",
+      "hidden": 0,
+      "description": "完全アップグレードした船でジェムスロットをすべて埋める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/20c8644113a0c8da00885386fa3ede3ec9a798ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/47417670996a81873bc9c609a909b3a71f784d85.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "AchievementFinishCampaignWithoutPowerups",
+      "defaultvalue": 0,
+      "displayName": "愛こそすべて",
+      "hidden": 0,
+      "description": "ジェムを使わずにキャンペーンをプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/1ed4c590d9f2fcf6517fa04634b75f424591b305.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/a55ca5f32769a145ed57e7733fdb7c77fbbc139b.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "AchievementEarnOneOfEachShipBadge",
+      "defaultvalue": 0,
+      "displayName": "愛情のしるし",
+      "hidden": 0,
+      "description": "宇宙船バッジを全種類獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/572f762d1034954ea1108a97a3fd9fc919afbfeb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/d756a8b76b44b3716acec25f088e1d407ae476f2.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "AchievementRescueAllFriends",
+      "defaultvalue": 0,
+      "displayName": "全員救出",
+      "hidden": 0,
+      "description": "捕まったフレンドを全員救出する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/1cf8f81407d7c21eb60100c7258e31302d5d6cd4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/0584887fc2c686d09e370ebd7c03d923d6e24c5d.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "AchievementUrsaMajorSpecial",
+      "defaultvalue": 0,
+      "displayName": "くまに注意",
+      "hidden": 0,
+      "description": "パンチしないでおおぐま座を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/3c2f57d6eb4f642f3a7d4a8810671e281fc510bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/cda359400766e93b7af4e8bc8d0f749f89eaee83.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "AchievementCetusSpecial",
+      "defaultvalue": 0,
+      "displayName": "水中探検",
+      "hidden": 0,
+      "description": "くじら座の頭が水中にあるうちに倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/1f9bd24b9320b687af164bb0df4339ec9cdc06bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/ee121c3b66df178789fba6be037d620ea97fd01c.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "AchievementOrionSpecial",
+      "defaultvalue": 0,
+      "displayName": "SPF 1000",
+      "hidden": 0,
+      "description": "太陽フレアを使っているオリオン座にとどめを刺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/df4152b0663a60062cbb30d92f2ac7f2a4411c7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/250c772f360364cdabfa61d698d3c61e4a258ebe.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "AchievementKingCepheusSpecial",
+      "defaultvalue": 0,
+      "displayName": "丸腰",
+      "hidden": 0,
+      "description": "ケフェウス座のシールドをすべて消す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/113e893fd2c5e5c3052c78938482b1d0a261edda.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/44bf1a07d509b540318a5612b1ced9f73d74b162.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "AchievementUseEveryStationInALevel",
+      "defaultvalue": 0,
+      "displayName": "シートヒーター",
+      "hidden": 0,
+      "description": "1つのレベルですべてのステーションを使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/3e298ecbc498aab8253873558dd31870697aeec4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/8e70dc8736d31c40fdbbfced8d937fdb9204e93c.jpg",
+      "percent": "58.7"
+    },
+    {
+      "name": "AchievementCrossPathsXTimes",
+      "defaultvalue": 0,
+      "displayName": "二人のダンス教室",
+      "hidden": 0,
+      "description": "1つのレベルで15回ピルエットする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/b8b05484bd2c048425f238411cd46715722fb9e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/3ba6b79a3a8103d6f0da6c18a960455b956f429e.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "AchievementThrowGemIntoStationUsedByOtherPlayer",
+      "defaultvalue": 0,
+      "displayName": "気前のいい人",
+      "hidden": 0,
+      "description": "他のプレイヤーが使用中のステーションにジェムを投げ入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/6d4b5461e323a19da4a5311d27942e05e3c57417.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/3954f7893d35fc66a93059d8f18665a0a49bece9.jpg",
+      "percent": "47.3"
+    },
+    {
+      "name": "AchievementHaveXUnusedCrystalsInShip",
+      "defaultvalue": 0,
+      "displayName": "ジェム鑑定士",
+      "hidden": 0,
+      "description": "自分の宇宙船に未使用のジェムを10個保有する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/c0de87253b9fdd73b1ed24e5be6d379d5626bc28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/66efd18e7e163ab580f3f0ed237365c885d4c8ec.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "AchievementUseXDifferentYamatosDuringBossLevel",
+      "defaultvalue": 0,
+      "displayName": "バラエティ豊か",
+      "hidden": 0,
+      "description": "ボス戦でヤマト武器を3種類使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/3a129e778bfeaa5757b2db404c14215b967c62c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/c7806385bb5ab2357872e7e4e134c3c4c9df49db.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "AchievementEscapeBlackHoleWithoutShooting",
+      "defaultvalue": 0,
+      "displayName": "ロケット科学",
+      "hidden": 0,
+      "description": "射撃や体当たりせずに白色わい星から逃げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/30396c080ab34b81a307a6857b38518119e1cb4c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/095c0de64bd31f65b44323547d48abf7094858f2.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "AchievementSurviveAfterEnvelopedByBomb",
+      "defaultvalue": 0,
+      "displayName": "熱風に包まれて",
+      "hidden": 0,
+      "description": "爆破トラップに完全に巻き込まれるが生き残る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/1e9c5a5fc19772052fb8c0b9ecd57ba2199ecb7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/94a77d5091a7d9fbe115b3b94b400d911efcaab4.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "AchievementKillXEnemiesWithSecuityGun",
+      "defaultvalue": 0,
+      "displayName": "ワナ",
+      "hidden": 0,
+      "description": "1つのレベルで20の敵を警備砲塔で倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/e503f12af1ca6074b8bcd2fd58019ccf249d8502.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/b4a498b5e6abea2850c09935abf3e903b8e027a2.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "AchievementHaveXCellsOnMetalBeamShield",
+      "defaultvalue": 0,
+      "displayName": "過剰防衛",
+      "hidden": 0,
+      "description": "メタル ビーム シールドに20セルつける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/6529128a52ac61934928fc45acdc853240c606b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/0188163d5e8a23d6b5706e43dc15497fbd33cc25.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "AchievementTwoPowerMetalMissilesCollide",
+      "defaultvalue": 0,
+      "displayName": "ミサイルのキス",
+      "hidden": 0,
+      "description": "2つのパワー メタル ミサイルを衝突させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/b7811c89adc2a554dad778fa9c1faa1d4c8dd2c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/252110/d4133aee29bae8895cf1128b5244f216ad7468b1.jpg",
+      "percent": "2.5"
+    }
+  ]
+}

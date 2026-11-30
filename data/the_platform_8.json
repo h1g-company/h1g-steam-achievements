@@ -1,0 +1,36 @@
+{
+  "appid": 2903560,
+  "wiki": "the_platform_8",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_0",
+      "defaultvalue": 0,
+      "displayName": "終点",
+      "hidden": 0,
+      "description": "電車から降りた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903560/dddaef6e560c27dc42173562a8cf8cd98528a7e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903560/4c469bc1ee2f78deebcebda4fe0ef84f82e3bb42.jpg",
+      "percent": "68.3"
+    },
+    {
+      "name": "ACH_1",
+      "defaultvalue": 0,
+      "displayName": "８番出口",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903560/013a5f12049745e00bcb1b03bc0d678d19d21e31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903560/4c469bc1ee2f78deebcebda4fe0ef84f82e3bb42.jpg",
+      "percent": "56.0"
+    },
+    {
+      "name": "ACH_2",
+      "defaultvalue": 0,
+      "displayName": "くくど",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903560/b9147068fa0c2e64d4655f429dc80b66290a1c59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903560/b9147068fa0c2e64d4655f429dc80b66290a1c59.jpg",
+      "percent": "39.7"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "appid": 710920,
+  "wiki": "darksiders-genesis",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Mammon",
+      "defaultvalue": 0,
+      "displayName": "マモン",
+      "hidden": 0,
+      "description": "地獄の王マモンを撃破する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/18bce388422bb2ca1eea034b615c051d910482a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/c4cd0e31b0c84054dc5c8f21cb63a097297912fc.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "Belial",
+      "defaultvalue": 0,
+      "displayName": "ベリアル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/a8c1c8597ab8689f738dad82e97338da06e60062.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/d9deaa0bab3935270061c1742793645224b5209c.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "Astarte",
+      "defaultvalue": 0,
+      "displayName": "アスタルテ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/e4f6d6c364991ab82ebfb1aab45c3202748615bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/0017f5373641df14965e975f43ab73eff9f40209.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "Dagon",
+      "defaultvalue": 0,
+      "displayName": "ダゴン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/d03c0b189a54c17e6e0e75159a891802afd8620f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/a77627f0bb8263a133f8f82bede3e0ff29f73c18.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "Moloch",
+      "defaultvalue": 0,
+      "displayName": "モロク",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/adb48d0b150913956d065c999524bff5e6b2953d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/fc76815b46948330bdee64501fb707b9ec087f4e.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "AreYouNotEntertained",
+      "defaultvalue": 0,
+      "displayName": "楽しんでいないのか？",
+      "hidden": 0,
+      "description": "アリーナでスコア70000以上を達成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/60f39f678c688631ec356074311956374535abe2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/5681eadf9103d590338cc6014444d7fca95c0305.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "FullofHell",
+      "defaultvalue": 0,
+      "displayName": "真の地獄",
+      "hidden": 0,
+      "description": "難易度「ハード」で全17レベルをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/b15f7ed730736d11fae9661e71da80eaafb0aca3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/b6dd7106bbea25303ec450b5d75fbd8e531d07e3.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ThePromisedEnd",
+      "defaultvalue": 0,
+      "displayName": "約束の結末",
+      "hidden": 0,
+      "description": "難易度「アポカリプティック」で全17レベルをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/48488f50ee23936644dd953ed82d87ffdd52b74d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/5f25e146a0aed4c710e72b7eb2b35a072ef969b3.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "MasterofStrife",
+      "defaultvalue": 0,
+      "displayName": "ストライフマスター",
+      "hidden": 0,
+      "description": "ストライフのラスアビリティを3種類すべて覚える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/90ef1e6cf1b144163587a0b6b5c85581aa00d650.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/580aa2bdd279ddbd2b7a0601b21cd8892f11025e.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "MasterofWar",
+      "defaultvalue": 0,
+      "displayName": "ウォーマスター",
+      "hidden": 0,
+      "description": "ウォーのラスアビリティを3種類すべて覚える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/729e6f888b1e54bf88ca0ec1816531fb4d4630f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/d0b09755e443afae91f264370986446d930301af.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "ABulletforAllSeasons",
+      "defaultvalue": 0,
+      "displayName": "全季節用の弾丸",
+      "hidden": 0,
+      "description": "ストライフのエレメンタル弾丸を5種類すべて発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/0fd4517d22f9eb773f43a4df41e10a2eaaba2979.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/5d08cfe0a6b74b08510eae490f3b48134076cf7f.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "WalkingArmory",
+      "defaultvalue": 0,
+      "displayName": "歩く武器庫",
+      "hidden": 0,
+      "description": "ウォーのエレメンタル強化を5種類すべて見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/4b4a833ecb828013356b03d5172618c8b069a4d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/9893ef4e200eb00eda85bb9fa905dbc41244e582.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "Collector",
+      "defaultvalue": 0,
+      "displayName": "コレクター",
+      "hidden": 0,
+      "description": "クリーチャーコアを全種類集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/42803e5296616640b3cf07b77ccf7cc5ce8116ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/c7b5995b846fce885ce7df36dc3892792c463ebb.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "MintI",
+      "defaultvalue": 0,
+      "displayName": "造幣 I",
+      "hidden": 0,
+      "description": "船乗りのコインを50枚集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/b61a4ac540b6612a756de402f392042335980255.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/f1b2ddcd2b4115cffa82aec00ad994bd625f986c.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "MintII",
+      "defaultvalue": 0,
+      "displayName": "造幣 II",
+      "hidden": 0,
+      "description": "船乗りのコインを200枚集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/c1020864ee44363bfd2eb10133f3dcc33eea09cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/e6d86e930aff23a197fcc172ecae74a69dda69a3.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "MintIII",
+      "defaultvalue": 0,
+      "displayName": "造幣 III",
+      "hidden": 0,
+      "description": "船乗りのコインを350枚集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/7e6bfca8ebe622a044b4c40de97a93b85997218f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/f270eac5fa6fd9ffa624273afd4b5689f5875fb5.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "SoulCache",
+      "defaultvalue": 0,
+      "displayName": "ソウルキャッシュ",
+      "hidden": 0,
+      "description": "スラグピットで4つソウルキャッシュをすべて壊す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/13cf6337b5c6f983e18a0920b03c63c561f3d660.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/080341fe549373ee363ece911f942ae79e17fcc4.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "HellsForge",
+      "defaultvalue": 0,
+      "displayName": "ヘルフォージ",
+      "hidden": 0,
+      "description": "烈火の金庫のインゴットを全て回収してヘルフォージに運ぶ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/caf75f67b0b5ca98fd5e745d9c595c283966d4af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/26e21a138c1eec19d69b5a8c3f61264fdada6a9e.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "ClosetheRift",
+      "defaultvalue": 0,
+      "displayName": "亀裂を閉じる",
+      "hidden": 0,
+      "description": "アイスバインドキャヴァーンでヴォイドの怪物が漏れ出している亀裂を閉じる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/22f546d51b931a60546b168a1e50df4237f25848.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/8414ebc762e07bcb1f266610b76227948b87d508.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "RespectforAnimals",
+      "defaultvalue": 0,
+      "displayName": "動物愛護",
+      "hidden": 0,
+      "description": "ホードで排除したハウンドが5頭未満の間にハウンドマスターを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/a958eb5e3a748cf973e4fe65f71ab44184649790.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/de5ed38d0c4d03e52f447cc05594cead189315f9.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "TheDeadCourt",
+      "defaultvalue": 0,
+      "displayName": "デッドコートの湿った宮殿の地図。",
+      "hidden": 0,
+      "description": "ディケイにいるドレッドロードの手下を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/c5216f55e09ecc084ed97bcab47bcdfa7b5ad5f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/a88b02b7462ec402f568d77e1af292628852a057.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "WhydItHavetoBeSnakes",
+      "defaultvalue": 0,
+      "displayName": "なんで蛇なんだ？",
+      "hidden": 0,
+      "description": "ディケイで蛇をすべて倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/79961ac478a2a1d1f24916ed7564987b624549a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/9639a867b98b722b09ef7cab5c48c750cd2db9db.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "GoodDeeds",
+      "defaultvalue": 0,
+      "displayName": "善行",
+      "hidden": 0,
+      "description": "バスティオンズフォールで堕落していない天使を救う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/efd43edd76c2379a35680d65cc185cb37d3c1efe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/656e58d4338955280fe3affd0542cae738769798.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "Infested",
+      "defaultvalue": 0,
+      "displayName": "群棲",
+      "hidden": 0,
+      "description": "メールストロームにいるグラブクイーンを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/899cdca8b9aae3e9720256374e678d7a025f6262.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/84f646203d2674283bd5bfe076737a70b6926574.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "ReadytoBlow",
+      "defaultvalue": 0,
+      "displayName": "爆発準備よし",
+      "hidden": 0,
+      "description": "軍事施設にあるモロクの補給物資を12個全部壊す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/8a3465e90e3c8af0f09171b9f4496e587c4f5b83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/65d32095b400efaa4f50259f334ec2f98d07e508.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "DemolitionDerby",
+      "defaultvalue": 0,
+      "displayName": "破壊の権化",
+      "hidden": 0,
+      "description": "軍事施設で構造体を10個破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/1ef5166f2a7341c1e86926430f5ecca0f1f96e2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/30c4b267fb6fa950b4f8e7940e7719c1e36d857a.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "Blademaster",
+      "defaultvalue": 0,
+      "displayName": "ブレードマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/187f7ee9f6d12596e1ebae937832cf59e6d5728e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/a9789618209eaf5777ef6c07222cb7b54c7f8092.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "TheGardenofForkingPaths",
+      "defaultvalue": 0,
+      "displayName": "分岐路の庭園",
+      "hidden": 0,
+      "description": "船乗りの迷宮で船乗りのコインをすべて集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/0179cd752715a15231d193c18d1543c8aeac1e7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/22da4a20b01270e714e4591ad126c44b4d79f451.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "Gatekeeper",
+      "defaultvalue": 0,
+      "displayName": "ゲートキーパー",
+      "hidden": 0,
+      "description": "すべてのトリックスタードアを解錠する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/0c2afe73311a76926962e41f7a4084832060108e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/d332bdb6d85ef5824defec408a9836cac54a32db.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "WickedKillington",
+      "defaultvalue": 0,
+      "displayName": "ウィキッド・キリングトン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/48ecb5d416e19854efd3b5db57086eaf11c39200.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/710920/4c3774fde7f0bf0f1701023a325bf4621b71943a.jpg",
+      "percent": "9.0"
+    }
+  ]
+}

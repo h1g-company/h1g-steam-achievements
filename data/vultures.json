@@ -1,0 +1,257 @@
+{
+  "appid": 2537470,
+  "wiki": "vultures",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TUTORIAL",
+      "defaultvalue": 0,
+      "displayName": "初めてのスカベンジ",
+      "hidden": 0,
+      "description": "チュートリアルを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/de4a56b41fa237daf3ebd16e431d36afa7abfc09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/22f165427727822384f75be99acafb16d6b31cf0.jpg",
+      "percent": "69.2"
+    },
+    {
+      "name": "TELENOVELA",
+      "defaultvalue": 0,
+      "displayName": "テレビ中毒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/c68fab0a0934dcf565eaa0e3de677fa55ed88713.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/a0ca47a8349c9571f81299f71ab8698968d3bec6.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "CARTOGRAPHER",
+      "defaultvalue": 0,
+      "displayName": "死者の地図製作者",
+      "hidden": 0,
+      "description": "すべてのマップを100％探索する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/c64cc36a671a475c3d0ac7393c063a3b85098488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/a20d17b88bf5cc1d47e380e2d44757a9db0adee6.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "POLICE_STATION",
+      "defaultvalue": 0,
+      "displayName": "最後の目撃者",
+      "hidden": 0,
+      "description": "最後の目撃者をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/bd8bf5cecbb2739b270e972597984bb030f33f81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/eef632bca4b42df2918a530d6ae4f9d7d00c08b8.jpg",
+      "percent": "50.8"
+    },
+    {
+      "name": "MANSION",
+      "defaultvalue": 0,
+      "displayName": "新たなる肉の饗宴",
+      "hidden": 0,
+      "description": "新たなる肉の饗宴をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/4f1be663498a7a3e72ec608459ff73214ac0f6ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/43399a5d8c11fd371b3775aca7cedb943c87b0e0.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "PRISON",
+      "defaultvalue": 0,
+      "displayName": "闇からの声",
+      "hidden": 0,
+      "description": "闇からの声をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/abaa44a8fc9bc2dedf350895cbca7483142fa719.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/6e905b07eca8f42ced65296b62359736114a7327.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "FACILITY",
+      "defaultvalue": 0,
+      "displayName": "要塞の傷痕",
+      "hidden": 0,
+      "description": "要塞の傷痕をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/c1b98f419da7c6cd3a310914ab399f7af663efa0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/ffeae0369573ee394ee064e6915828b36066b4d7.jpg",
+      "percent": "25.6"
+    },
+    {
+      "name": "APARTMENT_COMPLEX",
+      "defaultvalue": 0,
+      "displayName": "苦悩の残響",
+      "hidden": 0,
+      "description": "苦悩の残響をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/4dd199a1d50031f8f20f4f63d2ba10f009299ec9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/f1b8942bfc08667f834bfced0ae6ceb3a9dba66b.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "ESTATE",
+      "defaultvalue": 0,
+      "displayName": "砕かれた精神",
+      "hidden": 0,
+      "description": "砕かれた精神をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/3b9a5a55df7b0fc7d7ffd2ea837ce0f030ea425c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/cfaa724e32bfa817d6f392b1cd5633eee2108d25.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "ASYLUM",
+      "defaultvalue": 0,
+      "displayName": "狂気の底の叫び",
+      "hidden": 0,
+      "description": "狂気の底の叫びをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/555427f43ad3fb6b0e8fdeed867675acdca0870a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/9518014587c46c42a91fe6fe960ecc8f5cce4d3c.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "MILITARY_BASE",
+      "defaultvalue": 0,
+      "displayName": "穢れた者の忍耐",
+      "hidden": 0,
+      "description": "穢れた者の忍耐をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/dca3fb721bc94c3b6964c73b093f8025d62d2f1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/bcd96843259ddf8fc8c52fca4153b03e5971743c.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "EUGENESYS_TOWER_AMBER",
+      "defaultvalue": 0,
+      "displayName": "アンバーによるユージネシスの終焉",
+      "hidden": 0,
+      "description": "アンバーで最終ミッションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/5baa954b5d9db7140a2a3cf2cc040906502dc2d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/34e8b6d21029c771618713ab811d207fe2053415.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "EUGENESYS_TOWER_LEOPOLDO",
+      "defaultvalue": 0,
+      "displayName": "レオポルドによるユージネシスの終焉",
+      "hidden": 0,
+      "description": "レオポルドで最終ミッションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/2f6d640953d6560cfc4d679791ec0c9bad593c70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/a2db1b8daa7cf17d1d7c2100889f3a74aa732196.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ALL_UPGRADES",
+      "defaultvalue": 0,
+      "displayName": "商売繁盛",
+      "hidden": 0,
+      "description": "すべての強化を購入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/bd9d2d24471fc13834454394d8c229c487da3f29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/3a535b8502439fa8d8d7d0d510847847f8a2d424.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "JOURNALIST",
+      "defaultvalue": 0,
+      "displayName": "サレントの記者",
+      "hidden": 0,
+      "description": "すべてのドキュメントを発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/324e0d87122c6fe185a1357fcf1d30e73a9d520c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/cfd43f28202fbf7010028a8db450cb574a1e2196.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "SHOTGUN",
+      "defaultvalue": 0,
+      "displayName": "これはショットガンだ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/ff4b207b21e4963eb9b6bdfec6813e63af4d7967.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/4c3c88daa48742404d555203924f3ee8d7987108.jpg",
+      "percent": "54.2"
+    },
+    {
+      "name": "CROSSBOW",
+      "defaultvalue": 0,
+      "displayName": "ウォーカーハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/890df3632a97515ade6e1cc451f4eb81705dfeb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/e5174d9b69534f4fd829786258d0f52a4501f2d7.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "STUN_ROD",
+      "defaultvalue": 0,
+      "displayName": "ショック療法",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/0631ba190423bc43af97128a7d3e7b78ed064d28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/753acb504cf1952f9158b667a1f6379fc5bf49d8.jpg",
+      "percent": "31.9"
+    },
+    {
+      "name": "ASSAULT_RIFLE",
+      "defaultvalue": 0,
+      "displayName": "クロスボウ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/ccbb67c6af8fd8b79363b5d9f178dd146547b2a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/a5f9976c613f8ced0a5b8ec09df351fe62e0c0f3.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "SPARK_SHOT",
+      "defaultvalue": 0,
+      "displayName": "全部ビリビリだぜ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/4d857b2d4998f2c78b8ec1ee006bf84d9a941190.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/48010cf73f5bf3646cfd0c78bacf04cb9c979a81.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "SPEAR",
+      "defaultvalue": 0,
+      "displayName": "裁きの槍",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/cd3231370cbf84c954e8ace951c7e86f85d0e1f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/68873020310c46f5f568d75225ef49cda88d0fab.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "GRENADE_LAUNCHER",
+      "defaultvalue": 0,
+      "displayName": "俺の小さい友達に挨拶しな！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/fb155a6ae090ada02394fdc76a7eedfb0a70f0fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/cd6b2c42bded4f5a7b6de0ff1cd6135ad5e760e0.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "KATANA",
+      "defaultvalue": 0,
+      "displayName": "半蔵最後の一振り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/14d0e8222fb47ec7df783578416fe59ab1a25e68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/fa5e93b2a1dfa1ce1f40031e3babfd008b310fb2.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "REVOLVER",
+      "defaultvalue": 0,
+      "displayName": "ピースメーカー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/fe5fea20e72a857bcaf58d3a4f1d0c257444b42b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/94fd61685cc2c19cb0491bd73496080c7f8c1e57.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ROCKET_LAUNCHER",
+      "defaultvalue": 0,
+      "displayName": "最後の切り札",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/fd3ae0d6b22d7e407debd51939074b100ab1e60f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/ded86c728fa8e36f2d713567652f98033548e9c2.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "COMPLETIONIST",
+      "defaultvalue": 0,
+      "displayName": "饗宴完遂",
+      "hidden": 0,
+      "description": "すべての実績をアンロック",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/f488453dddfddb595d3bd03614aeda241a2232ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/d3ae8fd1ffd0dce82b0033c4d2de6334030fc765.jpg",
+      "percent": "1.0"
+    }
+  ]
+}

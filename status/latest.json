@@ -1,11 +1,3551 @@
 {
-  "updated_at": "2026-11-30T13:30:49.071672+00:00",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
   "total_registered": 709,
   "results": [
+    {
+      "wiki": "archetypearcadia",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "wiki": "armoredcore6",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "rtype_dimensions3",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "rpgolf-legends",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "rpgtime",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "it_was_a_human",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "iconoclasts",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "aveclassic",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "outbound",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "outriders",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "anothereden_b",
+      "status": "ok",
+      "count": 28
+    },
+    {
+      "wiki": "anomalith",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "aidame",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "idoldays",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "idol-manager",
+      "status": "ok",
+      "count": 102
+    },
+    {
+      "wiki": "ginreika",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "akbstrip2",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "aquarium",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "actiontaimanin",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "ac-shadows",
+      "status": "ok",
+      "count": 75
+    },
+    {
+      "wiki": "aco",
+      "status": "ok",
+      "count": 67
+    },
+    {
+      "wiki": "ac3",
+      "status": "ok",
+      "count": 84
+    },
+    {
+      "wiki": "ac_black-flag-resynced",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "ac-valhalla",
+      "status": "ok",
+      "count": 94
+    },
+    {
+      "wiki": "ac-mirage",
+      "status": "ok",
+      "count": 61
+    },
+    {
+      "wiki": "ac-odyssey",
+      "status": "ok",
+      "count": 93
+    },
+    {
+      "wiki": "aspacefortheunbound",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "wiki": "as-dusk-falls",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "a_tiny_wander",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "adabanaitan",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "atri_mdm",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "affogato",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "alice",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "wiki": "awaria",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "wiki": "arslan-musou",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "mvsc3",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "altdeus",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "arne",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "undertale",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "untitled_goose_game",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "wiki": "ambition_record",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "aegis_defenders",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "ys8",
+      "status": "ok",
+      "count": 54
+    },
+    {
+      "wiki": "ys9",
+      "status": "ok",
+      "count": 54
+    },
+    {
+      "wiki": "ys10",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "fantasy_tavern_sexte",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "fantasy_tavern_sex2",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "fantasy_tavern_sex3",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "kuroshinju",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "wiki": "inazuma_victory_road",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "inuwashi",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "ib",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "wiki": "mato_anomalies",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "ysc",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "ysf",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "inside",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "indiana_jones",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "inverted_angel",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "dqdai-is",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "infinitynikki",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "vv_prism",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "winningpost9_2022",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "villion_code",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "will",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "vocm",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "warhammerchaosbane",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "usotsukihime",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "wd_legion",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "umigari",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "wiki": "umihara-bazooka",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "welcome_to_doll_town",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "wiki": "warframe",
+      "status": "ok",
+      "count": 193
+    },
+    {
+      "wiki": "aer",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "ace7",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "aaero",
+      "status": "ok",
+      "count": 92
+    },
+    {
+      "wiki": "sao_eoa",
+      "status": "ok",
+      "count": 67
+    },
+    {
+      "wiki": "5hanayome2",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "xcom2",
+      "status": "ok",
+      "count": 88
+    },
+    {
+      "wiki": "escha-logy",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "escalator",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "wiki": "rider-skr-ranbu",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "projecteternalz",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "edens_zero",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "no-good",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "ever17",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "elshaddai",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "eldenring",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "eldenring_nr",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "yurukill",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "ender_lilies",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "endling",
+      "status": "ok",
+      "count": 28
+    },
+    {
+      "wiki": "o-kami",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "all_in_abyss",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "old-mans-journey",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "wiki": "onimusha",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "ane_origin",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "taketourou",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "ow2",
+      "status": "ok",
+      "count": 164
+    },
+    {
+      "wiki": "octopathtraveler",
+      "status": "ok",
+      "count": 88
+    },
+    {
+      "wiki": "octopathtraveler0",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "octopathtraveler2",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "oni",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "omno",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "avabel_online",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "makaimura_return",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "the_sin_phantom",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "cassetteboy",
+      "status": "ok",
+      "count": 23
+    },
+    {
+      "wiki": "colorzzle",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "caloriemate_liquid",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "kama3",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "kamiwaza",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "karia",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "gbtw_ja",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "kansei",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "wiki": "vultures",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "kuromanto",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "gift",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "hinokami2",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "cardshark",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "category1",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "wiki": "kamiko",
+      "status": "ok",
+      "count": 27
+    },
+    {
+      "wiki": "kiteretsu_dial",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "gyakutenkenji",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "cat_museum",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "cat_lady",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "kyofutaisei",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "wiki": "killa",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "gyakutensaiban4",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "ggxrdrev2",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "kingdom-new-lands",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "sandrock",
+      "status": "ok",
+      "count": 60
+    },
+    {
+      "wiki": "kimigashine",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "catquest2",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "wiki": "world-of-horror",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "kh2-8",
+      "status": "ok",
+      "count": 69
+    },
+    {
+      "wiki": "kh3",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "kh_bbs_fm",
+      "status": "ok",
+      "count": 197
+    },
+    {
+      "wiki": "gwent",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "kukkorodays",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "wiki": "bears_restaurant",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "wiki": "granbluefantasy_relink",
+      "status": "ok",
+      "count": 96
+    },
+    {
+      "wiki": "creaks",
+      "status": "ok",
+      "count": 28
+    },
+    {
+      "wiki": "greedfall",
+      "status": "ok",
+      "count": 63
+    },
+    {
+      "wiki": "cris-tales",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "graveyard_keeper",
+      "status": "ok",
+      "count": 125
+    },
+    {
+      "wiki": "crimsondesert",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "resleriana_rw",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "ccffvii_reunion",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "crymachina",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "crystar",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "kurokami_bansan",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "black-rose-valkyrie",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "getsufumaden",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "gunneko",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "kemonoteatime",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "star_leap",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "suikoden1_rem",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "toweroffantasy",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "cogen",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "cv2",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "ghosttrick",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "goat-simulator",
+      "status": "ok",
+      "count": 127
+    },
+    {
+      "wiki": "coffee_talk",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "ctep2",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "coffee_talk_tokyo",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "cod_blackops6",
+      "status": "ok",
+      "count": 175
+    },
+    {
+      "wiki": "cod_mwr",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "ghone_is_gone",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "wiki": "yakuza_rogue2",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "gothicmurder",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "wiki": "5hanayome",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "kowloon_ps2",
+      "status": "ok",
+      "count": 27
+    },
+    {
+      "wiki": "caligula_od",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "caligula2",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "cc_rd",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "missing",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "thelastcampfire",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "thesurge",
+      "status": "ok",
+      "count": 67
+    },
+    {
+      "wiki": "the-sims-4",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "tnwoa",
+      "status": "ok",
+      "count": 17
+    },
+    {
+      "wiki": "cyberpunk",
+      "status": "ok",
+      "count": 57
+    },
+    {
+      "wiki": "silenthill-f",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "saga_eb",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "saga_frontier_re",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "sf2r",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "zatsuonkeiboymeetsgirl",
+      "status": "ok",
+      "count": 17
+    },
+    {
+      "wiki": "katanakami",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "eos",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "season",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "signalis",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "wiki": "shining_resonance",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "shady-part-of-me",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "shinobi_refle",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "shadow_tombraider",
+      "status": "ok",
+      "count": 99
+    },
+    {
+      "wiki": "just_cause4",
+      "status": "ok",
+      "count": 61
+    },
+    {
+      "wiki": "shallie",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "13th_month",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "shuten_kyodan",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "jyukai_meiro",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "wiki": "steinsgate_darling",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "steinsgate_elite",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "steinsgate_phenogram",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "steinsgate_reboot",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "boyhoods_end",
+      "status": "ok",
+      "count": 102
+    },
+    {
+      "wiki": "judgeeyes",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "giraffeandannika",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "shingeki2",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "shingeki3",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "smusou_origins",
+      "status": "ok",
+      "count": 56
+    },
     {
       "wiki": "smusou2-re",
       "status": "ok",
       "count": 44
+    },
+    {
+      "wiki": "jintsuku",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "silenthill2",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "saganatsu",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "wiki": "tcws",
+      "status": "ok",
+      "count": 28
+    },
+    {
+      "wiki": "thesurge2",
+      "status": "ok",
+      "count": 57
+    },
+    {
+      "wiki": "samurai-force-shing",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "s_maiden",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "the-longing",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "wiki": "the_wild_at_heart",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "shenmue3",
+      "status": "ok",
+      "count": 64
+    },
+    {
+      "wiki": "shikiyoku",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "synaptic-drive",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "food-girls",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "smusou7e",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "smusou6",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "danganronpa_2x2",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "bomberman_r2",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "srw30",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "srwv",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "srwx",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "suparobo_y",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "snx",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "sankakurena",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "schim",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "portopia_ai",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "wiki": "jedi-fallen-order",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "starwars-squadrons",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "so4",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "so6",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "steel_hunters",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "stellar-blade",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "storyteller",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "wiki": "steam_world_dig",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "sumire",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "street_fighter6",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "sfxtk",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "sop_ffo",
+      "status": "ok",
+      "count": 83
+    },
+    {
+      "wiki": "stranger-than-heaven",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "trinity-trigger",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "seiken_lom",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "stellaraffinity",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "sekaiju_3",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "sekaiju_2",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "sekaiju_1",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "zetsubou",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "7days",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "zero_tukihami",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "zero_nure",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "zettai-zetsumei4",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "sexy_brutale",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "zenless",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "sanadamaru",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "sengoku4_2",
+      "status": "ok",
+      "count": 54
+    },
+    {
+      "wiki": "valkyria4",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "fuga3",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "zmg",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "valkyria",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "zendesu",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "sentimentaldeathloop",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "shogi_senri",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "sao_fb",
+      "status": "ok",
+      "count": 63
+    },
+    {
+      "wiki": "saofd",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "soul_covenant",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "burger",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "wiki": "soulhackers2",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "sonicmania",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "sofia",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "sophie",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "sora-1st",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "sora-2nd",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "zombiearmy4",
+      "status": "ok",
+      "count": 70
+    },
+    {
+      "wiki": "zeroescape",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "snufkin",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "samurai-bringer",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "sophie2",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "smusou8e",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "smusou8",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "starfield",
+      "status": "ok",
+      "count": 82
+    },
+    {
+      "wiki": "darkauction",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "darksiders",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "darksiders-genesis",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "darksiders-iii",
+      "status": "ok",
+      "count": 64
+    },
+    {
+      "wiki": "timelie",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "villainess",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "dai-gyakuten",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "dicey_dungeons",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "downinbermuda",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "wiki": "tasomachi",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "galleria",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "wiki": "datekaname",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "sophia-the-traveler",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "wiki": "danzaishitsu",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "jyusou_on",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "jyusou_gakkou",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "teamsonicracing",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "edf4_1_wds",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "tp_museum",
+      "status": "ok",
+      "count": 54
+    },
+    {
+      "wiki": "dmc",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "dmc4",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "dmc5",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "aviary-attorney",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "dave_diver",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "epic-mickey",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "tov_ps3",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "tox",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "toe",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "tog_f",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "tob",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "deathcometrue",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "duskindexgion",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "duskdiver",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "kibukawa_shisha",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "kibukawa_kairoukan",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "kibukawa_kamengensou",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "danmachi_ic",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "devil_connection",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "wiki": "digimonstory-ts",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "dn-kw",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "dmlc",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "tekken7",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "doa6",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "doax-venusvacation",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "detroit-become-human",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "deltarune",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "sakuna",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "10_minutes",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "toganeyobi",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "dolls_nest",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "tokyo2020_game",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "tokyodark",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "touken-musou",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "touhou_dystopian",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "togainu_ps2",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "girlsfrontline",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "ddlc_jp",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "umdc",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "wiki": "totori_dx",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "tribe_nine",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "dora_boku",
+      "status": "ok",
+      "count": 100
+    },
+    {
+      "wiki": "dora_boku2",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "dq1_hd",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "dq7r",
+      "status": "ok",
+      "count": 61
+    },
+    {
+      "wiki": "dq3_hd",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "dq10_offline",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "dq11s",
+      "status": "ok",
+      "count": 57
+    },
+    {
+      "wiki": "dq_treasures",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "dq_builders",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "dq_builders2",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "dqm3",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "dqm4",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "dbsz",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "dbar",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "dbg-squadra",
+      "status": "ok",
+      "count": 23
+    },
+    {
+      "wiki": "db_thebreakers",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "dbx2",
+      "status": "ok",
+      "count": 61
+    },
+    {
+      "wiki": "trackmania-turbo",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "drapline",
+      "status": "ok",
+      "count": 66
+    },
+    {
+      "wiki": "troubledays",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "wiki": "tristia_restore",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "tristia_legacy",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "trektoyomi",
+      "status": "ok",
+      "count": 28
+    },
+    {
+      "wiki": "the_real_face_of_a_vtuber",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "summertime-madness",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "natsume_haduki",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "7origin",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "narin_the_orange_room",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "nandomekanoshiki",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "wiki": "nierautomata",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "needy_girl_overdose",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "ngo_typing",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "wiki": "nioh",
+      "status": "ok",
+      "count": 79
+    },
+    {
+      "wiki": "ninokuni_ps3",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "jsp",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "jsp2",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "jsp3",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "gundam_breaker",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "sayou",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "ninja_gaiden4",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "ninnindays",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "wiki": "ninnindays2",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "nekopara_vol_3",
+      "status": "ok",
+      "count": 27
+    },
+    {
+      "wiki": "nekopara_vol_1",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "nekomiko",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "nelke",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "nmh3",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "nozokimi",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "harvestella",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "bioshock",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "biohazard4",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "wiki": "biohazard5",
+      "status": "ok",
+      "count": 70
+    },
+    {
+      "wiki": "biohazard7",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "bio_requiem",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "hyke-northernlights",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "haishin",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "haishin2",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "bug-fables",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "hakoboku",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "hachi",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "the_exit_8",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "wiki": "the_platform_8",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "wiki": "bad_end_theater",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "miku_mega39s",
+      "status": "ok",
+      "count": 54
+    },
+    {
+      "wiki": "danganronpa_s",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "hatena_ttoc",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "hanakare",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "bf5",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "bunnygarden",
+      "status": "ok",
+      "count": 23
+    },
+    {
+      "wiki": "bunnygarden2",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "bb4f",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "paladins",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "paranormasight_38",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "paranormasight",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "va11halla",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "palworld",
+      "status": "ok",
+      "count": 75
+    },
+    {
+      "wiki": "retrotica",
+      "status": "ok",
+      "count": 28
+    },
+    {
+      "wiki": "bulletgirls_p",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "bulletwitch",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "wiki": "hellokittyislandadv",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "hunterhunter_ni",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "panty_party",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "hof1",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "hof2",
+      "status": "ok",
+      "count": 99
+    },
+    {
+      "wiki": "hundred_line",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "peach_kagura",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "pubg",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "noel",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "piczlerunefactory",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "bpro_game",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "behind-the-frame",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "hyakka",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "100eiyuden",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "100rising",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "kamotan",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "ff4_ds",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "ff7_international",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "ffvii_rebirth",
+      "status": "ok",
+      "count": 61
+    },
+    {
+      "wiki": "ff7_remake",
+      "status": "ok",
+      "count": 63
+    },
+    {
+      "wiki": "ff9",
+      "status": "ok",
+      "count": 85
+    },
+    {
+      "wiki": "ff12_tza",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "ff13-2",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "ff15",
+      "status": "ok",
+      "count": 97
+    },
+    {
+      "wiki": "ff_xiv",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "ff16",
+      "status": "ok",
+      "count": 69
+    },
+    {
+      "wiki": "fft_tic",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "ff10",
+      "status": "ok",
+      "count": 69
+    },
+    {
+      "wiki": "ff0",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "ffrs",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "farcry5",
+      "status": "ok",
+      "count": 72
+    },
+    {
+      "wiki": "fantasian",
+      "status": "ok",
+      "count": 29
+    },
+    {
+      "wiki": "fli",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "vtuber_typing",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "ramie",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "fishingparadise",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "fate-extella",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "fatevita",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "edithfinch",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "wiki": "firis",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "hookah_haze",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "forhonor",
+      "status": "ok",
+      "count": 60
+    },
+    {
+      "wiki": "fallout76",
+      "status": "ok",
+      "count": 72
+    },
+    {
+      "wiki": "puyopuyotetris2",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "pragmata",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "browndust",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "bloodstained2",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "brigandine-abyss",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "prisonprincess",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "bpsr",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "bluereflection-tie",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "framed_collection",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "blades_of_time",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "florence",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "wiki": "merrybunnygaren",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "helltaker",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "wiki": "aplaguetale",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "buried_stars",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "p5x",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "p3r",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "p4g",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "p4re",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "p5r",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "p5s",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "p5t",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "voidlingbound",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "el1000",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "borderlands3",
+      "status": "ok",
+      "count": 81
+    },
+    {
+      "wiki": "borderlands_p-s",
+      "status": "ok",
+      "count": 63
+    },
+    {
+      "wiki": "bokumono_welcome",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "bokumono_saikai",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "bokumono_grabaza",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "mhaoj2",
+      "status": "ok",
+      "count": 57
+    },
+    {
+      "wiki": "girlfriend-mermaid",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "wiki": "heroaca_aj",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "hoshitootome",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "wiki": "hotel_sowls",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "horizon",
+      "status": "ok",
+      "count": 79
+    },
+    {
+      "wiki": "hollowknight",
+      "status": "ok",
+      "count": 63
+    },
+    {
+      "wiki": "murdered",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "maimaimaigoen",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "mc-dungeons",
+      "status": "ok",
+      "count": 104
+    },
+    {
+      "wiki": "minecraft-legends",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "magical_princess",
+      "status": "ok",
+      "count": 100
+    },
+    {
+      "wiki": "spider-man_mm",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "mylittlepuppy",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "machine_child",
+      "status": "ok",
+      "count": 78
+    },
+    {
+      "wiki": "the-witchs-house-mv",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "madomonogatari",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "reviver",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "mafia3",
+      "status": "ok",
+      "count": 85
+    },
+    {
+      "wiki": "muvluv",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "muvluv_o",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "manosaba",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "mahoyo",
+      "status": "ok",
+      "count": 27
+    },
+    {
+      "wiki": "edfwb",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "full_moon",
+      "status": "ok",
+      "count": 165
+    },
+    {
+      "wiki": "beesimulator",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "minoria",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "milk1",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "wiki": "milk2",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "wiki": "mingol-world",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "wuchang_fallen_feathers",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "orochi3",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "musou_abyss",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "musou_stars",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "moomintroll",
+      "status": "ok",
+      "count": 23
+    },
+    {
+      "wiki": "moon",
+      "status": "ok",
+      "count": 17
+    },
+    {
+      "wiki": "moonlighter",
+      "status": "ok",
+      "count": 67
+    },
+    {
+      "wiki": "makedrama",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "pokegaku3",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "metaphor_refantazio",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "mgs5_gz",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "mgs5_tpp",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "mgspw",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "mdogs",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "metal_bringer",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "metro-2033",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "metal-unit",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "metronomicon",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "memoriesoff_if",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "wiki": "memories_off_yubikiri",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "mortal_kombat_11",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "mojiyugi",
+      "status": "ok",
+      "count": 57
+    },
+    {
+      "wiki": "mh-stories2",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "mhstories3",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "mh_wilds",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "yugioh_lotd",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "yuyoku-f",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "yumia",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "yomibana",
+      "status": "ok",
+      "count": 19
+    },
+    {
+      "wiki": "warashi",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "yuremaster",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "wiki": "yunyun_syndrome",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "428_wiki",
+      "status": "ok",
+      "count": 27
+    },
+    {
+      "wiki": "liar_trick",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "ryza",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "ryza2",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "ryza3",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "liesofp",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "raidou",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "lal",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "reanimal",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "lovers_ids",
+      "status": "ok",
+      "count": 28
+    },
+    {
+      "wiki": "langrisser-1_2",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "real_time_shogi",
+      "status": "no_achievements",
+      "count": 0
+    },
+    {
+      "wiki": "legaldungeon",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "wiki": "neurodiver",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "wiki": "requartz",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "re-zero-king",
+      "status": "ok",
+      "count": 33
+    },
+    {
+      "wiki": "ryu-ga-gotoku_zero",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "kiwami3",
+      "status": "ok",
+      "count": 62
+    },
+    {
+      "wiki": "ryu-ga-gotoku6",
+      "status": "ok",
+      "count": 59
+    },
+    {
+      "wiki": "rgg7_gaiden",
+      "status": "ok",
+      "count": 62
+    },
+    {
+      "wiki": "ryu-ga-gotoku8",
+      "status": "ok",
+      "count": 74
+    },
+    {
+      "wiki": "ryu-ga-gotoku8_pirate",
+      "status": "ok",
+      "count": 62
+    },
+    {
+      "wiki": "ryu-no-kuni",
+      "status": "ok",
+      "count": 81
+    },
+    {
+      "wiki": "lydie",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "littlewitchacademia",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "wiki": "little_town_hero",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "loot_river",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "loop8",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "lulua",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "lostrecords_br",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "reijinglup",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "raisondetre",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "layton-jouki",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "rain-city",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "wiki": "resleriana",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "log_in",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "rdr2",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "lostsphear",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "romasaga2",
+      "status": "ok",
+      "count": 42
+    },
+    {
+      "wiki": "rs2r",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "rs3r",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "romasaga3_hd",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "minstrelsong",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "lolli",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "wild_west_online",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "wild-hearts",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "do-not-forget",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "what_comes_after",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "wrt",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "wiki": "onceupona_katamaridamacy",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "one_turn_kill",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "op-restaurant",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "sen1",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "mh_rise",
+      "status": "ok",
+      "count": 100
+    },
+    {
+      "wiki": "detention",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "wiki": "raincode",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "runefactory5",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "steep",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "bokumono_olive",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "listc",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "godeater3",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "little-nightmares2",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "dragonmfd",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "judgment",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "pixark",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "tokyo_psychodemic",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "desperadrops",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "fcnd",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "DaysGone",
+      "status": "ok",
+      "count": 67
+    },
+    {
+      "wiki": "ghostwire-tokyo",
+      "status": "ok",
+      "count": 66
+    },
+    {
+      "wiki": "orochi2_ultimate",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "megaten5_vengeance",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "sekiro",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "sen4",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "anonymouscode",
+      "status": "ok",
+      "count": 31
+    },
+    {
+      "wiki": "umihara-fresh",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "crayon_natsu",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "shinigami",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "sengoku5",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "renka_shinsengumi",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "Behind_the_Screen",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "ark",
+      "status": "ok",
+      "count": 32
+    },
+    {
+      "wiki": "natsumon",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "wwzgame",
+      "status": "ok",
+      "count": 35
+    },
+    {
+      "wiki": "dxm",
+      "status": "ok",
+      "count": 61
+    },
+    {
+      "wiki": "mh_world",
+      "status": "ok",
+      "count": 100
+    },
+    {
+      "wiki": "doom_eternal",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "omusubi",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "oceans-heart",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "wiki": "ghost-recon_bp",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "tales-of-arise",
+      "status": "ok",
+      "count": 58
+    },
+    {
+      "wiki": "ryu-ga-gotoku7",
+      "status": "ok",
+      "count": 63
+    },
+    {
+      "wiki": "division2",
+      "status": "ok",
+      "count": 78
+    },
+    {
+      "wiki": "ryu-ga-gotoku5",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "seiken_vom",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "lisbts",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "monark",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "dauntless",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "wiki": "mmparadox",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "craftopia",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "rage2",
+      "status": "ok",
+      "count": 64
+    },
+    {
+      "wiki": "ryu-ga-gotoku3",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "metro-exodus",
+      "status": "ok",
+      "count": 68
+    },
+    {
+      "wiki": "kingdom_come",
+      "status": "ok",
+      "count": 82
+    },
+    {
+      "wiki": "ai_nirvana",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "zanki_zero",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "edf6",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "bravely2",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "heavy-rain",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "sen3",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "kuro2",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "inscryption",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "ishin_kiwami",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "daedalus",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "wiki": "dragons_dogma_da",
+      "status": "ok",
+      "count": 59
+    },
+    {
+      "wiki": "mind0",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "edf5",
+      "status": "ok",
+      "count": 39
+    },
+    {
+      "wiki": "jedi-survivor",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "wiki": "nioh2",
+      "status": "ok",
+      "count": 88
+    },
+    {
+      "wiki": "sen2",
+      "status": "ok",
+      "count": 51
+    },
+    {
+      "wiki": "death_stranding",
+      "status": "ok",
+      "count": 63
+    },
+    {
+      "wiki": "acc",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "wiki": "seiken3_tom",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "tactics_ogre",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "wiki": "fate_extella_link",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "biohazard_village",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "trianglestrategy",
+      "status": "ok",
+      "count": 108
+    },
+    {
+      "wiki": "pineapple_on_pizza",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "wiki": "saga_sg_hiiro",
+      "status": "ok",
+      "count": 56
+    },
+    {
+      "wiki": "megaten3hd",
+      "status": "ok",
+      "count": 37
+    },
+    {
+      "wiki": "division",
+      "status": "ok",
+      "count": 60
+    },
+    {
+      "wiki": "epic-seven",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "lethalleagueblaze",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "wiki": "stray",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "wiki": "destiny2",
+      "status": "ok",
+      "count": 23
+    },
+    {
+      "wiki": "life_is_strange",
+      "status": "ok",
+      "count": 60
+    },
+    {
+      "wiki": "ryu-ga-gotoku_kiwami2",
+      "status": "ok",
+      "count": 59
+    },
+    {
+      "wiki": "starde",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "gnosia",
+      "status": "ok",
+      "count": 26
+    },
+    {
+      "wiki": "meikoi_full_moon",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "persona3aegis",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "sc6",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "darksouls_remastered",
+      "status": "ok",
+      "count": 41
+    },
+    {
+      "wiki": "oninaki",
+      "status": "ok",
+      "count": 45
+    },
+    {
+      "wiki": "marie_re",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "toramonline",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "biohazard_re2",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "saoal",
+      "status": "ok",
+      "count": 67
     }
   ]
 }

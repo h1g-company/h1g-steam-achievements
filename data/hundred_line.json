@@ -1,0 +1,442 @@
+{
+  "appid": 3014080,
+  "wiki": "hundred_line",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "COMPLETE_ALL_ACHIEVEMENT",
+      "defaultvalue": 0,
+      "displayName": "“極限”と“絶望”",
+      "hidden": 0,
+      "description": "全ての実績を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/563576e1feece5ce16e9772c1422fe71eb774b24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/499f8619f3d3a7a7b3b3a618f396c966dddc7a23.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "R00_RESUCUE_KARUA",
+      "defaultvalue": 0,
+      "displayName": "壊れた平凡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/b515cdcff7d71a842091a06800155c1fff36fbfb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/e033be67f76b64e308eb68dc082a48485899506d.jpg",
+      "percent": "96.0"
+    },
+    {
+      "name": "R00_FIRST_DEFEAT_BOSS",
+      "defaultvalue": 0,
+      "displayName": "抹殺完了",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/84adc4d92d8e4bec4e324b0350566ec3ac2e5b42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/30d26f1802b06db209370b7d6bb9db2e7d108955.jpg",
+      "percent": "83.5"
+    },
+    {
+      "name": "R00_FIRST_CLEAR_PERSUADE",
+      "defaultvalue": 0,
+      "displayName": "俺の話を聞けー!!!",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/12821cbc863f7795af60093969f04a0278627e0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/d80ee4c0b8738eb7cf8128bc2e31b8d1e917eb02.jpg",
+      "percent": "80.8"
+    },
+    {
+      "name": "R00_ARRIVE_SECOND_ACADEMY",
+      "defaultvalue": 0,
+      "displayName": "もうひとつの学園",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/ffb84fb5f794a4bb94e292a4183b7d985e4d743a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/4dbcb71c413b202b32c5ff472675eb0d06c20b36.jpg",
+      "percent": "77.1"
+    },
+    {
+      "name": "R00_FOLLOW_GINZAKI_ORDER",
+      "defaultvalue": 0,
+      "displayName": "ファイト、オー！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/5ebacc0f0c7d2a39e4fc3355a68ab1b8f3e5dd4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/965225ebb28ee0f0936d8a18ccffa48aa0718b83.jpg",
+      "percent": "72.2"
+    },
+    {
+      "name": "R00_CELEBRATE_ROCK_DAY",
+      "defaultvalue": 0,
+      "displayName": "ROCK IN ACADEMY",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/f1868266a334385ad80ff5c12766da30dce182b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/00a06e512ae1bbb7610b178d784af7c2300e9e55.jpg",
+      "percent": "67.3"
+    },
+    {
+      "name": "R00_HEAR_THE_SECRET",
+      "defaultvalue": 0,
+      "displayName": "内緒話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/d0035f2fa997b5bf7950dd9d556cc0c8691a7246.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/e0c1589caf1c8bfb16dfd08de5d0acdb809d620c.jpg",
+      "percent": "66.7"
+    },
+    {
+      "name": "R00_REVIVAL_IMA",
+      "defaultvalue": 0,
+      "displayName": "今馬のド復活",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/e194d410506504b7d609ab2c1bad76ceb3d26522.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/c9074de17288a486cff58bebf6e4b79845d4f28c.jpg",
+      "percent": "65.8"
+    },
+    {
+      "name": "R00_FIND_SHIZUHARA",
+      "defaultvalue": 0,
+      "displayName": "弔い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/6081d6141b815d6bbffebb19cebdfa3848ea3780.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/13f70ad8ec75d4213f695edbba7e1e482276c1eb.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "R00_DEFEAT_SUPREME_COMMANDER",
+      "defaultvalue": 0,
+      "displayName": "勝利と犠牲",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/b83719236610d16115e92c6af3db9450cd123057.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/7acd7e8dcc7a1c79fa81aeb1344b85ff4c678576.jpg",
+      "percent": "64.8"
+    },
+    {
+      "name": "R00_DEFEAT_AOTSUKI",
+      "defaultvalue": 0,
+      "displayName": "戦いの終わり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/502771674ecbbb2002891bd7725ff4dda8c76218.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/1993fbf9e8100aa6796f5d22d9ef4acbf26d4ed5.jpg",
+      "percent": "64.7"
+    },
+    {
+      "name": "COMPLETE_R00",
+      "defaultvalue": 0,
+      "displayName": "ここから始まる",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/6a3968a41b654b23ac6c14b468af55f53870e342.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/58c9960eae91a6d4eb51b370fe74c7a07369e967.jpg",
+      "percent": "64.6"
+    },
+    {
+      "name": "COMPLETE_S00",
+      "defaultvalue": 0,
+      "displayName": "真相解明編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/4faa277d2f65e2da09404813f5fc60af249f5789.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/87d3f31cdf80dfd4a9471eedccf7887d40767976.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "COMPLETE_S01",
+      "defaultvalue": 0,
+      "displayName": "リスタート編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/0cf329c9436455b41b2ee45dc9796c7d09c3af84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/3a603e39a603a00e645f48e359bc24fb9351c1fe.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "COMPLETE_S02",
+      "defaultvalue": 0,
+      "displayName": "さよなら蒼月編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/f38c99c208459504ea29ea37bb51df338e9b2b19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/4c180908ba96ff9609abc85d60bf620fa5af9896.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "COMPLETE_S03",
+      "defaultvalue": 0,
+      "displayName": "独裁政権編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/77504983fdde9fa069db3c359ef0c4cdfa441a73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/9b6945692ac2807b2820500be45821eaa22f6117.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "COMPLETE_S04",
+      "defaultvalue": 0,
+      "displayName": "イヴァー編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/2379f3f44f67b4e181368e0d1a0c7b95c94b3b72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/b598a71551a2110227bbe1cb6d604497f2617fb1.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "COMPLETE_S05",
+      "defaultvalue": 0,
+      "displayName": "蒼月たくさん編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/c8edb12b7cec3a64f1213ea3e217317abb28fa1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/f59bb18bdd38d20cd8c1a6051e4c643966e033eb.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "COMPLETE_S06",
+      "defaultvalue": 0,
+      "displayName": "連続防衛編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/8d676938b5e912174bd2fea1a918d4c0db6fe3c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/54244653d40c2e894b1be89c29ccfb9d1a898486.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "COMPLETE_S07",
+      "defaultvalue": 0,
+      "displayName": "選択編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/53732dc1819c1e2ecfbd5d917484d392ce067f79.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/7f1ab7ad37018a42f88cfc79a07ee57b48272dd2.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "COMPLETE_S08",
+      "defaultvalue": 0,
+      "displayName": "まったり編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/a02bc212d43aaf92b208a6e5419f941944cc5111.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/993bee4909af93a8a3f6d6ffe2f312a888ab80a6.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "COMPLETE_S09A",
+      "defaultvalue": 0,
+      "displayName": "サイワイの箱編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/32c1deb505a693fcb6fa8f3e2be3131a6b24f9cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/c4bb0486a752de578db29df1fa6c7d6a9897e782.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "COMPLETE_S09B",
+      "defaultvalue": 0,
+      "displayName": "ワザワイの箱編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/b3888a281a56b8e8c03b3a0d399404dd1d65c256.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/84e0ba4f36d8af853c9d678b9127341a74b7e2f7.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "COMPLETE_S10A",
+      "defaultvalue": 0,
+      "displayName": "カリスマ澄野編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/69ab535e879f801b001025693d85d9893d91a161.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/d58777968403288a95a35fc221de9d0c59576513.jpg",
+      "percent": "29.6"
+    },
+    {
+      "name": "COMPLETE_S10B",
+      "defaultvalue": 0,
+      "displayName": "ヴェシネス編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/46faf0390d85ade66c7db3a9819209b0a70152ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/993d0548b0b522df362242d738e0091a65df25ae.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "COMPLETE_S11",
+      "defaultvalue": 0,
+      "displayName": "青春編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/325bbf52f84a2ca317c922412777f2737219fbf7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/14b2ab979ff0faaf175cfea0c0d7516ed46b293d.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "COMPLETE_S12",
+      "defaultvalue": 0,
+      "displayName": "ノモケバ編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/9033ff024846aa49aa165478f416a4cd9076649f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/4ea03b0ec5314ee2007d94ca3ea2df088694af86.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "COMPLETE_S13A",
+      "defaultvalue": 0,
+      "displayName": "SF編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/65ef703a24f50d545f56d23a65c33d076da6a67e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/fbd8d59257e840c2d7d66abe77397ce9ca800536.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "COMPLETE_S13B",
+      "defaultvalue": 0,
+      "displayName": "恋しちゃったんだ編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/3a905e27d47d52f08b2edc4628d3e4c84b1ed723.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/92bff52e86ff8ecfce8b9851f23918e8125d1b99.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "COMPLETE_S14A",
+      "defaultvalue": 0,
+      "displayName": "血みどろ編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/5485f0564047898a266a8164f1c06fc8ef16df2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/06605424dcde089c3ac143947c43de59e51d4af3.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "COMPLETE_S14B",
+      "defaultvalue": 0,
+      "displayName": "コメディ編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/f7d2fb726a3acbdef2750a685e77db5c0bfc963e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/4185bceb6b64a1193cf25d3803579174e27009b7.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "COMPLETE_S15A",
+      "defaultvalue": 0,
+      "displayName": "デスゲーム編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/eebca40604eadb68752f13a6208b3669b8996475.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/795b37ee3c42935902fd1a2cc19465af30de5393.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "COMPLETE_S15B",
+      "defaultvalue": 0,
+      "displayName": "推理編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/f87b2bed0fe10c80c59c9e48bd0e91e50d09a173.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/739473f466f27b49fcd2fc4275a62b9576aa6f7a.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "DEFEAT_100_ENEMIES",
+      "defaultvalue": 0,
+      "displayName": "特別防衛隊",
+      "hidden": 0,
+      "description": "敵を100体撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/9cce091adef9a24898fa877f785e3c64f9619244.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/8066db66666d59e2d974cf2874fc9b9c8063736b.jpg",
+      "percent": "84.5"
+    },
+    {
+      "name": "USE_100_SP_ATTACK",
+      "defaultvalue": 0,
+      "displayName": "百戦錬磨",
+      "hidden": 0,
+      "description": "必殺我駆力を100回使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/07b697d80b0a9acd3f3c3b49eb3fd0dd184d0efd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/161279e865395c721b7dbcee41fcda015d53c91a.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "USE_100_BUILD",
+      "defaultvalue": 0,
+      "displayName": "我駆力の申し子",
+      "hidden": 0,
+      "description": "我駆力アップを100回使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/687a12bbb948a6581667794d5891c857dbf946c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/703f77c8e682dec13e2bf027bbcd8684c4ad7cb1.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "FIRST_CLEAR_SUGOROKU",
+      "defaultvalue": 0,
+      "displayName": "おかえりなさい",
+      "hidden": 0,
+      "description": "探索から帰還する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/156e12a3074faf346da5cbcc1f4effcfb7227e30.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/68f5017d1c62a820b8084a3c18c225a904374b11.jpg",
+      "percent": "84.9"
+    },
+    {
+      "name": "FIRST_DEVELOP_WEAPON",
+      "defaultvalue": 0,
+      "displayName": "メカニック",
+      "hidden": 0,
+      "description": "学生兵器を強化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/8bf6459ead7de07d1f27e958ad8face5e833e87f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/2842704a9d86a774284a5ee73e41023c8a88d781.jpg",
+      "percent": "82.5"
+    },
+    {
+      "name": "MAX_DEVELOP_WEAPON",
+      "defaultvalue": 0,
+      "displayName": "マイスター",
+      "hidden": 0,
+      "description": "誰かの学生兵器を最大まで強化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/c52413b96f6d3fe62f463ee0c3d07d3d98367c44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/8241010c3fec72410d88bcf41e7de654dd8917ea.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "FIRST_DEVELOP_ENHANCEMENT",
+      "defaultvalue": 0,
+      "displayName": "研究者",
+      "hidden": 0,
+      "description": "薬品を開発する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/a7ff9bffcd010323cb52db03247a935936360db0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/3ffb53ec93f0c325a32d06e46830e30743442523.jpg",
+      "percent": "66.5"
+    },
+    {
+      "name": "MAX_DEVELOP_ENHANCEMENT",
+      "defaultvalue": 0,
+      "displayName": "学匠",
+      "hidden": 0,
+      "description": "いずれかの薬品を最大まで強化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/cb34bb46fd6ed47fab59203bbcd817ce32b822f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/fb87ade61d4add6eefe9a0f7f624f2798875fcab.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "FIRST_DEVELOP_TRAP",
+      "defaultvalue": 0,
+      "displayName": "工作好き",
+      "hidden": 0,
+      "description": "防壁装置を開発する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/2364a7297b650f839ffc7fa0eeb5eb402d922c5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/f136661778e5413c75f6fd8ab4ba1ad5a0cd0b9e.jpg",
+      "percent": "68.2"
+    },
+    {
+      "name": "MAX_DEVELOP_TRAP",
+      "defaultvalue": 0,
+      "displayName": "デベロッパー",
+      "hidden": 0,
+      "description": "いずれかの防壁装置を最大まで強化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/23abd55cc31093f3a21a734aaf54eb7911aac1dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/4ae708491a470beb45c3e2f6fa1ee1eadc36ce43.jpg",
+      "percent": "28.5"
+    },
+    {
+      "name": "FIRST_MAX_BOND",
+      "defaultvalue": 0,
+      "displayName": "かけがえのない戦友",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/0a303f57d32ea0865ea5656aacb0737bbc35db51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/37611b1be8417a3f7ce28369d5e85dc073d109cb.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ALL_MAX_BOND",
+      "defaultvalue": 0,
+      "displayName": "最高の盟友たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/c3bbce0e5f971dc83c9af82ad72ec15b156d608f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/bb57fafef301c5d1675fdec1731cc08dc4997b89.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "FIRST_SCENARIO_UNLOCK",
+      "defaultvalue": 0,
+      "displayName": "開けゴマ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/1e3573237dc7cb07c55332d05ebdd1930f91c6c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3014080/0fa2f87d519896ded869f4ad09d142c4bf80846f.jpg",
+      "percent": "18.8"
+    }
+  ]
+}

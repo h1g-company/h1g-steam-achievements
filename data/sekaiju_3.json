@@ -1,0 +1,288 @@
+{
+  "appid": 1810820,
+  "wiki": "sekaiju_3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "01_ClearAll",
+      "defaultvalue": 0,
+      "displayName": "世界樹の踏破者",
+      "hidden": 0,
+      "description": "全てのアチーブメントを取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/23444a40e19140cdc4e2e18a1b1645c0f9a5d830.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/a52ef306394d4646053bfbe89fbddde39789d413.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "02_ReachAreaOne",
+      "defaultvalue": 0,
+      "displayName": "垂水ノ樹海",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/6136590b04af8e69b47dc10bf2d637e0f6d26e1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/c937a4ce01919fb5589c09612b329c6fe501870f.jpg",
+      "percent": "78.0"
+    },
+    {
+      "name": "03_ReachAreaTwo",
+      "defaultvalue": 0,
+      "displayName": "海嶺ノ水林",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/62d5d41cdd59fe4e9017a5a4f771e68de0d7153d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/bc47542fd515a969fdb10b6bae6f7e68b33eedbb.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "04_ReachAreaThree",
+      "defaultvalue": 0,
+      "displayName": "光輝ノ石窟",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/212de8fca535a21ed92916251565b45e4ff31c72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/69e404b3df998b9f9cce007f80d02e3b81832bec.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "05_ReachAreaFour",
+      "defaultvalue": 0,
+      "displayName": "深洋祭祀殿",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/84b030ada2216fe6453caa32ff3644dc5f810a00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/ed4e8a86a3e3937a78db185e07207eeb4030a81b.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "06_ReachAreaFive",
+      "defaultvalue": 0,
+      "displayName": "白亜ノ森",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/d1c6103caaada95b2a064c33e02d6ed3bdcbef53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/cea31454d1ef00ac687849c8f0ec19a4c277cd93.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "07_ReachAreaSix",
+      "defaultvalue": 0,
+      "displayName": "昏き海淵の禍神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/9ddd34a98bd1b523a253a5dd2bfb7d4fd60f5225.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/bf3c4b595010b2f048c67a6edcb4d56f4c7f95cd.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "08_KillEnemy180InExpertMode",
+      "defaultvalue": 0,
+      "displayName": "真の強者",
+      "hidden": 0,
+      "description": "難易度EXPERTで第六階層ボスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/220f07926e244b0b1d94b40175e9f9f0074163c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/7b90564be5b02502b0fa427e0bc67e3abba0892e.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "09_EncountEnemyWhenMining",
+      "defaultvalue": 0,
+      "displayName": "！！ああっと！！",
+      "hidden": 0,
+      "description": "採掘、採取、伐採のいずれかを繰り返し敵とエンカウントした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/d7db0e5daf775991dbee20a2148dd0ac7bcf32f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/d2ed81f66e23317e22f3d20ce9aec6eb358a4cb6.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "10_Camping",
+      "defaultvalue": 0,
+      "displayName": "ほっと一息",
+      "hidden": 0,
+      "description": "野営を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/043ad17758dec59e21d8385599a1d3c6c36cc678.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/8779c8c20f06940659420062b999f2a402f5377c.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "11_KillEnemy177",
+      "defaultvalue": 0,
+      "displayName": "深都の王が望み",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/2b69e9adb70655be6bc21df2c6da2522c3412b3c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/e5e4299a6d2557148edaafa5408b7f0866d19e5a.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "12_KillEnemy175_176",
+      "defaultvalue": 0,
+      "displayName": "白亜の姫の願い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/8003f77b13a2b4d69614aed50d74d473bd725a57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/3dcef7303e38920097c70ccfddb38fde3627704e.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "13_KillEnemy179",
+      "defaultvalue": 0,
+      "displayName": "真祖の示した道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/3d93ec2e4aed1e5c943880ab9b37935f432303ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/9135fa4a4a9150fcda56cbb4cd383b44cd4d82ed.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "14_KillEnemy181",
+      "defaultvalue": 0,
+      "displayName": "星海の来訪者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/900392d99af1bc62a5f864c41e4b99aff867f922.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/0c9cdeabaead99ba415ce4663cc4025fe2534d9a.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "15_EncountAllPasaran",
+      "defaultvalue": 0,
+      "displayName": "異質な魔物",
+      "hidden": 0,
+      "description": "ケセラン（４種）、ゴールド、レッド、ブルーのパサランを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/97bc617b85f98924da3dbcc489a75bcd15605643.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/ad7f056347cdcd635d1641ac3c03a8a669e10e7d.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "16_RetireHero",
+      "defaultvalue": 0,
+      "displayName": "今までよく戦った",
+      "hidden": 0,
+      "description": "冒険者を引退させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/1eb2a26aa696dcfcdddf7bc473307305aea6394d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/2e293989daa339aa832db789248cbe436370677d.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "17_TrainingHero",
+      "defaultvalue": 0,
+      "displayName": "心身共に休もう",
+      "hidden": 0,
+      "description": "冒険者を休養させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/1e1ff3003636bc4e244969ee014fe9002dc0cb2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/1a630ec5414da324f0beea3a8d6d0cfad547512e.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "18_UnlockShogun",
+      "defaultvalue": 0,
+      "displayName": "誉れある者",
+      "hidden": 0,
+      "description": "ショーグンを解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/266e1da592953c286cb77141f952ea4ea4488d0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/488136f8270271ea999cf157c60df3a14bdc4e26.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "19_UnlockAndro",
+      "defaultvalue": 0,
+      "displayName": "未知の技術",
+      "hidden": 0,
+      "description": "アンドロを解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/25919c7b0db001740d59e8a1fc33d99ea1f7842d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/7457771d98162391fafdeeaed7eec752a33518c2.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "20_ReinforceWeapon",
+      "defaultvalue": 0,
+      "displayName": "武器調整",
+      "hidden": 0,
+      "description": "鍛冶を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/29ac4dedd42d490b7f8e9d0b3c2a8e3b1f546902.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/509da596985fd3000416d52551e9a6d477473928.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "21_ReachGoldAmount",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "所持金が25万enを超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/6c348e8fd1db22992fe71fc56dfe4bb17f21a51e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/a46066b022ec72c1a5e87f115f31f20faebaaa23.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "22_ReachDamage",
+      "defaultvalue": 0,
+      "displayName": "渾身の一撃",
+      "hidden": 0,
+      "description": "一発で10000ダメージを与えた（大航海クエストを除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/cdfe95140ff217b788ae12b7da34a7152345bff4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/b4c83fcdda448ee78c41352927343d2f849685e6.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "23_KillFOEnemyBlackInOneTurn",
+      "defaultvalue": 0,
+      "displayName": "疾風怒濤",
+      "hidden": 0,
+      "description": "１TURNでボスを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/f8e79a0db391eedcc1a3804b850cef191ffe529a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/29f04b83397615a506b337bfaadb788ed111439e.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "24_KillSeaPirate",
+      "defaultvalue": 0,
+      "displayName": "ドカンと行こうぜ",
+      "hidden": 0,
+      "description": "大砲を使って海賊船を撃沈させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/91ef6ff523897c1968e3fcfd83f1320377f92fa3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/8657e52dde199407e75b3fe2f0a3f4fd6f94abd1.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "25_ReachFishingTimes",
+      "defaultvalue": 0,
+      "displayName": "海の幸をご堪能あれ",
+      "hidden": 0,
+      "description": "漁を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/4f488b40a71751be9570b32a59366befe84becdc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/de37abf06d2d4d8c84f4f36b01631b90083c7c99.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "26_KillEnemy187",
+      "defaultvalue": 0,
+      "displayName": "魅惑の深貝",
+      "hidden": 0,
+      "description": "イソギンチャクを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/88bcee748c5e6eab5b6d552964dc28201d96d5d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/3e496fa9e8da7ad94c855a2e2dcd3d3a0b931f6e.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "27_KillEnemy162",
+      "defaultvalue": 0,
+      "displayName": "偉大なる赤竜",
+      "hidden": 0,
+      "description": "偉大なる赤竜を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/36f369884199e1c1ac8259fa7c573c49e2cd1608.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/e8a2e423390fb43d3ea06312b04f6ad55aec4a7b.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "28_KillEnemy160",
+      "defaultvalue": 0,
+      "displayName": "氷嵐の支配者",
+      "hidden": 0,
+      "description": "氷嵐の支配者を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/0c4564beade6c292ea081522fe196f0a88947b37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/e58e0e81467cf4544ee50dd700105fc2eb64d9ea.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "29_KillEnemy161",
+      "defaultvalue": 0,
+      "displayName": "雷鳴と共に現る者",
+      "hidden": 0,
+      "description": "雷鳴と共に現る者を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/e36ac809fd6aa4623da8756205c4efbc45057b23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1810820/f4e0535ee8858ed8457555f629df3d065b619c7a.jpg",
+      "percent": "7.2"
+    }
+  ]
+}

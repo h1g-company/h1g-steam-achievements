@@ -1,0 +1,491 @@
+{
+  "appid": 1004640,
+  "wiki": "fft_tic",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "1000",
+      "defaultvalue": 0,
+      "displayName": "ブレイブストーリー",
+      "hidden": 0,
+      "description": "歴史の真実のすべてを探求した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/ecf34a98f6abdc79d8c592f045b84ef09cdff9e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "1001",
+      "defaultvalue": 0,
+      "displayName": "真実を探求する旅へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/9bbe13c958f4df13a900024c55b580c1bd1ec419.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "94.3"
+    },
+    {
+      "name": "1002",
+      "defaultvalue": 0,
+      "displayName": "持たざる者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/218539abccf2e4ae20b0c1036fb50fea0dfb32f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "57.4"
+    },
+    {
+      "name": "1003",
+      "defaultvalue": 0,
+      "displayName": "利用する者される者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/3ecce7dbfa5b757f70707fefad73bd1a28afa740.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "1004",
+      "defaultvalue": 0,
+      "displayName": "偽らざる者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/181185ad762b7ea3ffc8b49ec8dd1e9cea76a129.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "1005",
+      "defaultvalue": 0,
+      "displayName": "愛にすべてを",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/e0ff9e20e6f0c3b70cb8ccc70faafc0f218ccb83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "1006",
+      "defaultvalue": 0,
+      "displayName": "心強い仲間たち",
+      "hidden": 0,
+      "description": "パーティメンバーのうち５人以上がレベル３０になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/9bbb1a376e0e3fed7d58b18e1d4c13bdfb1c2482.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "1007",
+      "defaultvalue": 0,
+      "displayName": "歴戦の勇士たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/2a324a5dad097387afd8c12d173668d44005c7e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "1008",
+      "defaultvalue": 0,
+      "displayName": "熟練の戦士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/c4ca8b044edef4ccc1e4226ebc665f3b61384f52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "1009",
+      "defaultvalue": 0,
+      "displayName": "酒場の御用聞き",
+      "hidden": 0,
+      "description": "酒場で「儲け話」を引き受けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/380191f58acc73fce4957b5b1bb8758a4d164cb7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "52.8"
+    },
+    {
+      "name": "1010",
+      "defaultvalue": 0,
+      "displayName": "世のすべての財宝を",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/f183616c7bf781e4ec485772165ced9b7d58be88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "1011",
+      "defaultvalue": 0,
+      "displayName": "遥かなる秘境を探して",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/c775186ec094bb3bb521f82818f39151e98ba92c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "1012",
+      "defaultvalue": 0,
+      "displayName": "畏国の何でも屋",
+      "hidden": 0,
+      "description": "すべての「儲け話」を大成功した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/e8fe42d0ac621e3b34a7b16c002870024779f698.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "1013",
+      "defaultvalue": 0,
+      "displayName": "これからよろしく",
+      "hidden": 0,
+      "description": "「戦士斡旋所」でパーティメンバーを雇った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/9d7361eec05c0ecf3985513704a4ebef8ffcf1a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "51.0"
+    },
+    {
+      "name": "1014",
+      "defaultvalue": 0,
+      "displayName": "毛皮骨肉店へようこそ",
+      "hidden": 0,
+      "description": "「毛皮骨肉店」を利用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/5d5d97dc4250955691990c3214d2c1947c70aedc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "1015",
+      "defaultvalue": 0,
+      "displayName": "特別な逸品",
+      "hidden": 0,
+      "description": "「毛皮骨肉店」でショップでは販売されないアイテムを加工した（１０種類）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/c056bb9db7de76f2b86670d264042349a74bd986.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "1016",
+      "defaultvalue": 0,
+      "displayName": "新たな道",
+      "hidden": 0,
+      "description": "パーティメンバーの誰かが「ジョブチェンジ」をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/503adf6c883da8837394824558c4fb3c6bed06f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "80.0"
+    },
+    {
+      "name": "1017",
+      "defaultvalue": 0,
+      "displayName": "まずは習得から",
+      "hidden": 0,
+      "description": "パーティメンバーの誰かが「アビリティ」を覚えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/5bf438cf396ac60807f2a2576dc89209586d0b18.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "80.9"
+    },
+    {
+      "name": "1018",
+      "defaultvalue": 0,
+      "displayName": "実戦あるのみ",
+      "hidden": 0,
+      "description": "パーティメンバーの誰かが戦闘中に「アクションアビリティ」を使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/9b97f3328167d98ff335955f6ebc513472b6ad56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "91.7"
+    },
+    {
+      "name": "1019",
+      "defaultvalue": 0,
+      "displayName": "ジョブマスター",
+      "hidden": 0,
+      "description": "パーティメンバーの誰かひとりが、いずれかのジョブの全アビリティをマスターした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/26c73d232636922be14bff34ddee8ce897071e46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "46.0"
+    },
+    {
+      "name": "1020",
+      "defaultvalue": 0,
+      "displayName": "皆伝ジョブマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/eb898ac5571ff6842b71312f6827db2251456ebe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "1021",
+      "defaultvalue": 0,
+      "displayName": "反撃開始",
+      "hidden": 0,
+      "description": "「反撃タックル」で敵をノックバックさせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/178dd83c86597ced498fc874f1c4355b37f0ebdd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "48.8"
+    },
+    {
+      "name": "1022",
+      "defaultvalue": 0,
+      "displayName": "救急救命",
+      "hidden": 0,
+      "description": "「アイテム投げ」で味方のＨＰを回復、または状態異常を解除した（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/2069a64f903bcd4492201a2bb20616a453eb1a1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "60.5"
+    },
+    {
+      "name": "1023",
+      "defaultvalue": 0,
+      "displayName": "士気まで砕け",
+      "hidden": 0,
+      "description": "「戦技」で敵の装備を破壊した（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/f3580cfb3eebd170b375df7d2a5d8a6e2ee61451.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "1024",
+      "defaultvalue": 0,
+      "displayName": "狙いは外さない",
+      "hidden": 0,
+      "description": "「チャージ」で敵にダメージを与えた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/1d97bb5265e0a0e7de8b5dceb6253c43a9ce74cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "50.8"
+    },
+    {
+      "name": "1025",
+      "defaultvalue": 0,
+      "displayName": "大地を割る拳",
+      "hidden": 0,
+      "description": "「地烈斬」で同時に２体以上の敵にダメージを与えた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/e6a94dd7dee9ce87c088a917fc7f0815bc0140c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "1026",
+      "defaultvalue": 0,
+      "displayName": "不浄なる魂よ",
+      "hidden": 0,
+      "description": "白魔法の「ホーリー」で敵にトドメを刺した（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/1b22cab260f4267ce16dcf8671c0532cf3264ab3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "1027",
+      "defaultvalue": 0,
+      "displayName": "我が術中",
+      "hidden": 0,
+      "description": "「黒魔法」でパネルを対象にして敵にダメージを与えた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/6c6e8834a377df2fddda91bbf48a7041fc3df6f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "62.1"
+    },
+    {
+      "name": "1028",
+      "defaultvalue": 0,
+      "displayName": "そこから来た者",
+      "hidden": 0,
+      "description": "「テレポ」を成功させた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/9926f2a30dcd6bb7be3129e667f2bde98cf0c13a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "1029",
+      "defaultvalue": 0,
+      "displayName": "幻の獣",
+      "hidden": 0,
+      "description": "「召喚魔法」で召喚獣を出現させた（５種類）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/6aa7b0409ef3844de08ee0e385cfca42dab4ae3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "1030",
+      "defaultvalue": 0,
+      "displayName": "密猟の心得",
+      "hidden": 0,
+      "description": "「密猟」を成功させた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/320973c8e1894b847d85d2fd15d62d6458044075.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "1031",
+      "defaultvalue": 0,
+      "displayName": "君が欲しい",
+      "hidden": 0,
+      "description": "「勧誘」を成功させた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/94ed856a263e9d0f530dd44858e8c7bf98ef237d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "1032",
+      "defaultvalue": 0,
+      "displayName": "陽あれば陰あり",
+      "hidden": 0,
+      "description": "「陰陽術」で敵に状態異常を付与した（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/f49f39aaf56de8f73cf5745d2d0ad0690f64daad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "1033",
+      "defaultvalue": 0,
+      "displayName": "地を見て足を見ず",
+      "hidden": 0,
+      "description": "「風水術」で敵にダメージを与えた（５種類）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/9fcd00f39390364870cb29751478166e2bae9150.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "1034",
+      "defaultvalue": 0,
+      "displayName": "恐るべき跳躍力",
+      "hidden": 0,
+      "description": "「ジャンプ」で敵にダメージを与えた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d06d8a43a5420ccd3d1ec2f47b01bf061da189eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "1035",
+      "defaultvalue": 0,
+      "displayName": "刀魂投影",
+      "hidden": 0,
+      "description": "「引き出す」で刀の刀魂を解放して効果を得た（５種類）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/382287101fffd0eb2f9d1ae8c76cfea02c216eca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "1036",
+      "defaultvalue": 0,
+      "displayName": "武器は投げられた",
+      "hidden": 0,
+      "description": "「投げる」で敵にダメージを与えた（累計５回）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/5a05086fab0073fa0dd287ad3ebb2fc3263e9b39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "1037",
+      "defaultvalue": 0,
+      "displayName": "計算どおり",
+      "hidden": 0,
+      "description": "「算術」で味方にダメージを与えずに同時に３体以上の敵にダメージを与えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/ecc9abde0fcec88e2a9b55f251052e62842b95f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "1038",
+      "defaultvalue": 0,
+      "displayName": "高らかに響け",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/1734ee480db87644a89ee0284e2d197e97709b73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "1039",
+      "defaultvalue": 0,
+      "displayName": "踊る魑魅魍魎",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/c307a288bb5059f02879d09161d71dff2852a652.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "1040",
+      "defaultvalue": 0,
+      "displayName": "模倣の才覚",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/6aa49be34bd2033382aa6d2ab732f25c381e3439.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "1041",
+      "defaultvalue": 0,
+      "displayName": "お宝発見",
+      "hidden": 0,
+      "description": "「埋もれたアイテム」を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/44bfe95c2ccb73fe9befcbf863e8cad2751e69c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "68.6"
+    },
+    {
+      "name": "1042",
+      "defaultvalue": 0,
+      "displayName": "受け継がれる力",
+      "hidden": 0,
+      "description": "「クリスタル」からアビリティを継承した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d9c300a7b239f9ce594c957abca03e766e6ee995.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "1043",
+      "defaultvalue": 0,
+      "displayName": "チョコボと共に",
+      "hidden": 0,
+      "description": "チョコボに騎乗した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/3a560419083edcfa44a7c6f1b3b72b38c82b1e8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "1044",
+      "defaultvalue": 0,
+      "displayName": "はじめまして",
+      "hidden": 0,
+      "description": "「モンスターのタマゴ」を孵した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/2eb9cd3758781c4ca4ad61bcbf28053fe44aba36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "52.2"
+    },
+    {
+      "name": "1045",
+      "defaultvalue": 0,
+      "displayName": "歴史家見習い",
+      "hidden": 0,
+      "description": "ブレイブストーリーの世界から「人物」を見た（５人）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/222f2b10eff441abcedbe83879689bbba39a2c32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "44.1"
+    },
+    {
+      "name": "1046",
+      "defaultvalue": 0,
+      "displayName": "ゲルモニーク聖典",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/b81697b07cea59a3d8326ebe693e8ee23432faf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "1047",
+      "defaultvalue": 0,
+      "displayName": "とある出来事",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/7b7ded82b1ff40c824897a3a847e53876e50012d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "1048",
+      "defaultvalue": 0,
+      "displayName": "ゴーグの遺産",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/c5500398dcd46ea0fb3398e7bf98f1f70c022d0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "1049",
+      "defaultvalue": 0,
+      "displayName": "深淵の覇者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/2684d63116bb7e938adc605a6ccd195fbe9c666a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1004640/d3de3186c175312bed609a34c970ab68c276169e.jpg",
+      "percent": "7.0"
+    }
+  ]
+}

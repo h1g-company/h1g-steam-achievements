@@ -1,0 +1,212 @@
+{
+  "appid": 2278630,
+  "wiki": "haishin2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "hs2_acv_0",
+      "defaultvalue": 0,
+      "displayName": "ようこそハッピーウェイへ",
+      "hidden": 0,
+      "description": "初めて着ぐるみに襲われた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/b34c4f98c9cde5ce5de1bff223b9ac20dc7722ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/525613d10588aa4cbe76c63d27819ff28a2273d2.jpg",
+      "percent": "91.2"
+    },
+    {
+      "name": "hs2_acv_1",
+      "defaultvalue": 0,
+      "displayName": "抜け出した拘束",
+      "hidden": 0,
+      "description": "試着室から脱出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/39b19045f1037cd80a94b006f71c36dec01aa666.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/1bc7ef7dcaaedfa7150bd30838d2a9758e311471.jpg",
+      "percent": "93.1"
+    },
+    {
+      "name": "hs2_acv_2",
+      "defaultvalue": 0,
+      "displayName": "ヘアスタイル",
+      "hidden": 0,
+      "description": "ドールの髪の毛から藍那を助けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/4e192fe71663745098992c16c35dc909fecc7a5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/8adaa167b5f163e58165e2f524ea32ace9823c79.jpg",
+      "percent": "56.3"
+    },
+    {
+      "name": "hs2_acv_3",
+      "defaultvalue": 0,
+      "displayName": "不審者撃退",
+      "hidden": 0,
+      "description": "迫ってくるマスコットから雅を助けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/1b6ba21f164c00f3a51b3d2f54ecad73793544c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/941449bacadbf12ff3df6279679871766b3f8710.jpg",
+      "percent": "54.8"
+    },
+    {
+      "name": "hs2_acv_4",
+      "defaultvalue": 0,
+      "displayName": "アート",
+      "hidden": 0,
+      "description": "入口の絵画を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/6391b728339d2a4c56776a65ce3f4bd435d0a367.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/e7aa0576a8fffa5fcc2e466697f541bbd50656fa.jpg",
+      "percent": "67.8"
+    },
+    {
+      "name": "hs2_acv_5",
+      "defaultvalue": 0,
+      "displayName": "厳重ロック",
+      "hidden": 0,
+      "description": "シャッタースイッチの蓋を開けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/2093cb39c73298103c6cad25b332083869424442.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/b2879e1ed08aa626b44ad38517c9487b6330d7a3.jpg",
+      "percent": "53.5"
+    },
+    {
+      "name": "hs2_acv_6",
+      "defaultvalue": 0,
+      "displayName": "希望崩れ",
+      "hidden": 0,
+      "description": "シャッタースイッチでシャッターを開けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/a00e52f30a39452847e6b637fa212087b7db3425.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/a10258354167f82d9c7448c4153f279ee4cbe3da.jpg",
+      "percent": "51.2"
+    },
+    {
+      "name": "hs2_acv_7",
+      "defaultvalue": 0,
+      "displayName": "スプラッター",
+      "hidden": 0,
+      "description": "ビデオテープに収録されている映像を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/154bf91b40516c45669fb7f40d5562c538813b1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/8785d1fd1c1a7ac0ca30cb3b116ba7acddb3427c.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "hs2_acv_8",
+      "defaultvalue": 0,
+      "displayName": "水も滴るいい女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/d66e065a3e0bef3e012c928153df7d32747ea8f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/9bae6e2e0b26d97e9f794b1c707fa855e5699e43.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "hs2_acv_9",
+      "defaultvalue": 0,
+      "displayName": "恐怖からの脱出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/fd0ed2c34dc7daf64ecfd742341f2d9d925c195e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/fa38d163e0bf99719432ca1c748111990c9b92a7.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "hs2_acv_10",
+      "defaultvalue": 0,
+      "displayName": "じゃんけん大好き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/12b53e4ec83d9eadec4a5ad35786b471043766f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/d503cd574f20a54f6280806c8431d64526fb5cb2.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "hs2_acv_11",
+      "defaultvalue": 0,
+      "displayName": "勇者の手記",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/f434e854f01cd5e136df1c351f2dce0f771a8665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/1e792dac39c5b95e8975c343b869d01c148366d7.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "hs2_acv_12",
+      "defaultvalue": 0,
+      "displayName": "脱出へ",
+      "hidden": 0,
+      "description": "3人が合流した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/e758f2f6259882613d8ca85bea30f8e607a22806.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/eae5f66272c16e33360dc8e6611d40dfcef213c8.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "hs2_acv_13",
+      "defaultvalue": 0,
+      "displayName": "勇者たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/4215d4c54c1b13a14c566fb15ad7e186282aace1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/4b4eaa752e43188a5b5bb8420b21592c781bc67e.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "hs2_acv_14",
+      "defaultvalue": 0,
+      "displayName": "恋人もどき",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/d5b67986774bdac7dda054db447dc1c1e80fbe53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/9aa0043e12d9bbb4f90d03e765f592757049916d.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "hs2_acv_15",
+      "defaultvalue": 0,
+      "displayName": "乗客",
+      "hidden": 0,
+      "description": "ED1を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/56643a7543f5e9818bdbaed0787b1b769eaa1db7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/f0141956105ba1c451f1224bc260050a7a658d2c.jpg",
+      "percent": "37.7"
+    },
+    {
+      "name": "hs2_acv_16",
+      "defaultvalue": 0,
+      "displayName": "人気配信者",
+      "hidden": 0,
+      "description": "ED2を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/7fd3cb7fb20688918dc1d367e038902fbe92b6f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/db5e677ca24c2f0b9e9827843b65996a47eca4d4.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "hs2_acv_17",
+      "defaultvalue": 0,
+      "displayName": "大切な親友",
+      "hidden": 0,
+      "description": "ED3を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/8dc1be70c36cc27e2ca721267ae0ec12f6c75f16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/eaea377518fd72cb7bb82da30dcfcdabf5f40094.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "hs2_acv_18",
+      "defaultvalue": 0,
+      "displayName": "眼",
+      "hidden": 0,
+      "description": "ED4を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/9506282b8e8620a8e8075c19019bd7f6371aa910.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/00d676e2c6d4c48e3459f2a5793a1ad327baefef.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "hs2_acv_19",
+      "defaultvalue": 0,
+      "displayName": "堵替塚ハッピーウェイ",
+      "hidden": 0,
+      "description": "ED5を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/978ddb769026009194b4cdfdc25022149d19c736.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/014d46bbf8706d62994c41413256cb624c61c0bd.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "hs2_acv_20",
+      "defaultvalue": 0,
+      "displayName": "夜明け",
+      "hidden": 0,
+      "description": "ED6を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/e4b52058173d3410623137934835f4deca7122cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2278630/2eb20250b8e0d217405e8fcf0e531ae697c4cb3e.jpg",
+      "percent": "37.4"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "appid": 2004680,
+  "wiki": "voidlingbound",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "HatchEggs",
+      "defaultvalue": 0,
+      "displayName": "まとめ買いがお得",
+      "hidden": 0,
+      "description": "卵12個を孵化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/6c3fbb7c4f7334b957cca1f5831a22a430f6f3e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/5a459ee68c093cc8d3778c54b33485ad6ba46a0e.jpg",
+      "percent": "79.5"
+    },
+    {
+      "name": "KwipeckDiscovered",
+      "defaultvalue": 0,
+      "displayName": "類は友を呼ぶ",
+      "hidden": 0,
+      "description": "初めてのキウィペックを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/4becf268aba7f416bf71ab2f886f9c4c90cca3e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/8e545e3a895aa2295c786722e0d42c6c134e948d.jpg",
+      "percent": "98.9"
+    },
+    {
+      "name": "GillickDiscovered",
+      "defaultvalue": 0,
+      "displayName": "ラングラーの親友",
+      "hidden": 0,
+      "description": "初めてのギリックを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/bb70b03c76437c7d93b2307bf3b3074491a4325e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/eb6a1ede5d9086f148bff5ba0f60a904eaa6fb68.jpg",
+      "percent": "92.7"
+    },
+    {
+      "name": "KerapinDiscovered",
+      "defaultvalue": 0,
+      "displayName": "半殻のボイドリング",
+      "hidden": 0,
+      "description": "初めてのケルピンを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/620ce00953afd87aaca0a490b4df11c9c6eee570.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/b308bc83750a40e8879e6cca9eb4a0a37801c3a4.jpg",
+      "percent": "87.8"
+    },
+    {
+      "name": "GwigoonDiscovered",
+      "defaultvalue": 0,
+      "displayName": "ミニオン部隊",
+      "hidden": 0,
+      "description": "初めてのグウィグーンを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/75430c55aa326e31492272ac01dc763c934a6840.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/628a511796167ce7c2bbe6ceded3941f59263a54.jpg",
+      "percent": "78.1"
+    },
+    {
+      "name": "NimiodDiscovered",
+      "defaultvalue": 0,
+      "displayName": "ハイフライヤー",
+      "hidden": 0,
+      "description": "初めてのニミオドを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/058e91ed108847656d5787cd4855dc534fa6b5cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/ccc119cff2da24847a74336ca21cfb31106d9188.jpg",
+      "percent": "64.8"
+    },
+    {
+      "name": "MorfangDiscovered",
+      "defaultvalue": 0,
+      "displayName": "リージョンメイクライ",
+      "hidden": 0,
+      "description": "初めてのモルファングを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/670726875c38dee40e138ac9f19435a1d26577d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/3e327c612f11a819bebe5efc74922efb45816213.jpg",
+      "percent": "39.9"
+    },
+    {
+      "name": "Ur-SekDiscovered",
+      "defaultvalue": 0,
+      "displayName": "最強のコンビ",
+      "hidden": 0,
+      "description": "初めてのウル・セックを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/4f3651d9944494dc3ce46ef86a9da8cf8eb99eb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/1cfd680833ddb572e7cb3fb9a1b314fabfe044c1.jpg",
+      "percent": "57.7"
+    },
+    {
+      "name": "AnamiDiscovered",
+      "defaultvalue": 0,
+      "displayName": "スウィフト・バンディット",
+      "hidden": 0,
+      "description": "初めてのアナミを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/4599c7fa439b807936096c6cbd2807acb630aa7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/c9403493d9658c03431dcc8c6170df00aa257019.jpg",
+      "percent": "58.0"
+    },
+    {
+      "name": "PackuranDiscovered",
+      "defaultvalue": 0,
+      "displayName": "頭がおかしい",
+      "hidden": 0,
+      "description": "初めてのパックランを見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/f7e9846c561cf07306e481b22f120fb43b4a8916.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/99f25714846397bf20ecd9f22bdd24b6a91f5446.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "VoidlingReleased01",
+      "defaultvalue": 0,
+      "displayName": "ワイルドライフの世話係",
+      "hidden": 0,
+      "description": "ボイドリングを10個解放 ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/77172290061ee83c9e171d4581bed00d1007e5fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/93ced4906601b6e6ddfb6fce32b1413858a3391c.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "VoidlingReleased02",
+      "defaultvalue": 0,
+      "displayName": "生態系のプロテクター",
+      "hidden": 0,
+      "description": "ボイドリングを100個解放",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/617f49361b3d0b726ec237c6e123609a55ce16b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/1bf0dc9b7bc3a28e25598727a1c688f57e7f3075.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "VoidlingReleased03",
+      "defaultvalue": 0,
+      "displayName": "バイオスフィアの救世主",
+      "hidden": 0,
+      "description": "ボイドリングを250個解放",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/07f96d678a4ea5541db11dc6f2b1524b276016ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/75a91c443e6fe33813957d696c63e991b1a187c5.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "MissionStar01",
+      "defaultvalue": 0,
+      "displayName": "イニシエーション",
+      "hidden": 0,
+      "description": "最初のミッションを完了しました",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/a8893a91960a338779927d4eb5233ab7dff5831a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/ac210568ba1beac8002e1406cf70ce5a66dfe7f1.jpg",
+      "percent": "97.9"
+    },
+    {
+      "name": "VoidlingEvolved01",
+      "defaultvalue": 0,
+      "displayName": "そう、科学だ！",
+      "hidden": 0,
+      "description": "ボイドリングを10回進化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/2f8d79eefdff3d0ed9ee0baa0b0beba7231ffec7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/ce07fb5c6305ee64ec783fc3934666bab7df0e10.jpg",
+      "percent": "72.4"
+    },
+    {
+      "name": "VoidlingEvolved02",
+      "defaultvalue": 0,
+      "displayName": "まだ最終形態ですらない",
+      "hidden": 0,
+      "description": "ボイドリングを50回進化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/5b0712c89b259afa7c91af51873ee680b2a381c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/903ad376dafc7645076289770d4547ea051a60c6.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "VoidlingEvolved03",
+      "defaultvalue": 0,
+      "displayName": "理論を超えて",
+      "hidden": 0,
+      "description": "ボイドリングを150回進化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/15001a34c76622cc33599dc88fdfa4540680bba0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/eede28a6b3f6ee5189bcd1692e363ca346b61240.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "VoidlingEvolved04",
+      "defaultvalue": 0,
+      "displayName": "ジェンライフ、道を見出す",
+      "hidden": 0,
+      "description": "ボイドリングを300回進化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/607c09c03e02eec23591559ecc048b741e48eb32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/96bddcc6092760112cbf95e883e5c735b94b05b0.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "AbyssDepth1",
+      "defaultvalue": 0,
+      "displayName": "表面をなぞるだけ",
+      "hidden": 0,
+      "description": "アビスレベル10に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/c8ff2d903e63a019858cc4f78b6e2c90dd8a2496.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/c1405b086ad7aa61df2d61d783d4fbfe8dfcb311.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "AbyssDepth2",
+      "defaultvalue": 0,
+      "displayName": "下の方",
+      "hidden": 0,
+      "description": "アビスレベル20に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/9edd4617a11858bc529c9264d129d6ce229047b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/5a070c466b6a9f3a82abd6aaa1a8baea713cb230.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "AbyssDepth3",
+      "defaultvalue": 0,
+      "displayName": "闇へと",
+      "hidden": 0,
+      "description": "アビスレベル30に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/e9e5711ba70c3b1206dacd49cbd162cdbd0b04f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/5ce08e652196982b496cc78d559d9bd188eb317f.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "AbyssDepth4",
+      "defaultvalue": 0,
+      "displayName": "ローリング・イン・ザ・ディープ",
+      "hidden": 0,
+      "description": "アビスレベル40に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/5aa5309d917b50e0c4c0775b3eddab099fc58d1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/d1a4b9b56b1fca2e9792750291922171ad53e5d6.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "AbyssDepth5",
+      "defaultvalue": 0,
+      "displayName": "破砕深さ",
+      "hidden": 0,
+      "description": "アビスレベル50に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/b6a567646fef286a1e427ea0ab1d3ebc5373a4b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/d6ae6881c74efc895b714c2208d243fa28f3585c.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "UpgradesAcquired01",
+      "defaultvalue": 0,
+      "displayName": "強化！",
+      "hidden": 0,
+      "description": "アップグレードを10個入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/5786cbc2d3b94045efee544abc5337a2ae45051b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/ec1a3b0ffaa0b84dfa2dbc0452d831c3dcf8148c.jpg",
+      "percent": "93.3"
+    },
+    {
+      "name": "UpgradesAcquired02",
+      "defaultvalue": 0,
+      "displayName": "より良く、より速く、より強く",
+      "hidden": 0,
+      "description": "アップグレードを100個入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/471ebe4d4cb27758a58a7e4bbf2fa43f388292ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/db7883ccbe0d728b90e5375839e254fd9c909712.jpg",
+      "percent": "51.4"
+    },
+    {
+      "name": "UpgradesAcquired03",
+      "defaultvalue": 0,
+      "displayName": "最強の存在",
+      "hidden": 0,
+      "description": "アップグレードを250個入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/37b2e8806266d22408890382db863c0a9e6200e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/40bad5c020f0c55e4b954c198367f04b6b08a310.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "MissionStar02",
+      "defaultvalue": 0,
+      "displayName": "スムーズ・オペレーター",
+      "hidden": 0,
+      "description": "ミッションスターを20個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/6096f58b02038014869db51da6ea4a57553694e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/c7661177ec2ab2be54dc803b3fe52063ef377b96.jpg",
+      "percent": "44.1"
+    },
+    {
+      "name": "MissionStar03",
+      "defaultvalue": 0,
+      "displayName": "マスター・ラングラー",
+      "hidden": 0,
+      "description": "ミッションスターを44個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/70e341a8a654c223970fc3cad73b8f362c5a714d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/4633e5bf3d4ce3a3a68910617156d64c0fa106fa.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "VoidlingReleased04",
+      "defaultvalue": 0,
+      "displayName": "自然の守護者",
+      "hidden": 0,
+      "description": "ボイドリングを500個解放",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/7f8f92fcdda8598f8342ce10adc7ed1cc6d7001f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/6ebe91074537174711fa3cce5f16b1b893bb81bc.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "HatchEggs02",
+      "defaultvalue": 0,
+      "displayName": "策を練る",
+      "hidden": 0,
+      "description": "卵100個を孵化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/8bbd9f36c068ea6ccbe64163920e5c88d59883aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/0cb5fe037f99f5df5e5cf461da3f604ed1328f00.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "HatchEggs03",
+      "defaultvalue": 0,
+      "displayName": "えっぐい",
+      "hidden": 0,
+      "description": "卵200個を孵化させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/ad2031b4382a77756b1462467989e1e6b16d0ae4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/ba31fa0e8048c3d97f703373d1ce3c2b5dd3d865.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "VoidlingBred01",
+      "defaultvalue": 0,
+      "displayName": "命の奇跡",
+      "hidden": 0,
+      "description": "ボイドリングを10回交配させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/ddd29d1ef17194cbb33fd6be8116f8e74967cd5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/99bb5ea0a2a054a52559fd69abe79478b75f80a8.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "VoidlingBred02",
+      "defaultvalue": 0,
+      "displayName": "親族",
+      "hidden": 0,
+      "description": "ボイドリングを50回交配させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/b3924eb3856bd6419a6b5050f0b34ed9cd2e8312.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/f1d15fe12e23ecc839c1aed3f2893c23d0928d73.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "VoidlingBred03",
+      "defaultvalue": 0,
+      "displayName": "繁殖ブーム",
+      "hidden": 0,
+      "description": "ボイドリングを100回交配させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/f857fdbd5b64c4d954f5671ef996d0f93cb40efa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/87042edee034e8b463a9945a0f56ac6557e4c3af.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "QuakiesFound",
+      "defaultvalue": 0,
+      "displayName": "ダックハント",
+      "hidden": 0,
+      "description": "26体のクワッキィをすべて見つけよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/09c713f216effc14f1c9ce36403c5957e568f512.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2004680/b6718ae6d8852cc6c3b94b4ed0bc026e313017ec.jpg",
+      "percent": "2.0"
+    }
+  ]
+}

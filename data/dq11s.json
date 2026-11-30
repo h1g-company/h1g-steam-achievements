@@ -1,0 +1,578 @@
+{
+  "appid": 1295510,
+  "wiki": "dq11s",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_TROPHY_00",
+      "defaultvalue": 0,
+      "displayName": "伝説となりし者",
+      "hidden": 0,
+      "description": "すべての実績を　獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/1df543f7e624cf698b0fd769f9e0da5c3d15b090.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d65693474bbe9e7ceae41aad75cfc122a10c57bc.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACH_TROPHY_01",
+      "defaultvalue": 0,
+      "displayName": "神の岩にて",
+      "hidden": 0,
+      "description": "神の岩で　成人の儀式を終えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d7aef42330c6a30bf01c63cfc36c1bca407fe703.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d65693474bbe9e7ceae41aad75cfc122a10c57bc.jpg",
+      "percent": "91.8"
+    },
+    {
+      "name": "ACH_TROPHY_02",
+      "defaultvalue": 0,
+      "displayName": "冒険の始まり",
+      "hidden": 0,
+      "description": "新たなる　勇者の冒険が始まった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d7aef42330c6a30bf01c63cfc36c1bca407fe703.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d65693474bbe9e7ceae41aad75cfc122a10c57bc.jpg",
+      "percent": "81.0"
+    },
+    {
+      "name": "ACH_TROPHY_03",
+      "defaultvalue": 0,
+      "displayName": "危機一髪！",
+      "hidden": 0,
+      "description": "とんでもない危機に　直面した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d7aef42330c6a30bf01c63cfc36c1bca407fe703.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d65693474bbe9e7ceae41aad75cfc122a10c57bc.jpg",
+      "percent": "79.7"
+    },
+    {
+      "name": "ACH_TROPHY_04",
+      "defaultvalue": 0,
+      "displayName": "勇者の力",
+      "hidden": 0,
+      "description": "勇者の力を　まのあたりにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d7aef42330c6a30bf01c63cfc36c1bca407fe703.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d65693474bbe9e7ceae41aad75cfc122a10c57bc.jpg",
+      "percent": "74.3"
+    },
+    {
+      "name": "ACH_TROPHY_05",
+      "defaultvalue": 0,
+      "displayName": "荒野に立つ",
+      "hidden": 0,
+      "description": "見知らぬ土地での　冒険が始まった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "71.6"
+    },
+    {
+      "name": "ACH_TROPHY_06",
+      "defaultvalue": 0,
+      "displayName": "導かれし者たち",
+      "hidden": 0,
+      "description": "心強い仲間たちに　出会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "69.5"
+    },
+    {
+      "name": "ACH_TROPHY_07",
+      "defaultvalue": 0,
+      "displayName": "ナイスラン！",
+      "hidden": 0,
+      "description": "見事な走りを見せ　大役を果たした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "65.7"
+    },
+    {
+      "name": "ACH_TROPHY_08",
+      "defaultvalue": 0,
+      "displayName": "新天地へ",
+      "hidden": 0,
+      "description": "新天地を目指し　旅に出た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "60.6"
+    },
+    {
+      "name": "ACH_TROPHY_09",
+      "defaultvalue": 0,
+      "displayName": "グロッタの英雄",
+      "hidden": 0,
+      "description": "グロッタの町で　英雄となった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "57.3"
+    },
+    {
+      "name": "ACH_TROPHY_10",
+      "defaultvalue": 0,
+      "displayName": "広い世界へ",
+      "hidden": 0,
+      "description": "新たな世界へと　一歩　踏みだした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "55.4"
+    },
+    {
+      "name": "ACH_TROPHY_11",
+      "defaultvalue": 0,
+      "displayName": "プチャラオの救世主",
+      "hidden": 0,
+      "description": "プチャラオ村の　救世主となった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "51.0"
+    },
+    {
+      "name": "ACH_TROPHY_12",
+      "defaultvalue": 0,
+      "displayName": "恋の架け橋",
+      "hidden": 0,
+      "description": "恋の架け橋を　最後まで　つとめた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "ACH_TROPHY_13",
+      "defaultvalue": 0,
+      "displayName": "クレイモランの救済者",
+      "hidden": 0,
+      "description": "クレイモラン王国の　救済者となった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "ACH_TROPHY_14",
+      "defaultvalue": 0,
+      "displayName": "命の大樹にて",
+      "hidden": 0,
+      "description": "命の大樹で　真実を知った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "48.5"
+    },
+    {
+      "name": "ACH_TROPHY_15",
+      "defaultvalue": 0,
+      "displayName": "希望の炎",
+      "hidden": 0,
+      "description": "勇者の仲間たちが　希望を胸に立ち上がった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "ACH_TROPHY_16",
+      "defaultvalue": 0,
+      "displayName": "悲しみを胸に",
+      "hidden": 0,
+      "description": "悲しみを胸に　旅に出た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "ACH_TROPHY_17",
+      "defaultvalue": 0,
+      "displayName": "勝利の旗",
+      "hidden": 0,
+      "description": "光を取り戻す戦いに　勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "ACH_TROPHY_18",
+      "defaultvalue": 0,
+      "displayName": "奥義体得",
+      "hidden": 0,
+      "description": "厳しい修行を終え　奥義を得た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "45.8"
+    },
+    {
+      "name": "ACH_TROPHY_19",
+      "defaultvalue": 0,
+      "displayName": "ナカマと共に",
+      "hidden": 0,
+      "description": "心強いナカマたちに　出会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "45.5"
+    },
+    {
+      "name": "ACH_TROPHY_20",
+      "defaultvalue": 0,
+      "displayName": "海の守り手",
+      "hidden": 0,
+      "description": "海の平和を　取り戻した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "43.3"
+    },
+    {
+      "name": "ACH_TROPHY_21",
+      "defaultvalue": 0,
+      "displayName": "悪夢の終わり",
+      "hidden": 0,
+      "description": "終わることのない悪夢に　終止符を打った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "ACH_TROPHY_22",
+      "defaultvalue": 0,
+      "displayName": "目覚めし者",
+      "hidden": 0,
+      "description": "新たな力に　目覚めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "ACH_TROPHY_23",
+      "defaultvalue": 0,
+      "displayName": "贖罪の果てに",
+      "hidden": 0,
+      "description": "長きにわたる　贖罪を果たした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "ACH_TROPHY_24",
+      "defaultvalue": 0,
+      "displayName": "よみがえりし伝説",
+      "hidden": 0,
+      "description": "いにしえの伝説を　よみがえらせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "ACH_TROPHY_25",
+      "defaultvalue": 0,
+      "displayName": "ホムラの救い主",
+      "hidden": 0,
+      "description": "ホムラの里の　救い主となった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "41.2"
+    },
+    {
+      "name": "ACH_TROPHY_26",
+      "defaultvalue": 0,
+      "displayName": "逆転劇",
+      "hidden": 0,
+      "description": "おおいなる希望を　手にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "40.7"
+    },
+    {
+      "name": "ACH_TROPHY_27",
+      "defaultvalue": 0,
+      "displayName": "集う仲間たち",
+      "hidden": 0,
+      "description": "仲間たちとの　再会を果たした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "38.6"
+    },
+    {
+      "name": "ACH_TROPHY_28",
+      "defaultvalue": 0,
+      "displayName": "おおいなる決断",
+      "hidden": 0,
+      "description": "長き旅路の果てに　おおいなる決断をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/d7aef42330c6a30bf01c63cfc36c1bca407fe703.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "ACH_TROPHY_29",
+      "defaultvalue": 0,
+      "displayName": "宿命の対決",
+      "hidden": 0,
+      "description": "自らの運命に　ついに決着をつけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "ACH_TROPHY_30",
+      "defaultvalue": 0,
+      "displayName": "決戦の時",
+      "hidden": 0,
+      "description": "最後の決戦に挑む　準備が　ととのった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/6988737d247f729db6db417ac089100c69de87d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "ACH_TROPHY_31",
+      "defaultvalue": 0,
+      "displayName": "過ぎ去りし時を求めて",
+      "hidden": 0,
+      "description": "ロトゼタシアの　すべての謎を解き明かした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/50461a8c6eaa5d6b8e96c5f3ccc767a92c606180.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "24.1"
+    },
+    {
+      "name": "ACH_TROPHY_32",
+      "defaultvalue": 0,
+      "displayName": "魔物ハンター",
+      "hidden": 0,
+      "description": "モンスターを１０００匹　討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/b4dfc8f5984b90caa6fbe18d6e6a02dfd25f68f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "ACH_TROPHY_33",
+      "defaultvalue": 0,
+      "displayName": "モンスター乗り物マニア",
+      "hidden": 0,
+      "description": "６種類以上のモンスター乗り物に　乗った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/fe9b484f814484615f34a8c64e3b3c25637abfb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "ACH_TROPHY_34",
+      "defaultvalue": 0,
+      "displayName": "れんけいマスター",
+      "hidden": 0,
+      "description": "れんけいを２５回以上　使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/7176eeb36b30a8ef575da4cfc87edad466f73dd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "ACH_TROPHY_35",
+      "defaultvalue": 0,
+      "displayName": "アイテムマニア",
+      "hidden": 0,
+      "description": "アイテムを５００種類以上　入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/8f688016d0445f31975877e596e883a800ed1164.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "ACH_TROPHY_36",
+      "defaultvalue": 0,
+      "displayName": "おしゃれマスター",
+      "hidden": 0,
+      "description": "すべてのおしゃれ装備を　集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/5af084b580b6a723f568a7fc6adca7409b67e675.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACH_TROPHY_37",
+      "defaultvalue": 0,
+      "displayName": "メダルマニア",
+      "hidden": 0,
+      "description": "メダルスタンプ帳を３ページ　コンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/e4857bb78825c6970c121319936b6bb8e9378153.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "ACH_TROPHY_38",
+      "defaultvalue": 0,
+      "displayName": "クラフトマン",
+      "hidden": 0,
+      "description": "ふしぎな鍛冶で　アイテムを１０個以上　作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/85dfc002b7cd321d38661c43fb84a6136d91a61c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "ACH_TROPHY_39",
+      "defaultvalue": 0,
+      "displayName": "うちなおしマスター",
+      "hidden": 0,
+      "description": "ふしぎな鍛冶で　アイテムを１０個以上　うちなおした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/70a73560a369a12186b0a7f246c4eacfd881be8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "ACH_TROPHY_40",
+      "defaultvalue": 0,
+      "displayName": "大当たりヒッター",
+      "hidden": 0,
+      "description": "ふしぎな鍛冶で　+３の装備品を　作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/2ccc3f96b71c67af16e4017dbe64582eaac15a65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "70.4"
+    },
+    {
+      "name": "ACH_TROPHY_41",
+      "defaultvalue": 0,
+      "displayName": "ふしぎな鍛冶マスター",
+      "hidden": 0,
+      "description": "ふしぎな鍛冶で　最強の剣を　作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/139e430cc9cb98b68e49b543f8cd9d343a58a42d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "ACH_TROPHY_42",
+      "defaultvalue": 0,
+      "displayName": "最強勇者",
+      "hidden": 0,
+      "description": "勇者の道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/db323866f02972af0155a6cf26d132f96b65cd45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "ACH_TROPHY_43",
+      "defaultvalue": 0,
+      "displayName": "最強盗賊",
+      "hidden": 0,
+      "description": "盗賊の道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/26f1952eb7796aef1739faacfbe42600ec7ada87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "ACH_TROPHY_44",
+      "defaultvalue": 0,
+      "displayName": "最強魔法使い",
+      "hidden": 0,
+      "description": "魔法使いの道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/babcfb174693f584cce5c37ba216ad49d08c1e47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "ACH_TROPHY_45",
+      "defaultvalue": 0,
+      "displayName": "最強僧侶",
+      "hidden": 0,
+      "description": "僧侶の道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/715a7e80b3bd917ace09d1c5e8f85f5cfda0fa0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "ACH_TROPHY_46",
+      "defaultvalue": 0,
+      "displayName": "最強旅芸人",
+      "hidden": 0,
+      "description": "旅芸人の道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/8658f9106d9f3adee584fcb8e4dc08042787592f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "ACH_TROPHY_47",
+      "defaultvalue": 0,
+      "displayName": "最強賢者",
+      "hidden": 0,
+      "description": "賢者の道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/a2eb146b0173e8ef5fe406f537e046bde63b3deb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "ACH_TROPHY_48",
+      "defaultvalue": 0,
+      "displayName": "最強武闘家",
+      "hidden": 0,
+      "description": "武闘家の道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/87f5c11b1849dd3fd88ea20f3df89ee8317d875a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "20.9"
+    },
+    {
+      "name": "ACH_TROPHY_49",
+      "defaultvalue": 0,
+      "displayName": "最強パラディン",
+      "hidden": 0,
+      "description": "パラディンの道を　極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/3a6a80751cf17a76554e9a764b59a00fba881e46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "ACH_TROPHY_50",
+      "defaultvalue": 0,
+      "displayName": "カジノマスター",
+      "hidden": 0,
+      "description": "カジノの称号を１０個　獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/7c7250b9fb2610bdc4ce55f60a709f5b1075ca2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "ACH_TROPHY_51",
+      "defaultvalue": 0,
+      "displayName": "ぱふぱふマスター",
+      "hidden": 0,
+      "description": "すべてのぱふぱふを　体験した　この感動に　最大の感謝を",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/77e48a32c498964ea98543346b235f1a01e20cdf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACH_TROPHY_52",
+      "defaultvalue": 0,
+      "displayName": "クエストマスター",
+      "hidden": 0,
+      "description": "クエストを４０個　クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/1ddc4e5c5dea4bc952f848fb7060ec915d4b3876.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "ACH_TROPHY_53",
+      "defaultvalue": 0,
+      "displayName": "大修練場マスター",
+      "hidden": 0,
+      "description": "ドゥルダの大修練場で　厳しい修行を乗り越えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/93206cb73527b4051fb56bea9b134cebb6966feb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACH_TROPHY_54",
+      "defaultvalue": 0,
+      "displayName": "ふたりでおたのしみでしたね",
+      "hidden": 0,
+      "description": "大切な人と　特別な時間を過ごした　……さあ　旅立ちの時！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/588628769f022487195002d9933f8dbf425c7e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "ACH_TROPHY_55",
+      "defaultvalue": 0,
+      "displayName": "冒険の書の守護者",
+      "hidden": 0,
+      "description": "すべての冒険の書の世界を　危機から救った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/ae21f2a70f704bcc33f03d1f290dffb591c71c60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "ACH_TROPHY_56",
+      "defaultvalue": 0,
+      "displayName": "心配性",
+      "hidden": 0,
+      "description": "元気だった……　でも　もっと元気になりたかった……",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/4f66c9c8233735321f8b0b5034e95816226638a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295510/25a9996e9bf2bce3a8d8494c98a311b507b7f214.jpg",
+      "percent": "65.6"
+    }
+  ]
+}

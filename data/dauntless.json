@@ -1,0 +1,438 @@
+{
+  "appid": 331370,
+  "wiki": "dauntless",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Release_BrokenBehemoth",
+      "defaultvalue": 0,
+      "displayName": "ベヒモスブレイカー",
+      "hidden": 0,
+      "description": "部位をすべて破壊した状態のベヒモスを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/abe571392a4baab11f5ccd6fdad99c9864246d65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/abe571392a4baab11f5ccd6fdad99c9864246d65.jpg",
+      "percent": "62.6"
+    },
+    {
+      "name": "Release_Crafter",
+      "defaultvalue": 0,
+      "displayName": "クラフトサービス",
+      "hidden": 0,
+      "description": "初めて頭防具を作成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/ae14e094850dcb2861e6a6a92c1bd71456ee0de1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/ae14e094850dcb2861e6a6a92c1bd71456ee0de1.jpg",
+      "percent": "58.9"
+    },
+    {
+      "name": "Release_DodgeMaster",
+      "defaultvalue": 0,
+      "displayName": "触れることもできない",
+      "hidden": 0,
+      "description": "100回完全回避を達成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/3d6ddd31fc95cc4e449778803b23a7822c04b5f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/3d6ddd31fc95cc4e449778803b23a7822c04b5f2.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "Release_DireSlayer",
+      "defaultvalue": 0,
+      "displayName": "今日は冷えますね",
+      "hidden": 0,
+      "description": "フロストバックパンガーを1体討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/d9a01b335cc7f16f0d40459794b53b946a885e84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/d9a01b335cc7f16f0d40459794b53b946a885e84.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "Release_BossKiller",
+      "defaultvalue": 0,
+      "displayName": "闇と光",
+      "hidden": 0,
+      "description": "シュラウドとレザキリを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/aff07d91a3fcfa72d7cf7029bb9bf5465e9013f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/aff07d91a3fcfa72d7cf7029bb9bf5465e9013f4.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "Release_PlayerLevel",
+      "defaultvalue": 0,
+      "displayName": "シュプリームスレイヤー",
+      "hidden": 0,
+      "description": "マスタリースレイヤーレベル40に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/8dad632c285c38411f57efa6fc034e0175363706.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/8dad632c285c38411f57efa6fc034e0175363706.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "Release_DeckedOut",
+      "defaultvalue": 0,
+      "displayName": "武器の達人",
+      "hidden": 0,
+      "description": "7種の武器でマスタリーレベル10に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/3ef8edb8f966ab51d667f4c4649c40cd151667c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/3ef8edb8f966ab51d667f4c4649c40cd151667c6.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "Release_MasteryBoard",
+      "defaultvalue": 0,
+      "displayName": "達人",
+      "hidden": 0,
+      "description": "いずれかのマスタリーカードをコンプリートする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/208a61e3a3003373a79a68bedb4dbed731bca149.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/208a61e3a3003373a79a68bedb4dbed731bca149.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "Expansion_LightTheWay",
+      "defaultvalue": 0,
+      "displayName": "道を照らせ",
+      "hidden": 0,
+      "description": "スレイヤーの道でマイルストーンVのロックを解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/5566bc2cd7a89bb0d9b601e5314ed3bd8b2085fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/5566bc2cd7a89bb0d9b601e5314ed3bd8b2085fd.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "Expansion_VetSlayer",
+      "defaultvalue": 0,
+      "displayName": "熟練スレイヤー",
+      "hidden": 0,
+      "description": "スレイヤーの道でマイルストーンXのロックを解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/d1bcc4fd8cc49fb8c7096a3aa820538fa7fdbda2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/d1bcc4fd8cc49fb8c7096a3aa820538fa7fdbda2.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "Expansion_MakeMarks",
+      "defaultvalue": 0,
+      "displayName": "功績を残せ",
+      "hidden": 0,
+      "description": "試練で勝利を収める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/eb86c67bdb14ecb0463e3f52b32e57ad74712f27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/eb86c67bdb14ecb0463e3f52b32e57ad74712f27.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "Expansion_PerfectBalance",
+      "defaultvalue": 0,
+      "displayName": "無駄なポイントなし",
+      "hidden": 0,
+      "description": "有効なパークに29ポイントすべてを消費しているロードアウトを組む",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/bd092d1b0cea8b1bb57c494869ae9c69efbf92cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/bd092d1b0cea8b1bb57c494869ae9c69efbf92cc.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "Expansion_FlamingFists",
+      "defaultvalue": 0,
+      "displayName": "怒りの拳",
+      "hidden": 0,
+      "description": "任意のストライカーのロックを解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/0ea978b305aa5f77fcd18d3901350e157827c08d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/0ea978b305aa5f77fcd18d3901350e157827c08d.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "Expansion_StrikersBoom",
+      "defaultvalue": 0,
+      "displayName": "いち、に、ドカーン",
+      "hidden": 0,
+      "description": "テンペストフォームとカルマブレイカーの効果が発動している間にベヒモスにアダマントボルトを当てる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/7a9df97e9d53a591cf25cc6206769c11b1153e4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/7a9df97e9d53a591cf25cc6206769c11b1153e4e.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "Expansion_FencingPractice",
+      "defaultvalue": 0,
+      "displayName": "フェンシング練習",
+      "hidden": 0,
+      "description": "テンペストボーンストームクローを戦槍で討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/752b01a2ccef8df0d4ca56fec0d7842624929ca9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/752b01a2ccef8df0d4ca56fec0d7842624929ca9.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "Expansion_UpAndUp",
+      "defaultvalue": 0,
+      "displayName": "上へ、さらに上へ",
+      "hidden": 0,
+      "description": "エスカレーションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/ce1b76bc04341a757bfa5d4e829a2aeea19ae3cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/ce1b76bc04341a757bfa5d4e829a2aeea19ae3cd.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "Expansion_LegendMaking",
+      "defaultvalue": 0,
+      "displayName": "戦術的な投資",
+      "hidden": 0,
+      "description": "すべてのエスカレーションでの才能ツリーにわたって才能ポイントを100消費する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/3152fc98441d4c6dec79c0034fa434d55910f6bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/3152fc98441d4c6dec79c0034fa434d55910f6bf.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "Expansion_StayDown",
+      "defaultvalue": 0,
+      "displayName": "…そのまま寝てろ！",
+      "hidden": 0,
+      "description": "地属性武器でマルカリオンを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/437c41a024fc624e51541370d7008324e9f4c866.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/437c41a024fc624e51541370d7008324e9f4c866.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "Expansion_ForgedFlame",
+      "defaultvalue": 0,
+      "displayName": "炎で鍛える",
+      "hidden": 0,
+      "description": "トーガドロの部位から防具を1種作成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/4abe0aaa062c09cf1ad739be8d06df208dfb441a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/4abe0aaa062c09cf1ad739be8d06df208dfb441a.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "Expansion_MaxEscalation",
+      "defaultvalue": 0,
+      "displayName": "一日中でも余裕でできる",
+      "hidden": 0,
+      "description": "任意のエスカレーションでレベル25に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/134de1490a2c2c696d3c85367dd54b85b7700989.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/134de1490a2c2c696d3c85367dd54b85b7700989.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "Expansion_ItBurns",
+      "defaultvalue": 0,
+      "displayName": "アツい",
+      "hidden": 0,
+      "description": "フレイムボーンレザキリを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/28efb5c48fa58cfeb125ed112cccaa76bb1a0d2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/28efb5c48fa58cfeb125ed112cccaa76bb1a0d2e.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "Expansion_ThraxSlayer",
+      "defaultvalue": 0,
+      "displayName": "最後に笑う者",
+      "hidden": 0,
+      "description": "トラクスをハンマー、剣、そしてチェインブレードで討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/dacccea678a667449d7890b2df23c39fb0ca4703.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/dacccea678a667449d7890b2df23c39fb0ca4703.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "Expansion_Chronicler",
+      "defaultvalue": 0,
+      "displayName": "記録者",
+      "hidden": 0,
+      "description": "発見物を25種発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/73a97f4aaea3e8a83000f2b4f99ade90865769f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/73a97f4aaea3e8a83000f2b4f99ade90865769f5.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "Expansion_Antidote",
+      "defaultvalue": 0,
+      "displayName": "解毒剤準備よし",
+      "hidden": 0,
+      "description": "パーク「寄生」を装備した状態で胞子寄生チャロッグとフェンロアを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/72f9de8ddf057cf4ed7d026fa76c7398c4c624ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/72f9de8ddf057cf4ed7d026fa76c7398c4c624ff.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "Expansion_Shiny",
+      "defaultvalue": 0,
+      "displayName": "接地",
+      "hidden": 0,
+      "description": "アースシェイパーフェンロアを雷属性武器で討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/ec2ef89cf1263ffde916c25571488d658f4665a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/ec2ef89cf1263ffde916c25571488d658f4665a2.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "Expansion_ShroomZap",
+      "defaultvalue": 0,
+      "displayName": "キノコには電撃を",
+      "hidden": 0,
+      "description": "アガルスを雷属性武器で討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/984be700680e235e6c087c74724130f462c3e0f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/984be700680e235e6c087c74724130f462c3e0f2.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "Expansion_BeginAgain",
+      "defaultvalue": 0,
+      "displayName": "完全に頭打ち",
+      "hidden": 0,
+      "description": "武器のレベル60に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/e684cb2ca2863b237a3d48826c2bfcd32e7778cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/e684cb2ca2863b237a3d48826c2bfcd32e7778cb.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "Expansion_IslandEvents",
+      "defaultvalue": 0,
+      "displayName": "浮遊諸島の守護者",
+      "hidden": 0,
+      "description": "狩猟場で10種の島イベントを成功させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/b29700ac0ea640b1f2d9365c3cb208090e46e6ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/b29700ac0ea640b1f2d9365c3cb208090e46e6ee.jpg",
+      "percent": "20.0"
+    },
+    {
+      "name": "Expansion_NextLevel",
+      "defaultvalue": 0,
+      "displayName": "上のレベルへ",
+      "hidden": 0,
+      "description": "すべてがレベル20の防具一式を装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/bac072351968c5c4b24a9c63b46aefafced8019e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/bac072351968c5c4b24a9c63b46aefafced8019e.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "Expansion_KingSlayer",
+      "defaultvalue": 0,
+      "displayName": "お山の大将",
+      "hidden": 0,
+      "description": "マルカリオン、トーガドロ、トラクス、アガルス、ウルスカ、そしてクロノヴォアを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/2a18b4594264396c241851867b60f1aa1069cc94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/2a18b4594264396c241851867b60f1aa1069cc94.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "Expansion_TakeRumour",
+      "defaultvalue": 0,
+      "displayName": "信じるかどうかは君次第",
+      "hidden": 0,
+      "description": "浮遊諸島で風聞を発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/bb72990148c0cbfc73def03fbb98af52e069733a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/bb72990148c0cbfc73def03fbb98af52e069733a.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "Expansion_PointyEnd",
+      "defaultvalue": 0,
+      "displayName": "鋭利な尖端",
+      "hidden": 0,
+      "description": "光属性の戦槍で闇属性ベヒモスを損傷させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/6baa6f75a26a29f135306d54f140d156d352bc51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/6baa6f75a26a29f135306d54f140d156d352bc51.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "Expansion_TimelessFashion",
+      "defaultvalue": 0,
+      "displayName": "流行り廃りなきファッション",
+      "hidden": 0,
+      "description": "タイムウィーヴァー防具の1種を作成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/2ce8f3d3cbaf73b657fc6d7f0055fb1521e830b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/2ce8f3d3cbaf73b657fc6d7f0055fb1521e830b8.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "Expansion_OutOfTime",
+      "defaultvalue": 0,
+      "displayName": "時間切れだ",
+      "hidden": 0,
+      "description": "クロノヴォアを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/b83f8158e263d1b1f5db6811abc93a57dc839dd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/b83f8158e263d1b1f5db6811abc93a57dc839dd3.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "Expansion_Omnipowerful",
+      "defaultvalue": 0,
+      "displayName": "驚きのコア",
+      "hidden": 0,
+      "description": "ランタンコアを装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/0872900153449256b991ed24ed68403f6fae288e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/0872900153449256b991ed24ed68403f6fae288e.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "Expansion_OstiaHero",
+      "defaultvalue": 0,
+      "displayName": "オスティアの英雄",
+      "hidden": 0,
+      "description": "ヒーロー級エスカレーションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/f1305216c9eec7baa36602949af04bfadd0709ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/f1305216c9eec7baa36602949af04bfadd0709ea.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "Expansion_LegendaryFoe",
+      "defaultvalue": 0,
+      "displayName": "伝説的な敵",
+      "hidden": 0,
+      "description": "サンダーディープドラスクを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/34d23bab12bbf809205ec2a2e7685f06bbce6f5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/34d23bab12bbf809205ec2a2e7685f06bbce6f5c.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "Expansion_ReadyWeather",
+      "defaultvalue": 0,
+      "displayName": "どんな奴にも対応できる",
+      "hidden": 0,
+      "description": "全属性の武器のロックを解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/fbaa6dbd8522d9c6182f902633dfbac1a6c92398.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/fbaa6dbd8522d9c6182f902633dfbac1a6c92398.jpg",
+      "percent": "34.1"
+    },
+    {
+      "name": "Expansion_BlazeMettle",
+      "defaultvalue": 0,
+      "displayName": "試される勇気",
+      "hidden": 0,
+      "description": "ブレイズワークスでベヒモスを5体討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/febe686b174847a2c813d2294aa8fc622ddaebcc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/febe686b174847a2c813d2294aa8fc622ddaebcc.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "Expansion_FacedForge",
+      "defaultvalue": 0,
+      "displayName": "造られし存在への挑戦",
+      "hidden": 0,
+      "description": "フィーランクスを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/e0d3d7e7b7a09c78df1bda788e134162fe234792.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/e0d3d7e7b7a09c78df1bda788e134162fe234792.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "Expansion_DarknessOmnicell",
+      "defaultvalue": 0,
+      "displayName": "死に近づくほど強くなる",
+      "hidden": 0,
+      "description": "オムニセル「亡霊」で合計100,000ダメージを与える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/0124a8215f3e11b23e802ef5bbba9cc56749b7d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/0124a8215f3e11b23e802ef5bbba9cc56749b7d9.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "Expansion_WeekWellSpent",
+      "defaultvalue": 0,
+      "displayName": "有意義な一週間",
+      "hidden": 0,
+      "description": "4種のシーズンチャレンジをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/dcb23df4c5765e250d96c95391d62fd6d85dded2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/dcb23df4c5765e250d96c95391d62fd6d85dded2.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "Expansion_DarkestTime",
+      "defaultvalue": 0,
+      "displayName": "暗黒の時代",
+      "hidden": 0,
+      "description": "ブラッドショットシュラウドを討伐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/da24eec8e781e6b43e99088bfd4ec63eebfcc536.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/331370/da24eec8e781e6b43e99088bfd4ec63eebfcc536.jpg",
+      "percent": "13.0"
+    }
+  ]
+}

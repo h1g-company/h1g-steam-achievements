@@ -1,0 +1,486 @@
+{
+  "appid": 1816300,
+  "wiki": "harvestella",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "冒険のはじまり",
+      "hidden": 0,
+      "description": "ストーリー第一話をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/7c8e8689ad7362cd461131d1075bc31e18cb5ec5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "71.2"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "邂逅",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/de0853455a72de443a8cc38416a5ab4221af3b46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "62.8"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "シーズライト異変解決……",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/dded7b224da54adb96fed7a84726a1e13aa675dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "31.9"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "ヴェルト＝ガイスト討伐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/db52ab4bc1f7a5d42f9ca95866513e45b09de469.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "楽園の外側へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/a167d9bb9513e941c985fefd9383ad5f7766cab2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "二重螺旋のパラドックス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/2b93264ed7fc1c02f43e8f5ef05a2ab17143e6d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "さよなら",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/6cd61a788fd606fb738d9fa6db93e49500a28fbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "そして　決断の刻",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/0536b4122a5429f395c477f19c9b3365dbbb65f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "アポリアの先へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/f6d9bec314ae6baf09153ef4b8ea1b71aae356c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "死季なき世界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/3499d75297f9cde8b2a7899a0f530581e28a9f9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "はじめての収穫",
+      "hidden": 0,
+      "description": "作物をはじめて収穫する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/f3467fa00c0cc38023f2003c1b2d7cba8ed3c01d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "81.1"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "ベテラン農家",
+      "hidden": 0,
+      "description": "作物を合計1,000回収穫する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/b55308df95181344fb92bc62241d908776f5ab11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "ハーヴェストマスター",
+      "hidden": 0,
+      "description": "作物を合計10,000回収穫する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1f8a84a243a1b687aa5bdbdf71dcd63b5c5c7d33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "自慢の畑です",
+      "hidden": 0,
+      "description": "畑を3段階目まで拡張する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/21cd5c60b1f8563f9d6a80de921583c901c1edef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "大地主",
+      "hidden": 0,
+      "description": "畑を最大まで拡張する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/aa2b1c2145bd161c72ba8c17cc737b0defa9e86d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "クリエイティビティ",
+      "hidden": 0,
+      "description": "クラフトで5種類アイテムを作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/2d1dbd91b94faafd65e1997062e2e1ddec4777e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "すべてを造りし者",
+      "hidden": 0,
+      "description": "クラフトで全種類アイテムを作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/cb2ed6b2ccc86797ea33327c6a5aa7d6aad57b06.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "かけだし料理人",
+      "hidden": 0,
+      "description": "料理を5種類作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/fd789a42feb25b1d944b51e18550fc9ae01c8e6e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "44.0"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "ヘッド・シェフ",
+      "hidden": 0,
+      "description": "料理を全種類作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/a3d43f727b6d82f4688b844328459314d5335b56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "たあんとお食べ",
+      "hidden": 0,
+      "description": "ペットにはじめてエサを与える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/f55c37c52b5e9913f0cd4ef851e607d304b765c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "すっかり立派になって……",
+      "hidden": 0,
+      "description": "ペットのLvを最大にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/110f1ccce5367c88ad3a7b8c51b6f26001c344dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "酪農物語",
+      "hidden": 0,
+      "description": "家畜をはじめて飼う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/f46a91a6dc254494bb6b23edd0216f501a3a2b40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "生き物LOVE",
+      "hidden": 0,
+      "description": "家畜を最大数飼って愛情度をすべてMAXにする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/38de45bc32c65b907fdb6428ad5221fed0dacb0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "上手に釣れました",
+      "hidden": 0,
+      "description": "魚をはじめて釣る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/3b3bb504acaa76b4f85d1e738f500ca80a40e1cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "59.3"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "ベテラン釣り人",
+      "hidden": 0,
+      "description": "魚を10種類釣る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/491297e6cddcf0a11f9d506b0e43b63a0db3b744.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "星の釣り人",
+      "hidden": 0,
+      "description": "魚を全種類釣る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/b92f4391f198a3f7c2fcedad79e41bec779ea9ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "おひとよし",
+      "hidden": 0,
+      "description": "クエストを5回達成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/8880bc57def02a6d6b1b0fa7ffd6b820633e2157.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "45.1"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "解決請負人",
+      "hidden": 0,
+      "description": "クエストをすべて達成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/85f369d58f8b8473f4134c7a6279d4bda301ca8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "グッドコミュニケーション",
+      "hidden": 0,
+      "description": "親密度を合計5回上げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/251b5a5535dedaf943499433811f51578c7e02d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "44.5"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "博愛",
+      "hidden": 0,
+      "description": "親密度を全員最大まで上げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/3e8244046b73f4941e1700d784bd6756b500bf7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "誓います",
+      "hidden": 0,
+      "description": "パートナーと誓いをかわす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/817beebd77472725c1088d396bf1a6ad982748e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "コロネルコレクター",
+      "hidden": 0,
+      "description": "コロネル人形を10個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/e1ea22ee2c4e601de684c9a37b0be10c5b7a96fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "32.2"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "コロネルマニア",
+      "hidden": 0,
+      "description": "コロネル人形をすべて集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/35f53488d23f761b8eb8c52da65a3d3b3a4cf2f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "多芸多才",
+      "hidden": 0,
+      "description": "ジョブをすべて開放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/3d1ab63001eb47fb9e8590d47adafe9a9f7d3056.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "きちんとお手入れ",
+      "hidden": 0,
+      "description": "武器を合計5回強化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/978308356e5b90d7284c500238d20a36d3020ac2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "45.1"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "各々抜かりなく",
+      "hidden": 0,
+      "description": "武器をすべて最大まで強化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/e2fdfff53328dd51e78fb36b0b6fdb19e6caa860.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "討ち取ったり！",
+      "hidden": 0,
+      "description": "FEARをはじめて倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/acbbdd69f91c27de22aeb4fda7e998cdd2f6bf73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "43.9"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "百戦錬磨",
+      "hidden": 0,
+      "description": "FEARを全種類倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/4188882c7f22789c6395f3692492ecce7f4ba80d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "あるいは井戸でいっぱいの洞",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/be5e81084e651643d035d09dd861b50aebcf4652.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "イドの超克",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/4497012a7a5185361fbe791c3c8a98375485ec37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "豪農",
+      "hidden": 0,
+      "description": "出荷額が1,000,000Grillaを超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/bd1fef8f5c7db98fdd43c1591e764e5c6604d29b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "健康は富に勝る",
+      "hidden": 0,
+      "description": "料理で精良薬膳粥のハイクオリティを作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/ad98c4c469a53fd1a9e5ba4570b280b186553fff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "自慢のスイカです",
+      "hidden": 0,
+      "description": "ハイクオリティの浮島スイカを収穫する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/de8f94210ceb11ed17d86484d69e0ca2d0dc6470.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "カニカニどこカニ",
+      "hidden": 0,
+      "description": "ドコカニのサイズ10を釣る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/a74f85cbf3579557e65693b71b878c3b4d4ac6f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "36.9"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "ここほれ！トトカク",
+      "hidden": 0,
+      "description": "穴掘りですべての洞窟を見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/ccb02726f90acf69fe41b981e9e5d206cb8e7528.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "破壊の使者",
+      "hidden": 0,
+      "description": "爆弾ですべての壁を壊す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/a9466e8296bcc4c28fde54d78b530f8a63c70df6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "デンジャラスな食事会",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/ce0721a835d684c5a5f19266b596902561729759.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ACHIEVEMENT_48",
+      "defaultvalue": 0,
+      "displayName": "オールブレイク",
+      "hidden": 0,
+      "description": "ブレイクゲージを4本同時にブレイク状態にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1b2df455798d7458defaf1d4e4afc9633aad0acb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACHIEVEMENT_49",
+      "defaultvalue": 0,
+      "displayName": "爆釣日和",
+      "hidden": 0,
+      "description": "一日に20回魚を釣る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/102b1f3d1508e5c5c9c9509fb608a55384bdedf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1816300/1732fc419d1a179abe4b80aff76ead4e68e6672e.jpg",
+      "percent": "24.7"
+    }
+  ]
+}

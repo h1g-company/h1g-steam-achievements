@@ -1,0 +1,475 @@
+{
+  "appid": 1702330,
+  "wiki": "runefactory5",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_001",
+      "defaultvalue": 0,
+      "displayName": "初めての出荷記念",
+      "hidden": 0,
+      "description": "おいしい作物や、美しい装飾品。\n巡り巡ってみんなの笑顔がひろがるよ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/5648f1e2eb4ee6fddf03be0b96af42675ff91911.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "82.1"
+    },
+    {
+      "name": "ACHIEVEMENT_002",
+      "defaultvalue": 0,
+      "displayName": "初めてデートをした記念",
+      "hidden": 0,
+      "description": "いつ誰とデートしたか……。\n聞くだけ野暮でした、ちゃんと覚えてますよね？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fc5a3e698d47bdbdb7b86942c6b7b6b8eb92d0fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHIEVEMENT_003",
+      "defaultvalue": 0,
+      "displayName": "初めて魚を釣った記念",
+      "hidden": 0,
+      "description": "すみ渡る水の世界での、魚との一番勝負。\n一瞬の判断力で竿に力をこめた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/4d25eaf7bcd1d52ae3f45598d72b6ee71afada89.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "59.7"
+    },
+    {
+      "name": "ACHIEVEMENT_004",
+      "defaultvalue": 0,
+      "displayName": "初めてモンスターを仲間にした記念",
+      "hidden": 0,
+      "description": "言葉は通じなくても、全身全霊で挑めば\nきっと気持ちは通じるんだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/29b85b7dad73c1e051b2c3c6c99cb9228fa25ee1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "43.9"
+    },
+    {
+      "name": "ACHIEVEMENT_005",
+      "defaultvalue": 0,
+      "displayName": "初めて風邪をひいた記念",
+      "hidden": 0,
+      "description": "つらいときは無理せず休息を。\nみんな頑張るキミを心配しているよ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/94683cbc8db29e417f7e8c4d519805e9734cdbf3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "ACHIEVEMENT_006",
+      "defaultvalue": 0,
+      "displayName": "初めて依頼を達成した記念",
+      "hidden": 0,
+      "description": "誰かのために行動できることって素晴らしい。\n行動することで１つ１つ世界は変わっていくよ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/e7c35ec08257bb1967abf677bf9f9cef0bee1dbd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "69.4"
+    },
+    {
+      "name": "ACHIEVEMENT_007",
+      "defaultvalue": 0,
+      "displayName": "初めてお風呂に入った記念",
+      "hidden": 0,
+      "description": "あたたかいお風呂にはじっくりと。\nすぐに出ちゃうと勿体ない。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/7339bf09b0b4afa8c3df4a5863c214d81750e013.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "53.4"
+    },
+    {
+      "name": "ACHIEVEMENT_008",
+      "defaultvalue": 0,
+      "displayName": "結婚記念",
+      "hidden": 0,
+      "description": "2人の記念の指輪。\nいつまでもお幸せに♪ ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/7a17e1741cdb07c242aee3ea2a4b8c31f4df68eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACHIEVEMENT_009",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア記念",
+      "hidden": 0,
+      "description": "ゲームクリア、おめでとうございます！\nあなたの活躍を記念し、スタンプをお贈りします！！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/ab8bb1c0f288fca50b78b1097aecf940b26159fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "ACHIEVEMENT_010",
+      "defaultvalue": 0,
+      "displayName": "全ての人と仲良くなった記念",
+      "hidden": 0,
+      "description": "愛し、愛される事がひっきりなしのあなたへ\n贈る、友情、そして愛情の証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/5fa23911e62af221ab2528de001365b6eb4e8a3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_011",
+      "defaultvalue": 0,
+      "displayName": "子供を授かった記念",
+      "hidden": 0,
+      "description": "元気に育ってくれるかな？　将来はどうしよう？\n愛、夢、希望。\n全てを詰め込んだ結晶はどう育っていくのだろう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/720f09d5d0d69bbc21281eb51fcc3572ed297b8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVEMENT_012",
+      "defaultvalue": 0,
+      "displayName": "初めて一緒に釣りを行った証",
+      "hidden": 0,
+      "description": "１人では寡黙な釣りも一緒にやるともっと楽しい。\n大物にもチャレンジできる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/37c36e1871dc8d8d7eb6856c5566171f19896241.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "ACHIEVEMENT_013",
+      "defaultvalue": 0,
+      "displayName": "初めて一緒に鍛冶を行った証",
+      "hidden": 0,
+      "description": "１人では精神力を費やす鍛冶も一緒にやると\nもっと激しい。\nまだ見るクラフトにもチャレンジできる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/87aca97f57d1ab5ca785507186b6902b0e17a0a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "ACHIEVEMENT_014",
+      "defaultvalue": 0,
+      "displayName": "初めて一緒に料理を行った証",
+      "hidden": 0,
+      "description": "１人では味気ない料理も一緒にやると\nもっとおいしい。\nまだ見る料理にもチャレンジできる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/49cb27759d530dc23af62c829e90b66a03b13e83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "ACHIEVEMENT_015",
+      "defaultvalue": 0,
+      "displayName": "大家族記念",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/70d9dc4995dbf695b72acf96c586d3fc334933fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "ACHIEVEMENT_016",
+      "defaultvalue": 0,
+      "displayName": "5匹のファームドラゴンを入手した証",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/c7f32b743a422d9df399a5aaf8171e82e823682b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "ACHIEVEMENT_017",
+      "defaultvalue": 0,
+      "displayName": "Ｓｅｅｄランクがパーフェクト隊員に達した証",
+      "hidden": 0,
+      "description": "平和を守るみんなのあこがれ。\nそう、それはなんでもできるパーフェクトな隊員！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/3f06a80800512966cef9808e431065483611e42d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "ACHIEVEMENT_018",
+      "defaultvalue": 0,
+      "displayName": "豆まき大会スタンプ",
+      "hidden": 0,
+      "description": "失敗作はどこから飛んでくるんだろう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/655effc23c9d0f897400c1998c848ed28283bc51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "ACHIEVEMENT_019",
+      "defaultvalue": 0,
+      "displayName": "イカ釣り大会スタンプ",
+      "hidden": 0,
+      "description": "イカ釣り大会で入賞した証。\nイカしたアナタにおくる、とってもイカしたモノ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/866c6f12a9afdc2d2fe7a23ff52ffd98b39e63c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_020",
+      "defaultvalue": 0,
+      "displayName": "色々釣り大会スタンプ",
+      "hidden": 0,
+      "description": "色々釣り大会で入賞した証。\n釣れない魚は、もうないのかも知れない。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/e131e7db738bca28e24b4f518ab92f61d8e70b47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "ACHIEVEMENT_021",
+      "defaultvalue": 0,
+      "displayName": "春の野菜大会スタンプ",
+      "hidden": 0,
+      "description": "自慢の作物を見て欲しい。\nやっぱり、うちのコが一番。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/16d52d344cd02e85e696b00fba881ebf1f3d8804.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "ACHIEVEMENT_022",
+      "defaultvalue": 0,
+      "displayName": "夏の野菜大会スタンプ",
+      "hidden": 0,
+      "description": "自慢の作物をじっくりどうぞ。\nやっぱり、うちのコが一番。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/03e72f4b73aeacac687ea07f44ecdb9cd6b7b1a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "ACHIEVEMENT_023",
+      "defaultvalue": 0,
+      "displayName": "秋の野菜大会スタンプ",
+      "hidden": 0,
+      "description": "自慢の作物をなめるように。\nやっぱり、うちのコが一番。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/f04171c97f7d7ee799e8e6b872b19eca15bf6285.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACHIEVEMENT_024",
+      "defaultvalue": 0,
+      "displayName": "冬の野菜大会スタンプ",
+      "hidden": 0,
+      "description": "自慢の作物をくらうがいい！\nやっぱり、うちのコが一番。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/f181fb3c00a32ea183b6aed5dfe55e7245bf8c9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_025",
+      "defaultvalue": 0,
+      "displayName": "ペット大会スタンプ",
+      "hidden": 0,
+      "description": "愛情をたっぷり受けた恩返し。\nごしゅじん、みててくれた？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/47cd3e9fde29c364fbd57fc240ad085bad2d890c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "ACHIEVEMENT_026",
+      "defaultvalue": 0,
+      "displayName": "お料理大会スタンプ",
+      "hidden": 0,
+      "description": "料理の腕は一人前！\nいつでもお嫁、お婿にいけますよ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/07b7329a3f73679aaa75648bbbee2b3d0009640b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ACHIEVEMENT_027",
+      "defaultvalue": 0,
+      "displayName": "鍛冶と装飾スタンプ",
+      "hidden": 0,
+      "description": "鍛冶の腕は一人前！\nもう鍛冶屋にでもなっちゃいます？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/10aa8d572ee241b1d58ccdef9849d6bd0fb6a5a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "ACHIEVEMENT_028",
+      "defaultvalue": 0,
+      "displayName": "ハロウィンお菓子大会スタンプ",
+      "hidden": 0,
+      "description": "ニヤッと笑うカボチャと町ゆく子供たち。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/4ce7ed0ef57cb84db1a5afc7c764e08e1d35984b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACHIEVEMENT_029",
+      "defaultvalue": 0,
+      "displayName": "大食い大会スタンプ",
+      "hidden": 0,
+      "description": "よく噛んで食べる事を忘れてはいけマセン。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/5d20661de37e2d804106192b8f743d949458c0d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "ACHIEVEMENT_030",
+      "defaultvalue": 0,
+      "displayName": "雪だるま大会スタンプ ",
+      "hidden": 0,
+      "description": "ツルっと滑って雪だるまの仲間入り。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/aae86662099241a51df8825379278fb1cea7d775.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_031",
+      "defaultvalue": 0,
+      "displayName": "バッファモー大会スタンプ",
+      "hidden": 0,
+      "description": "クルリと華麗によけないと明日はきっとアザだらけ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/9ddc44c41cea74c17845ec2f549a09c3d0634911.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "ACHIEVEMENT_032",
+      "defaultvalue": 0,
+      "displayName": "序章クリア記念",
+      "hidden": 0,
+      "description": "序章クリアおめでとうございます！\n物語はまだ始まったばかり、がんばって！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/1c65eae27261090ce69901df004b9537d92200e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "88.9"
+    },
+    {
+      "name": "ACHIEVEMENT_033",
+      "defaultvalue": 0,
+      "displayName": "第1章クリア記念",
+      "hidden": 0,
+      "description": "第1章クリアおめでとうございます！\nそろそろリグバースの生活には慣れましたか？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/f435f495d16d1f2fefd0f60e5847550ae5aa6393.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "ACHIEVEMENT_034",
+      "defaultvalue": 0,
+      "displayName": "第2章クリア記念",
+      "hidden": 0,
+      "description": "第2章クリアおめでとうございます！\nリグバースの平和はキミに任せた！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/f02559cfe8f6bebb7708bbd66b79755a0b91b3cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "ACHIEVEMENT_035",
+      "defaultvalue": 0,
+      "displayName": "リグバースの迷宮クリア記念",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/2af907c3f71f7fdf603a29becd1181059ea915d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ACHIEVEMENT_036",
+      "defaultvalue": 0,
+      "displayName": "プリシラと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう！\nプリシラを泣かせちゃだめだよ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/96c06f2f4815ab9e57148e8588c9d24e1dcdab00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACHIEVEMENT_037",
+      "defaultvalue": 0,
+      "displayName": "ルーシーと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう！\nルーシーといつまでも仲良くね。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/9178d9ad470c93696a891144a5edb206011414d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_038",
+      "defaultvalue": 0,
+      "displayName": "スカーレットと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう！\nスカーレットと末永くお幸せに。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/e888024aaccbabfc7aaa1b7b6de6d84225579ac3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACHIEVEMENT_039",
+      "defaultvalue": 0,
+      "displayName": "フーカと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう！\nフーカとずっとキラキラな関係でいてね。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/b8559e0fe23fe2dac8325974bfabee1ebcda5fff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACHIEVEMENT_040",
+      "defaultvalue": 0,
+      "displayName": "ベアトリスと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう！\nベアトリスを誰よりも大切にしてね！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/eda8dbfb685780de7c42c963e0dd14e95369eac5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "ACHIEVEMENT_041",
+      "defaultvalue": 0,
+      "displayName": "ルドミラと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう。\nルドミラに振り回されないように気をつけて。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/de0b3cd3e65b833059190c183fcf76a01fcca956.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVEMENT_042",
+      "defaultvalue": 0,
+      "displayName": "マーティンと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう。\nマーティンを新たな世界に連れ出してあげよう！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/2703feec9f287b9dfc0709c0d45694612e5ec92f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_043",
+      "defaultvalue": 0,
+      "displayName": "セシルと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう。\nセシルが心の底から愛してるのはキミだけだよ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/d506bd89b8466162c347689c3bf3f09c4c762244.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_044",
+      "defaultvalue": 0,
+      "displayName": "むらくもと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう。\nむらくもさんを困らせちゃだめだよ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/4802607ab8c2393d9220c2b0f66b8bddec3799b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/fbd12fe3fde324c54f75d072cb48113a98bc71af.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "ACHIEVEMENT_045",
+      "defaultvalue": 0,
+      "displayName": "リュカと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう。\nリュカを信じて世界一幸せになってね。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/23bd62edfbef62216778825d58ec6a77aaa6e380.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_046",
+      "defaultvalue": 0,
+      "displayName": "ラインハルトと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう。\nラインハルトと支え合って幸せにね。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/dd6fed56ceb528aa65e5fa5193a974cc336f75ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACHIEVEMENT_047",
+      "defaultvalue": 0,
+      "displayName": "ルーカスと結婚した記念",
+      "hidden": 0,
+      "description": "結婚おめでとう。\nルーカスとキミとのこれからは奇跡じゃないよ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/8e1fa6791e8c452bf02f5c4797452528cc54df21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1702330/a849a2b45c0f5aed6ccdc6ea308888cffd07fc4a.jpg",
+      "percent": "0.9"
+    }
+  ]
+}

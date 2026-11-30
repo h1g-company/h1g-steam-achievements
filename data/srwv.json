@@ -1,0 +1,349 @@
+{
+  "appid": 1031500,
+  "wiki": "srwv",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TRP_GET_ALL_TROPHIES",
+      "defaultvalue": 0,
+      "displayName": "Ｖマスター",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/c0d440977a6f99e26ca000fe18a9c7e74b8304c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/4f4acab7794a4691ac83875acd84ba00db05b3ae.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "TRP_END_STORY_MALE_FEMALE",
+      "defaultvalue": 0,
+      "displayName": "２つの物語を見届けし者",
+      "hidden": 0,
+      "description": "男主人公と女主人公の両方でエンディングを迎える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/eddc60d7a5e9c18a3ed74427b24cd06d38186c4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f3b9c07fe7aff831dc80ff2475f756df3960dbef.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "TRP_EMBLEM_COLLECTOR",
+      "defaultvalue": 0,
+      "displayName": "エンブレムコレクター",
+      "hidden": 0,
+      "description": "５つのエンブレム全てを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/eddc60d7a5e9c18a3ed74427b24cd06d38186c4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f3b9c07fe7aff831dc80ff2475f756df3960dbef.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "TRP_PURCHASE_ALL_POWER_PARTS",
+      "defaultvalue": 0,
+      "displayName": "ファクトリーマイスター",
+      "hidden": 0,
+      "description": "ファクトリーの全ての強化パーツ（お勧め品を除く２４種）を購入し、ＴＡＣカスタマイズをＧＲＡＤＥ４まで強化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/eddc60d7a5e9c18a3ed74427b24cd06d38186c4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f3b9c07fe7aff831dc80ff2475f756df3960dbef.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "TRP_51_SR_POINTS",
+      "defaultvalue": 0,
+      "displayName": "全ＳＲポイント制覇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/eddc60d7a5e9c18a3ed74427b24cd06d38186c4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f3b9c07fe7aff831dc80ff2475f756df3960dbef.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "TRP_COMPLETE_GAME",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア",
+      "hidden": 0,
+      "description": "ゲームをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "TRP_30_ACE_PILOTS",
+      "defaultvalue": 0,
+      "displayName": "パイロットブリーダー",
+      "hidden": 0,
+      "description": "３０人以上のパイロットをエースパイロットにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "28.9"
+    },
+    {
+      "name": "TRP_CUSTOM_BONUS_30_ROBOTS",
+      "defaultvalue": 0,
+      "displayName": "カスタムキング",
+      "hidden": 0,
+      "description": "３０機以上の機体にカスタムボーナスを獲得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "TRP_50K_DAMAGE",
+      "defaultvalue": 0,
+      "displayName": "オンリーワンクラッシュ",
+      "hidden": 0,
+      "description": "１度の戦闘で敵１機に５万以上のダメージを与える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "TRP_ONE_DIGIT_ENEMY_HP",
+      "defaultvalue": 0,
+      "displayName": "スイートネイル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "TRP_GREAT_ACE",
+      "defaultvalue": 0,
+      "displayName": "グレートエース",
+      "hidden": 0,
+      "description": "いずれかのパイロットをグレートエースにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "56.0"
+    },
+    {
+      "name": "TRP_4_TIMES_MULTI_ACTION",
+      "defaultvalue": 0,
+      "displayName": "５回行動",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "TRP_UNLOCK_ALL_POWER_PARTS",
+      "defaultvalue": 0,
+      "displayName": "ファクトリー全開放",
+      "hidden": 0,
+      "description": "ファクトリーの全ての強化パーツ（お勧め品を除く２４種）の開放条件を満たす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "TRP_30_SKILL_PROGRAMS",
+      "defaultvalue": 0,
+      "displayName": "スキルコレクター",
+      "hidden": 0,
+      "description": "スキルプログラムを３０種類以上、生産する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "TRP_20_SPECIAL_SKILLS",
+      "defaultvalue": 0,
+      "displayName": "スキルマスター",
+      "hidden": 0,
+      "description": "いずれかのパイロットが特殊スキルを２０種以上、修得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/f29c4f2dc36e603f547dfd1b9bbfd215aea119a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/61de7d757cc198a565e747b5b79c1a554abdbbd9.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "TRP_END_CHAPTER_1",
+      "defaultvalue": 0,
+      "displayName": "長き戦いの始まり",
+      "hidden": 0,
+      "description": "第１話をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "92.9"
+    },
+    {
+      "name": "TRP_1_ACE_PILOT",
+      "defaultvalue": 0,
+      "displayName": "エースパイロット",
+      "hidden": 0,
+      "description": "いずれかのパイロットをエースパイロットにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "TRP_CUSTOM_BONUS_ANY_ROBOTS",
+      "defaultvalue": 0,
+      "displayName": "カスタムボーナス",
+      "hidden": 0,
+      "description": "いずれかの機体にカスタムボーナスを獲得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "68.4"
+    },
+    {
+      "name": "TRP_BREAK_TIME_MESSAGE",
+      "defaultvalue": 0,
+      "displayName": "休息の時",
+      "hidden": 0,
+      "description": "中断メッセージを見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "79.0"
+    },
+    {
+      "name": "TRP_GET_1_EMBLEM",
+      "defaultvalue": 0,
+      "displayName": "戦いの紋章",
+      "hidden": 0,
+      "description": "エンブレムを１つ獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "60.0"
+    },
+    {
+      "name": "TRP_COLLECT_ALL_SPIRIT_COMMANDS",
+      "defaultvalue": 0,
+      "displayName": "精神統一",
+      "hidden": 0,
+      "description": "マップ上に出撃した味方ユニットで、全体コマンド「検索」の精神コマンドリストを全て揃える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "TRP_DESTROY_10_ENEMY_UNITS",
+      "defaultvalue": 0,
+      "displayName": "一機闘千",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "60.7"
+    },
+    {
+      "name": "TRP_MAX_EXC",
+      "defaultvalue": 0,
+      "displayName": "エクストラカウントＭＡＸ",
+      "hidden": 0,
+      "description": "いずれかのパイロットのＥｘＣをＭＡＸにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "70.3"
+    },
+    {
+      "name": "TRP_BUY_POWER_PARTS",
+      "defaultvalue": 0,
+      "displayName": "ナインからの感謝",
+      "hidden": 0,
+      "description": "ファクトリーの強化パーツ（お勧め品を除く２４種）のいずれか１つを購入する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "58.9"
+    },
+    {
+      "name": "TRP_1_FEMALE_ACE_PILOT",
+      "defaultvalue": 0,
+      "displayName": "美しき戦士",
+      "hidden": 0,
+      "description": "いずれかの女性パイロットをエースパイロットにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/84158e86c5b63887b250a2472a97e68f0b4fe6b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "56.1"
+    },
+    {
+      "name": "TRP_4_SUPPORT_ATTACKS",
+      "defaultvalue": 0,
+      "displayName": "縁の下の力持ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/7b67b86a603aa6fc64ab7e6a3c9c6eddabf4f193.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "TRP_COMPLETE_SECRET_SCENARIO",
+      "defaultvalue": 0,
+      "displayName": "シークレットミッション",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "49.8"
+    },
+    {
+      "name": "TRP_ENEMY_FOCUS_50",
+      "defaultvalue": 0,
+      "displayName": "戦意喪失",
+      "hidden": 0,
+      "description": "いずれかの敵パイロットの気力を５０にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "TRP_DESTROY_1L_WITH_S",
+      "defaultvalue": 0,
+      "displayName": "小さな巨人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "66.8"
+    },
+    {
+      "name": "TRP_DEV_SKILL_PROGRAM",
+      "defaultvalue": 0,
+      "displayName": "スキルプロダクション",
+      "hidden": 0,
+      "description": "いずれかのスキルプログラムを開発する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "78.4"
+    },
+    {
+      "name": "TRP_TEACH_SKILL_PROGRAM",
+      "defaultvalue": 0,
+      "displayName": "ようこそスキルプログラムへ",
+      "hidden": 0,
+      "description": "いずれかのパイロットにスキルプログラムを修得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "74.4"
+    },
+    {
+      "name": "TRP_FACTORY_SCENARIO",
+      "defaultvalue": 0,
+      "displayName": "ファクトリーシナリオ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "71.3"
+    },
+    {
+      "name": "TRP_VALOR_SOUL",
+      "defaultvalue": 0,
+      "displayName": "燃え上がる熱き魂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "28.5"
+    },
+    {
+      "name": "TRP_COUNTER_5_TIMES",
+      "defaultvalue": 0,
+      "displayName": "カウンターパンチャー",
+      "hidden": 0,
+      "description": "１ステージで武器種別「カウンター」の武器で５回以上反撃する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "76.1"
+    },
+    {
+      "name": "TRP_2_EXTRA_ACTIONS",
+      "defaultvalue": 0,
+      "displayName": "ダブルアクション",
+      "hidden": 0,
+      "description": "いずれかのパイロットに２つのエクストラアクションが同時にかかった状態にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/77c2ac89f862747bd398b1decb2872f30ddea463.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1031500/433ae621ab0144bf30e5eeed519e05637fd9a5b4.jpg",
+      "percent": "60.4"
+    }
+  ]
+}

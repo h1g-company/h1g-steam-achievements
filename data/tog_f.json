@@ -1,0 +1,478 @@
+{
+  "appid": 2530980,
+  "wiki": "tog_f",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "グレイセスマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/c8536d1113de51a2dd563cdf8d010477926342e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/fc6d3d8877a7cf0a518ed74be752af01e2d2fe83.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "アスベルが称号を２０獲得！",
+      "hidden": 0,
+      "description": "アスベルが２０の称号を獲得しました！\r\nまだまだ先は長そうだ。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "64.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "アスベルが称号を５０獲得！",
+      "hidden": 0,
+      "description": "アスベルが５０の称号を獲得しました！\r\nさらに上を目指してみよう。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "アスベルが称号を１００獲得！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "ソフィが称号を２０獲得！",
+      "hidden": 0,
+      "description": "ソフィが２０の称号を獲得しました！\r\nまだまだ先は長そう。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "ソフィが称号を５０獲得！",
+      "hidden": 0,
+      "description": "ソフィが５０の称号を獲得しました！\r\nさらに上を目指してみよう。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "39.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "ソフィが称号を１００獲得！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "ヒューバートが称号を２０獲得！",
+      "hidden": 0,
+      "description": "ヒューバートが２０の称号を獲得しました！\r\nまだまだ先は長そうですね。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "48.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "ヒューバートが称号を５０獲得！",
+      "hidden": 0,
+      "description": "ヒューバートが５０の称号を獲得しました！\r\nさらに上を目指してみますか。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "ヒューバートが称号を１００獲得！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "シェリアが称号を２０獲得！",
+      "hidden": 0,
+      "description": "シェリアが２０の称号を獲得しました！\r\nまだまだ先は長そうね。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "56.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "シェリアが称号を５０獲得！",
+      "hidden": 0,
+      "description": "シェリアが５０の称号を獲得しました！\r\nさらに上を目指してみましょう。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "シェリアが称号を１００獲得！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "マリクが称号を２０獲得！",
+      "hidden": 0,
+      "description": "マリクが２０の称号を獲得しました！\r\nまだまだ先は長そうだな。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "53.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "マリクが称号を５０獲得！",
+      "hidden": 0,
+      "description": "マリクが５０の称号を獲得しました！\r\nさらに上を目指してみるか。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "マリクが称号を１００獲得！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "パスカルが称号を２０獲得！",
+      "hidden": 0,
+      "description": "パスカルが２０の称号を獲得しました！\r\nまだまだ先は長そう～※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "56.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "パスカルが称号を５０獲得！",
+      "hidden": 0,
+      "description": "パスカルが５０の称号を獲得しました！\r\nさらに上を目指してみよっか。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "パスカルが称号を１００獲得！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "リチャードが称号を２０獲得！",
+      "hidden": 0,
+      "description": "リチャードが２０の称号を獲得しました！\r\nまだまだ先は長そうだよ。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "リチャードが称号を５０獲得！",
+      "hidden": 0,
+      "description": "リチャードが５０の称号を獲得しました！\r\nさらに上を目指してみようじゃないか。※EXTRA衣装称号を除く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "リチャードが称号を８０獲得！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "少年時代編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "71.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "ラント領主編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "63.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "ラント奪還編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "57.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "ストラタ謀略編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "50.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "フェンデル攻防編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "希望の道標編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "フォドラ編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "最終決戦編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/f57442c2b6dfe25db6c9cc325d208b0c1a547b08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/07388a604116a3269d1c273a1af4b98a7968375a.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "未来への系譜編クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "ロックガガン撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "伝説の３人撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "大煇星竜撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "ラムダ・テオス撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "ジェントルマン撃破！",
+      "hidden": 0,
+      "description": "紳士撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "難易度セカンドクリア！",
+      "hidden": 0,
+      "description": "難易度セカンドでゲームクリア！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "難易度ハードクリア！",
+      "hidden": 0,
+      "description": "難易度ハードでゲームクリア！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_6",
+      "defaultvalue": 0,
+      "displayName": "難易度イヴィルクリア！",
+      "hidden": 0,
+      "description": "難易度イヴィルでゲームクリア！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_7",
+      "defaultvalue": 0,
+      "displayName": "難易度カオスクリア！",
+      "hidden": 0,
+      "description": "難易度カオスでゲームクリア！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_8",
+      "defaultvalue": 0,
+      "displayName": "ビアス１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "57.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_9",
+      "defaultvalue": 0,
+      "displayName": "クイーンスライム１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_10",
+      "defaultvalue": 0,
+      "displayName": "リチャード１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_11",
+      "defaultvalue": 0,
+      "displayName": "ディス・パテル１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_12",
+      "defaultvalue": 0,
+      "displayName": "カーツ１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/b2bc1930ae825afd27c809975d69bac2a95e467e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2104c728658f0cde56c5c0fca2d7442d63188f22.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_13",
+      "defaultvalue": 0,
+      "displayName": "ポリュカルポス１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_14",
+      "defaultvalue": 0,
+      "displayName": "ラムダ１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_15",
+      "defaultvalue": 0,
+      "displayName": "ラムダ・アンゲルス１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/f57442c2b6dfe25db6c9cc325d208b0c1a547b08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/2a5177b224fc0caeaae7d3d2b97cb0d8c118afed.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_16",
+      "defaultvalue": 0,
+      "displayName": "フォドラクイーン１分撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_17",
+      "defaultvalue": 0,
+      "displayName": "エレスポットマキシマム",
+      "hidden": 0,
+      "description": "エレスポットのエナジーを９９９９まで\r\n育てたニクい奴。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/a68919fa1026445fd9be4a41e600085b0e3d9f01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2530980/cc21c601a7ca68ebe020ae40f7936c6dd82edc90.jpg",
+      "percent": "3.0"
+    }
+  ]
+}

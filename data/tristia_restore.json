@@ -1,0 +1,218 @@
+{
+  "appid": 2244150,
+  "wiki": "tristia_restore",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_2_0",
+      "defaultvalue": 0,
+      "displayName": "マスコット",
+      "hidden": 0,
+      "description": "ステージ１クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/5631401165d1568ece7b693ad7319e669f8bc09a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/3f15ed0318abb4fabc92fbe80f6256fe29819b07.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_1",
+      "defaultvalue": 0,
+      "displayName": "大量発生",
+      "hidden": 0,
+      "description": "ステージ２クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/e412db09b94a0258d118d0c670ae921912f252c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/649cb03bd316ef50c2bafa38f5b4c95274fabc6d.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_2",
+      "defaultvalue": 0,
+      "displayName": "おねがい",
+      "hidden": 0,
+      "description": "ステージ３クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/7dd05c91f0d5194fd77c71b270422b7eafd362e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/4ac7d1988970d59905dce0f90c7cd76707c75444.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_3",
+      "defaultvalue": 0,
+      "displayName": "スーパーヒーロー",
+      "hidden": 0,
+      "description": "ステージ４クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/9627336450c3128714e4531ebbc88acb0c0c4357.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/0cf54fd83e213f644c23cbf668285833e18afd97.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_4",
+      "defaultvalue": 0,
+      "displayName": "レセプション",
+      "hidden": 0,
+      "description": "ステージ５クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/66ceefbacbf28258776c63dc3a729e3a8356d2da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/50ec5b06e6b0ac094f9fe4029f131e7922d8ad79.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_5",
+      "defaultvalue": 0,
+      "displayName": "ビリビリ",
+      "hidden": 0,
+      "description": "ステージ６クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/b59cd03a592531f7fbbf1b3a1af4b915a32cce31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/d5334bfe5a25840ed7dbcc974b64b4cf31181ada.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_6",
+      "defaultvalue": 0,
+      "displayName": "ダイア",
+      "hidden": 0,
+      "description": "ステージ７クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/9be08da6454cf8d62da4022d164ed62b22c42ed5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/6f60f746d0d689ef9812d12fcc7d525f005d67ec.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_7",
+      "defaultvalue": 0,
+      "displayName": "ヒエール",
+      "hidden": 0,
+      "description": "ステージ８クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/70275a489452ccdaaa044c2eaeb3ade13e4adfd2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/48cf2487d79de99dc1b7239c952f86454749bef8.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_8",
+      "defaultvalue": 0,
+      "displayName": "祭り準備",
+      "hidden": 0,
+      "description": "ステージ９クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/759ef8bb76d5ac3a86a3da1b7345caf14e556994.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/0695e5ff4346c5e0a1e68860cbb68578e2e720ba.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_9",
+      "defaultvalue": 0,
+      "displayName": "祭り",
+      "hidden": 0,
+      "description": "ステージ１０クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/73842f654e08fb9f6bb433ff6b72da4573dff364.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/5bca7217e9ab503785d46ad83da8a2f6292a756f.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_10",
+      "defaultvalue": 0,
+      "displayName": "熱",
+      "hidden": 0,
+      "description": "ステージ１１クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/6e6a3e16c75be61af6019e5c0cc2de124ecc5ffd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/b29d96f3fc57eff9ed551e6eec59426d74bb39c3.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_11",
+      "defaultvalue": 0,
+      "displayName": "聖誕祭",
+      "hidden": 0,
+      "description": "ステージ１２クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/50de021bf3beb847db7da9e20d8c79669eb09321.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/2fa0e4eca856d10d840f449dd44cb64d74a275c7.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_12",
+      "defaultvalue": 0,
+      "displayName": "挑戦",
+      "hidden": 0,
+      "description": "EXステージ１クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/5fda2159d80c88fec6d84c64fba250ec3a9f8c16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/80b9d79723642bfd041916f5dc5978155618a73b.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_13",
+      "defaultvalue": 0,
+      "displayName": "超挑戦",
+      "hidden": 0,
+      "description": "EXステージ２クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/5d350e7539a4547a0e2f22c7a2cc2c229c177fa8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/6eb0094e0210384e87063ac680145ca6f2abb13b.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_14",
+      "defaultvalue": 0,
+      "displayName": "超超挑戦",
+      "hidden": 0,
+      "description": "EXステージ３クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/62e01ea9a246f0e4315d125bcc2a661aedee94ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/593749b8d8241d76a708df75031aab928db4c95e.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_15",
+      "defaultvalue": 0,
+      "displayName": "超超超挑戦",
+      "hidden": 0,
+      "description": "EXステージ４クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/c010d55534cd0d38357b33713e00015fa260cb26.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/e15ffd563b90704c5d4d67ba6e65d27b96bfd0b0.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_16",
+      "defaultvalue": 0,
+      "displayName": "最高火力",
+      "hidden": 0,
+      "description": "全ての強化を最大まで上げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/160f71aab6ecbb40889c0565efb91e658bafa9b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/a1eb60c858a99dbdc96dce94b4428fb5d174595c.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_17",
+      "defaultvalue": 0,
+      "displayName": "完璧主義",
+      "hidden": 0,
+      "description": "全てのキャラ評価をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/4dfa15d82b2491cafc64ee02ffc588b3a4051504.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/e563b3dc0754cc80d37f39239a4355c52634e454.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_18",
+      "defaultvalue": 0,
+      "displayName": "期限厳守",
+      "hidden": 0,
+      "description": "依頼期限を一度もやぶらずにステージをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/f57e5966aff3a61a9c57d64e336b552e11e5e694.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/4d00916f4dac7f476e0437b7f897b6e659657bbf.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_19",
+      "defaultvalue": 0,
+      "displayName": "失敗作",
+      "hidden": 0,
+      "description": "合成したアイテムをゴミ箱に捨てる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/2fa86cad61a41885aa0c929feac260d6d4f2a08a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/bf34fdbecc3871f948229cce78bb9e6255dab4f2.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_2_20",
+      "defaultvalue": 0,
+      "displayName": "せっかち",
+      "hidden": 0,
+      "description": "100回ダッシュした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/dce0e7d6a198e85696401183e088a0e970a461a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244150/96c722d29f5e56b51d36e418f44523da0a810100.jpg",
+      "percent": "22.5"
+    }
+  ]
+}

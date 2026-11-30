@@ -1,0 +1,351 @@
+{
+  "appid": 2839280,
+  "wiki": "natsumon",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "CircusGoods",
+      "defaultvalue": 0,
+      "displayName": "新しいサーカス道具！",
+      "hidden": 0,
+      "description": "初めてサーカス機材を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "BigAdventure",
+      "defaultvalue": 0,
+      "displayName": "エリート冒険家",
+      "hidden": 0,
+      "description": "全ての大きな冒険を達成した（DLCを除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "SmallAdventure",
+      "defaultvalue": 0,
+      "displayName": "冒険マニア",
+      "hidden": 0,
+      "description": "全ての小さな冒険を達成した（DLCを除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "FirstPig",
+      "defaultvalue": 0,
+      "displayName": "はじめてのブタさん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "AllDish",
+      "defaultvalue": 0,
+      "displayName": "おサカナざんまい！",
+      "hidden": 0,
+      "description": "全ての魚料理を作ってもらった（DLCを除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "FirstDish",
+      "defaultvalue": 0,
+      "displayName": "イイにおい…",
+      "hidden": 0,
+      "description": "初めて魚料理を作ってもらった（DLCを除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "AllMuseum",
+      "defaultvalue": 0,
+      "displayName": "町のレアものハンター！",
+      "hidden": 0,
+      "description": "博物館の全ての展示を完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "FirstDonation",
+      "defaultvalue": 0,
+      "displayName": "レアものを集めて",
+      "hidden": 0,
+      "description": "博物館に初めて寄贈した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "ManyAnalysis",
+      "defaultvalue": 0,
+      "displayName": "ナゾナゾ鑑定団！",
+      "hidden": 0,
+      "description": "30個以上のナゾの物体を鑑定してもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "FirstAnalysis",
+      "defaultvalue": 0,
+      "displayName": "はじめての鑑定",
+      "hidden": 0,
+      "description": "初めてナゾの物体を鑑定してもらった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "34.3"
+    },
+    {
+      "name": "AllTengu",
+      "defaultvalue": 0,
+      "displayName": "よもぎ町の小てんぐ！",
+      "hidden": 0,
+      "description": "全ての天狗の秘宝を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "TenguMant",
+      "defaultvalue": 0,
+      "displayName": "いざ大空へ！",
+      "hidden": 0,
+      "description": "天狗のマントを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "AdRank4",
+      "defaultvalue": 0,
+      "displayName": "宣伝！まぼろしサーカス団！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "AdRank1",
+      "defaultvalue": 0,
+      "displayName": "はじめての広告",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "CompleteBook",
+      "defaultvalue": 0,
+      "displayName": "町いちばんのコレクター",
+      "hidden": 0,
+      "description": "全ての図鑑を完成させた（DLCを除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "Money_03",
+      "defaultvalue": 0,
+      "displayName": "億万長者",
+      "hidden": 0,
+      "description": "500,000円以上入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "Money_02",
+      "defaultvalue": 0,
+      "displayName": "百万長者",
+      "hidden": 0,
+      "description": "100,000円以上入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "Money_01",
+      "defaultvalue": 0,
+      "displayName": "小金持ち",
+      "hidden": 0,
+      "description": "30,000円以上入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "Sticker2",
+      "defaultvalue": 0,
+      "displayName": "軽業師",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "Sticker1",
+      "defaultvalue": 0,
+      "displayName": "軽業見習い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "Firework",
+      "defaultvalue": 0,
+      "displayName": "夜空の花を集めて",
+      "hidden": 0,
+      "description": "全ての種類の花火を見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "Calisthenics",
+      "defaultvalue": 0,
+      "displayName": "ラジオ体操皆勤賞！",
+      "hidden": 0,
+      "description": "ラジオ体操に全て出席した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "BonDance",
+      "defaultvalue": 0,
+      "displayName": "踊らにゃソン！",
+      "hidden": 0,
+      "description": "盆踊りをした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "BusStop",
+      "defaultvalue": 0,
+      "displayName": "バスのめぐり旅",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ED_ArtTeacher",
+      "defaultvalue": 0,
+      "displayName": "ゲージュツの先生",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "ED_Insect",
+      "defaultvalue": 0,
+      "displayName": "ムシムシお兄さん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ED_StoryTeller",
+      "defaultvalue": 0,
+      "displayName": "伝承の語り手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ED_Climber",
+      "defaultvalue": 0,
+      "displayName": "２１世紀のなつもん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ED_Circus",
+      "defaultvalue": 0,
+      "displayName": "団長になったボク",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ED_Novelist",
+      "defaultvalue": 0,
+      "displayName": "探偵巡査 渋谷よよぎ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ED_Normal",
+      "defaultvalue": 0,
+      "displayName": "フツーがいちばん！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "DLC_Landing",
+      "defaultvalue": 0,
+      "displayName": "【ゆうやけの島とラジオ局】島に上陸！ヨーソロー",
+      "hidden": 0,
+      "description": "夕焼け島に上陸した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/76f7258642db0f60cbcf8b51951995276e2178c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "DLC_Radio",
+      "defaultvalue": 0,
+      "displayName": "【ゆうやけの島とラジオ局】町いちばんのリスナー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "DLC_Shooting",
+      "defaultvalue": 0,
+      "displayName": "【ゆうやけの島とラジオ局】百発百中！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/38fb37397e90724524d14b77e32a66b20f93956b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "DLC_Sticker3",
+      "defaultvalue": 0,
+      "displayName": "【ゆうやけの島とラジオ局】軽業王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "DLC_ED_Astronaut",
+      "defaultvalue": 0,
+      "displayName": "【ゆうやけの島とラジオ局】そらの船乗り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/baaaa477e7600d0af1b62471b813bf5747270e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2839280/762ac471c2e7afebd4eeb2ff1e48f5bbbd9c06c9.jpg",
+      "percent": "0.5"
+    }
+  ]
+}

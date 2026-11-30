@@ -1,0 +1,539 @@
+{
+  "appid": 2185060,
+  "wiki": "tp_museum",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "First_Museum_Act",
+      "defaultvalue": 0,
+      "displayName": "ライジングスター",
+      "hidden": 0,
+      "description": "メメント・マイル博物館の1章を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/f0cfec199586749b79f630ca1d5293b471dedf12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/400f166d8e37ea5632837799cc91c7e3cfb65bb5.jpg",
+      "percent": "66.2"
+    },
+    {
+      "name": "Five_Act_City",
+      "defaultvalue": 0,
+      "displayName": "ツーポイントミュージアム",
+      "hidden": 0,
+      "description": "メメント・マイル博物館の5章を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/5c2c26038b1ca83275f6747007308ffc24915e49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/c7bd0e0405185faad0eb2124636c75bae718e19d.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "Five_Act_Coastal",
+      "defaultvalue": 0,
+      "displayName": "海洋生物博物館",
+      "hidden": 0,
+      "description": "パスウォーター・コーブ博物館の5章を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/2584a348a05819dd73d4e0b41579840a61ab8253.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/7ae6c68fcbf09aeddcc78963a8ad8867785c67f8.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "Five_Act_Lodge",
+      "defaultvalue": 0,
+      "displayName": "超常現象博物館",
+      "hidden": 0,
+      "description": "ウェイロン・ロッジ博物館の5章を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/a623e72beac5d4825e8eafde3c21572c17b6e6bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/3724b8058d44d8ba280b630f9514aabfd7ea6db7.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "Five_Act_Treetops",
+      "defaultvalue": 0,
+      "displayName": "宇宙博物館",
+      "hidden": 0,
+      "description": "ペバリー・ハイツ博物館の5章を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/e58693cb0ebf6946f6f2a473b1accfeca950e165.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/fa772d1cdc764fedc850fff4aa946c32565e77e7.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "Five_Act_Desert",
+      "defaultvalue": 0,
+      "displayName": "科学博物館",
+      "hidden": 0,
+      "description": "バングル・ウェイストランド博物館の5章を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/47f438e7a7fb1367e560a18c05d854ddcac0b2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/a0cd7bff52fe2c0b38c73eceb4707dbcef345bb7.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "Discover_Pristine_Exhibit",
+      "defaultvalue": 0,
+      "displayName": "完璧な状態",
+      "hidden": 0,
+      "description": "遠征で完璧な品質の展示物を発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/17230bde248bf157b7e198153dcadc7f618a2e84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/4ae2e70cd0cc159e84ae6cee70bc9361e4f9ed13.jpg",
+      "percent": "51.7"
+    },
+    {
+      "name": "N_POIs_Unlocked",
+      "defaultvalue": 0,
+      "displayName": "地図読み",
+      "hidden": 0,
+      "description": "遠征の調査地点を25個アンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/7264d09ff940cd596dee3891bdd27938ec09d612.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/fef6def577cb1fc3de339ab9c0974e415dc59122.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "Name_Fish",
+      "defaultvalue": 0,
+      "displayName": "命名法",
+      "hidden": 0,
+      "description": "魚の展示に名前をつける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/820c322e7754fd8139664260f2df53a3a12bc578.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/4c29bdf5842b8540dc5a377df5353c0b665c4f7e.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "Sandbox_Museum",
+      "defaultvalue": 0,
+      "displayName": "砂場の建築物",
+      "hidden": 0,
+      "description": "サンドボックスモードでレベル10の博物館を建設する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/086ae96cfc10ba09268750353282d3dc60febb1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/d52c0b231e58bea636070b9d97dfe396ec984d8c.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "Gold_Popup",
+      "defaultvalue": 0,
+      "displayName": "展覧会のエキスパート",
+      "hidden": 0,
+      "description": "展覧会モードのポップアップ展示でゴールドのトロフィーを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/045e8dcdf1d7e1e707b03fae0b675876463d397d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/b8da9fc90e5c4d31e8f59e87282e719918ca6c07.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "Stickerbook_Shiny",
+      "defaultvalue": 0,
+      "displayName": "凝り性の学芸員",
+      "hidden": 0,
+      "description": "シール帳に100枚のキラシールを集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/90a890e327aa1ee79b2fc6aead83cea785fad4b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/8170ec85fdd043cf60234158a4028db0b9e53c5f.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "Max_Training",
+      "defaultvalue": 0,
+      "displayName": "信頼できる所見",
+      "hidden": 0,
+      "description": "スタッフ1人にできるだけ研修を受けさせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/bbc4ae45a66a1424839593a99cf941257ff6c545.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/386d78128f52c0b3e7dd53c9f41fe79c7bb911c1.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "Crafty",
+      "defaultvalue": 0,
+      "displayName": "DIY派",
+      "hidden": 0,
+      "description": "ワークショッププロジェクトを20個完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/0ea295ebc72597bc9cdb1c02c2293decc44861cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/ebf59fbe5e9102a2a875d8f0675dcde236ec7bb7.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "Enlightened",
+      "defaultvalue": 0,
+      "displayName": "卓越した知識",
+      "hidden": 0,
+      "description": "いずれかのテーマで啓発30に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/34fcf76fe0e570c09382a28a85e30bcfc2c95138.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/e278a91dd157ed691e91b35b05b348bd684d7d5b.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "Perked_Up",
+      "defaultvalue": 0,
+      "displayName": "パーク設置",
+      "hidden": 0,
+      "description": "1つの展示に3つのパークをつける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/0c5c1ca6f81d0672d276414685c8ed3a0983cd54.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/1fa2d7183e0f135ddcaa85bdafda96cc5d14d441.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "Museum_Level",
+      "defaultvalue": 0,
+      "displayName": "メガミュージアム",
+      "hidden": 0,
+      "description": "博物館をレベル50に到達させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/8115091ca5ddd81c254e08aff467c281cdfb8642.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/4ccdb01477f8853abe3091f569a8fee048e0315a.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "County_Fame",
+      "defaultvalue": 0,
+      "displayName": "上級学芸員",
+      "hidden": 0,
+      "description": "学芸員クラスがレベル7に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/c62c00f53e1f3135ddb4622d27c078cf724b5718.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/34243dc5bef974a4b2f77798e26eff0671540378.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "Complete_Skeleton",
+      "defaultvalue": 0,
+      "displayName": "骨の匠",
+      "hidden": 0,
+      "description": "恐竜の骨の展示を完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/b67c353626dccbf3c097025bd2e0e393da1c19c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/420851c14fe39406d40c157164e1b148a61b88e8.jpg",
+      "percent": "75.4"
+    },
+    {
+      "name": "Guest_Eaten",
+      "defaultvalue": 0,
+      "displayName": "植物の餌",
+      "hidden": 0,
+      "description": "お客がガブガブ・ホールに食われる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/05bc0ac5cb395c188205cab8793d89db3b311d55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/336ba8fbdd989aaf6491e77b2ad802b2a63e180e.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "Max_Science",
+      "defaultvalue": 0,
+      "displayName": "フルカスタマイズされた装置",
+      "hidden": 0,
+      "description": "レベル3のカスタム装置（科学展示）がある",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/48b301410d2cbc18d055717c1774f302ca4395b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/82747b96e804dae458f561df9b569c6b16f07ef1.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "Red_Handed",
+      "defaultvalue": 0,
+      "displayName": "刑務所へ直行",
+      "hidden": 0,
+      "description": "展示物を盗んだ泥棒を捕まえる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/ff9bfab66910a71c1317ed09dd32932e14319475.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/302907d040cd900bf7ac7139e9b79bfaa65edf59.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "On_Tour",
+      "defaultvalue": 0,
+      "displayName": "傑作ツアー",
+      "hidden": 0,
+      "description": "5つ星のツアーを作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/ec5a1369e740ccf854bf43502bc7e36de60487fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/3da7b25593c673c4cc005ac5a1049353999f96a4.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Crew_Reunited",
+      "defaultvalue": 0,
+      "displayName": "シルバーボトム再集結",
+      "hidden": 0,
+      "description": "1つのポルターゲストルームでツウィギー・シルバーボトムの遠征部隊を再会させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/d023e2e5389f4e8d8f823656132edf6d5d315dda.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/70ff49f96cba5ff048d7295c6c001c600dab5bb8.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "Gifted",
+      "defaultvalue": 0,
+      "displayName": "おしゃれ5人衆",
+      "hidden": 0,
+      "description": "来館した子供5人にそれぞれ違うテーマの着ぐるみを同時に着てもらう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/1fb5b4b320eee14274f1f0e34a111dceb6e3bff0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/67041311f0372a6f49808ab9ff80e8ad44e57145.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "Out_Patient",
+      "defaultvalue": 0,
+      "displayName": "癒やしの休暇",
+      "hidden": 0,
+      "description": "スタッフを癒しの温泉に遠征させて病気か怪我を治療する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/d629046f81aa8ba8c029212560c4dda4c9082464.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/4986a751c940a6ed849635a3eed3cc9fb920b5e6.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "Sell_Out",
+      "defaultvalue": 0,
+      "displayName": "広報戦略",
+      "hidden": 0,
+      "description": "スポンサー付きの展示で$10,000稼ぐ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/7a72afb03a176fc982c5ac56bbd847b725b0cfeb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/39585118604a48e1775e51b29ac174b6819b8119.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "Fish_Breeder",
+      "defaultvalue": 0,
+      "displayName": "博物館産",
+      "hidden": 0,
+      "description": "博物館で魚を10匹誕生させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/e6b14121b05b7169d07a9ce35883e9123745c799.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/f92491d57447b640b6326fc7ec1ac299e3543b22.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "Artefact_X",
+      "defaultvalue": 0,
+      "displayName": "アノマロニアンズ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/df4a0782704bb66716583b2c729a4b054a16b2af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/ab158566a8f479b0b27a7181ab1cbff0c504cf56.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "Staff_MIA",
+      "defaultvalue": 0,
+      "displayName": "かつての探検家",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/5414ff12b14b4bdb6b89c499ba8cd7a930e027b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/f911a4ffe99b2bf2ff533888d911a812cd81e9df.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "Buzzin",
+      "defaultvalue": 0,
+      "displayName": "大バズり",
+      "hidden": 0,
+      "description": "お客1人の関心が2000に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/72eb6d101ec115dde98fda07bf7c32cdf557dd91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/cda13d9ff6c8a0b6d615d2bc63bbb7dc06031ca6.jpg",
+      "percent": "36.4"
+    },
+    {
+      "name": "Prehistory_Mystery",
+      "defaultvalue": 0,
+      "displayName": "先史時代の謎",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/5f23e06819e485dd3c7eb1c30529dc69a797369e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/42d6c9e7ab12aaf6be2e589f75a15817876a4298.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "Thaw_and_Order",
+      "defaultvalue": 0,
+      "displayName": "氷結と秩序",
+      "hidden": 0,
+      "description": "解凍された洞穴人が寄付スタンドにイタズラをする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/216e5fea3f11e7f7b6ebe47307017110f849dcb3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/418917d057d9c651263ac584bc997473f0db3230.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "Robo_Staff",
+      "defaultvalue": 0,
+      "displayName": "博物館のメカバイト",
+      "hidden": 0,
+      "description": "1か所の博物館でロボスタッフ（管理員または警備員）を10体雇う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/3eadee48c71ae946f09c98f9b5fd808edb95fdd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/1d8558eff184371f74dc863da6be1f16da9c12c5.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "Multiple_Theme_Museum",
+      "defaultvalue": 0,
+      "displayName": "誰でも楽しめる博物館",
+      "hidden": 0,
+      "description": "1つの博物館に6つのテーマの展示を作る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/491573712b79fec25a96cabb79164c884251f09b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/b6f54037685400e4fc80f1065c029e439197dba4.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "DLC1_FinalDragon",
+      "defaultvalue": 0,
+      "displayName": "ドラゴンの雨",
+      "hidden": 0,
+      "description": "「焦げつ国」遠征マップにおけるドラゴンの君臨に終止符を打った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/93dc3290201cba57290a458d5aeab015dae1adb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/b7b47ca8406000597784ab7420f7492db1790f3b.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "DLC1_NiceDice",
+      "defaultvalue": 0,
+      "displayName": "持っている者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/d64c5a85f6dcde681a29485bc046605098ff6691.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/07fd4eedd424d58be9a19d14811f2f7ed8402b86.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "DLC1_FirstDragon",
+      "defaultvalue": 0,
+      "displayName": "焦げつ国",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/4cf46db3b67438442164757e1486ee61e59ff618.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/5a1adf8b6926becdae3625c5f907bee22a7c9d20.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "DLC2_Five_Act_Arctic",
+      "defaultvalue": 0,
+      "displayName": "シークレット博物館",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/bd506793579fba4d4965c0be5cdf576707f81344.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/37a7897d825bddd05bf899b9e85548bc1651d9b1.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "DLC2_Five_Act_Wildlife",
+      "defaultvalue": 0,
+      "displayName": "野生動物博物館",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/62c19047b907d022b9c0e182ef210f07ab19693d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/b5a8ef0e55be61d8b37a070b2516a20108089f20.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "DLC2_Wildlife_Exhibit_Variety",
+      "defaultvalue": 0,
+      "displayName": "モンスター大集合",
+      "hidden": 0,
+      "description": "1つの博物館で30種類の野生動物を展示する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/bfbb2ae5d88ee68610377a7011c6a213d5c886a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/5eb23ae334a1b42dbad62c5c36189cae8bf206e7.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "DLC2_Animals_Favourite_Carer_Count",
+      "defaultvalue": 0,
+      "displayName": "動物たちのお気に入り",
+      "hidden": 0,
+      "description": "スタッフ1人が5種類の動物からお気に入りの専門家に選ばれる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/466854d6a22bf68b1d3e27487cd81413229d367b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/29ccd4413061c43dd202754f0adcf33d67424ddb.jpg",
+      "percent": "45.1"
+    },
+    {
+      "name": "DLC2_Animals_Offspring_Count",
+      "defaultvalue": 0,
+      "displayName": "ベビーブーム",
+      "hidden": 0,
+      "description": "1体の親から野生動物の子どもを5匹誕生させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/5e0c0939f1f5c2b2b9424d67189e9f404321fcf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/18bd79f3fde31ff9b2e6e9a6f547192ba4ac65b0.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "DLC2_POI_Biodiversity_Level_Count",
+      "defaultvalue": 0,
+      "displayName": "エンポウの救世主",
+      "hidden": 0,
+      "description": "野生動物の調査地点15か所で生物多様性レベル3に達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/57bb774b9d11b1e9924ddcd3d2a1f4e7e73dcc8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/b5100e18396b3a778ed46e73fe16429a702221f9.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "DLC3_Five_Act_Art",
+      "defaultvalue": 0,
+      "displayName": "アート博物館",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/7d6434f0b037754d11eaf084077a9d7df7e80ec3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/75e5e0754c60c1e3d2da4a3a246fa193dfc891d5.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "DLC3_Quantity_Over_Quality",
+      "defaultvalue": 0,
+      "displayName": "作品に触れないで！",
+      "hidden": 0,
+      "description": "1つのアート博物館に全種類の有名アートを展示する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/8a270fd38feabfaf722bc8958346c0aed1257afe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/69cc130125f345d6820d036b9dd340ecf9f8376c.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "DLC3_Frame_It",
+      "defaultvalue": 0,
+      "displayName": "名作は一日にして成らず",
+      "hidden": 0,
+      "description": "完璧な品質のオリジナルアート作品を展示する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/521ef329d3c5aa49961cff996ff93058631714f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/be53a10d2d8b2c2f5527c353d53c362cd88242d2.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "DLC3_FeelingEmotional",
+      "defaultvalue": 0,
+      "displayName": "抑えきれない感情",
+      "hidden": 0,
+      "description": "全7種類の感情を理解するアート専門家を雇う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/f6a85f3a257c85846fcf30d04854904bddcd6ac2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/8b36f1daae7b185ec200f2a323180fdb4834b312.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "DLC3_Model_Employee",
+      "defaultvalue": 0,
+      "displayName": "従業員の鑑",
+      "hidden": 0,
+      "description": "アシスタント1人に、肖像画や彫像を合わせて5作品分のモデルをさせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/57e2d0452bd57e3a5c5b31967f1e26355980cd33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/da2277ac3d600cfe73b1217c7d5c6b6dfd0a90d4.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "DLC4_Five_Act_Thrill",
+      "defaultvalue": 0,
+      "displayName": "遊園地博物館",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/c7d971dc78b7fce4e33e64f333e250afd0b0ba0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/10f45e69ab098807e02d63f93812477d01b6e7a2.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "DLC4_Many_Different_Rides",
+      "defaultvalue": 0,
+      "displayName": "ユーエンミチミチアム",
+      "hidden": 0,
+      "description": "1つの博物館で13種のアトラクションを展示する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/c22b05a5981b0995d46dbb0a3d6f80673086ed92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/abfa2ac52675c39cb4357add9117956c7bb84daa.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "DLC4_Entertain_Guests",
+      "defaultvalue": 0,
+      "displayName": "これぞエンターテインメント",
+      "hidden": 0,
+      "description": "マスコットで250人のお客を楽しませる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/2fdc9d8fd893cfb4d906969e01bd105e526315be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/60039abf1c34e8487368b6f5351e93ba76ac5001.jpg",
+      "percent": "52.8"
+    },
+    {
+      "name": "DLC4_Max_Thrill",
+      "defaultvalue": 0,
+      "displayName": "全マシコースター",
+      "hidden": 0,
+      "description": "スリル度100のジェットコースターを建設する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/6b8d99c4ff7b9d08fc863e16dd26cd3e8f77dd69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/3963f9bcb909afab1e70d3493c081a6815ff92f2.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "DLC4_Win_Awards",
+      "defaultvalue": 0,
+      "displayName": "栄えある発明",
+      "hidden": 0,
+      "description": "1つのアトラクションでリボンを3つ獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/bde4b2669af6017ef1cf59cd2ffa64268ae4ef79.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2185060/f25fdd5e15f880fac94ae85da64133668cd1e4d5.jpg",
+      "percent": "36.7"
+    }
+  ]
+}

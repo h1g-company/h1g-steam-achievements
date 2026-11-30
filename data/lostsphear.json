@@ -1,0 +1,508 @@
+{
+  "appid": 525240,
+  "wiki": "lostsphear",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "SKI_ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "月と記憶の物語",
+      "hidden": 0,
+      "description": "すべてのアチーブメントを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/4a67dbf54068ae01dad05a9b50054f7c42ee3eb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/7b7e8f0a22fc75b19050fb3d487580e75daeb268.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "海を制する者",
+      "hidden": 0,
+      "description": "船を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "48.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "陸を制する者",
+      "hidden": 0,
+      "description": "機装を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "空を制する者",
+      "hidden": 0,
+      "description": "飛空艇を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "星霜の再生",
+      "hidden": 0,
+      "description": "昼夜が復活した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "海原の再生",
+      "hidden": 0,
+      "description": "海が復活した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "王国の再生",
+      "hidden": 0,
+      "description": "王国首都　マシェのロストを解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "希望の帰還",
+      "hidden": 0,
+      "description": "うつろいの世界から帰還した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "原初の世界",
+      "hidden": 0,
+      "description": "月に上陸した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/0487fc86933eea12cc95f56751aab6cea591cf97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "世界を識る者",
+      "hidden": 0,
+      "description": "法石柱を全て解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/0487fc86933eea12cc95f56751aab6cea591cf97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "旅の終わりに",
+      "hidden": 0,
+      "description": "クロムを倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/c357688570e227f7ede20c0b9e9b6bf7c31b9083.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "野望の果てに",
+      "hidden": 0,
+      "description": "月蝕を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/0487fc86933eea12cc95f56751aab6cea591cf97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "神話の終わりに",
+      "hidden": 0,
+      "description": "月を蝕す闇を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/8d8d4bccead7dc4119082df3a9f74b873c0a630f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "覚醒する宿命",
+      "hidden": 0,
+      "description": "月の魂を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "王家の矜持",
+      "hidden": 0,
+      "description": "虹色法石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "天を統べる光",
+      "hidden": 0,
+      "description": "陽光の法石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/7b7e8f0a22fc75b19050fb3d487580e75daeb268.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "時を超えし叡知",
+      "hidden": 0,
+      "description": "機心の法石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "戦乙女の祈り",
+      "hidden": 0,
+      "description": "戦巫女の法石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "守護者の誇り",
+      "hidden": 0,
+      "description": "暴虐の法石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "以心伝心の絆",
+      "hidden": 0,
+      "description": "ラギスの法石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "惑わずの忠誠",
+      "hidden": 0,
+      "description": "孤絶の法石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "塩味の食通",
+      "hidden": 0,
+      "description": "ひかりアサリのスープを食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "旨味の食通",
+      "hidden": 0,
+      "description": "三日月牛のカツレツを食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "甘味の食通",
+      "hidden": 0,
+      "description": "山盛りフルーツジュレを食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/75aa1ff10bee07a68b836b92b8af58b79236e6d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "霊薬の錬金術師",
+      "hidden": 0,
+      "description": "ラストエリクサーを1回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "痛恨の極み",
+      "hidden": 0,
+      "description": "コッコーにされた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/7b7e8f0a22fc75b19050fb3d487580e75daeb268.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "可能性の探究者",
+      "hidden": 0,
+      "description": "戦闘中の移動距離が1000Ｄに達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/0487fc86933eea12cc95f56751aab6cea591cf97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "億万長者",
+      "hidden": 0,
+      "description": "総獲得資金が1000000Ｇに達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/0487fc86933eea12cc95f56751aab6cea591cf97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "聖なる審判",
+      "hidden": 0,
+      "description": "マシンキルで10回倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/75aa1ff10bee07a68b836b92b8af58b79236e6d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "深淵の解放",
+      "hidden": 0,
+      "description": "セツナキルで10回倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "共鳴する鼓動",
+      "hidden": 0,
+      "description": "30回連続でヒットした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "希代の戦術家",
+      "hidden": 0,
+      "description": "1回の攻撃で3体以上の魔物にダメージを与えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "破壊の鉄鎚",
+      "hidden": 0,
+      "description": "1回の攻撃で500ダメージ以上与えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "崩壊する波動",
+      "hidden": 0,
+      "description": "1回の攻撃で1000ダメージ以上与えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/aa2a712a11257d53830a35e24c04d1d9204da1c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "24.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "真理の魔眼",
+      "hidden": 0,
+      "description": "弱点攻撃を15回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/75aa1ff10bee07a68b836b92b8af58b79236e6d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "53.4"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "会心の一撃",
+      "hidden": 0,
+      "description": "クリティカルを100回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "見切りの神眼",
+      "hidden": 0,
+      "description": "回避を10回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "44.0"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "昇華の求道者",
+      "hidden": 0,
+      "description": "昇華が10回発生した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/75aa1ff10bee07a68b836b92b8af58b79236e6d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/7b7e8f0a22fc75b19050fb3d487580e75daeb268.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "法石を極めし者",
+      "hidden": 0,
+      "description": "限界まで法石を昇華させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "刹那の神業",
+      "hidden": 0,
+      "description": "刹那システムの発動に10回成功した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "52.6"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "刹那の求道者",
+      "hidden": 0,
+      "description": "1回のバトルで刹那システムの発動に4回成功した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/7b7e8f0a22fc75b19050fb3d487580e75daeb268.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "機装を極めし者",
+      "hidden": 0,
+      "description": "全てのパラダイムドライブを発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/0487fc86933eea12cc95f56751aab6cea591cf97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "全てを見通す者",
+      "hidden": 0,
+      "description": "スキャンで魔物を300体倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/0487fc86933eea12cc95f56751aab6cea591cf97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "神授の目利き",
+      "hidden": 0,
+      "description": "光るポイントから100回採取した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "釣り三昧",
+      "hidden": 0,
+      "description": "釣りを30回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "法石の探究者",
+      "hidden": 0,
+      "description": "法石を50回作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "万象を創りし者",
+      "hidden": 0,
+      "description": "アーティファクトを10回作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/7b7e8f0a22fc75b19050fb3d487580e75daeb268.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_48",
+      "defaultvalue": 0,
+      "displayName": "食い道楽",
+      "hidden": 0,
+      "description": "料理を100回食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_49",
+      "defaultvalue": 0,
+      "displayName": "物欲限界突破",
+      "hidden": 0,
+      "description": "購入総金額が500000Ｇに達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "SKI_ACHIEVEMENT_50",
+      "defaultvalue": 0,
+      "displayName": "金銭至上主義",
+      "hidden": 0,
+      "description": "ショップ売却総金額が100000Ｇに達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
+      "percent": "11.6"
+    }
+  ]
+}

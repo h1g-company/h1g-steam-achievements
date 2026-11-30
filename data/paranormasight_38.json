@@ -1,0 +1,274 @@
+{
+  "appid": 2701440,
+  "wiki": "paranormasight_38",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "AC01",
+      "defaultvalue": 0,
+      "displayName": "伊勢人魚物語",
+      "hidden": 0,
+      "description": "すべての実績を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/7fd80c4859e4387026d9ecec2c0f757103fef554.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/1b8189a2637267ccc802e33a02591276d3e38344.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "AC02",
+      "defaultvalue": 0,
+      "displayName": "取取学園の伝説",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/9302f2b47138902067067ab91fcbac962ecbed71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/3f6ea8e22395fb8363f7e9efdb504be0fec90ee1.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "AC03",
+      "defaultvalue": 0,
+      "displayName": "伊勢人魚物語完全掌握",
+      "hidden": 0,
+      "description": "ストーリーをコンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/6b84f5e5ecc11100a67e1f16b775fe31de7129d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/eaf515d1ba7dd186b58128b602588ca6aab838e7.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "AC04",
+      "defaultvalue": 0,
+      "displayName": "亀島のゴシップ通",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/ab87a67b807caa7030d95cc7852af535ac8ddd51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/2a61c1e657d4b1c49a9c955d7740e295ca2b8120.jpg",
+      "percent": "79.3"
+    },
+    {
+      "name": "AC05",
+      "defaultvalue": 0,
+      "displayName": "亀島の有識者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/25582aef9ed8f6e2738ce06530aea48b2daeddb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/8a303de8d4ff03ae8a1372a0af7517c282948f2f.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "AC06",
+      "defaultvalue": 0,
+      "displayName": "なめどり天国",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/1ce3fc669af2bf095ef2d70a96d7318274cd0c69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/866da116bff0dc5561492e2c918fe7fbafff3db4.jpg",
+      "percent": "44.5"
+    },
+    {
+      "name": "AC07",
+      "defaultvalue": 0,
+      "displayName": "名産品グルメツアー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/a729ddecefd694226e1474d99df97f531a275166.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/2b3e505aef4db3646e7d72ebe5145dcc2c6f571c.jpg",
+      "percent": "68.1"
+    },
+    {
+      "name": "AC08",
+      "defaultvalue": 0,
+      "displayName": "亀島の双神伝説",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/a240c34652b2ba5670d08751db8bf04603d08661.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/dc9cb9caf456da2ea80bdbdb7290fbdaebc234a9.jpg",
+      "percent": "74.8"
+    },
+    {
+      "name": "AC09",
+      "defaultvalue": 0,
+      "displayName": "真夏のなめどり集会",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/247e12596230c396975a024d2bf91dac20bd3ba7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/9f907ef75928b6a383adab4a9859b34839b91fad.jpg",
+      "percent": "61.8"
+    },
+    {
+      "name": "AC10",
+      "defaultvalue": 0,
+      "displayName": "大漁祭り",
+      "hidden": 0,
+      "description": "ハイスコア1500ptを突破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/7855783c3344ee522aaa650db87df1fda85adf15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/7a3f1987abe1262a9e51604cc8e0f1d88e17ee13.jpg",
+      "percent": "75.0"
+    },
+    {
+      "name": "AC11",
+      "defaultvalue": 0,
+      "displayName": "素潜り名人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/aa4961719b772ced73d9d6797320ca89c472dad1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/469e2c3a16e6a19e3d69ed4dca6558a5979c90a3.jpg",
+      "percent": "73.2"
+    },
+    {
+      "name": "AC12",
+      "defaultvalue": 0,
+      "displayName": "龍宮の発見者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/99f2eda9ca657a71f8df578f65b51eefe6010709.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/b89508d54e4bdf75dd327abb7d88b99b58f025b2.jpg",
+      "percent": "75.3"
+    },
+    {
+      "name": "AC13",
+      "defaultvalue": 0,
+      "displayName": "じらし上手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/54e39558842b7aee5a0c7652503340c7bd99fe61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/c68687ba3096b3a6fab2bb5b2d7a473677060d23.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "AC14",
+      "defaultvalue": 0,
+      "displayName": "心を縛るお願い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/8fb3d5d1877e9e92564f11396c8be587dfd1b314.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/cc78ef2e81580e8fcab49032017d282365306249.jpg",
+      "percent": "75.7"
+    },
+    {
+      "name": "AC15",
+      "defaultvalue": 0,
+      "displayName": "許されない決断",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/073d5834016050537ebc492092f3aab8e46a971d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/4dd10fb6aa9652ebf9840e726218c14a91644c10.jpg",
+      "percent": "74.8"
+    },
+    {
+      "name": "AC16",
+      "defaultvalue": 0,
+      "displayName": "終わらない少年",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/1fa648774d333d7728f82d566c8635ec5df45f90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/fe93ddfb08e52efbe3a696576db16cca4b56b6e1.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "AC17",
+      "defaultvalue": 0,
+      "displayName": "消えた作家の行方",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/4515dda16f8b9647c71ce49fbd2b6ab276ee2a09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/14af8065172f837d1a9446bada5dd8a4e4412b19.jpg",
+      "percent": "49.0"
+    },
+    {
+      "name": "AC18",
+      "defaultvalue": 0,
+      "displayName": "なめどりビーチ",
+      "hidden": 0,
+      "description": "なめどりシールを５種類獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/8d1ecb493d6c0dfd7d251aef569c55cd62bd9975.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/e7f8fb53fe04843fb232dbb802f954782b879ed1.jpg",
+      "percent": "80.3"
+    },
+    {
+      "name": "AC19",
+      "defaultvalue": 0,
+      "displayName": "漁の喜びに魅せられて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/9622a22f4d47547ead15ca860ccedefac65044bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/628f32efc57fdbc0878f1a79de8912c50708f5c4.jpg",
+      "percent": "80.7"
+    },
+    {
+      "name": "AC20",
+      "defaultvalue": 0,
+      "displayName": "素潜り挑戦中",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/73bf63f461786ca8fda96bd1a83e3374a3a16aa5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/edec06ec5d078424135c518ab2c9d12f771ee6e8.jpg",
+      "percent": "92.9"
+    },
+    {
+      "name": "AC21",
+      "defaultvalue": 0,
+      "displayName": "あの高級食材",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/3c0410b833e700a5c17f2c934ba56c9209e7a1e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/1f5f841a2a1e91b7349f6c8603b919c738c450a4.jpg",
+      "percent": "77.7"
+    },
+    {
+      "name": "AC22",
+      "defaultvalue": 0,
+      "displayName": "海での恐怖体験",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/322441af7658283268d9124dd84c89dbc67ab733.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/7b15b940bd9df187f739d1debd0a2ec29b5cd24f.jpg",
+      "percent": "95.2"
+    },
+    {
+      "name": "AC23",
+      "defaultvalue": 0,
+      "displayName": "亀島のアイドル",
+      "hidden": 0,
+      "description": "キーホルダーを手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/28c6a4847f09997b0ca1aef9c8d8ff7dc1521ef8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/9f8791f32f220fa6ba957ecf057d3117a732f033.jpg",
+      "percent": "78.3"
+    },
+    {
+      "name": "AC24",
+      "defaultvalue": 0,
+      "displayName": "海底の怪異",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/a54c25769911706f40299d52bf41a0a6296352f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/6978f153a00894185709cfa0b2b595dc31e9b607.jpg",
+      "percent": "93.9"
+    },
+    {
+      "name": "AC25",
+      "defaultvalue": 0,
+      "displayName": "北辰のまたたき",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/214e081f61426c24fb281c58b2459307904378cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/9594adce8fa8808bd8ba552708b14a35b59cb13a.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "AC26",
+      "defaultvalue": 0,
+      "displayName": "アヴィは天才",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/0f59ede662176f269f9f19af23f3f049f4cf69cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/fc2b726280dd7828becc8790969607a57b88d5fe.jpg",
+      "percent": "81.2"
+    },
+    {
+      "name": "AC27",
+      "defaultvalue": 0,
+      "displayName": "ずるい大人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/5d0df0bd5b967bb6d82ce864c8de0a3bac8ccf32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/0ea1bb8c12b51b2a374b8ac5a7aa21100f174861.jpg",
+      "percent": "84.7"
+    },
+    {
+      "name": "AC28",
+      "defaultvalue": 0,
+      "displayName": "不老不死ガール",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/0d96ba09ac99d4f811cb30e55933963e33f4c0dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/491f07e103ca38ef3243073f6695c17d730dc22c.jpg",
+      "percent": "81.7"
+    },
+    {
+      "name": "AC29",
+      "defaultvalue": 0,
+      "displayName": "どうにもならない結末",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/c349e8ddd8dbb8593580e2fe784cbddcfc6edc41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701440/c5b457c50d1ee6d44a4ed58108a248c0e0470e3a.jpg",
+      "percent": "78.4"
+    }
+  ]
+}

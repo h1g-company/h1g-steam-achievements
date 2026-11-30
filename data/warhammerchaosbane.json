@@ -1,0 +1,434 @@
+{
+  "appid": 774241,
+  "wiki": "warhammerchaosbane",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "e_Trophy_End_Prologue",
+      "defaultvalue": 0,
+      "displayName": "手始めの物語 ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a9d3d3587342787df560dac64d5fe8e95146885c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/43f3fd77aa8d69143d30570daadca9b7c527b0ee.jpg",
+      "percent": "86.4"
+    },
+    {
+      "name": "e_Trophy_End_Act1",
+      "defaultvalue": 0,
+      "displayName": "満身創痍、勝利は勝利",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/5cf4d2d5fabf09319f2258957587fd210a6c6f42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/d6e8765dc911a8acd1d37f101b15e006bdc9ae3b.jpg",
+      "percent": "39.0"
+    },
+    {
+      "name": "e_Trophy_End_Act2",
+      "defaultvalue": 0,
+      "displayName": "ふさわしき敵",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/90f6eab568b09a11d0b5269b9c71ef689a2b07c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/ba3d04707d317874a90565d3e0567ab8759a68cf.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "e_Trophy_End_Act3",
+      "defaultvalue": 0,
+      "displayName": "誘惑に耐えて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/cf969c24c35697aa8238aa5f2d3abda4089d62ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/ea4dd8e226e46df70fd2210faef41773a59812de.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "e_Trophy_End_Game_Vollen",
+      "defaultvalue": 0,
+      "displayName": "帝国が為！",
+      "hidden": 0,
+      "description": "コンラッドでゲームをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/0bba4e70db528c405af426bdcb5c6be81fa1fa54.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/0187dde1485dc850bc20c2613e6d8f7b5e96bdfb.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "e_Trophy_End_Game_Elontir",
+      "defaultvalue": 0,
+      "displayName": "贖罪は始まった",
+      "hidden": 0,
+      "description": "エロンターでゲームをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/4e9d77464fd44beca27c49f875d12769368b03fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/aab9b83e3e6670aa740e44ecd54efcd88db6ab9e.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "e_Trophy_End_Game_Elessa",
+      "defaultvalue": 0,
+      "displayName": "森は一息つく",
+      "hidden": 0,
+      "description": "エレッサでゲームをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/bdcafc159b6cff041326e61f62396b97e7e8edd4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/5608e8af205001047223f0a32e8e62319fbc0ff3.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "e_Trophy_End_Game_Bragi",
+      "defaultvalue": 0,
+      "displayName": "ふさわしき敵は未だ無し",
+      "hidden": 0,
+      "description": "ブラギでゲームをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/0955f7cfa10918760d88a169ee98d9fd236e0fd2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/d88efdb26979dd0a8220afa55086fc12e77c3a3d.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "e_Trophy_End_Game_All_Character",
+      "defaultvalue": 0,
+      "displayName": "かつて無い喜び…",
+      "hidden": 0,
+      "description": "すべてのキャラクターでゲームをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/7dce6172aac07246269ed16f570d45a06b67e3e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/cdc1c173df1b2244325a6320304b3a62c40976a9.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "e_Trophy_Use_Bloodlust",
+      "defaultvalue": 0,
+      "displayName": "両手に血",
+      "hidden": 0,
+      "description": "血渇を使う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/47a97640789ccd31a272eb896e05f0534a2f7928.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/495f60fa6d598ee7acc751510fc3ac52a295eef3.jpg",
+      "percent": "53.8"
+    },
+    {
+      "name": "e_Trophy_Level_25",
+      "defaultvalue": 0,
+      "displayName": "未だ道半ば",
+      "hidden": 0,
+      "description": "いずれかのキャラクターでレベル25に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/4ac8d7caaf8a7d385c7d706e50f3b68a991e8414.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/817ea329d449157b54c5cc5d4a9b5c43713c4de2.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "e_Trophy_Level_50",
+      "defaultvalue": 0,
+      "displayName": "最高の中の最高",
+      "hidden": 0,
+      "description": "いずれかのキャラクターでレベル50に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/4019fb2bfc98692de38dc5c168bc0ad451b9b4c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/eb6e8b687e59e212f0a277da8280cd5ca11373bd.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "e_Trophy_Trade_50_Fragments",
+      "defaultvalue": 0,
+      "displayName": "公正なる交易",
+      "hidden": 0,
+      "description": "コレクターズ・ギルドと断片を50個交易する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/69489686edb0a3b18502eb62aaf5aba4bd39b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/000f02cbfe33271279ec78422cba156d23940c5b.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "e_Trophy_Kill_Boss_Very_Hard",
+      "defaultvalue": 0,
+      "displayName": "恨みっこなし",
+      "hidden": 0,
+      "description": "「非常に難しい」難易度でボスを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/85667d70a727dd247a7f3e578dcd5cd13138de48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/62766a8b8b3f7d5a23d54c843830f96b76837385.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "e_Trophy_Relic_Hunting",
+      "defaultvalue": 0,
+      "displayName": "遺物ハンター",
+      "hidden": 0,
+      "description": "最初の遺物狩りをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/f593d11a98b504ec959ffa95803fa367319d089b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/60b79c1c4354f2202c604ff0915f632411b75b29.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "e_Trophy_Relic_Hunting_50",
+      "defaultvalue": 0,
+      "displayName": "日課だよ日課",
+      "hidden": 0,
+      "description": "遺物狩りを50回クリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/89edb0283ac347b2ff8e9f6a7a95bc6a57051a70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/420cf569fb9cbbec6eb7eb81f0352f15afca4883.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "e_Trophy_Use_God_Skill",
+      "defaultvalue": 0,
+      "displayName": "神の手",
+      "hidden": 0,
+      "description": "ゴッドスキルを使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/90fa08e161e1fee90771167f2925872223c985e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/af5e0ec38e47b8bff7b27d4f775c85a9369e9e9e.jpg",
+      "percent": "35.4"
+    },
+    {
+      "name": "e_Trophy_Buy_God_Tree",
+      "defaultvalue": 0,
+      "displayName": "汝の仕事、大儀であった…",
+      "hidden": 0,
+      "description": "ゴッドスキルツリーから最初の報酬をアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/9880f905d9640ed4f6f3ba930450fb2c919c14b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/97c2b6f3a69566ab1eefaa659e08e99c3be008e2.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "e_Trophy_One_Boss_Rush",
+      "defaultvalue": 0,
+      "displayName": "大物狩り",
+      "hidden": 0,
+      "description": "「渾沌 2」難易度以上のボスラッシュでボスを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/0ecff4d2934bdaa3195de7056fb495b81cb4b86a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/78a1fb7345d370a6a7721ea161c891c25e17819a.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "e_Trophy_All_Boss_Rush",
+      "defaultvalue": 0,
+      "displayName": "連戦恐怖症",
+      "hidden": 0,
+      "description": "「渾沌 2」難易度以上のボスラッシュですべてのボスを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a51b97dec0bc68b4fd681b2e4d4358750835b9eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/bee966ed9f3b5b9cfe83bffa5c37dd3a21e58ac2.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "e_Trophy_Kill_1000_Cultist",
+      "defaultvalue": 0,
+      "displayName": "誤った神々の膝の中で",
+      "hidden": 0,
+      "description": "信者を1,000人倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/9f21372633d8b1b77649d29477dfd70cd49ff0f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a51fe900660235387d88d2e10d9efcb719a654f9.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "e_Trophy_Kill_1000_Ungor",
+      "defaultvalue": 0,
+      "displayName": "恐怖の中の恐怖",
+      "hidden": 0,
+      "description": "アンゴールを1,000体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/74fd09fe2c5e9b8d97dd13a35a40ec4bb507160e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/af3aacbefe7ff8b2f9e940ba9c5d56a21165ba49.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "e_Trophy_Kill_1000_Daemon",
+      "defaultvalue": 0,
+      "displayName": "ディーモンスレイヤー",
+      "hidden": 0,
+      "description": "ディーモンを1,000体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/50c7133c1ecaa9d219ec2ea27e76cbf924858cdb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/3c30a1b2f10a93b40468e675395f0e93eb82218d.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "e_Trophy_Kill_100_Champion",
+      "defaultvalue": 0,
+      "displayName": "渾沌の惨劇",
+      "hidden": 0,
+      "description": "チャンピオンを100体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/b14b980e22a1afe0c4e7728f2e90cecf7b51e9f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/d256175c6c5d21b70852334f9fc9dfed2a61c399.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "e_Trophy_Kill_Jabberslythe",
+      "defaultvalue": 0,
+      "displayName": "すべての醜悪なるものに死を",
+      "hidden": 0,
+      "description": "イシルマール兜を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/b87ff3d7dd8e1a33cbea07f3e960a823612353f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/032aa9b388323c25febc88a6036de6f2144e3986.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "e_Trophy_Kill_Mutalith",
+      "defaultvalue": 0,
+      "displayName": "緊急追放",
+      "hidden": 0,
+      "description": "ミュータリスを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/7e8262e0224c6d11420306192aa0a9e6e5ea4a3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/5b7ce4c52d46dab79492e0b03ccf1e054d75ac65.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "e_Trophy_Equip_Set",
+      "defaultvalue": 0,
+      "displayName": "初めてのコーデ",
+      "hidden": 0,
+      "description": "最初の装備セットを揃える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/61560818e0d45c6a780dfe4b564d7ec67bbe7933.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/b6b4a01909315c034b2b3827015cef6cf65b6895.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "e_Trophy_Equip_Full",
+      "defaultvalue": 0,
+      "displayName": "戦闘準備完了",
+      "hidden": 0,
+      "description": "フル装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/59c9f89e810028ab5bc3649542740c98225e841f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/4fbc13639dde847dab424beb41a39d0b5381b21f.jpg",
+      "percent": "70.0"
+    },
+    {
+      "name": "e_Trophy_Equip_Full_Rare",
+      "defaultvalue": 0,
+      "displayName": "輝くマネキン",
+      "hidden": 0,
+      "description": "レアかヒロイックアイテムでフル装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/95d0a1d1595d459e726ecb5a39542d5f4fa33c04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/025e05d3aa5356ac98168c45e1a043da6cc66880.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "e_Trophy_Buy_Everything_God_Tree",
+      "defaultvalue": 0,
+      "displayName": "神の御使い",
+      "hidden": 0,
+      "description": "ゴッドスキルツリーですべての報酬を購入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/7aba2c5c94983501aa08dd7e0d5da61c4c19a61a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/05f14e2b8c74cb4beb98232a7390fcf6a4ff386f.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "e_Trophy_Give_100_Trader",
+      "defaultvalue": 0,
+      "displayName": "優しい魂",
+      "hidden": 0,
+      "description": "コレクターズ・ギルドでアイテムを100個寄付する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a47c1083a600794135abaf75c4fedeb038addfdc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/52e5d12a3f7788b65ffff361ae1556953c72e23c.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "e_Trophy_Divine_Benediction_Object",
+      "defaultvalue": 0,
+      "displayName": "汝のギアに幸あれ",
+      "hidden": 0,
+      "description": "最初のアイテムを祝福する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/c4aa8a27ab17f567330edd5814e3761ebd9f0266.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/ea89d23d4280bde31266380e3c503c513d8a357b.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "e_Trophy_Divine_Benediction_50_Heroic",
+      "defaultvalue": 0,
+      "displayName": "独占欲の権化",
+      "hidden": 0,
+      "description": "ヒロイックアイテムを50回祝福する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/ecad7b55e20c63d27e7627c81889dfcbe6b75260.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/bb8e1eb24cb13e7fd64348a08bd71ea012906e09.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "e_Trophy_Find_100_Fragments",
+      "defaultvalue": 0,
+      "displayName": "光り物が好き…",
+      "hidden": 0,
+      "description": "断片を100個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/082a405e07d503472715df20c90b61583488a65f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/caabc62419591b0034f18ab728a0e943f1d496e7.jpg",
+      "percent": "59.4"
+    },
+    {
+      "name": "e_Trophy_Find_1000_Objects",
+      "defaultvalue": 0,
+      "displayName": "異次元ポケット",
+      "hidden": 0,
+      "description": "ギアを1,000個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/fa18ff0c03847bf272c8f01108562ba36055b2c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a48e7e0da04390ac16ab6dfb7b9aa51a0ec35769.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "e_Trophy_Find_100_Rare",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "レアかヒロイックのギアピースを100個見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/e6b08ab81bd18c10bfd290785aa283f7d2fb7ef7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/345fb9905d8f2cca3a23e5215f6a4ed396add574.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "e_Trophy_Find_Heroic",
+      "defaultvalue": 0,
+      "displayName": "我が欲の目に抜かりなし",
+      "hidden": 0,
+      "description": "最初のヒロイックアイテムを見つける（クエスト報酬以外）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/760b1665527e75dab7f8b4b28de01e452f5c3ec6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/07dd8e5ccbb14aefdb4b798bc94c664001ad9a61.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "e_Trophy_Kill_Boss_Difficulty_10",
+      "defaultvalue": 0,
+      "displayName": "来た、見た、勝った",
+      "hidden": 0,
+      "description": "「渾沌 5」難易度でボスを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/4f0049a987b8a100d635723c29a12fb6caa34893.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/f9bc56655ba01a4b74dfbb67dc624605fda7f811.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "e_Trophy_Open_50_Chest",
+      "defaultvalue": 0,
+      "displayName": "ますます変だわ",
+      "hidden": 0,
+      "description": "宝箱を50個開ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/5a5a0a42e76c66d4019bc32a229e4b141d4dfda7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/e90291028dba84f7d8add517aae993caf332ec50.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "e_Trophy_Complete_Side_Activity",
+      "defaultvalue": 0,
+      "displayName": "日和見主義",
+      "hidden": 0,
+      "description": "サイドクエストをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a57744e43e37ca1dc744d4ee1ac98348a0a45ff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/0af8145fd241cb96f9b9ea66d43a44cf582fadec.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "e_Trophy_Complete_50_Side_Activity",
+      "defaultvalue": 0,
+      "displayName": "完全主義",
+      "hidden": 0,
+      "description": "サイドクエストを50件クリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a6758ba2d8e1aab33c831284c7391d3863eda58c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/a53f5c7b9012e308ad14ed29cc96d7d890e8af9f.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "e_Trophy_Kill_Ennemy_With_Hight_Build",
+      "defaultvalue": 0,
+      "displayName": "優れた戦略家",
+      "hidden": 0,
+      "description": "最低90スキルポイントを使ったビルドでエリートを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/ce5799724d76a7def6b6562d5d126bde0b3d0aea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/66024de0de46bb29fb57a60459d6439567e1697d.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "e_Trophy_Find_100k_Gold",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "ゴールドピースを100,000取得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/ae22ab8fe9a03ae1c0daec2ea29eb11a0ea08a6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/774241/723b3aedf6ca48168f32e7b3405ab28b5468add3.jpg",
+      "percent": "32.5"
+    }
+  ]
+}

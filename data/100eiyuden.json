@@ -1,0 +1,547 @@
+{
+  "appid": 1658280,
+  "wiki": "100eiyuden",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "main_trophy_1_0",
+      "defaultvalue": 0,
+      "displayName": "伝説の英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/6210fbeb1cfd897ee122ee79c155553c8fa83b80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "main_trophy_1_1",
+      "defaultvalue": 0,
+      "displayName": "現れた最後の一人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/be4829d8324d11066bf1a90ac8aacfbf7281d3f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "main_trophy_1_2",
+      "defaultvalue": 0,
+      "displayName": "英雄の勝利",
+      "hidden": 0,
+      "description": "ゲームをクリアしてエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/41ecf6ab17582b8218edf98fd8f6f0ea0ac492e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "main_trophy_1_3",
+      "defaultvalue": 0,
+      "displayName": "武器が好き！",
+      "hidden": 0,
+      "description": "全ての仲間の武器を最高レベルまで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/28c90cb253b3c536804c372dc2bb111dac62964e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "main_trophy_1_4",
+      "defaultvalue": 0,
+      "displayName": "街づくりの英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/8d3219c2e184d841c51f686ad7f8ec36f397c103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "main_trophy_1_5",
+      "defaultvalue": 0,
+      "displayName": "時空を超えた英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/903b698ea31b73c3d120d6543e6a5031185b8bc3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "main_trophy_1_6",
+      "defaultvalue": 0,
+      "displayName": "無敵の英雄",
+      "hidden": 0,
+      "description": "ノアのレベルが99になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/186d422cbc484a703630df17be550257b07e1082.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "main_trophy_1_7",
+      "defaultvalue": 0,
+      "displayName": "象徴の建立",
+      "hidden": 0,
+      "description": "ランドマークを1つ建設した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/3f5ff794aeeba64b47c81d37f000fafa6ee2fa5d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "main_trophy_1_8",
+      "defaultvalue": 0,
+      "displayName": "商売の英雄",
+      "hidden": 0,
+      "description": "交易で1,000,000バッカ儲けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/41697ef58923a8a864db90ad257d9d3f93248954.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "main_trophy_1_9",
+      "defaultvalue": 0,
+      "displayName": "英雄たちの帰る場所",
+      "hidden": 0,
+      "description": "本拠街レベルを最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/54d7ea518672325917b6e64d21768558b869531b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "main_trophy_1_10",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "全ての宝箱を開けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/e517fc5c84ada2d049f805bd10789cf6fdac39fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "main_trophy_1_11",
+      "defaultvalue": 0,
+      "displayName": "原初の魔導レンズ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/fdfdd91f94fab40a75807282bc603f3f93d67533.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "73.4"
+    },
+    {
+      "name": "main_trophy_1_12",
+      "defaultvalue": 0,
+      "displayName": "警備隊の日常",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/9dd0f17193367e3b638df5fe0dcce457517fb673.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "60.0"
+    },
+    {
+      "name": "main_trophy_1_13",
+      "defaultvalue": 0,
+      "displayName": "燃える故郷",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/d94b3f9353285fa512823bdeb4c1544308666e48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "main_trophy_1_14",
+      "defaultvalue": 0,
+      "displayName": "抵抗の旗を掲げて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/e446e479e4a71649645dc77537497a31275ad436.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "55.5"
+    },
+    {
+      "name": "main_trophy_1_15",
+      "defaultvalue": 0,
+      "displayName": "試練の儀式を乗り越えて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/f4c2c90967523b1f98650a194c3aa9eaa12662f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "47.3"
+    },
+    {
+      "name": "main_trophy_1_16",
+      "defaultvalue": 0,
+      "displayName": "ハイシャーンは守られた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/56d16796f993cb3807d0c2f7a6dbdec19eff8a88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "main_trophy_1_17",
+      "defaultvalue": 0,
+      "displayName": "誉れあるシャークマン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/5a7236fecae5f4aef7e223ba54df5a5cab17422e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "main_trophy_1_18",
+      "defaultvalue": 0,
+      "displayName": "父との決別",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/58ef041667312de48347bf871c0ce7db65d12748.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "main_trophy_1_19",
+      "defaultvalue": 0,
+      "displayName": "必ずここを取り戻す",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/5553c1ac280aaa552aa133c2934850756aa66861.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "31.5"
+    },
+    {
+      "name": "main_trophy_1_20",
+      "defaultvalue": 0,
+      "displayName": "大海原に響く誉れ歌",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/a6356595274c61a27f6bfe85fce3811794ebca55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "29.1"
+    },
+    {
+      "name": "main_trophy_1_21",
+      "defaultvalue": 0,
+      "displayName": "勝利の美酒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/6505ac7bc29a4ff24e93b097f621bb561d90da9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "main_trophy_1_22",
+      "defaultvalue": 0,
+      "displayName": "決戦前夜",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/767ab604819f2ca77dbf79c93976f78f8a898cfb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "main_trophy_1_23",
+      "defaultvalue": 0,
+      "displayName": "おまかせ英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/42c7db2ac354a0062f72643a8283fcf1f15c5e04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "51.9"
+    },
+    {
+      "name": "main_trophy_1_24",
+      "defaultvalue": 0,
+      "displayName": "英雄コンボの達人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/8413c9f14e1faad6cedcad213689fea0799e03c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "main_trophy_1_25",
+      "defaultvalue": 0,
+      "displayName": "磨き切った相棒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/384c36b0ddf4291d7fb31b1255df29ba1daa439d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "main_trophy_1_26",
+      "defaultvalue": 0,
+      "displayName": "温泉狂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/436aa15f7222a5a15376829f38d4a4104ef62385.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "main_trophy_1_27",
+      "defaultvalue": 0,
+      "displayName": "破壊の英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/adb09677721a2e37d136c97a21eaa9c7f603a7c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "main_trophy_1_28",
+      "defaultvalue": 0,
+      "displayName": "敵を知り己を知れば",
+      "hidden": 0,
+      "description": "エネミー図鑑を完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/c8eec29c04a1463cb19f5e427571a0e5668bd27d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "main_trophy_1_29",
+      "defaultvalue": 0,
+      "displayName": "なんでも鑑定士",
+      "hidden": 0,
+      "description": "鑑定屋で鑑定を10回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/c7b5a2e78969e68bd1db3cbaac67bdb2f4da3db8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "32.4"
+    },
+    {
+      "name": "main_trophy_1_30",
+      "defaultvalue": 0,
+      "displayName": "街づくりの第一歩",
+      "hidden": 0,
+      "description": "初めて本拠街のレベルをアップさせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/3d3aa76db8701858d055fb812d7a25422156ed61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "main_trophy_1_31",
+      "defaultvalue": 0,
+      "displayName": "世界を釣った英雄",
+      "hidden": 0,
+      "description": "釣りで全ての魚を釣り上げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/97fa8fcee8b6fbe75c185bad73701c31d328967e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "main_trophy_1_32",
+      "defaultvalue": 0,
+      "displayName": "ルーンに祝福された英雄",
+      "hidden": 0,
+      "description": "全てのルーンを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/783be7dc20fd8e8d45ca9829ce4b119d4bf53a5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "main_trophy_1_33",
+      "defaultvalue": 0,
+      "displayName": "魔導封石が好き！",
+      "hidden": 0,
+      "description": "全ての魔導封石を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/5e772ba01edd4087eb12332c759fcaf7320baf63.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "main_trophy_1_34",
+      "defaultvalue": 0,
+      "displayName": "食いしん坊英雄",
+      "hidden": 0,
+      "description": "レストランで全ての料理を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/f9ee6bb9ddbac4e2989be3856e983074b2ee0f3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "main_trophy_1_35",
+      "defaultvalue": 0,
+      "displayName": "芸術は爆発だ！",
+      "hidden": 0,
+      "description": "工房で10種類のオブジェを作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/1695b20c21508983570691918c925d2cfe7d2e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "main_trophy_1_36",
+      "defaultvalue": 0,
+      "displayName": "動物だいすき！",
+      "hidden": 0,
+      "description": "10回動物に話しかけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/9f6b334953c6116e84842bd9c868ba14b9e528a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "57.8"
+    },
+    {
+      "name": "main_trophy_1_37",
+      "defaultvalue": 0,
+      "displayName": "エッグフットブリーダー",
+      "hidden": 0,
+      "description": "エッグフットの交配を10回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/11aeb762c02ea3f85ea54a5316bcce6a3152cb4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "main_trophy_1_38",
+      "defaultvalue": 0,
+      "displayName": "エッグフットレースの英雄",
+      "hidden": 0,
+      "description": "全てのレースで優勝した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/4c620d3b265f6e5466be88d744d4886125659d1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "main_trophy_1_39",
+      "defaultvalue": 0,
+      "displayName": "ベーゴマヒーローズ",
+      "hidden": 0,
+      "description": "全てのベーゴマトレーナーに勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/93c48f8e8a692a14c4132a902a454aeb93801774.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "main_trophy_1_40",
+      "defaultvalue": 0,
+      "displayName": "ベーゴマコレクター",
+      "hidden": 0,
+      "description": "全てのベーゴマを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/db73cf0e640d150dc7769b19ca09a05a188cebe8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "main_trophy_1_41",
+      "defaultvalue": 0,
+      "displayName": "カードゲームチャンプ",
+      "hidden": 0,
+      "description": "全ての英雄に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/84d75442251f4f54fdbe7103fa6ebc46fe111085.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "main_trophy_1_42",
+      "defaultvalue": 0,
+      "displayName": "カードコレクター",
+      "hidden": 0,
+      "description": "全てのカードを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/efe2e0a3df23b7bfcc38317b09c32f9c2f75d4bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "main_trophy_1_43",
+      "defaultvalue": 0,
+      "displayName": "誉れある背びれの英雄",
+      "hidden": 0,
+      "description": "シャークシップレースの全階級で1位になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/e9658809c7f378a60d1847b944ad7bce5780afa1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "main_trophy_1_44",
+      "defaultvalue": 0,
+      "displayName": "戦上手",
+      "hidden": 0,
+      "description": "全ての模擬戦争をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7c7d1a5d16af693d014ae0b51fca5bfe34c82e19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "main_trophy_1_45",
+      "defaultvalue": 0,
+      "displayName": "大成功！",
+      "hidden": 0,
+      "description": "派遣タスクで評価「大成功」を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/042c6d89febb4f30ef5aa9cbab37f59183b16b03.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "main_trophy_1_46",
+      "defaultvalue": 0,
+      "displayName": "評判の劇場",
+      "hidden": 0,
+      "description": "劇場で評価「S」を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/29297491caf19dbac0bd940dd0e74e7d3552e502.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "main_trophy_1_47",
+      "defaultvalue": 0,
+      "displayName": "大きなカバンと大きな袋",
+      "hidden": 0,
+      "description": "魔導カバンと素材袋のレベルを最高にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/6c7d370b9ec1db4aa2bc0b3815a69994a2b16d34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "main_trophy_1_48",
+      "defaultvalue": 0,
+      "displayName": "栄誉ある石像",
+      "hidden": 0,
+      "description": "本拠街に英雄の石像を建てた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/8ccbc8ca9601e4e6084e0a4970f86824d8281415.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "main_trophy_1_49",
+      "defaultvalue": 0,
+      "displayName": "温泉で遊ぼう",
+      "hidden": 0,
+      "description": "温泉アイテムを使用して温泉に入った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/5079238f01bd1f7c928713156607a67853580164.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "main_trophy_1_50",
+      "defaultvalue": 0,
+      "displayName": "しっかり休息を取ろう",
+      "hidden": 0,
+      "description": "宿屋に10回泊まった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/419622297bfb4664a3a5794a107115cb3f603953.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "42.5"
+    },
+    {
+      "name": "main_trophy_1_51",
+      "defaultvalue": 0,
+      "displayName": "爆買い英雄",
+      "hidden": 0,
+      "description": "1,000,000バッカを消費した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/721b6f449c0e50a947fc215a882a10a44aa59207.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "main_trophy_1_52",
+      "defaultvalue": 0,
+      "displayName": "ちゃんと働いてる・・・？",
+      "hidden": 0,
+      "description": "派遣中の仲間の様子を見に行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/44724675ef1647eae168c87b9963609bfe9ccd77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "32.2"
+    },
+    {
+      "name": "main_trophy_1_53",
+      "defaultvalue": 0,
+      "displayName": "ギルドはじめました",
+      "hidden": 0,
+      "description": "初めて派遣ギルドで仲間を派遣した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/afb5c8e6de53e8759f8a4b72af14d00cc3bcc06a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "36.3"
+    },
+    {
+      "name": "main_trophy_1_54",
+      "defaultvalue": 0,
+      "displayName": "英雄の絆",
+      "hidden": 0,
+      "description": "初めて英雄コンボで敵を攻撃した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/2b487e82da607cc41a13964a54ce30b567a120b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "77.6"
+    },
+    {
+      "name": "main_trophy_1_55",
+      "defaultvalue": 0,
+      "displayName": "採取名人",
+      "hidden": 0,
+      "description": "採取を250回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/cffd257c03927016f81962387108e62684f87010.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1658280/7cfe74b604955def6767c433527b767e8a4f5fdf.jpg",
+      "percent": "25.7"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "appid": 1691340,
+  "wiki": "steel_hunters",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_ONBOARDING_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "参戦",
+      "hidden": 0,
+      "description": "『Steel Hunters』の世界へようこそ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/c3f889e2991f14362ec5f4fe25a0b3dae58df8c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "36.5"
+    },
+    {
+      "name": "ACH_HUNTER_UNLOCK_1",
+      "defaultvalue": 0,
+      "displayName": "2人の軍隊",
+      "hidden": 0,
+      "description": "ハンターを1体アンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/a2ac448309933ea4eceb84be424740738b4460a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "ACH_HUNTER_UNLOCK_2",
+      "defaultvalue": 0,
+      "displayName": "手狭な格納庫",
+      "hidden": 0,
+      "description": "ハンターを3体アンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/8a3cefa4ea267af19d31952be2e86a659425830d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACH_HUNTER_UNLOCK_3",
+      "defaultvalue": 0,
+      "displayName": "満員",
+      "hidden": 0,
+      "description": "ハンターを6体アンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/9f7ef161db53462c2d02cb245d218e017ab805d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACH_MATCHES_PLAYED_1",
+      "defaultvalue": 0,
+      "displayName": "銃弾の洗礼",
+      "hidden": 0,
+      "description": "10戦する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/75cf07046732ff203dca125024fbb0acce8618b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "ACH_MATCHES_PLAYED_2",
+      "defaultvalue": 0,
+      "displayName": "日夜の狩り",
+      "hidden": 0,
+      "description": "50戦する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/67e63f34be00421e614c0a5902671fbe87ffa0dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACH_MATCHES_PLAYED_3",
+      "defaultvalue": 0,
+      "displayName": "Steel Hunter",
+      "hidden": 0,
+      "description": "333戦する — もはや狩場が家だ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/7c5d0113c95d80c1a5bf2386763b8d6b95afe00b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "ACH_SYSTEM_NODES_HUNTER_1",
+      "defaultvalue": 0,
+      "displayName": "システム起動",
+      "hidden": 0,
+      "description": "任意のハンター1体で25のシステムノードをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/ddc52cbce8b63ff7c7ba0ea3aa320becffe829ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACH_SYSTEM_NODES_HUNTER_2",
+      "defaultvalue": 0,
+      "displayName": "アップグレード完了！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/6d1c3facbddbce11b9bfb5ffd3a23ad98b0670a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACH_SYSTEM_NODES_1",
+      "defaultvalue": 0,
+      "displayName": "システムアップグレード",
+      "hidden": 0,
+      "description": "合計20のシステムノードをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/80a398eefa43d5dbc4b824b75c35c9b13f33e35d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "ACH_SYSTEM_NODES_2",
+      "defaultvalue": 0,
+      "displayName": "最先端",
+      "hidden": 0,
+      "description": "合計100のシステムノードをアンロックする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/c44b224f96d1e5a3f05515b3a47c78462716d820.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACH_HUNTER_LEVEL_1",
+      "defaultvalue": 0,
+      "displayName": "恐るべき成長速度",
+      "hidden": 0,
+      "description": "ハンター1体をレベル10にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/bab5114ddd1f2e58c85c12da10c06eb9192072ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACH_HUNTER_LEVEL_2",
+      "defaultvalue": 0,
+      "displayName": "ヘビーメタル",
+      "hidden": 0,
+      "description": "ハンター1体をレベル20にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/6b33b33c1a370a06976152be609f4cb5a496ef9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ACH_HUNTER_LEVEL_3",
+      "defaultvalue": 0,
+      "displayName": "バトルマシーン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/bff256d6140ce936fee57b4a3373247c762d05db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "ACH_KILLS_AS_COLOSSUS_1",
+      "defaultvalue": 0,
+      "displayName": "弱い者いじめ",
+      "hidden": 0,
+      "description": "コロッサスでハンターを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/8cadd0633648095631fc69758eb43d65877a085b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACH_KILLS_AS_COLOSSUS_2",
+      "defaultvalue": 0,
+      "displayName": "力の誇示",
+      "hidden": 0,
+      "description": "コロッサスでハンター6体を撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/5a1a627d64a80398222d1c519bbbf4801a7fc71e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACH_COLOSSUS_KILLED_1",
+      "defaultvalue": 0,
+      "displayName": "ジャイアントスレイヤー",
+      "hidden": 0,
+      "description": "コロッサスを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/6818e8a707be9a15e590f41c9bd27fa36d4042dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "ACH_WINS_GENERAL_1",
+      "defaultvalue": 0,
+      "displayName": "勝者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/54eb78c7502f1c85aa2a04dd80f0c1938757e8c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "64.2"
+    },
+    {
+      "name": "ACH_WINS_GENERAL_2",
+      "defaultvalue": 0,
+      "displayName": "覇道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/bee672c2dcbc33127f50bcfb78c3d482018bf52b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACH_WINS_EXTRACTION_1",
+      "defaultvalue": 0,
+      "displayName": "制圧",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/9e6f30c69cff5c17d2c31f05bc3ec2b63418daea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACH_WINS_ELIMINATION_1",
+      "defaultvalue": 0,
+      "displayName": "ラストハンター・スタンディング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/44b5d6a3152d00826eb134501e014eafb11bf394.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACH_HUNTER_KILLS_1",
+      "defaultvalue": 0,
+      "displayName": "こぼれるオイル",
+      "hidden": 0,
+      "description": "ハンターを10体撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/b800d28b4ec343699dd38ca6db548a5309c77c36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "ACH_HUNTER_KILLS_2",
+      "defaultvalue": 0,
+      "displayName": "スクラップの山",
+      "hidden": 0,
+      "description": "ハンターを100体撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/2d439fa6d773471eada294b691a61b5a7b5c6fa4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ACH_HUNTER_KILLS_3",
+      "defaultvalue": 0,
+      "displayName": "歩くリサイクル工場",
+      "hidden": 0,
+      "description": "ハンターを1,000体撃破する — これだけ鉄クズがあれば、スクラッパーズのための宇宙ステーションが作れる！？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/0ae8fb7bc881f866374fcce9c2fb77da36a8b4e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACH_SQUAD_ELIMINATIONS_1",
+      "defaultvalue": 0,
+      "displayName": "実力派チーム",
+      "hidden": 0,
+      "description": "敵チームを15全滅させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/18547b523ea6d8b7ce3085653b168f0093c7b919.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACH_DRONE_KILLS_1",
+      "defaultvalue": 0,
+      "displayName": "ハエたたき",
+      "hidden": 0,
+      "description": "ドローンを50機撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/f5649049a0173967b3720defd3d299eadb559a37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "ACH_DRONE_KILLS_2",
+      "defaultvalue": 0,
+      "displayName": "ドローンキラー",
+      "hidden": 0,
+      "description": "ドローンを300機撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/f7aee741a348e7183c66889866840b9b89f18f6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACH_DRONE_KILLS_3",
+      "defaultvalue": 0,
+      "displayName": "飛行禁止空域",
+      "hidden": 0,
+      "description": "ドローンを3,000機撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/d0a8eab9094d25d1e1257b8665d6349fe5266044.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACH_CREDITS_1",
+      "defaultvalue": 0,
+      "displayName": "お小遣い",
+      "hidden": 0,
+      "description": "100,000クレジット獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/eee46af94c1bbdff0c585b9bd48520a61ff43478.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1691340/56bb21517188d82d2382d435d22d42380f601e61.jpg",
+      "percent": "11.2"
+    }
+  ]
+}

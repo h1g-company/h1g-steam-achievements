@@ -1,0 +1,373 @@
+{
+  "appid": 1909950,
+  "wiki": "suparobo_y",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "G1",
+      "defaultvalue": 0,
+      "displayName": "２つの物語を見届けし者",
+      "hidden": 0,
+      "description": "両方の主人公でエンディングを迎える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/90f87dce7d6c652d55a71a3c6b77ebb5d195e17b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "G2",
+      "defaultvalue": 0,
+      "displayName": "一流部隊",
+      "hidden": 0,
+      "description": "部隊ランクを最高ランクにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/90f87dce7d6c652d55a71a3c6b77ebb5d195e17b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "70.8"
+    },
+    {
+      "name": "G3",
+      "defaultvalue": 0,
+      "displayName": "スペシャルボスキラー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/90f87dce7d6c652d55a71a3c6b77ebb5d195e17b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "G4",
+      "defaultvalue": 0,
+      "displayName": "STGメモリー制覇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/90f87dce7d6c652d55a71a3c6b77ebb5d195e17b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "S5",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "S6",
+      "defaultvalue": 0,
+      "displayName": "ネクストワールド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "S7",
+      "defaultvalue": 0,
+      "displayName": "スーパーエース",
+      "hidden": 0,
+      "description": "いずれかのパイロットをスーパーエースにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "65.3"
+    },
+    {
+      "name": "S8",
+      "defaultvalue": 0,
+      "displayName": "パイロットブリーダー",
+      "hidden": 0,
+      "description": "２０人以上のパイロットをエースパイロットにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "55.5"
+    },
+    {
+      "name": "S9",
+      "defaultvalue": 0,
+      "displayName": "カスタムキング",
+      "hidden": 0,
+      "description": "２０機以上の機体にカスタムボーナスを獲得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "S10",
+      "defaultvalue": 0,
+      "displayName": "オンリーワンクラッシュ",
+      "hidden": 0,
+      "description": "１度の戦闘で敵１機に５万以上のダメージを与える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "44.9"
+    },
+    {
+      "name": "S11",
+      "defaultvalue": 0,
+      "displayName": "マネーガイザー",
+      "hidden": 0,
+      "description": "１度の戦闘でCREDITを１０万以上獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "54.0"
+    },
+    {
+      "name": "S12",
+      "defaultvalue": 0,
+      "displayName": "スキルマスター",
+      "hidden": 0,
+      "description": "いずれかのパイロットがスキルプログラムを２０種以上修得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "S14",
+      "defaultvalue": 0,
+      "displayName": "アシストマスター",
+      "hidden": 0,
+      "description": "１０クルー以上のアシストクルーをRANK４にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "50.0"
+    },
+    {
+      "name": "S15",
+      "defaultvalue": 0,
+      "displayName": "３重の輪",
+      "hidden": 0,
+      "description": "エリアミッションクリア数３０回、艦内ミッションクリア数３０回、STGメモリー開放３０箇所を達成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "62.5"
+    },
+    {
+      "name": "S16",
+      "defaultvalue": 0,
+      "displayName": "一機闘千",
+      "hidden": 0,
+      "description": "いずれかの味方パイロットが１ミッション中に敵を１０機以上、撃墜する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "70.6"
+    },
+    {
+      "name": "S17",
+      "defaultvalue": 0,
+      "displayName": "熱烈応援団",
+      "hidden": 0,
+      "description": "ユニットコマンド「アシストリンク」を合計で５０回以上、使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/350e2e099c9796b6fac75e8906f1b2e2f75fad15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "64.2"
+    },
+    {
+      "name": "B18",
+      "defaultvalue": 0,
+      "displayName": "始まりの日",
+      "hidden": 0,
+      "description": "エリアミッションを１つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "95.5"
+    },
+    {
+      "name": "B19",
+      "defaultvalue": 0,
+      "displayName": "サイドストーリーズ",
+      "hidden": 0,
+      "description": "艦内ミッションを１つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "91.7"
+    },
+    {
+      "name": "B20",
+      "defaultvalue": 0,
+      "displayName": "遺産巡り",
+      "hidden": 0,
+      "description": "遺産ミッションを１つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "77.6"
+    },
+    {
+      "name": "B21",
+      "defaultvalue": 0,
+      "displayName": "ファーストステップ",
+      "hidden": 0,
+      "description": "STGメモリーを１つ開放する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "89.3"
+    },
+    {
+      "name": "B22",
+      "defaultvalue": 0,
+      "displayName": "アシスト育成",
+      "hidden": 0,
+      "description": "アシストクルーいずれかのRANKが１つアップする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "84.9"
+    },
+    {
+      "name": "B23",
+      "defaultvalue": 0,
+      "displayName": "エースの誕生",
+      "hidden": 0,
+      "description": "いずれかのパイロットをエースパイロットにする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "70.8"
+    },
+    {
+      "name": "B24",
+      "defaultvalue": 0,
+      "displayName": "力の解放",
+      "hidden": 0,
+      "description": "いずれかの機体にカスタムボーナスを獲得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "82.9"
+    },
+    {
+      "name": "B25",
+      "defaultvalue": 0,
+      "displayName": "休息の時",
+      "hidden": 0,
+      "description": "中断メッセージを見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "93.8"
+    },
+    {
+      "name": "B26",
+      "defaultvalue": 0,
+      "displayName": "精神統一",
+      "hidden": 0,
+      "description": "マップ上に出撃した味方ユニットで、全体メニュー「検索」の精神コマンドリストを全て揃える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "B27",
+      "defaultvalue": 0,
+      "displayName": "ギリギリセーフ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "85.2"
+    },
+    {
+      "name": "B28",
+      "defaultvalue": 0,
+      "displayName": "アシストカウント５",
+      "hidden": 0,
+      "description": "アシストカウントを５まで溜める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "86.0"
+    },
+    {
+      "name": "B29",
+      "defaultvalue": 0,
+      "displayName": "ようこそスキルプログラムへ",
+      "hidden": 0,
+      "description": "いずれかのパイロットにスキルプログラムを修得させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "82.1"
+    },
+    {
+      "name": "B30",
+      "defaultvalue": 0,
+      "displayName": "初めてのお買い物",
+      "hidden": 0,
+      "description": "ショップで買い物をする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "57.0"
+    },
+    {
+      "name": "B31",
+      "defaultvalue": 0,
+      "displayName": "本領発揮",
+      "hidden": 0,
+      "description": "精神コマンドを使用する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "94.8"
+    },
+    {
+      "name": "B32",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "マップ兵器で同時に敵を５機以上、撃墜する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "59.0"
+    },
+    {
+      "name": "B33",
+      "defaultvalue": 0,
+      "displayName": "疾風迅雷",
+      "hidden": 0,
+      "description": "１度に１５マス以上移動する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "B34",
+      "defaultvalue": 0,
+      "displayName": "紫電一閃",
+      "hidden": 0,
+      "description": "１ミッション中に敵を５機以上、「カウンター」で撃墜する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "66.2"
+    },
+    {
+      "name": "B35",
+      "defaultvalue": 0,
+      "displayName": "獅子奮迅",
+      "hidden": 0,
+      "description": "１ターンでいずれかの味方ユニットに５回行動させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "B36",
+      "defaultvalue": 0,
+      "displayName": "戦意喪失",
+      "hidden": 0,
+      "description": "いずれかの敵パイロットの気力を５０にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "B37",
+      "defaultvalue": 0,
+      "displayName": "熱血必中",
+      "hidden": 0,
+      "description": "いずれかの味方パイロットに精神コマンド「熱血」と「必中」の効果が同時にかかった状態にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/3a0f05dd4a0a87f928daa8186373a46989a84ddc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "57.7"
+    },
+    {
+      "name": "P0",
+      "defaultvalue": 0,
+      "displayName": "Ｙマスター",
+      "hidden": 0,
+      "description": "全ての実績を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/0f8feacfca013db640d0ba492393124fe5245248.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1909950/e853ecd78f4f01db81f5c351d504748eb5925bd6.jpg",
+      "percent": "5.7"
+    }
+  ]
+}

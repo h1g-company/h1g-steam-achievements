@@ -1,0 +1,489 @@
+{
+  "appid": 2698470,
+  "wiki": "kemonoteatime",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROP_000",
+      "defaultvalue": 0,
+      "displayName": "幸せのあとは、切ない",
+      "hidden": 0,
+      "description": "すべての実績を達成されました。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/a7e4cc73b76ea7d5c15b53875ac69664b39f3a5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/335cf665adcf16577488623955821f2a7db92ba2.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "TROP_001",
+      "defaultvalue": 0,
+      "displayName": "ティーマイスター",
+      "hidden": 0,
+      "description": "どやっ。すべてのブレンドティーが お客様に（おおむね）好評でした！！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/fb154e2ba46911ed51a1e8ae1dcd7a598a01264c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/e42eb41f4a97a869fb0565590c564f0b1af87c9a.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "TROP_002",
+      "defaultvalue": 0,
+      "displayName": "デザートマイスター",
+      "hidden": 0,
+      "description": "すべてのお菓子を作成しました。 さすがは自慢の妹です！！ね！！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/cb8841b15b98febb2e38a1f90a78382f3b2534e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/4655fa11f8d7480b131e81af7625185e19fab2fb.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "TROP_003",
+      "defaultvalue": 0,
+      "displayName": "21日",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/bed99eb1531fb860b58eedb74d0adc9b05c7f8f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c875ed942e6915bc8a83c9b9cefa2b48243c5dac.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "TROP_004",
+      "defaultvalue": 0,
+      "displayName": "今は涙がこぼれても",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/0e2dbbe557c988f28900165a906f521d376e9c01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/cde5a249711c10c7f652800c2aa0ae7e13f2e9ed.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "TROP_005",
+      "defaultvalue": 0,
+      "displayName": "旅立ちの日",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/56207c35dd2d21de5bb267751059f23725283fd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/054572089837861a7acf7f2240e84901e8067ad6.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "TROP_006",
+      "defaultvalue": 0,
+      "displayName": "デヴォン式の思い出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/2b5474bb11f53b64be1a1a081e1e0f50b5a2aa43.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/6c06ed12c5e8f4d3dcd683dcc576c7aa4ca2c368.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "TROP_007",
+      "defaultvalue": 0,
+      "displayName": "コーンウォール式の思い出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/810a1255cd95a361c95222f08f3b808dc6e93b51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/2135ca5dbbea2741c547480aaf1949f03c4bd9c9.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "TROP_008",
+      "defaultvalue": 0,
+      "displayName": "ふわふわな嘘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/5b8ba78e7385d1eb08cf87d7d373f51d18fb8371.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/f72b2fa9211a911e39c23bfae1dd3331ed754330.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "TROP_009",
+      "defaultvalue": 0,
+      "displayName": "なめらかな真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/06457a32779e2539795ff358d4d291311d4c6123.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/4d3a05dcf327262fbcef616098354d74c7f37243.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "TROP_010",
+      "defaultvalue": 0,
+      "displayName": "あきらめを包みこんで",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/4ed2f5bbcc8d0447214ee8da2701e12f7985787e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/89e01c369aa9d7963cc011b6e141674a3f4cd6dd.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "TROP_011",
+      "defaultvalue": 0,
+      "displayName": "傷跡を折りたたんで",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/27446f4a76b4d664b2b598afe6109a926fec1975.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/6bbcebd38fc1b9e800e2fd2f952e29637ceb8f48.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "TROP_012",
+      "defaultvalue": 0,
+      "displayName": "マカロンタルト",
+      "hidden": 0,
+      "description": "当店のスペシャリテです！ えへへ。私たち姉妹みたいに可愛くて美味しいです。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/863d9d16e64bfc57df0f5f42019e31ba184793ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/28deaa17f67378b48e87543dd3e6a35951eb4bff.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "TROP_013",
+      "defaultvalue": 0,
+      "displayName": "カラオケマシン",
+      "hidden": 0,
+      "description": "キッシュはどこでこんなものを 手に入れたんでしょうか……？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/57e8e4c693a00cee3b1b556c84ecaf4120459f9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/6fbc21dad6aabf953d5f2c58d558c7838f51ab0c.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "TROP_014",
+      "defaultvalue": 0,
+      "displayName": "知識の宝庫",
+      "hidden": 0,
+      "description": "知ることが幸せとは限りませんね。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/6a0c33c6ca603a98aadf034a20688be956c55488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/bb9c3226b989234ad5fe516ab3ec886dd9586d2a.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "TROP_015",
+      "defaultvalue": 0,
+      "displayName": "ラジオジャンキー",
+      "hidden": 0,
+      "description": "夜ふかしの後は、つらいです。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/4ba90651fa9e5f9b1ccaaaa0cae9d5ff67b552af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/fb69f46859b6809873aa342bc99a68c600950328.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "TROP_016",
+      "defaultvalue": 0,
+      "displayName": "ハッピーバースデー！",
+      "hidden": 0,
+      "description": "おめでとうございます！ 新しい一年が、ステキなものになりますように！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c2e27891b35b3cfa52653af99217410162b6f660.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/82b97a636a61b492d066b8e3450ecc20fbc7b562.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "TROP_017",
+      "defaultvalue": 0,
+      "displayName": "猫好き？",
+      "hidden": 0,
+      "description": "オー！　ラッキーキャット！ ご利益三倍です！！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/d58f65b1d141d42a9e72434006c0f30064b46ee2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/7bfcaff066019e4fa1c007a59fb1daf0c1b3c490.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "TROP_018",
+      "defaultvalue": 0,
+      "displayName": "充実の品揃え",
+      "hidden": 0,
+      "description": "ブレンドティーに必要なものが すべて揃えました！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/4fed82da902b128192194df08f1f5e498081a6d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/a75d6e3ff68e0c6caed3890046de0c9ccb12b664.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "TROP_019",
+      "defaultvalue": 0,
+      "displayName": "充実の厨房",
+      "hidden": 0,
+      "description": "お菓子作りに必要なものが すべて揃えました！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/25288d6446f9b679467087858efba60bf321d3bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/ac9f6d60d9c38503be92a9c567f815f50ee466d7.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "TROP_020",
+      "defaultvalue": 0,
+      "displayName": "知識の探求者",
+      "hidden": 0,
+      "description": "世界のありようが、 いろいろとわかってきましたね。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/9766790c733e81eb181845db8de0b81da4d84eac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/b726e63e3d06f30f95564c9252078af6c65b67b6.jpg",
+      "percent": "59.8"
+    },
+    {
+      "name": "TROP_021",
+      "defaultvalue": 0,
+      "displayName": "ティーポット半分の夢",
+      "hidden": 0,
+      "description": "ブレンドティーに必要なものも だいぶ増えましたが……これからです！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/45b56ff0d763aabcb6b5bf2c591a608b96297ff3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/821d1c51965241032c7f7284a7933dcd7085984f.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "TROP_022",
+      "defaultvalue": 0,
+      "displayName": "まだまだ甘い！",
+      "hidden": 0,
+      "description": "お菓子作りに必要なものも だいぶ増えましたが……これからです！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/59fe1179fdfd27edafb0fe4a11a42d2f968d161a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c46a373615d421d66b4c37776f293b63bd2ad004.jpg",
+      "percent": "43.4"
+    },
+    {
+      "name": "TROP_023",
+      "defaultvalue": 0,
+      "displayName": "ケモミミ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c917f0778f43f3e832fec63414de1c3bfe2e1c7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/f7f2e155254380d7b400f2dbbb564461b89e1bac.jpg",
+      "percent": "43.8"
+    },
+    {
+      "name": "TROP_024",
+      "defaultvalue": 0,
+      "displayName": "カラフルティーカップ",
+      "hidden": 0,
+      "description": "喫茶Ｋにはいろいろな色の 茶器があるんですよ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/a11e5f3e5f771ea85fa88a8b58bd94550cb93def.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/59ee584b40d8e2c3254684264cb9ec064438bde3.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "TROP_025",
+      "defaultvalue": 0,
+      "displayName": "アイスブレイク",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/e7841cd6543fb4595e2aa91365b87e501b28c169.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/55115314ba84c1b77969a60d31a233fe8d6904fd.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "TROP_026",
+      "defaultvalue": 0,
+      "displayName": "ティータイムに酔いしれて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c7b2ba41875d96f0901c8783a4a4236acdb77945.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/49d46b657da7c39744821502fe86e1d996c601b3.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "TROP_027",
+      "defaultvalue": 0,
+      "displayName": "甘い処方箋",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/236d442bd75bb5de53ae0d11043db7a4ac3940b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/3dcf896a209585d2e3bf2d557c3814600d263174.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "TROP_028",
+      "defaultvalue": 0,
+      "displayName": "はじめての仕入れ！",
+      "hidden": 0,
+      "description": "はじめて仕入れのお願いをしました！ どんどん、お店を充実させないと！！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/0a933fd54da315f3ade3d6005113a1308376860f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/ed575e78099e60bc88b30f54c0da90f0fcd07d70.jpg",
+      "percent": "76.1"
+    },
+    {
+      "name": "TROP_029",
+      "defaultvalue": 0,
+      "displayName": "はじまりの一杯",
+      "hidden": 0,
+      "description": "マカロンと過ごす喫茶Ｋでの最期のひととき！ そのはじまりとなる一杯です！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/1cd89056bd8663ee037774c8fc12d50168855091.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/7322f39ff5f1e05a65c51c422e225d977bbd5c37.jpg",
+      "percent": "87.8"
+    },
+    {
+      "name": "TROP_030",
+      "defaultvalue": 0,
+      "displayName": "サクッと決定！",
+      "hidden": 0,
+      "description": "開店初日のお菓子をサクッと決定！ （選択肢はありませんでしたが）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c09e2c0e73093100b03a5c8bf6018f1230681ed6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/f6205fbab3148ea9f22a2ef970009f9f92e7712b.jpg",
+      "percent": "90.6"
+    },
+    {
+      "name": "TROP_031",
+      "defaultvalue": 0,
+      "displayName": "行商人の心遣い",
+      "hidden": 0,
+      "description": "どれもこれも、 喫茶Ｋにピッタリのプレゼント！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/4f1936c0d92c58cf6f2cabd5ca4ecae008f2c388.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/9aed8dbbd957c564105f4555d9279c4497443a17.jpg",
+      "percent": "75.5"
+    },
+    {
+      "name": "TROP_032",
+      "defaultvalue": 0,
+      "displayName": "電波ゆんゆん",
+      "hidden": 0,
+      "description": "パンデミック後も、 いろいろな番組がやってるんですね",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/4ba90651fa9e5f9b1ccaaaa0cae9d5ff67b552af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/fb69f46859b6809873aa342bc99a68c600950328.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "TROP_033",
+      "defaultvalue": 0,
+      "displayName": "ラペット新聞",
+      "hidden": 0,
+      "description": "ラペットに古い輪転機が残っていたおかげで 今でも新聞が発刊できているそうです",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/607ede1431271630dd828f79498b2bf467def5b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/5784a6808e8d27d44fc33143cd75f4e31a1f1b55.jpg",
+      "percent": "74.3"
+    },
+    {
+      "name": "TROP_034",
+      "defaultvalue": 0,
+      "displayName": "チルタイム",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/9d1c81462f5de4bf9a59d99ebb301ec2f9250091.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/91edbe849c993cac25dc5b85bbf8bf36545cdfdf.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "TROP_035",
+      "defaultvalue": 0,
+      "displayName": "旅立ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/08db91b6972bf57892d74ae697253bf8995c8016.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/cba26995044e9b9d53e8f9685c4afa966834cd61.jpg",
+      "percent": "43.3"
+    },
+    {
+      "name": "TROP_036",
+      "defaultvalue": 0,
+      "displayName": "今を味わって",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/be432d3232ac3b88adbb2ab8af2c9a078abb9f1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/de250e6591acd9ef06ade32e9288376b97d95d5e.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "TROP_037",
+      "defaultvalue": 0,
+      "displayName": "家族",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/28eac6188be0bc006dd2816dba8a6aba5a03f9f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/51f8416e4985fcc7a3feeced668fac46eee75575.jpg",
+      "percent": "25.7"
+    },
+    {
+      "name": "TROP_038",
+      "defaultvalue": 0,
+      "displayName": "キッシュ！！？？",
+      "hidden": 0,
+      "description": "み……みみ……耳がッ！！？？",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/e76e7ee2fec9061b764cb465356885424cfc5080.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/e9f4c7c75716f67b6d11f02b38412afb88c73e90.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "TROP_039",
+      "defaultvalue": 0,
+      "displayName": "冷たい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/1a3e0ddb3ecfa20af9523b74830923bb312bc880.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/f22a650efe59e8bbe17711007f2f5fb61dfbb9ee.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "TROP_040",
+      "defaultvalue": 0,
+      "displayName": "嘘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/6fc597e57f64eb7a6e607d450d86283d572664a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/7e0261bd7a4a0068683e286ebdc427dbf4554378.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "TROP_041",
+      "defaultvalue": 0,
+      "displayName": "ハッピーニューイヤー",
+      "hidden": 0,
+      "description": "マカロンと一緒に迎える、 最後の新しい一年のはじまりです",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/cb847fc3c8ef2d057b2a9c21a4ccdf175ebe09dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/79714e2f7b9f0063a84e7e72f3f28961c71ccd9a.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "TROP_042",
+      "defaultvalue": 0,
+      "displayName": "チェキ",
+      "hidden": 0,
+      "description": "美味しくなーれ！ ……ふふ、恥辱です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/2b992643564f6036972d6879e8d95cad621d62b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/47bc8fcd72162f33d598882c86f8ea491738868e.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "TROP_043",
+      "defaultvalue": 0,
+      "displayName": "クッキー愛好家",
+      "hidden": 0,
+      "description": "美味しいんですから、 なにも問題はありません！　多分！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/bdce81a1433d3ea8d0c1b465caf8dd6c355d640f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/1bf7f7443f30eb6735d152e1682c9c223e7c7c7e.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "TROP_044",
+      "defaultvalue": 0,
+      "displayName": "クッキーモンスター",
+      "hidden": 0,
+      "description": "クッキーこそ、至高です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c09e2c0e73093100b03a5c8bf6018f1230681ed6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/f6205fbab3148ea9f22a2ef970009f9f92e7712b.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "TROP_045",
+      "defaultvalue": 0,
+      "displayName": "常連さん図鑑",
+      "hidden": 0,
+      "description": "いつもお越しいただき、ありがとうございます！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/35612badb315437013a972cd78e8c4b785db4a04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/ccb44258a435c15ac7c049499f29cf28f42d484d.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "TROP_046",
+      "defaultvalue": 0,
+      "displayName": "ラペットの冬",
+      "hidden": 0,
+      "description": "一晩で雪景色ですね",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/e693f11c22281c30fcc456e278c5ab4ee403d869.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/8062bf67e2a33c808b697d8a5b5012ab6d673aab.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "TROP_047",
+      "defaultvalue": 0,
+      "displayName": "おっきいふわふわ",
+      "hidden": 0,
+      "description": "はぁ。『カワイイ』は正義！ お客様満足度もアップのはず！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/dccd1f9453e5d6d82cdf5c37ec2c412222ae37bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/9e6134a0251699aece80ea3fd74230c45f072734.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "TROP_048",
+      "defaultvalue": 0,
+      "displayName": "娯楽も大切",
+      "hidden": 0,
+      "description": "むむっ。『楽しい』は正義！ お客様満足度もアップのはず！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/5630d8974eaf38d78294c0b9c58467dadc58ce33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/3f870c906d29bb359142af79c85e957f354819f6.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "TROP_049",
+      "defaultvalue": 0,
+      "displayName": "沈黙",
+      "hidden": 0,
+      "description": "…………。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/c484a5c5690f273e3c47dd3acf2cd5c4d137a013.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2698470/0172ebdbf6cac6f40845dd8db7f20dfe4e4ad015.jpg",
+      "percent": "33.0"
+    }
+  ]
+}

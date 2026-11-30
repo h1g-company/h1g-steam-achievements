@@ -1,0 +1,484 @@
+{
+  "appid": 544750,
+  "wiki": "sc6",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "剣と魂の物語：新篇",
+      "hidden": 0,
+      "description": "すべての実績を取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/8f19cb8ff66da891732b0c38376c823a795d0f2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/200a048512dc132c0fa623f9a29ee2ae8d5dbe01.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "新たなる歴史への一欠片",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/04f139f54dc54dd446e4811dd08c8c639bd17367.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c4281492d1ef2447ac7540ba98bb725c6c09bdc5.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "歴史に選ばれし戦士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/ce2587d19a648a9fc129a21d0867b4389d23b2e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/1e81d1342c52dc93fa2276ec5c9aa557feab6377.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "歴史に刻まれし英雄たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/fa4ec5bc87b10c5deb1228acbb8fc16dd4b3d1f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/39331bd098039d8aa489c67b6e4499c4a66c5cf9.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "歴史と世界を超えし物語",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/387d28afc58dee123b849ed9673109f2029daf47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/6593d30ae08fa4785652904725701ce5e840484c.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "揺れ動く魂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/17a9942390bb431403e9bf4b7a273aa81efb5a76.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/26a59f045e8ea6c4ce465e0e1a5e703c9442bd60.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "穿たれし星幽の門へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/a771db4850f33815c865ba8b5d50010d7ee80ee9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/aa6f37457172789fa8afa2a2956f56f521e8a973.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "世界を賭けた闘争の始まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/f1a6edc869eefd012671031d9461e6deaf298d0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/72ca2746cee7ecea0651ddc3aa8fb668c21c541e.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "託された使命",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/fd3f79ff742f4983157b303ff167c1d355201e38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/f91479f123dbb368c7d1c36c1da66110dc79b706.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "真なる剣の解放",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c074ec38b7f3d6df3263ad71a35eddb273132712.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/185e19a4ec46cf429b44823f677bbad56707cf08.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "鈍色の冬に別れを告げ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/6a94fc814244e7738ae8338b399744dce5f36ce5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c26d6cd0d864e3c09717a741d557624b5d0757d1.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "戦士の安息",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/9efd3a99e4691f4b096d3314555365e7d9ed4538.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/249ddf92b087a391e7044964a2798acaea73ac5c.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "頼もしき傭兵の力",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で傭兵を利用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/dc434200b029df0084522b414e77cb4bcbc1f6ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/4bdfe7e45dfc94f6c48d0b440e2100c18ff71f36.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "食を制すは戦を制す",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で食料を食べた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/a62ee8eb1979fe29a69666649e994a73b6ccd11f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/0dbb432e58b7aa9cdf6324b3dbc10f472eddbb0f.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "みずから困難に飛び込みし者",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』でサブクエストを1個クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/fa40e3cdac4e2056e29bef83656c443621c0db39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/4541ee851eb9ae2c9b8649b2af448895325ea6d5.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "数多の苦難を克服せし者",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』でサブクエストを10個クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/2e8ab288f04a49f7d3420c5051531ca3ef30bdc3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b6d0f24b2fc09394d903b6a430fbed4b9c5b988a.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "異世界の剣士",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で「足跡たどりて・幻の砦」のミッションをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/59f1dbb37a7d5a6ea91b2aff674329d0e255837c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/0fffebeec1844aee276a4adee3cffdfc9e2ac201.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "エッジマスター",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で50本の武器を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/add012593c81f63b522f64721b2885fdd90d3a42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/6f97f72362d46602e5ea60adf04ebd1c9ccb2ad0.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "真エッジマスター",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で100本の武器を手に入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/2b4634be0cd01325c3cda0866a0f5e36c92e1e81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/72ee32d59387c584e63411e071e6f62554288ee8.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "さらなる力を求めて",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で武器の改造を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/55e05dc5ef2d140d025ce50915c5f215a8431cad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/3edf09fbb30850c69bf2c3daaa08abba3744f41a.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "力授けるは名工の腕",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で武器の改造を30回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/ab0f71fe8317fa14fe762c10a16cca4457f57520.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/1c9ee39da659ee593d26d6709d880095fdabd93b.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "街の世話役",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で街のレベルを1つ上げた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c2e11e4937b8215630733a06d05cb6280e514894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c85a89515b810504024938c9a86450d9c320ef82.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "繁栄の立役者",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で4つの街のレベルを最大にした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/5bb5ad9548e4aedd3ba29fa3982b81447d271de2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/6c0bbe060dcdc4c330d3389a55b9180b8c987f59.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "我が足跡に道在り",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』でミッション「アストラルホール封鎖依頼」を30回クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/aec3816c47b48ba9828dfb561e85c18ed73418fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/1468d60ab1bb37080e94a317af2b0a9ee2038f9e.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "諸国漫遊",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/9eb549ebd0500bfa7859e81335437936a31e0a2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/72c43d26c8dbb36aa905c72c409f44c0229f6251.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "鍛えたる体は鋼のごとく",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』でプレイヤーのレベルが50に達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/6aba7179cd13443531ca8fcb682aa5aec04a13f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/2050848db96e97c9c46d1c9cc68d23be9f53e96c.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "磨きたる技は真玉のごとく",
+      "hidden": 0,
+      "description": "『MISSION: Libra of Soul』で『古キ者』を倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/5cc352b651d529f5f57517747140abf246362b28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/0315d77298f7dcb16c175f8aaabf1a25f0793e49.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "先人たちの記憶",
+      "hidden": 0,
+      "description": "ソウルポイントを使用し、ミュージアムのコンテンツを10回アンロックした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/3646b026c5a7b621ce9f8bdf978881d2835624f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/9bcc9737c0042974107e4daf00a75de0e18af1b5.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "刃は研ぎ澄まされ来る時を待つ",
+      "hidden": 0,
+      "description": "トレーニングモードで待ち受けを「ON」にし、マッチングした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b2a5fd006366e7aee0f2389701ea7feb1f07eeac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/ff4b6a5853ac9aee0069df7ddeeb222b8772928e.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "若人の第一歩",
+      "hidden": 0,
+      "description": "アーケードモードを初めてクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/160121ebac36624c1c20a6ea48258492ebf4214b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/1258908f514cc33fe5cba930b98ee5a797b7e1d6.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "眩く輝きし黄金",
+      "hidden": 0,
+      "description": "アーケードモードのリザルトで金評価を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/d9e6884be5295f2a86a5e2b49cf6e128efa1bc02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/9176eee6da509fc3658b6cebe0d248c2a585aa51.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "伝説への扉は開かれた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c88c680307d226df43cc81f4481001ae22af2625.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/87ac14602fee3f282bd1cfc54550231305dd5edc.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "戦士は歩み始める",
+      "hidden": 0,
+      "description": "ランクマッチを初めてプレイした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/adc31b3462bf678a22183f4bee1fc1e3b8e931f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/5d02db624c2419e2fa54d66dbe92bf73a6b15ab2.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "戦士は勝利の喜びを知る",
+      "hidden": 0,
+      "description": "ランクマッチで5勝した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/cd3cf32b51ffa7b8953eaf065e583a27f336b0af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c6d236bb4f1f9fec75ffedb45d5f47635ae16fcf.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "戦士はさらなる高みを目指す",
+      "hidden": 0,
+      "description": "カジュアルマッチで5勝した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/d1ed9a3e83ea4a604e2b8fe2f4e2bb0996e112b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c8e4e01e9f961f5e99b13df42da8105049ed36ad.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "勇士の産声",
+      "hidden": 0,
+      "description": "クリエイションで作成したキャラクターを使いネットワークで10回対戦した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/6345a09e27ac72b5c350f7c532714bb771aaf7a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/ffb954158dbd4538a12d4375302e2eefe3c926c4.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "戦場から漂うは誘惑の香り",
+      "hidden": 0,
+      "description": "ネットワークで30回対戦を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/6fec93e1ad1142e1cef19db50ec28119d1659f1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/36fe777ff895ecb166707e2aa07fbe6d0d5aa62b.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "戦場は戦士を呑み込む",
+      "hidden": 0,
+      "description": "ネットワークで50回対戦を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/346e0a5633a3144bbcc647d45c9e5910d6b23cad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/84adcbe55ebbbfa7c1ecbb30dc051e80bf1e16ee.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "その刃我には届かず",
+      "hidden": 0,
+      "description": "パーフェクトで15回K.O.した。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/8d1ec0e3cef18b9f5309b79fc32639707022d435.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/bc0f3e8c157bec0745536b7a9a449da3a126c567.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "ほとばしるは致命の紫電",
+      "hidden": 0,
+      "description": "クリティカルエッジを相手に20回ヒットさせた。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/f02c660e117d50433bcd945a634ff529b674abb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/d7e5cc751281e55e2ffd3ec20d794dfcfea9f249.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "死点へと走る閃光",
+      "hidden": 0,
+      "description": "リーサルヒットを相手に10回ヒットさせた。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b73dfcc44d013dba935037575d7c29e434a8cce9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/a91aa71b908919a04b87a6c9569ef75c61eeb047.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "反攻の瞬き",
+      "hidden": 0,
+      "description": "ガードインパクトを20回成功した。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/39cdf235967c9c7f28b7793d90b38c07ec8257ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b725a3aa06048e0186e5833146ca8a1dab0a66bf.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "いざ尋常に",
+      "hidden": 0,
+      "description": "リバーサルエッジ後のかけひきで、A・B・Kいずれかの攻撃を30回ヒットさせた。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/0efdbaf83ce58fd5f611f9a8aefddd42e6e37c48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b42202ac7f4d5ec15de367a2ff9223b5e2459d2f.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "秘めたる力の解放",
+      "hidden": 0,
+      "description": "ソウルチャージ専用技を20回発動させた。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b68725e2f6f64945882977e87570727d22dddd32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/e64427254c8f6a5e74c4dcbd29661c47c9b779a9.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "果てに待つ闇",
+      "hidden": 0,
+      "description": "相手を20回リングアウトさせた。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/c30cacedd837e66f5545fd1797fd0de1e1924ca7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b5b5e47501cdad2b0f004a9787e99c59820829d9.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "ACHIEVEMENT_48",
+      "defaultvalue": 0,
+      "displayName": "破城槌",
+      "hidden": 0,
+      "description": "「ガードインパクト」または「リバーサルエッジ」をブレイクアタックで5回破壊した。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/198072fcaff3ba4a968da4928733be2dcc0d1af9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/3ba18e34f65398310320959aee549d1099ced644.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "ACHIEVEMENT_49",
+      "defaultvalue": 0,
+      "displayName": "剥き出しの本能",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/bf32e9bcdc143b761fe25977f1a67e9808077a66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/db7d284201798e4f9f9e722f764230434317ccd4.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ACHIEVEMENT_50",
+      "defaultvalue": 0,
+      "displayName": "人間砲台",
+      "hidden": 0,
+      "description": "アスタロスでゼルス・ディルグラーディアを3回リーサルヒットさせた。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/9906b64d99ad4dcfe176ca79557709d77fdc7bcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/b57906d7fbd21a811f32eddc682988bda4d704aa.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVEMENT_51",
+      "defaultvalue": 0,
+      "displayName": "捉えられぬ影",
+      "hidden": 0,
+      "description": "グローでブラック・スティードを10回発動した。（トレーニングモードは除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/f8bd7f1730ed5ad951901134cf94735d10dacc9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/544750/791b04d9d96531e3e25b4959be8c98ec25d34a8b.jpg",
+      "percent": "3.7"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "appid": 2200580,
+  "wiki": "kuromanto",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Stage1Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ1クリア",
+      "hidden": 0,
+      "description": "ステージ1をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/d3fe704b7e055e4aa509c8ebce558682178678cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/3209cf42213cac867f007ae2b8075e17af0b027e.jpg",
+      "percent": "62.5"
+    },
+    {
+      "name": "Stage2Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ2クリア",
+      "hidden": 0,
+      "description": "ステージ2をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/c5e04c9257d3e69f56cf36bd9eeab32d9e7caf1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/35bbdaecbd154fab9a5e5f245d4c0f20bde1de84.jpg",
+      "percent": "43.0"
+    },
+    {
+      "name": "Stage3Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ3クリア",
+      "hidden": 0,
+      "description": "ステージ3をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/9bd4fbc348af753755f2afe1367acd87d54fdbac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/895a872995ffef748fd74f50aff9bd99f10e8a4a.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "Stage4Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ4クリア",
+      "hidden": 0,
+      "description": "ステージ4をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/c8988f3e0eb7cb8a43df9339a6c2904e3cee0300.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/08e91c9241daa2af55f69a5d4b2bb37d4f351ce4.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "Stage5Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ5クリア",
+      "hidden": 0,
+      "description": "ステージ5をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/913fc03fb2fe012a9be7f9ea7a49a6062d056e06.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/d1a7bc5ca802c359e2ab0563efbf6bf1c2c35b11.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "Stage6Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ6クリア",
+      "hidden": 0,
+      "description": "ステージ6をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/e5913f87e73a7e8153881aeeeb4f615cda94331e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/bc2fb9ec6a1e85644c9f1ffab521254b942b7cf2.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "Stage7Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ7クリア",
+      "hidden": 0,
+      "description": "ステージ7をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/4406ac0a996939df69828f5f7c4af410b00e7d70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/99106a33fb166115bfa51b70072bb485130b4b90.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "Stage8Clear",
+      "defaultvalue": 0,
+      "displayName": "ステージ8クリア",
+      "hidden": 0,
+      "description": "ステージ8をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/cf400c76e22278716d6bb79dafd314a753afdd78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/6fc0e4a663890624477025d792b7235c617dbc50.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "Coin3000",
+      "defaultvalue": 0,
+      "displayName": "小金持ち",
+      "hidden": 0,
+      "description": "トータルコインが3000溜まった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/06142cedb8af0e7b499a1a7688b0f4320e00507a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/22246dd83e90ee71bf55c1642eb537253d7aff52.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "Coin10000",
+      "defaultvalue": 0,
+      "displayName": "お大尽",
+      "hidden": 0,
+      "description": "トータルコインが10000溜まった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/0c78f7f96dde1c9936f22d06116d63af99ac2806.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/475f577943b180c626962f1e4d23e62f5be9c72c.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "NoContinue_Normal",
+      "defaultvalue": 0,
+      "displayName": "名人",
+      "hidden": 0,
+      "description": "ノーコンティニュークリア(難易度:ノーマル)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/5661b1c6635ad01e755dd8de21fecb8d48a67566.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/c6165b5e32dc1b517e5204b599df50bd3f7b361c.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "NoContinue_Hard",
+      "defaultvalue": 0,
+      "displayName": "名誉名人",
+      "hidden": 0,
+      "description": "ノーコンティニュークリア(難易度:ハード)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/a460210e23dcffdc8870327364e3f48eda14f858.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/523cf5099aa576d08740d192a7d49ca4ca3859f1.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "NoContinue_Sayo",
+      "defaultvalue": 0,
+      "displayName": "小夜ちゃん名人",
+      "hidden": 0,
+      "description": "小夜ちゃんでフリーモードをノーコンティニュークリア(難易度不問)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/e9d9df1a92d82d5323215c7daf73846e35a8fa44.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/1c37deb84cc17166066ad350edfeb572857a6461.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "NoContinue_Manuke",
+      "defaultvalue": 0,
+      "displayName": "魔奴化名人",
+      "hidden": 0,
+      "description": "魔奴化でフリーモードをノーコンティニュークリア(難易度不問)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/ecb1ce64b6b1b69377700e730ff64b5b67e2002e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/164c280212b99d998834bff2695a42db20f71124.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "NoContinue_Amenouzume",
+      "defaultvalue": 0,
+      "displayName": "アメノウズメ名人",
+      "hidden": 0,
+      "description": "アメノウズメでフリーモードをノーコンティニュークリア(難易度不問)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/4f40544969190f36af43f83c2f65b58f24d19e7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/cd2346205e68007dd3f7ba18234eae00708ad9fe.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "NoContinue_Ikaduchi",
+      "defaultvalue": 0,
+      "displayName": "イカヅチ名人",
+      "hidden": 0,
+      "description": "イカヅチでフリーモードをノーコンティニュークリア(難易度不問)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/e56d72e331ccb71c387357194c8ee7d730f0f778.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/4823faf67cbdd15d1fcb3e700d4c01e82a7cb330.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "NoContinue_Gozen",
+      "defaultvalue": 0,
+      "displayName": "蛍御前名人",
+      "hidden": 0,
+      "description": "蛍御前でフリーモードをノーコンティニュークリア(難易度不問)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/a10636196701ac5476f78873def59040aaacf103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/e4ce3786d0847041231b250c76cc152daf8af2a4.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "Stock10",
+      "defaultvalue": 0,
+      "displayName": "残機10",
+      "hidden": 0,
+      "description": "残機を10までストックした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/fb2445768ee6d6f33aa8ed1bc4abf09b551922ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/9e83302a868253d407e061c04958317a18e158c4.jpg",
+      "percent": "2.2"
+    }
+  ]
+}

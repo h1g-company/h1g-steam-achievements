@@ -1,0 +1,282 @@
+{
+  "appid": 1888160,
+  "wiki": "armoredcore6",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH00",
+      "defaultvalue": 0,
+      "displayName": "アーマード・コア",
+      "hidden": 0,
+      "description": "全ての実績を解除した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/c4a72ffdee84f901c71f304f9d65948e1e328687.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ACH01",
+      "defaultvalue": 0,
+      "displayName": "パーフェクトマーセナリー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/2b66a54a2f78189ef2d447d17e2ece5796230606.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACH02",
+      "defaultvalue": 0,
+      "displayName": "スターゲイザー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/c7a3a2ca0428d9c68ddef38521d4808b60ad9f1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "ACH03",
+      "defaultvalue": 0,
+      "displayName": "マスターオブアリーナ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/684780ec478047e65ad747ecb291c43139a1bb52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACH04",
+      "defaultvalue": 0,
+      "displayName": "アセットホルダー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/6cb78ae7086501d8f9377f35f05fa93966ae08bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACH05",
+      "defaultvalue": 0,
+      "displayName": "チューンエキスパート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/32e78d9936aa42fa8cef38bec2bcedaa13a572f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "ACH06",
+      "defaultvalue": 0,
+      "displayName": "レイヴンの火",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/82ff3407098e22c4065fd42b242e10d0a5ea412d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "ACH07",
+      "defaultvalue": 0,
+      "displayName": "ルビコンの解放者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/9a132b914f40a7eae06932ec84f6a6ed33e709a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "ACH08",
+      "defaultvalue": 0,
+      "displayName": "賽は投げられた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/c6eb4225226ab2b07c1238998bb61ae363a82d97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "ACH09",
+      "defaultvalue": 0,
+      "displayName": "武器コレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/c468005de8079d808f5ca0428c277ab5b5c13330.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "ACH10",
+      "defaultvalue": 0,
+      "displayName": "外装コレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/8eb27074913dec3d98b54bb2af49f8c2a40f9574.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "ACH11",
+      "defaultvalue": 0,
+      "displayName": "内装コレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/c4c93177b744c564738575f72b3c8e26bf52b610.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "ACH12",
+      "defaultvalue": 0,
+      "displayName": "拡張機能コレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/2a0077a699253c554efeaaccf5826f57f4a75ab0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "ACH13",
+      "defaultvalue": 0,
+      "displayName": "戦闘ログコレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/9e8474f63e3df276749543f72e9b1abc41ecc1e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "ACH14",
+      "defaultvalue": 0,
+      "displayName": "情報ログコレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/a50c255b3fe75cc4249255b736ced4bb60334c2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "71.3"
+    },
+    {
+      "name": "ACH15",
+      "defaultvalue": 0,
+      "displayName": "検証完了",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/49860c717f240244b025e6d971b859019da26045.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "ACH16",
+      "defaultvalue": 0,
+      "displayName": "密航",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/523bae84ba45daf8ffae96994e92180cfc35c620.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "91.3"
+    },
+    {
+      "name": "ACH17",
+      "defaultvalue": 0,
+      "displayName": "壁越え",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/8333a9bf3c43e88164541069416886e7b23a1f03.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "76.0"
+    },
+    {
+      "name": "ACH18",
+      "defaultvalue": 0,
+      "displayName": "交信",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/425ec29bde5ba32941c4608f3d1d0dc2e5c522f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "67.0"
+    },
+    {
+      "name": "ACH19",
+      "defaultvalue": 0,
+      "displayName": "海越え",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/af334d07ca4b6495443ede528577d426fd8ce14c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "ACH20",
+      "defaultvalue": 0,
+      "displayName": "新たな脅威",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/562b91d603e4c477c2db595b4abae6cac54984bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "51.8"
+    },
+    {
+      "name": "ACH21",
+      "defaultvalue": 0,
+      "displayName": "エアとコーラル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/67e1c039f83fc7fcbd7eef87a3cda120110fcb36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "ACH22",
+      "defaultvalue": 0,
+      "displayName": "未踏領域へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/4d4d54eb89031f14cd5a59d0191c8107da5ad636.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "ACH23",
+      "defaultvalue": 0,
+      "displayName": "再教育",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/241aeab43f2200a55ae756a71032715c9627e7cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "44.4"
+    },
+    {
+      "name": "ACH24",
+      "defaultvalue": 0,
+      "displayName": "浮上する都市",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0064d65385a5ea12d1de4bde2013d02278510bc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "ACH25",
+      "defaultvalue": 0,
+      "displayName": "失踪",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/d2d9a317fb3fde0f164b6442be4c8771848dfcb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "ACH26",
+      "defaultvalue": 0,
+      "displayName": "教習課程修了",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/8f6e75b992ebde8bd3328e7325f50d91ceb98741.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "62.9"
+    },
+    {
+      "name": "ACH27",
+      "defaultvalue": 0,
+      "displayName": "機体エンジニア",
+      "hidden": 0,
+      "description": "機体のアセンブルを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/2f02f63e0a349136407c7b681f5543fad4ee43f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "86.5"
+    },
+    {
+      "name": "ACH28",
+      "defaultvalue": 0,
+      "displayName": "制御エンジニア",
+      "hidden": 0,
+      "description": "機体のOS強化を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/c1028855fe22f25449ef98780d39ae8e9d53bd96.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "70.8"
+    },
+    {
+      "name": "ACH29",
+      "defaultvalue": 0,
+      "displayName": "意匠デザイナー",
+      "hidden": 0,
+      "description": "機体のカラーリングを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0309a1922cf8a8111f6b4af58a2a0e475e78ec78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1888160/0f03af31b1fbf593e40e4f368d5bf72b3dd141c7.jpg",
+      "percent": "81.6"
+    }
+  ]
+}

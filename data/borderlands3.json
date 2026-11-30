@@ -1,0 +1,787 @@
+{
+  "appid": 397540,
+  "wiki": "borderlands3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Achievement_1",
+      "defaultvalue": 0,
+      "displayName": "スキル習得",
+      "hidden": 0,
+      "description": "レベル2になる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c1e128a95fc3ac46b2eeb5e749b6f6e8a91041cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/1f8b25f73156c1cb800667936c9d17921fe61786.jpg",
+      "percent": "94.1"
+    },
+    {
+      "name": "Achievement_2",
+      "defaultvalue": 0,
+      "displayName": "スターバウンド",
+      "hidden": 0,
+      "description": "レベル10になる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/cc5264fcbfc184d1c2a74e0375ff9b63ae514429.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a83018993d9f98aca11cc62181d8d82a19010413.jpg",
+      "percent": "69.0"
+    },
+    {
+      "name": "Achievement_3",
+      "defaultvalue": 0,
+      "displayName": "ヴォルトの頂点を目指して",
+      "hidden": 0,
+      "description": "レベル25になる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/fe244de65cb6dd4762984afce5cfceabc200df69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/e17ccd58afcb6cb39d7fdc889ec4118bf34dd4b6.jpg",
+      "percent": "47.3"
+    },
+    {
+      "name": "Achievement_4",
+      "defaultvalue": 0,
+      "displayName": "最強のバッドアス",
+      "hidden": 0,
+      "description": "レベル50になる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5448028b896d9a4360e0abc6471e6aac00ca4502.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b23e4d9dce8d23721114b02c1f9b00fbe11cb232.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "Achievement_5",
+      "defaultvalue": 0,
+      "displayName": "ボルトオン！",
+      "hidden": 0,
+      "description": "キャラクターの頭部またはスキンを10個アンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/4661a30faeb37bb53a6646d4bf1478f9327f3c56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/7c9d906b50d8211ce17dfbeae32b19d791908d27.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "Achievement_6",
+      "defaultvalue": 0,
+      "displayName": "超クールなメカニック",
+      "hidden": 0,
+      "description": "ハイジャックしたビークルでパーツを10個アンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/688f13ba3d86a1b67fc3c03f34030f8150923ea1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/3b17a0fa30ca69a2b3aa2d63ad031bef08361b0e.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "Achievement_7",
+      "defaultvalue": 0,
+      "displayName": "チップに感謝",
+      "hidden": 0,
+      "description": "モクシィにチップを渡す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/4fa2f74efaef0c7541e2f8d9830b226f64b502e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/2a929715ee348c9a184b42c2002d707401bfe275.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "Achievement_8",
+      "defaultvalue": 0,
+      "displayName": "死体蹴りはやめようぜ",
+      "hidden": 0,
+      "description": "決闘に勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f10c0f74b4b223f0cfe16d68d11c971a0b22b1f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/3b3c35db1b5a6c8862a088dce3ec010f3244831b.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "Achievement_9",
+      "defaultvalue": 0,
+      "displayName": "死ぬのはまだ早い！",
+      "hidden": 0,
+      "description": "他のプレーヤーを蘇生する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/2d9216e6324f3cae93a6fbcc275f7da178af0f78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/75c3869a189ea1bb07dacc5a91031d584c60b423.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "Achievement_10",
+      "defaultvalue": 0,
+      "displayName": "銃フレンズ",
+      "hidden": 0,
+      "description": "フレンドにアイテムを贈る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b8de674ad4ccb2885ff173596c8b1768cac7458e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8fed9b45b749fa19542623934d25d743f22df960.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "Achievement_11",
+      "defaultvalue": 0,
+      "displayName": "投てき完了",
+      "hidden": 0,
+      "description": "スロット・マシンで爆発寸前のグレネードを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/74644bb234de625b7fe80e521e900d8fc3d7d9cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/e8ac760e1347f6e20b8051605ce04a0530f9178b.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "Achievement_12",
+      "defaultvalue": 0,
+      "displayName": "練習と本番は別物だ",
+      "hidden": 0,
+      "description": "いずれかの難易度で、射撃場でパーフェクト・スコアを出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5e2d9f1ed48a42479886370a867e1b8df0726e47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/45a06e0ba5188dca3f5267b79457143640c239ed.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "Achievement_13",
+      "defaultvalue": 0,
+      "displayName": "俺の名は... アール",
+      "hidden": 0,
+      "description": "クレイジー・アールからカスタマイズ・アイテムを20個買う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/cba8bb0ceb868eeaa74e7d6bcf17d0f48692c65f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/95ee09b774b8916f7a10d6c8b963737c574184da.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "Achievement_14",
+      "defaultvalue": 0,
+      "displayName": "エリディアンの石板は語る",
+      "hidden": 0,
+      "description": "エリディアンの石版をすべて解読する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b99eef0fbed070279d89e3c4358bd3cd83c84559.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c976d966daebaab65e266d14a0c906fa248ab69d.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "Achievement_15",
+      "defaultvalue": 0,
+      "displayName": "スローターハウス3",
+      "hidden": 0,
+      "description": "「殺戮サークル」をすべてクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/d95dcdab2f99033b769175db94392a19d124aa39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/e4efacf68b9bc9628be8df1179ef596458c298ac.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "Achievement_16",
+      "defaultvalue": 0,
+      "displayName": "100通りの名を持つ砂",
+      "hidden": 0,
+      "description": "パンドラで名前のついた場所をすべて発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/91c491962e4c1f3844150b524627e12e169e8ad8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/16e90335b3c4ade6215cd7be67d825f1c4dbb03b.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "Achievement_17",
+      "defaultvalue": 0,
+      "displayName": "沼にハマる",
+      "hidden": 0,
+      "description": "エデン-6で名前のついた場所をすべて発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5b00d96948b169d95846b242aade921c2755de84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/302d72649f3bcdbaac92d0362463aea4b950daf6.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "Achievement_18",
+      "defaultvalue": 0,
+      "displayName": "都会人",
+      "hidden": 0,
+      "description": "プロメティアで名前のついた場所をすべて発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f3fffe1e954909547a3b072ac1a60c4aac4815f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/36ca2b0bd3a2bc3d6058f09f16428ab8a1dd495b.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "Achievement_19",
+      "defaultvalue": 0,
+      "displayName": "ミツケタフェヨ... みたいな？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/06a93118c349d13328a1e40bf7b072be13bb63dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/21f97b84e5eb715c4bf5582ae1ef28d596885b91.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "Achievement_20",
+      "defaultvalue": 0,
+      "displayName": "探検の極意",
+      "hidden": 0,
+      "description": "名前のついた場所をすべて発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5babbe20a009073ea29d7c001a9589aa96d43358.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/cb77877709e5d7954520389afb500e7a35f15a41.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "Achievement_21",
+      "defaultvalue": 0,
+      "displayName": "アラカルト",
+      "hidden": 0,
+      "description": "サイド・ミッションを20個クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a9746b6ab1402b5f6ef502d5dacb18cb1122641c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f632a93bfc266cb796e996e5df90ba7b43fbf2cc.jpg",
+      "percent": "30.2"
+    },
+    {
+      "name": "Achievement_22",
+      "defaultvalue": 0,
+      "displayName": "ちょっと寄り道",
+      "hidden": 0,
+      "description": "サイド・ミッションをすべてクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/6093cc3f69497239090da29be67d5c4a344ebf69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/7d7f42308298c6c404f4a769220d001283820731.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "Achievement_23",
+      "defaultvalue": 0,
+      "displayName": "100の証明",
+      "hidden": 0,
+      "description": "エリディアンの試練の場をすべてクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c82996b5526341200286a8954647c4e8df8d0613.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8e9b31cf13b269ffe77d19d9349dd2685590877e.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "Achievement_24",
+      "defaultvalue": 0,
+      "displayName": "ビッグ・ゲーム",
+      "hidden": 0,
+      "description": "ハマーロックの伝説の獲物をすべて倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/59b522503bd8a1e8693e020f15ff756079a0fbbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/2561392a337f8b0bd7acf44a1dd876dfe3db3c42.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "Achievement_25",
+      "defaultvalue": 0,
+      "displayName": "ゼロ距離",
+      "hidden": 0,
+      "description": "Zer0 の臨機目標をすべて倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8b651d0d3a3344b062b89cf7f2cb2c647ee44947.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/1965cdab4ea96289d180fcea3878d8ccbe209259.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "Achievement_26",
+      "defaultvalue": 0,
+      "displayName": "ぶっとびバレル",
+      "hidden": 0,
+      "description": "爆発するバレルで敵を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/6305092460caa062c0b88d5395483deb46b4740b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/21fe681125302b250e0ff6e00e902cc22eb22efb.jpg",
+      "percent": "80.9"
+    },
+    {
+      "name": "Achievement_27",
+      "defaultvalue": 0,
+      "displayName": "ハチのように刺す",
+      "hidden": 0,
+      "description": "敵をガンブレードで刺して倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/9ea2f20f50d0a21a6b2cdb8dd2d2240a1613cff4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/eff29d6310bb9a7a4e3a675ebbf9d8c6fbc4b712.jpg",
+      "percent": "58.0"
+    },
+    {
+      "name": "Achievement_28",
+      "defaultvalue": 0,
+      "displayName": "粘着系",
+      "hidden": 0,
+      "description": "1発のスティッキー・グレネードで敵を2体以上倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/701189a9685d596cc4989baa12a2370d0665a851.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/65e324dc5925377b023723d3d5e2d6bf52938789.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "Achievement_29",
+      "defaultvalue": 0,
+      "displayName": "超イケてる！",
+      "hidden": 0,
+      "description": "全スロットに紫以上のレア度のアイテムを装備する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/aaab8116d5605e85b3fad8d9a302f0df06a5c560.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/0cea04e7f90c6df99a4975162d9f276398ee4605.jpg",
+      "percent": "35.9"
+    },
+    {
+      "name": "Achievement_30",
+      "defaultvalue": 0,
+      "displayName": "ポイント・カード",
+      "hidden": 0,
+      "description": "すべての武器メーカーからロイヤリティ・パッケージを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/7179fd0e9b5ca91bd5e865961ff6ddeb1f17249a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/44369333081eba34fead06773e26ed11448915c0.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "Achievement_31",
+      "defaultvalue": 0,
+      "displayName": "クリムゾン・レイダースへようこそ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/17f5329016d2413b4529fa59691a5401aaa7d9d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/2d7ae8feeebffb76af770f48b7d69bc0926d6f26.jpg",
+      "percent": "92.3"
+    },
+    {
+      "name": "Achievement_32",
+      "defaultvalue": 0,
+      "displayName": "さようなら、パンドラ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/fcabd1404abdae1e2e4f9f4dc15c502d7ce35a5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8885f4e96a82ba59d6344afec7de423d3955643e.jpg",
+      "percent": "70.9"
+    },
+    {
+      "name": "Achievement_33",
+      "defaultvalue": 0,
+      "displayName": "ノグ・イット・オフ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8f1e01ec1ad1f3c7fed94e085b5af9bf200c1e6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/83af7b4fbf2ccf4792c519d9b822b7d01145c1b3.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "Achievement_34",
+      "defaultvalue": 0,
+      "displayName": "ヒゲ男の質問",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/bf2005db5bfaf9ad639ad86d63052fbdb1d82323.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/3b9221d39582579cf0c261a86774431d42fb1fe8.jpg",
+      "percent": "51.2"
+    },
+    {
+      "name": "Achievement_35",
+      "defaultvalue": 0,
+      "displayName": "視界の外",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/599c554eafc2132609461040eb55aac633dd3b1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/99a58e14f33e98b1aab822c49c09d347e2d11574.jpg",
+      "percent": "48.8"
+    },
+    {
+      "name": "Achievement_36",
+      "defaultvalue": 0,
+      "displayName": "凍える想い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/aef1624b2c8d613853bb0450fa19ba9c73f3f579.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/bb74933f059954ac1e9f34bc8489a1fa00b6759d.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "Achievement_37",
+      "defaultvalue": 0,
+      "displayName": "空城の相続人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ae5fc1985199f7af045634d1c9f19fcb8f439a4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5fee11d7f026c81c05adba4c6feb01245f508a57.jpg",
+      "percent": "39.8"
+    },
+    {
+      "name": "Achievement_38",
+      "defaultvalue": 0,
+      "displayName": "ストリーマーとの対峙",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/544966677904670c1e3f008eff07c445468b88b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/33d74c9ec5120bf6685a9f789243c3c538e8d729.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "Achievement_39",
+      "defaultvalue": 0,
+      "displayName": "アポカリプソ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a0a5679f54b702b82a0a2d81d1826eae66016042.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/41ae9ecb71f7d8071fe859eb6b039d06259e573b.jpg",
+      "percent": "36.9"
+    },
+    {
+      "name": "Achievement_40",
+      "defaultvalue": 0,
+      "displayName": "私は女神、栄光ある女戦士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/9c8b7a0d223d3dad59d0f03930f43646dcdc4f1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b00550dbd8b26ece7a5070ab83f7ac6d61d62ca1.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "Achievement_41",
+      "defaultvalue": 0,
+      "displayName": "さらば、フェリシア！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/952d5e58d19ca2f1780fe011456d410f429fb4b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f6ac30415e2c9d53a354a6764436edd7a6026e8a.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "Achievement_42",
+      "defaultvalue": 0,
+      "displayName": "フロリダマン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ef5e5994a5f289c27fc5d2e8ee88cdfcaca80fff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8587cdb333597d50ce6b9013d6bb4ad5ff92a11a.jpg",
+      "percent": "58.2"
+    },
+    {
+      "name": "Achievement_43",
+      "defaultvalue": 0,
+      "displayName": "ステイ・ゴールド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f9c426c01b6fed8184ad35ef8baf170914c8f1c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b601fd9b49dd85e79b8edfe69ce0ea56b259131a.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "Achievement_44",
+      "defaultvalue": 0,
+      "displayName": "やるな、お前！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b240a30e93e20ac89a6662dda5693ab6d05ad8e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f912ccaa62ee5bd084e49d2c5813964239b44c22.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "Achievement_45",
+      "defaultvalue": 0,
+      "displayName": "究極のヴォルト・ハンター",
+      "hidden": 0,
+      "description": "『ボーダーランズ®3』の実績をすべて解除する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/983b1e50eab9344a77098e395f27eaf49276dc8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ffcb781938303ba2880e7fafa07d9e9861ff33c9.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "Achievement_46",
+      "defaultvalue": 0,
+      "displayName": "正しい受け継ぎ方",
+      "hidden": 0,
+      "description": "「予測不能」をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/1f9d1aec84f40a513fa95e509595eeaf7102e9e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/0a6d2afdb607b9504dde99a47ca4578154c6cd03.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "Achievement_47",
+      "defaultvalue": 0,
+      "displayName": "ファイアーバグ",
+      "hidden": 0,
+      "description": "エンバーのために像をすべて破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/900eca253336b33e887b0bc32b41eb0f9f19a3b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/03956e40307f634c47a1ed3682a9f7399bdcd3da.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "Achievement_48",
+      "defaultvalue": 0,
+      "displayName": "キラー・ルック",
+      "hidden": 0,
+      "description": "市長の服を完成させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/82fa77fef53472e2caf2202d0001640b22e914b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8ed7de251eec184ee609987d9f17d36d05e63673.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Achievement_49",
+      "defaultvalue": 0,
+      "displayName": "スコヴィラン",
+      "hidden": 0,
+      "description": "ミスター・トーグの激辛ソースが入った瓶をすべて破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/23391d4380dfccd36844d5752c5f68cba032303f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ebc728464772d53b39bbb196d64847cc518f6f96.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "Achievement_50",
+      "defaultvalue": 0,
+      "displayName": "今夜のシューマネー",
+      "hidden": 0,
+      "description": "ミニゲーム「ブラックジャック」で21を揃える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/41dc56c51263bf0d9f09cf016e3b3443b20990e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/71b97979caadd38353a558b0616d813a1eb25bd0.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "Achievement_51",
+      "defaultvalue": 0,
+      "displayName": "いつでも来いよ",
+      "hidden": 0,
+      "description": "クラップストラクターのもとに戻って話をする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/68e9258c0f0cb997bd884af741f411766d551e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a7317f0fbb7ae39d2e1eb0567a32b89449349f57.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "Achievement_52",
+      "defaultvalue": 0,
+      "displayName": "借金取りは誰？",
+      "hidden": 0,
+      "description": "さまよう借金取りを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f12dfd30c418b9f22ecbeaea88b7fb41947c5471.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/4c2640104a9b8b3503a3d0aef560dcb75839b9c0.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "Achievement_56",
+      "defaultvalue": 0,
+      "displayName": "さっすが、ベイビー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c63027b09e17ce6e561c77de4ec5a7636c468275.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ebe1cac8d746a563b800cae7733097481e16cbf2.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "Achievement_57",
+      "defaultvalue": 0,
+      "displayName": "宇宙の恐怖を前にした勤勉さ",
+      "hidden": 0,
+      "description": "ザイロウルゴスで全てのクルー・チャレンジとサイド・ミッションをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/076f153b98f6eb10e736e20c8240c6c9f659949f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/d2bc31515b6e58bbe6156e1858f522667ca31445.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "Achievement_58",
+      "defaultvalue": 0,
+      "displayName": "風のささやき",
+      "hidden": 0,
+      "description": "ザイロウルゴスで全てのエコー・ログを回収する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a1f7574580bb3dd0bfd77d02f3b01cf37b9c4df9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a5d43c6b58f9a237e67f65ad1e3aaea00e4525c3.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "Achievement_59",
+      "defaultvalue": 0,
+      "displayName": "正真正銘のハンター",
+      "hidden": 0,
+      "description": "4体全てのレア・スポーンを見つけて倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/18f134071bf0a7f338b97dfb330ce36099d41793.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/473fcaefd2a47522a6ea71440133d4f160760178.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "Achievement_60",
+      "defaultvalue": 0,
+      "displayName": "ちょっともがき中です",
+      "hidden": 0,
+      "description": "25個のフィッシュジョークを聴く。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/918640f0009f2d9060e9e27a8f86dc475311eb48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/dee6e024439bc19b8271caa4fffac0facc831c13.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "Achievement_53_Fixed",
+      "defaultvalue": 0,
+      "displayName": "パーティーはまだ終わってない！",
+      "hidden": 0,
+      "description": "パーティーを見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/6a6600d5a0e4dfa411d1a0dd627203beb857c822.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/058e832ad1384249a29ae195286a1dd4b6adf7b9.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "Achievement_54_Fixed",
+      "defaultvalue": 0,
+      "displayName": "愛は第五次元",
+      "hidden": 0,
+      "description": "友達と結婚する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/42d3929fcb2454e6785ed27a6fe9af8f8a966eaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ae3c6dae49e8037e3fc3a93d6dd33d64c808cc59.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "Achievement_55_Fixed",
+      "defaultvalue": 0,
+      "displayName": "木より古く",
+      "hidden": 0,
+      "description": "ウェンディゴを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a3afcaed76b47a3127ea78ef5362c1d14bd43765.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/658cb05464ccedd4079d2c1e34f3397a3e8429e6.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "Achievement_61",
+      "defaultvalue": 0,
+      "displayName": "西部開拓史",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/62db76e60a59f58f42a4b287cbb181b6b2ca062b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ccaa956f52ea4443db4e91f7871fb231311ce773.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "Achievement_62",
+      "defaultvalue": 0,
+      "displayName": "かなりやりがいがある",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a564d8629ad6d43354f5a6438f05c165382a5f6e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ce6b834944695316bfb87e2cebedc8bc93b9b5ab.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "Achievement_63",
+      "defaultvalue": 0,
+      "displayName": "協力的なハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/2018a181287d381a07c52f3680ab847beba17717.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/d29a340ce1fc1d8b722034fb8582525037abc4a0.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "Achievement_64",
+      "defaultvalue": 0,
+      "displayName": "ストーン・コールド・キラー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/e8514a5937752659d35232adc13f7ed011b7f2c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/e78d169b9241f14eedb31e850399195a280f6b7f.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "Achievement_65",
+      "defaultvalue": 0,
+      "displayName": "イーブンだ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c6b0d535eb2179bfe5773dd3b67f8dc3e5ccb15b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/7f82ba59817128e3dfb69a8b4ec688f09ff7d25e.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "Achievement_66",
+      "defaultvalue": 0,
+      "displayName": "脱線したな",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a67620e7fba36d7152f154cf93bf65a4d2c971e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b9fadfca2b49803b6870156322497be56d93fecb.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "Achievement_67",
+      "defaultvalue": 0,
+      "displayName": "\t地平線のルイン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f1c1bbdd98fd6311f1f15c403e063be5b04242e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/fe5efd8080b86372df2c79f5f6a64104eaa26c63.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "Achievement_68",
+      "defaultvalue": 0,
+      "displayName": "賞金首: 確保済",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/95dcdd86c3717971cff5e1dd3b86c0f585cf7175.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ede2f3bd8011dc0e3a1782a51d174c63add4c890.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "Achievement_69",
+      "defaultvalue": 0,
+      "displayName": "ミート＆グリート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5c4fb6f12a8051c6c28a2e822cc5b0bf3341967a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/dbb04f16706553ad5cc4e280a2e297fa936f2c92.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "Achievement_70",
+      "defaultvalue": 0,
+      "displayName": "ワイルドな大爆発",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/666b44cae089729a64d45b01ea48532d6aec5776.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f03930ffbcd87bd4c87b77d7a7be46ba686437c1.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "Achievement_71",
+      "defaultvalue": 0,
+      "displayName": "ブレイン・ペイン・トレイン・スレイン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/43e5668527d4703969bfbe5e85e46b2ad3aeaf22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/6bc8199e860ec6ed825b19577de6c76a493357d0.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "Achievement_72",
+      "defaultvalue": 0,
+      "displayName": "トラウマ・センター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f53ed4f5029da28e14129f889b6b886aaca407f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/37cf68c4a73ca8f59d9870e575467442711ace76.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "Achievement_73",
+      "defaultvalue": 0,
+      "displayName": "赤き憤怒のその先へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/d5076489c39195fbd694eb0d60c8116a50e0126f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/843adbb4ae09616499535cd91401b8c59b42250d.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "Achievement_74",
+      "defaultvalue": 0,
+      "displayName": "この場所に立ち入る者よ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/0243d0bec6a4ed99670b2cf5fc29de4b39d3b625.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/25ecf2b95f2bab0e4579977701b5a7b78edaccb9.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "Achievement_75",
+      "defaultvalue": 0,
+      "displayName": "カオス・オフ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a96fba3223a9dce726abea4e83e6adc276d1fcbd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/972c07c565a46c198225104fa513da169fd50658.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_76",
+      "defaultvalue": 0,
+      "displayName": "マーダーケーンの視点",
+      "hidden": 0,
+      "description": "「シュルーティング・スプリー」のセッションで勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/35da8205c54e52ea915d1eff9666c47d4b5a61f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a7bdb06e682acb5e2e51d846910629ab49c44ad8.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "ACHIEVEMENT_77",
+      "defaultvalue": 0,
+      "displayName": "セルフケア",
+      "hidden": 0,
+      "description": "「シュルーティング・スプリー」でギアのピースを100個摘出する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/879be8d99935d05411007d4a9068ce8a17fb22aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/e19d6759d4d3dc0eb968fc17a69c432eb8070f45.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "ACHIEVEMENT_78",
+      "defaultvalue": 0,
+      "displayName": "複雑なことを簡単に",
+      "hidden": 0,
+      "description": "ストームブラインド・コンプレックス全体を探索する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/90bae5373363a400fcffe70c90fe6287fa5d36fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/adc1b715fb7125993bf302d38bd54c1f712a9fd3.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ACHIEVEMENT_79",
+      "defaultvalue": 0,
+      "displayName": "デミステリアスレアファイド",
+      "hidden": 0,
+      "description": "エヴァのポッドキャストで殺人事件をすべて解決する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c9d690aad564e14a00ba27a8d18872bf53ef6c1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/4955772c5373fb6ba131d99b34e0fb857642e335.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "ACHIEVEMENT_80",
+      "defaultvalue": 0,
+      "displayName": "吸血フリーク",
+      "hidden": 0,
+      "description": "無敵のヘモヴォラスを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/cd713e3b908fb3e227035b2433f17359423e9d2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/4fc11cdf8c371eaa611f6e61a19c30cd6010e5c1.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACHIEVEMENT_81",
+      "defaultvalue": 0,
+      "displayName": "目に見えぬ力",
+      "hidden": 0,
+      "description": "謎のエリジウムの山を50個破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5faea3758d7ea589c0ae31bb16a03c63f803bbd7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f67364b2f7f8ffa9ba2701e32cf00a957bb274e7.jpg",
+      "percent": "1.7"
+    }
+  ]
+}

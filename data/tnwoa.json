@@ -1,0 +1,178 @@
+{
+  "appid": 2288070,
+  "wiki": "tnwoa",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ID_BossSt1",
+      "defaultvalue": 0,
+      "displayName": "\"ギガント\"撃破",
+      "hidden": 0,
+      "description": "ステージ1ボス\"ギガント\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/5fbca8f0aaba7931be09cbfbe2cc0b0406ba8951.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/6cca5ee3c551b2db03c56bc12e020f6ed91374f1.jpg",
+      "percent": "76.6"
+    },
+    {
+      "name": "ID_BossSt2",
+      "defaultvalue": 0,
+      "displayName": "\"チェンソーブル\"撃破",
+      "hidden": 0,
+      "description": "ステージ2ボス\"チェンソーブル\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/5a0ad30122947dc0cd012993c99c3bf77c46226b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/a1960bb426df16c139138f2804dcd1719becca0e.jpg",
+      "percent": "65.5"
+    },
+    {
+      "name": "ID_BossSt3",
+      "defaultvalue": 0,
+      "displayName": "\"幻幽鬼 やもり\"撃破",
+      "hidden": 0,
+      "description": "ステージ3ボス\"幻幽鬼 やもり\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/0bdbc21372d248beee536a1a2389c6e6b228bbe2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/dd9ac7dcec8775d2ffe960c6dccdb255546a8374.jpg",
+      "percent": "60.6"
+    },
+    {
+      "name": "ID_BossSt4",
+      "defaultvalue": 0,
+      "displayName": "\"シルバーマン\"撃破",
+      "hidden": 0,
+      "description": "ステージ4ボス\"シルバーマン\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/4aa46dbf882265d8e3ec60577066aedce80a48b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/412e96064d951dd56cc3597ad272b54f70d97196.jpg",
+      "percent": "54.4"
+    },
+    {
+      "name": "ID_BossSt5",
+      "defaultvalue": 0,
+      "displayName": "\"十兵衛\"撃破",
+      "hidden": 0,
+      "description": "ステージ5ボス\"十兵衛\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/b87b56aeca3f1319f92dfcafac5b30c9a97528b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/ad40b9f88a010796935de8b69cc0999995de7b6c.jpg",
+      "percent": "45.7"
+    },
+    {
+      "name": "ID_BossSt6",
+      "defaultvalue": 0,
+      "displayName": "\"フォボス\"\"ダイモス\"撃破",
+      "hidden": 0,
+      "description": "ステージ6ボス\"フォボス\"\"ダイモス\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/0e8379d06bca4775785509dda1383ce255a23c3e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/c62e27f04fbb463fe955f81380fea5f37dda1093.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "ID_BossSt7",
+      "defaultvalue": 0,
+      "displayName": "\"ゼロス\"撃破",
+      "hidden": 0,
+      "description": "ステージ7ボス\"ゼロス\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/50b9d6a3903431191adb288b4d0390766d60f8df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/6d934924a244014311eed4bf605006c8408b7355.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "ID_BossSt8",
+      "defaultvalue": 0,
+      "displayName": "\"バングラー\"撃破",
+      "hidden": 0,
+      "description": "ステージファイナルボス\"バングラー\"を撃破！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/5d321a3e96509f62ea90d5432efc4a76bec5de03.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/5bc3216bf1475d43680746a79cb7e17e3b280e00.jpg",
+      "percent": "38.5"
+    },
+    {
+      "name": "ID_Player1",
+      "defaultvalue": 0,
+      "displayName": "クノイチマスター",
+      "hidden": 0,
+      "description": "\"KUNOICHI\"でノーコンティニューオールクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/288873c0067344ca75f9fee2bf95f7d344132cad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/af9a375cae4a69e9aa5f40bc62ed357b9e9b35de.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ID_Player3",
+      "defaultvalue": 0,
+      "displayName": "カマイタチマスター",
+      "hidden": 0,
+      "description": "\"KAMAITACHI\"でノーコンティニューオールクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/13bb7c5b3773755980e76e14a3ac52b515a09f31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/6c88e88313a6cd53bfbe31cf9ccb8067bbd43836.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ID_Player2",
+      "defaultvalue": 0,
+      "displayName": "ニンジャマスター",
+      "hidden": 0,
+      "description": "\"NINJA\"でノーコンティニューオールクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/5efbef666898091a7eec07bdb59d1ada06d66239.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/67ad0a15bd07d2fc2115c9741e11b46ffb0b9ed5.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ID_Player4",
+      "defaultvalue": 0,
+      "displayName": "ヤシャマスター",
+      "hidden": 0,
+      "description": "\"YAKSHA\"でノーコンティニューオールクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/a34b204106246c1a5f84e5df0983c127a7876745.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/d0fc1977c4926da0554256a6d9e8e5c6e4d223cf.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ID_Player5",
+      "defaultvalue": 0,
+      "displayName": "ライデンマスター",
+      "hidden": 0,
+      "description": "\"RAIDEN\"でノーコンティニューオールクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/7bf01abbdf4cdf586d95d66f0dde39e1d230821a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/23ecbce3db6942f17278eab7f9f0fb088ac5140a.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ID_PlayerAll",
+      "defaultvalue": 0,
+      "displayName": "ニンジャウォーリアーズ",
+      "hidden": 0,
+      "description": "全てのキャラクターでノーコンティニューオールクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/54b176f88621e4ef16f08061fbd2f6740faea96a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/377cd5db20d815983a82742a3c3204d1e6d6694a.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ID_MultiAll",
+      "defaultvalue": 0,
+      "displayName": "パーフェクトコンビネーション",
+      "hidden": 0,
+      "description": "マルチプレイヤーモードでノーコンティニューオールクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/c0672d3937a185eb32d22a644df30f2b72bd7d05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/bec3870600d84f76e66c5f79f38d526586d3f9d2.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ID_Time",
+      "defaultvalue": 0,
+      "displayName": "マーダーマシーン",
+      "hidden": 0,
+      "description": "トータルタイム3000sec.以下でクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/d9868c2a4363f88b9574f4c199802199375e59d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/e264ac326355a0f89f3e39ef02b33276ce1f2e10.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "ID_TimeSp",
+      "defaultvalue": 0,
+      "displayName": "狂気のマーダーマシーン",
+      "hidden": 0,
+      "description": "トータルタイム2500sec.以下でクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/41133a64cbb89a2810e6da1a8b2b9d35e3bc7475.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288070/2853c3b6250b3248c4a9416f3be2d078f58b3f96.jpg",
+      "percent": "4.1"
+    }
+  ]
+}

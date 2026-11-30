@@ -1,0 +1,414 @@
+{
+  "appid": 287700,
+  "wiki": "mgs5_tpp",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "Trophy_TPP_01",
+      "defaultvalue": 0,
+      "displayName": "覚醒",
+      "hidden": 0,
+      "description": "ミッション『序章 覚醒』をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/0798f61793ab4c5717251ee3dd40ae5906fc4e76.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "89.3"
+    },
+    {
+      "name": "Trophy_TPP_02",
+      "defaultvalue": 0,
+      "displayName": "幻肢",
+      "hidden": 0,
+      "description": "ミッション『幻肢』をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/d7f8603780347cd86bcba997ef4f99a6f5f779db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "78.1"
+    },
+    {
+      "name": "Trophy_TPP_03",
+      "defaultvalue": 0,
+      "displayName": "蜜蜂",
+      "hidden": 0,
+      "description": "ミッション『蜜蜂はどこで眠る』をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/758c90ad39460203781a8b5619579683cc2052ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "59.4"
+    },
+    {
+      "name": "Trophy_TPP_04",
+      "defaultvalue": 0,
+      "displayName": "裏切",
+      "hidden": 0,
+      "description": "ミッション『裏切りの容疑者』をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/cb98e7280fc20280855dd775f63122ca8e3f44d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "Trophy_TPP_05",
+      "defaultvalue": 0,
+      "displayName": "車列",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/3e09ec1a687c659d9315ac826ccf65e9f4120d80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "Trophy_TPP_06",
+      "defaultvalue": 0,
+      "displayName": "声音",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/dc42b0265a5de80237c6551e043777ac46391bae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "Trophy_TPP_07",
+      "defaultvalue": 0,
+      "displayName": "不死",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/b5026aec2b9cfa34eb8cb074a6f548cc5e26ef89.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "Trophy_TPP_08",
+      "defaultvalue": 0,
+      "displayName": "髑髏",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/afb835c30f8e9aaf655197a3f27cd8a33fd2c20e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "Trophy_TPP_09",
+      "defaultvalue": 0,
+      "displayName": "消失",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/5b186156b4a9966425d4f7ff07f11dc2c11cb04a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "Trophy_TPP_10",
+      "defaultvalue": 0,
+      "displayName": "真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/3da8264b6c9f07eae37a3921d2b5a92a712c3647.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "Trophy_TPP_11",
+      "defaultvalue": 0,
+      "displayName": "薫陶",
+      "hidden": 0,
+      "description": "戦闘班スタッフでミッションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/6bd7ce2b9513e548a1c099493b6961e2bd81a76f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "Trophy_TPP_12",
+      "defaultvalue": 0,
+      "displayName": "遂行",
+      "hidden": 0,
+      "description": "全てのミッションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/88b540ccf35cf43d4918af54844732b8e367e6ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "Trophy_TPP_13",
+      "defaultvalue": 0,
+      "displayName": "完遂",
+      "hidden": 0,
+      "description": "全てのミッションタスクを達成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/f8fd93465c03b7b98921d06ce9a20af9571054cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "Trophy_TPP_14",
+      "defaultvalue": 0,
+      "displayName": "才器",
+      "hidden": 0,
+      "description": "全てのミッションをSランクでクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/e2c2b347230833002b680c8915ba8a818b405ec2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "Trophy_TPP_15",
+      "defaultvalue": 0,
+      "displayName": "実行",
+      "hidden": 0,
+      "description": "SIDE OPSをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/a2a3fb36f2e22096809a20f2292c8f1fd66e4187.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "67.1"
+    },
+    {
+      "name": "Trophy_TPP_16",
+      "defaultvalue": 0,
+      "displayName": "撤去",
+      "hidden": 0,
+      "description": "SIDE OPS『地雷撤去』を全てクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/42559c8068a0f19479e434346522f91abc73a159.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "Trophy_TPP_17",
+      "defaultvalue": 0,
+      "displayName": "達成",
+      "hidden": 0,
+      "description": "全てのSIDE OPSをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/dfffb28458fa6c518621365e850b3ebc11a35946.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Trophy_TPP_18",
+      "defaultvalue": 0,
+      "displayName": "制圧",
+      "hidden": 0,
+      "description": "拠点もしくは監視所を制圧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/5967fe128a1684686d4fb3fef8ccf941a7b977d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "84.7"
+    },
+    {
+      "name": "Trophy_TPP_21",
+      "defaultvalue": 0,
+      "displayName": "派遣",
+      "hidden": 0,
+      "description": "全ての重要な派遣ミッションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/3329887f047b182346bcce07ffcc5f293733fc5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "Trophy_TPP_22",
+      "defaultvalue": 0,
+      "displayName": "潜入",
+      "hidden": 0,
+      "description": "FOBミッション（潜入）をプレイする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/27578b4c757a36f72cd5176ae44b067dec5ab7d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "Trophy_TPP_24",
+      "defaultvalue": 0,
+      "displayName": "遠吠",
+      "hidden": 0,
+      "description": "D-Dogを派遣可能にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/553efa6d88a5d2a4b020ff33557c22f5355c9759.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "47.4"
+    },
+    {
+      "name": "Trophy_TPP_25",
+      "defaultvalue": 0,
+      "displayName": "沈黙",
+      "hidden": 0,
+      "description": "クワイエットを派遣可能にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/3ddfd6e9a3df5894f1a51fe7b25166acef32c84b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "Trophy_TPP_26",
+      "defaultvalue": 0,
+      "displayName": "愛馬",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/ea9585d63d67a97e35d89c8a1c7731eef98b6df6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "Trophy_TPP_27",
+      "defaultvalue": 0,
+      "displayName": "潜友",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/baac0586e468ccc4c42041272d560cb5b663c07c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "Trophy_TPP_28",
+      "defaultvalue": 0,
+      "displayName": "親密",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/065fc3074fa019dc19ecac1bebb3d5e8a7c9ff21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "Trophy_TPP_29",
+      "defaultvalue": 0,
+      "displayName": "回収",
+      "hidden": 0,
+      "description": "敵兵士をフルトン回収する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/24f260ac87c358d922f6309adaafef2791134822.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "72.4"
+    },
+    {
+      "name": "Trophy_TPP_30",
+      "defaultvalue": 0,
+      "displayName": "尋問",
+      "hidden": 0,
+      "description": "敵兵士を尋問する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/df331fad04cd17313ef2127c03e2feb89264f62b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "61.8"
+    },
+    {
+      "name": "Trophy_TPP_31",
+      "defaultvalue": 0,
+      "displayName": "救出",
+      "hidden": 0,
+      "description": "女性捕虜を回収する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/fec6c76e3afbf5e60106ae3c42bdf317738252f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "50.9"
+    },
+    {
+      "name": "Trophy_TPP_32",
+      "defaultvalue": 0,
+      "displayName": "小隊",
+      "hidden": 0,
+      "description": "マザーベースのスタッフを50名以上にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/07be617b641b396881f57558d64cef2ab1a389aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "Trophy_TPP_33",
+      "defaultvalue": 0,
+      "displayName": "中隊",
+      "hidden": 0,
+      "description": "マザーベースのスタッフを250名以上にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/9e9dbfee3ce3bd8a293125fd53d1052017f68867.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "49.1"
+    },
+    {
+      "name": "Trophy_TPP_34",
+      "defaultvalue": 0,
+      "displayName": "軍隊",
+      "hidden": 0,
+      "description": "全ての班のレベルを50にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/6fa28f9571175f341f2eeaf7ce5b7e2ddad79d7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "Trophy_TPP_35",
+      "defaultvalue": 0,
+      "displayName": "補強",
+      "hidden": 0,
+      "description": "開発物を50個以上完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/fa234b56d473161464ffc588d78cb7dd52e247a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "54.4"
+    },
+    {
+      "name": "Trophy_TPP_36",
+      "defaultvalue": 0,
+      "displayName": "増強",
+      "hidden": 0,
+      "description": "開発物を100個以上完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/c8a0e0e41d41c0c56d003864220c1a3226978959.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "Trophy_TPP_37",
+      "defaultvalue": 0,
+      "displayName": "最強",
+      "hidden": 0,
+      "description": "開発物を300個以上完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/de7e7f7ad78191bd9a4de6b795d0af9533e6ce8a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "Trophy_TPP_38",
+      "defaultvalue": 0,
+      "displayName": "完成",
+      "hidden": 0,
+      "description": "マザーベースの全てのプラットフォームを増設する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/3f391c041b885dc9b6d19a4997f5e90a756530b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "Trophy_TPP_39",
+      "defaultvalue": 0,
+      "displayName": "抑止",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/df48530a293879026971432f55418c01db2e1d31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "Trophy_TPP_40",
+      "defaultvalue": 0,
+      "displayName": "廃棄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/489968b37b437e649a2fde9ea993168f60bd8ccc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "Trophy_TPP_41",
+      "defaultvalue": 0,
+      "displayName": "発展",
+      "hidden": 0,
+      "description": "累計GMP収入を1000万以上にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/806f85e508b21a9ace663d02cdcdc6a31b86753e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "Trophy_TPP_42",
+      "defaultvalue": 0,
+      "displayName": "保護",
+      "hidden": 0,
+      "description": "野生動物を全種回収する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/ea2c8950054db1a2754d770b77ba83787a1eab3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "Trophy_TPP_44",
+      "defaultvalue": 0,
+      "displayName": "収集",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/403562064bb4073a3aaa2f651a363191c1167128.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "Trophy_TPP_45",
+      "defaultvalue": 0,
+      "displayName": "追憶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/d4a910cf2cd85be3aa469dd3c5009641085f70b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "Trophy_TPP_46",
+      "defaultvalue": 0,
+      "displayName": "英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/fe74951031a84e71a4d8019af4ab4c5c0f5d0304.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287700/1b77a38c341c9672f7d096c9660668a8dc2148f2.jpg",
+      "percent": "16.4"
+    }
+  ]
+}

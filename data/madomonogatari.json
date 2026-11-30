@@ -1,0 +1,482 @@
+{
+  "appid": 3802800,
+  "wiki": "madomonogatari",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "AllTrophy",
+      "defaultvalue": 0,
+      "displayName": "魔導物語",
+      "hidden": 0,
+      "description": "すべてのトロフィーを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/efe5a8731eaff2d3c8256b18da17fc92560766f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "TutorialComplete",
+      "defaultvalue": 0,
+      "displayName": "古代魔導学校へようこそ！",
+      "hidden": 0,
+      "description": "古代魔導学校に入学する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "87.7"
+    },
+    {
+      "name": "TaskReport",
+      "defaultvalue": 0,
+      "displayName": "進捗はいかがですか？",
+      "hidden": 0,
+      "description": "課題を1つ報告する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "67.8"
+    },
+    {
+      "name": "SkillTreeRelease",
+      "defaultvalue": 0,
+      "displayName": "初めての単位取得",
+      "hidden": 0,
+      "description": "チュートリアル後に魔導書でスキルを1つ習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "ClassLv2",
+      "defaultvalue": 0,
+      "displayName": "まだまだひよっこ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "ClassLv3",
+      "defaultvalue": 0,
+      "displayName": "半人前",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "ClassLv4",
+      "defaultvalue": 0,
+      "displayName": "一人前",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ClassLv5",
+      "defaultvalue": 0,
+      "displayName": "賢者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "ClassLv6",
+      "defaultvalue": 0,
+      "displayName": "極めし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "WillPartyIn",
+      "defaultvalue": 0,
+      "displayName": "赤き決意の愚者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "72.7"
+    },
+    {
+      "name": "LinaPartyIn",
+      "defaultvalue": 0,
+      "displayName": "孤独な蒼き賢者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "56.3"
+    },
+    {
+      "name": "TottoPartyIn",
+      "defaultvalue": 0,
+      "displayName": "謎多き緑風",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "48.3"
+    },
+    {
+      "name": "EscaPartyIn",
+      "defaultvalue": 0,
+      "displayName": "荒ぶる絢爛竜乙女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "Chapter1",
+      "defaultvalue": 0,
+      "displayName": "仲間との出会い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "Chapter2",
+      "defaultvalue": 0,
+      "displayName": "兄弟の絆",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "Chapter3",
+      "defaultvalue": 0,
+      "displayName": "学校祭",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "Chapter4",
+      "defaultvalue": 0,
+      "displayName": "精霊の詩",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "Chapter5",
+      "defaultvalue": 0,
+      "displayName": "竜の姫君",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "Chapter6",
+      "defaultvalue": 0,
+      "displayName": "崩れ行く日常",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "Chapter7",
+      "defaultvalue": 0,
+      "displayName": "魔導師たる者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "TaskReportAll",
+      "defaultvalue": 0,
+      "displayName": "真面目な学生",
+      "hidden": 0,
+      "description": "課題をすべて報告する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "Consultation50",
+      "defaultvalue": 0,
+      "displayName": "お助け人",
+      "hidden": 0,
+      "description": "お悩み相談を50個解決する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ConsultationAll",
+      "defaultvalue": 0,
+      "displayName": "なんでも屋",
+      "hidden": 0,
+      "description": "お悩み相談をすべて解決する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "Cooking",
+      "defaultvalue": 0,
+      "displayName": "カレーは辛ぇのが一番",
+      "hidden": 0,
+      "description": "料理を1回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "Cultivation",
+      "defaultvalue": 0,
+      "displayName": "大きく育て",
+      "hidden": 0,
+      "description": "栽培で収穫を1回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "TowerTopFloor",
+      "defaultvalue": 0,
+      "displayName": "千里の道も一歩から",
+      "hidden": 0,
+      "description": "魔導師の塔10階に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "AllTowerTopFloor",
+      "defaultvalue": 0,
+      "displayName": "全ダンジョン踏破",
+      "hidden": 0,
+      "description": "すべてのダンジョンで最上階の奥に到達してダンジョンをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/f0a490e75beea097d0b47055f71390a9e511b719.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "CookingRecipeAllRelease",
+      "defaultvalue": 0,
+      "displayName": "究極のカレー職人（？）",
+      "hidden": 0,
+      "description": "魔導書ですべての料理レシピを習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "LegendWeaponRecipeGet",
+      "defaultvalue": 0,
+      "displayName": "極めし者が残したレシピたち",
+      "hidden": 0,
+      "description": "魔導書ですべての伝説装備のレシピを習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "LegendFishing",
+      "defaultvalue": 0,
+      "displayName": "フィーッシュ！",
+      "hidden": 0,
+      "description": "釣りで150cm以上の伝説級サイズの魚を1回釣る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "AllSkillRelease",
+      "defaultvalue": 0,
+      "displayName": "すべてを極めし者",
+      "hidden": 0,
+      "description": "魔導書であらゆるすべてを習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "RollChangeAllJob",
+      "defaultvalue": 0,
+      "displayName": "転職マニア",
+      "hidden": 0,
+      "description": "フィアがロールチェンジですべてのジョブを経験する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "AllWeaponMaster",
+      "defaultvalue": 0,
+      "displayName": "修行者",
+      "hidden": 0,
+      "description": "フィアがすべての武器種で1つずつ熟練度をマスターした状態で戦闘に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "AppearanceEquipment",
+      "defaultvalue": 0,
+      "displayName": "おしゃれな人",
+      "hidden": 0,
+      "description": "見た目が変わるアクセサリーを装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "57.9"
+    },
+    {
+      "name": "JarThrowBreak",
+      "defaultvalue": 0,
+      "displayName": "破壊者",
+      "hidden": 0,
+      "description": "学校にある壺を投げて割る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "WallBreak",
+      "defaultvalue": 0,
+      "displayName": "壁クラッシャー",
+      "hidden": 0,
+      "description": "倉庫の壁を破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "AllInteract",
+      "defaultvalue": 0,
+      "displayName": "トラブルメイカー",
+      "hidden": 0,
+      "description": "学校内の物を触って何か起こす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "FirstGreatMagic",
+      "defaultvalue": 0,
+      "displayName": "大いなる魔導",
+      "hidden": 0,
+      "description": "バトルで大魔導を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "66.5"
+    },
+    {
+      "name": "Fever",
+      "defaultvalue": 0,
+      "displayName": "フィーバー！！",
+      "hidden": 0,
+      "description": "バトルでフィーバー状態になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "53.5"
+    },
+    {
+      "name": "VitalityZero",
+      "defaultvalue": 0,
+      "displayName": "ばたんきゅ～",
+      "hidden": 0,
+      "description": "ダンジョンでVTが0になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "ItemPickup100",
+      "defaultvalue": 0,
+      "displayName": "アイテムハンター",
+      "hidden": 0,
+      "description": "ダンジョンでアイテムを100回拾う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "SymbolAttack100",
+      "defaultvalue": 0,
+      "displayName": "アグレッシブストゥーデント",
+      "hidden": 0,
+      "description": "ダンジョンでシンボルアタックを100回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "Level30",
+      "defaultvalue": 0,
+      "displayName": "鍛えし者",
+      "hidden": 0,
+      "description": "フィアがレベル30になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/163c7037fef095f4d0cc4dc1bd900fec4545e14e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "Level50",
+      "defaultvalue": 0,
+      "displayName": "強者",
+      "hidden": 0,
+      "description": "フィアがレベル50になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "CharacterLibraryComplete",
+      "defaultvalue": 0,
+      "displayName": "繋がりを大切にする者",
+      "hidden": 0,
+      "description": "キャラクター図鑑が100%になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "EnemyLibraryComplete",
+      "defaultvalue": 0,
+      "displayName": "脅威を排除する者",
+      "hidden": 0,
+      "description": "エネミー図鑑が100%になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ItemLibraryComplete",
+      "defaultvalue": 0,
+      "displayName": "アイテムを研究する者",
+      "hidden": 0,
+      "description": "アイテム図鑑が100%になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "MagicDocumentComplate",
+      "defaultvalue": 0,
+      "displayName": "魔導の頂きに登る者",
+      "hidden": 0,
+      "description": "魔導資料が100%になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e4eea6a49d92b53f5710aae46a85bd5d4ff8d84d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "LibraryComplete",
+      "defaultvalue": 0,
+      "displayName": "博識な者",
+      "hidden": 0,
+      "description": "ライブラリーがすべて100%になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/f0a490e75beea097d0b47055f71390a9e511b719.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3802800/e814531af559e036b5f7ffce9f154eea0870a068.jpg",
+      "percent": "2.0"
+    }
+  ]
+}

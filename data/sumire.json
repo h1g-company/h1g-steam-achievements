@@ -1,0 +1,240 @@
+{
+  "appid": 1335230,
+  "wiki": "sumire",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_JOURNEY_BEGUN",
+      "defaultvalue": 0,
+      "displayName": "ぼうけんの始まり",
+      "hidden": 0,
+      "description": "家から出る！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/138073ea58a68f7f69985cdaa1ccb8377bb78312.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/c98ec4545acc9306f207858eb09153011103a489.jpg",
+      "percent": "58.7"
+    },
+    {
+      "name": "ACH_CROSS_RIVER",
+      "defaultvalue": 0,
+      "displayName": "ひとりで渡れた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/060ac5f73efffd8fd248d6a16f4d96b0aed58ddd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/8f318e7132818dcbab67d8a92eb2d61a0a3e0d22.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "ACH_MAKE_WISH",
+      "defaultvalue": 0,
+      "displayName": "ひとつの願い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/d269844ca35718a1312ec203a51d97b8d52d24dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/da3e0df9b37f83ca6652d96a5d2c658a2a95387f.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "ACH_TOWN",
+      "defaultvalue": 0,
+      "displayName": "町へお出かけ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/99cd0d7fe43de54d72030a2d7fd00a20a22e741d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/58219e20c262f133e950976f95f0048a3fa8ad69.jpg",
+      "percent": "45.7"
+    },
+    {
+      "name": "ACH_SEND_LETTER",
+      "defaultvalue": 0,
+      "displayName": "手紙に思いを",
+      "hidden": 0,
+      "description": "大切な人に手紙を出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/3744068f6f5c5158e277e0ff1cd3e6bed3d76221.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/cdaa160286b870d719aef604fdd662c5f06fb955.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "ACH_EXIT_TANAKA",
+      "defaultvalue": 0,
+      "displayName": "じゃあくな場所",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/a3a76115420995a9c643d6ca9f23dc857a2f3d6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/de087551cf3558c33d117f66984d8d048d45608d.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "ACH_HELP_TURTLE",
+      "defaultvalue": 0,
+      "displayName": "カメさんの味方",
+      "hidden": 0,
+      "description": "カメさんをレースに勝たせる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/448ad5481ead44d62d01d982f8e9bece97731c00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/499e037099f6b57decd8216a98c3f64c54a404c4.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACH_RIDE_BUS",
+      "defaultvalue": 0,
+      "displayName": "最後のバス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/a1d24f0205d48e2b92c4e2de033ff14a8e5747f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/43e4f00d7298c95c04c784bb61b06ca7c84b6957.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "ACH_BUY_TEA",
+      "defaultvalue": 0,
+      "displayName": "お茶で一服",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/2acef99adde922fbb0d2832806cda1dbb67c93cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/b02e3eff15c11443748717f77254ea750a36eb87.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "ACH_CATCH_FISH",
+      "defaultvalue": 0,
+      "displayName": "寿司の時間",
+      "hidden": 0,
+      "description": "赤い橋で魚を釣る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/211ee7e1b124a053f010ef9d75e5af670f5167e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/01f7e2b3b0c0cdef034a9bd851ce79115fef9da4.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "ACH_FINISH_GAME",
+      "defaultvalue": 0,
+      "displayName": "最後の夕焼け",
+      "hidden": 0,
+      "description": "ゲームをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/08ac472aac73937115246b1e5d55989e05aa15c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/52076d09d3da840d74185dc5468221932251ff1f.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "ACH_FINISH_ALL_SIDE_TASKS",
+      "defaultvalue": 0,
+      "displayName": "親切な少女",
+      "hidden": 0,
+      "description": "頼まれごとをすべてこなす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/e172e45bd286ab87bcc30fb2a455344a8b38de61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/7295e46d00f6765e7ed1f6f467c34c095eed4261.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ACH_PERFECT_DAY",
+      "defaultvalue": 0,
+      "displayName": "とびっきりの一日",
+      "hidden": 0,
+      "description": "カルマが高い状態で、リストを完成させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/48ac040ff004cb6204e4d66df56ef6e4e8ab14de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/b2bc25418634792b8c8c9723ef7d748b31e138e0.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "ACH_LIE_CHEAT_STEAL",
+      "defaultvalue": 0,
+      "displayName": "心の闇",
+      "hidden": 0,
+      "description": "嘘をつき、ウサギさんのズルを手伝い、お金を盗む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/d7ed332549feadb1e5b7046d9b3459661b63cad4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/494f2a9eae73882a9d5935725bef36878cfc4de9.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "ACH_DONT_HELP_ANYONE",
+      "defaultvalue": 0,
+      "displayName": "人嫌い",
+      "hidden": 0,
+      "description": "人を一切助けずに一日を終える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/7ffc89b02493e5171a2fd3edc97b30f2d2183628.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/957aaa5587aa78b0eadebd7f8b9dc7d083e672f6.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "ACH_WORST_DAY",
+      "defaultvalue": 0,
+      "displayName": "さいっていの一日",
+      "hidden": 0,
+      "description": "カルマが極めて低い状態で、一日を終える。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/b50caa43b12d128b0adbaf19e54a6348843d7659.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/bef370c3082208c0791b2f42bf2536eb94b6f897.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACH_FIND_ALL_COINS",
+      "defaultvalue": 0,
+      "displayName": "小金持ち",
+      "hidden": 0,
+      "description": "落ちているコインをすべて集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/8a23587bf55e92838662e3e8cb6324058e780973.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/1969db5b9f11b8ec4b9f0708062308412c6df89e.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACH_LONG_WALK",
+      "defaultvalue": 0,
+      "displayName": "長い道のり",
+      "hidden": 0,
+      "description": "できるだけ空を飛ばずにゲームをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/c2a764bd849779d1d69ee03f0fb1ea48690835a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/d07af0b3ee0d49d4cfda10e46e3fcc0e093665cb.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "ACH_BEAT_BO_AND_KENJI",
+      "defaultvalue": 0,
+      "displayName": "男の子泣かせ",
+      "hidden": 0,
+      "description": "ケンジとボーをゲームでやっつける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/4ad3b7263459a4c40a87a3f9c820a138b766c451.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/7a4489343456c830acc189cc332b6990255bf508.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "ACH_ALL_GACHAS",
+      "defaultvalue": 0,
+      "displayName": "ツイてる一日",
+      "hidden": 0,
+      "description": "ガチャガチャですべてのおもちゃを手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/1f322615ff09f519913483c8987337c819575c8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/ae892f52e6969aedb429fe4adced86286d5a7f3c.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "ACH_NO_KISS",
+      "defaultvalue": 0,
+      "displayName": "心の準備が…",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/42da0a928ceb5329bed630585cc55e413a3f39d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/50c1fac8bb4deb078e231cc8d9dfba1d1f02d073.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACH_CATCH_BLUE_SHOE",
+      "defaultvalue": 0,
+      "displayName": "幸せの青いくつ",
+      "hidden": 0,
+      "description": "誰かの落としものを見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/710491ee9210cf7488ae72d5c2b8f51be7f4d0b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/f58e669178526ced5aa8c635853416b442e6a1b8.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "ACH_SECRET_WISH",
+      "defaultvalue": 0,
+      "displayName": "秘密のお願い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/fb46fa4f28a3d50c8a03c3e819665be3850821c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/7036a8cdba1e65e8643c1ec758a28f3d0201ec33.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "ACH_COMPLETE_ALL",
+      "defaultvalue": 0,
+      "displayName": "キミはボクの誇りだヨ…",
+      "hidden": 0,
+      "description": "すべての実績を取得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/f0e3895a35458a55c58fc6e1f834a6932ed7fb4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/60fa815d5082ce8b814230c62d07c4fa0948889a.jpg",
+      "percent": "5.9"
+    }
+  ]
+}

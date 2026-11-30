@@ -1,0 +1,650 @@
+{
+  "appid": 1475810,
+  "wiki": "ghostwire-tokyo",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_001",
+      "defaultvalue": 0,
+      "displayName": "緒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/86b7f0251302818cbe48b6aa45f155025689ea80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "83.5"
+    },
+    {
+      "name": "ACH_002",
+      "defaultvalue": 0,
+      "displayName": "累",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/99a796abda33626b983fd5f19a3cbaeec50fde92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "45.5"
+    },
+    {
+      "name": "ACH_003",
+      "defaultvalue": 0,
+      "displayName": "縁",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/fb88b48e8b4da4a2757118b94ea739313a4f14b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "ACH_004",
+      "defaultvalue": 0,
+      "displayName": "糾",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/48e812f554534592e3f666fa796639e575028269.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "ACH_005",
+      "defaultvalue": 0,
+      "displayName": "絶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/bf0fe8481892810419726e8add38be9fe3f1ad73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "ACH_006",
+      "defaultvalue": 0,
+      "displayName": "絏",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/6b2f779833937c99f21845e43a737a87b205c03b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "ACH_007",
+      "defaultvalue": 0,
+      "displayName": "結",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/2c69c4711645e50c197d9afb1f6d9b39752fcf72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "ACH_008",
+      "defaultvalue": 0,
+      "displayName": "救いの手",
+      "hidden": 0,
+      "description": "幽霊のうち25%以上を転送する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/8bd296f86e8027691ae25c1b893c2438969ac9a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "ACH_009",
+      "defaultvalue": 0,
+      "displayName": "救済者",
+      "hidden": 0,
+      "description": "幽霊のうち50%以上を転送する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/35a0cb5e84d80a056023348e81d5b2b7a6125e38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "ACH_010",
+      "defaultvalue": 0,
+      "displayName": "すべてを救う者",
+      "hidden": 0,
+      "description": "幽霊を100%以上転送する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/1f7b49ce3c4c89c8a2024d906620579997ed60a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "ACH_011",
+      "defaultvalue": 0,
+      "displayName": "渋谷のヒーロー",
+      "hidden": 0,
+      "description": "幽霊を100%以上転送した状態でメインミッションをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/38663cf1be3d6b7aef7713d8f12e9a959aa83825.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACH_012",
+      "defaultvalue": 0,
+      "displayName": "お悩み解決",
+      "hidden": 0,
+      "description": "サイドミッションを1つ以上クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/db02c50aba0c52854f0625a808265c0b7313eb19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "61.5"
+    },
+    {
+      "name": "ACH_013",
+      "defaultvalue": 0,
+      "displayName": "思い叶えて",
+      "hidden": 0,
+      "description": "サイドミッションをすべてクリアする（アップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/3678956f30f10a49a4c23d6c93b61dc5446724f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ACH_014",
+      "defaultvalue": 0,
+      "displayName": "道を拓く",
+      "hidden": 0,
+      "description": "鳥居を浄化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/f65e227ccc5e15567da972a0f6bf7d9d28d9e0d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "80.8"
+    },
+    {
+      "name": "ACH_015",
+      "defaultvalue": 0,
+      "displayName": "解放者",
+      "hidden": 0,
+      "description": "すべての鳥居を浄化する（アップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/5adf5cda1e3bb58beeac5b677f804abca8266bab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "ACH_016",
+      "defaultvalue": 0,
+      "displayName": "お宝発見",
+      "hidden": 0,
+      "description": "収集品を1つ以上手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/2053696a25c5f9b632a916eff580a46af0c5ca4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "78.7"
+    },
+    {
+      "name": "ACH_017",
+      "defaultvalue": 0,
+      "displayName": "収集家",
+      "hidden": 0,
+      "description": "収集品をすべて手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/b578185dadfb9221a58f7ab28da9df79b7a6b996.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACH_018",
+      "defaultvalue": 0,
+      "displayName": "心技一体",
+      "hidden": 0,
+      "description": "すべてのスキルを開放する（アップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/4a518a0ac14f88287441883e35be7aef4ed29a66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "ACH_019",
+      "defaultvalue": 0,
+      "displayName": "以心伝心",
+      "hidden": 0,
+      "description": "シンクロレベルを50以上にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/d111f0e0a55c158d555759ebfc398102f5a7cb1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ACH_020",
+      "defaultvalue": 0,
+      "displayName": "渋谷は庭",
+      "hidden": 0,
+      "description": "すべての名所を発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/ed1823fadd4ec1098cceaca7741e04b82d10278c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACH_021",
+      "defaultvalue": 0,
+      "displayName": "ボイスメモ",
+      "hidden": 0,
+      "description": "ボイスログを1つ以上手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/05b225f67f70a2dbe3e52b3f8e3d9a7cf277ac55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "63.8"
+    },
+    {
+      "name": "ACH_022",
+      "defaultvalue": 0,
+      "displayName": "真実の行方",
+      "hidden": 0,
+      "description": "すべてのボイスログを手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/29d4532ee42dd286ca4c8de96a2b7b70fced32ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACH_023",
+      "defaultvalue": 0,
+      "displayName": "妖怪に感謝",
+      "hidden": 0,
+      "description": "勾玉を1つ以上手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/4eb65f7282bf531cb6ffbf6b59086d381ee582b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "58.6"
+    },
+    {
+      "name": "ACH_024",
+      "defaultvalue": 0,
+      "displayName": "妖力マスター",
+      "hidden": 0,
+      "description": "勾玉を40個以上手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/4d3f7485e29abba70ff303fbb7df3c7b284a0697.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ACH_025",
+      "defaultvalue": 0,
+      "displayName": "路傍の光",
+      "hidden": 0,
+      "description": "地蔵を拝む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/72dd8ac9e02387098d0692057621f5348c24824e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "65.6"
+    },
+    {
+      "name": "ACH_026",
+      "defaultvalue": 0,
+      "displayName": "巡礼者",
+      "hidden": 0,
+      "description": "すべての地蔵を拝む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/34337e5056e934bb45a887314b975c5b158b1ff6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACH_027",
+      "defaultvalue": 0,
+      "displayName": "しっぽを掴め",
+      "hidden": 0,
+      "description": "すべての狸を探し出す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/b6dee87a0f1e8e977013485143c62c4ddcbdafd6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "ACH_028",
+      "defaultvalue": 0,
+      "displayName": "美食探訪",
+      "hidden": 0,
+      "description": "すべての種類の飲食物を手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/d77adf91fddf7982c11f3c0d5d5181e41238a5e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACH_029",
+      "defaultvalue": 0,
+      "displayName": "DJ★AKITO",
+      "hidden": 0,
+      "description": "すべての楽曲を手に入れる（アップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/22a6ff81ef5e647e6145482aa41344958149d0d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ACH_030",
+      "defaultvalue": 0,
+      "displayName": "ファッションリーダー",
+      "hidden": 0,
+      "description": "すべてのコスチュームを手に入れる（特典とアップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/3cc594d74dac8aa68a3e050d90124f4c6af88f52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACH_031",
+      "defaultvalue": 0,
+      "displayName": "御札マニア",
+      "hidden": 0,
+      "description": "すべての御札を手に入れる（アップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/6b13dce924c34e174960c00a4ed2bb71617938b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "ACH_032",
+      "defaultvalue": 0,
+      "displayName": "高まる力",
+      "hidden": 0,
+      "description": "すべての数珠を手に入れる（アップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/37c3e98b6e4c39fa93304e1eb829ade7ff23c44a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACH_033",
+      "defaultvalue": 0,
+      "displayName": "魂の器",
+      "hidden": 0,
+      "description": "形代を最大数手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/056fb64b5fa6ff06c7b51f05d9a8aafa9c816b36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "ACH_034",
+      "defaultvalue": 0,
+      "displayName": "愛犬家",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/72f8ca0e5c6444d5b25e809345699c610ae8505a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "70.5"
+    },
+    {
+      "name": "ACH_035",
+      "defaultvalue": 0,
+      "displayName": "写真家への道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/976992863e40adc91e1a0df413ac230b54997be3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "39.5"
+    },
+    {
+      "name": "ACH_036",
+      "defaultvalue": 0,
+      "displayName": "STOP! 魂泥棒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/194cc978524eba16eaa72f5e1a63d391ae78a47b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "40.8"
+    },
+    {
+      "name": "ACH_037",
+      "defaultvalue": 0,
+      "displayName": "気にするな",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/acc3e13983634c988f5b2b845dcba828c7a29b9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACH_038",
+      "defaultvalue": 0,
+      "displayName": "一心同体",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/564ea7d68bbe953c47f4bd30ed18562c5dc036a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "ACH_039",
+      "defaultvalue": 0,
+      "displayName": "マレビトハンター",
+      "hidden": 0,
+      "description": "すべての種類のマレビトをそれぞれ1体以上倒す（アップデートを除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/acf7a76e511203816768c905cf9fcdbfc8b6a3fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_040",
+      "defaultvalue": 0,
+      "displayName": "急所破壊",
+      "hidden": 0,
+      "description": "コア引き抜きでマレビトを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/966e9201e17ce81074b117607f9e49914b551b9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "89.4"
+    },
+    {
+      "name": "ACH_041",
+      "defaultvalue": 0,
+      "displayName": "ソウルブレイカー",
+      "hidden": 0,
+      "description": "コア引き抜きでマレビトを計50体以上倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/9593fdb894a640701ea13461e4ca478fbaf4d60f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "51.8"
+    },
+    {
+      "name": "ACH_042",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "5体以上のマレビトを同時コア引き抜きで倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/b9fd4adf8dc39f6a31acf5bb8eeb7b663023f923.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "ACH_043",
+      "defaultvalue": 0,
+      "displayName": "灼熱の嵐",
+      "hidden": 0,
+      "description": "赤いエーテル結晶体でマレビトを同時に3体以上倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/ba82207f431d340f05216731dcd70d310000a6ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "ACH_044",
+      "defaultvalue": 0,
+      "displayName": "サイレントキル",
+      "hidden": 0,
+      "description": "即浄でマレビトを200体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/f421e683366071b005508acccbcbd30af4c88083.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "ACH_045",
+      "defaultvalue": 0,
+      "displayName": "弓も悪くない",
+      "hidden": 0,
+      "description": "弓矢でマレビトを計50体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/ca5bce1d09782d4c57add581757ae2e8aac9e4be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "18.5"
+    },
+    {
+      "name": "ACH_046",
+      "defaultvalue": 0,
+      "displayName": "一撃必殺",
+      "hidden": 0,
+      "description": "ヘッドショットでマレビトを計20体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/d4b73e6bbfeb342fc7c67dccbc867b4a7c472807.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "ACH_047",
+      "defaultvalue": 0,
+      "displayName": "遠的の達人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/8bae033e59462a99a92615b8bb32ee6155d7bac2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACH_048",
+      "defaultvalue": 0,
+      "displayName": "そこを動くな",
+      "hidden": 0,
+      "description": "御札「麻痺札」を当てたマレビトを即浄で計10体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/977b769d8c58bf4bc833be2a42060081fc21fe2e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACH_049",
+      "defaultvalue": 0,
+      "displayName": "隙だらけだ",
+      "hidden": 0,
+      "description": "御札「繁茂陣札」で作った茂みにいる状態でマレビトを即浄で計3体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/f9c0332cfc5a5b22c41a48386a5afb00b4fdcf7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACH_050",
+      "defaultvalue": 0,
+      "displayName": "むき出しだぜ",
+      "hidden": 0,
+      "description": "御札「露核札」でコアを露出させた状態にして、コア引き抜きでマレビトを計10体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/ecea8e15abef555384889059751734e93f5d7846.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACH_051",
+      "defaultvalue": 0,
+      "displayName": "心眼",
+      "hidden": 0,
+      "description": "ジャストガードを計30回発動させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/1ac823d0cd75759bba2a30464a78e67c88fac067.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "ACH_052",
+      "defaultvalue": 0,
+      "displayName": "心合わせて",
+      "hidden": 0,
+      "description": "絶対共鳴を計10回発動する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/29c8f522eacdfcd1679252649f096947116bcd4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "ACH_053",
+      "defaultvalue": 0,
+      "displayName": "空中散歩",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/344af238093c46229bab9b492a29a63b4c9a6245.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "ACH_054",
+      "defaultvalue": 0,
+      "displayName": "大盤振る舞い",
+      "hidden": 0,
+      "description": "冥貨を累計1000000縁以上使う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/863f8c141abff79a14a44150ad1ddff1ffc62e2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "ACH_055",
+      "defaultvalue": 0,
+      "displayName": "旅のご加護を",
+      "hidden": 0,
+      "description": "お賽銭で累計10000縁投入する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/d0e20b84ba10040b9dd35541b5c3a86d9e2b52d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "ACH_056",
+      "defaultvalue": 0,
+      "displayName": "月を見上げて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/b6f8091cbad29dfd4d730ebe47d238d26d5fa9b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/43a2386c425ebf6f72572e17e5f4a4125195a53e.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "ACH_057",
+      "defaultvalue": 0,
+      "displayName": "学校の怪談",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/8eaaa21ee44e7162e14ba3add0aa9d89dd14b088.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "ACH_058",
+      "defaultvalue": 0,
+      "displayName": "心霊写真家",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/902c107dd27dd378299c10bad5a1531be3b47973.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_059",
+      "defaultvalue": 0,
+      "displayName": "さらなる解放",
+      "hidden": 0,
+      "description": "STU: 新たな鳥居を浄化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/527bb24446663f42e2e96991aa7a15c16841b972.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "ACH_060",
+      "defaultvalue": 0,
+      "displayName": "霊技の探求者",
+      "hidden": 0,
+      "description": "STU: 新たなスキルをすべて開放する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/cf496f8f64e55839f65d3a49638e7cac39aa78b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ACH_061",
+      "defaultvalue": 0,
+      "displayName": "無類の御札好き",
+      "hidden": 0,
+      "description": "STU: 新たな御札をすべて手に入れる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/ca80f68da14c3fb9edc447152a2c8fbfd93788ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "ACH_062",
+      "defaultvalue": 0,
+      "displayName": "マレビトを追う者",
+      "hidden": 0,
+      "description": "STU: 新たなマレビトをそれぞれ1体以上倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/7ef666126bbdfc4a9292933d93c970172441230c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "ACH_063",
+      "defaultvalue": 0,
+      "displayName": "フィギュアマニア",
+      "hidden": 0,
+      "description": "STU: カプセルトイに50回以上挑戦する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/4236ddc4d94287791d124622420cb0fa282be843.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "ACH_064",
+      "defaultvalue": 0,
+      "displayName": "地獄百景",
+      "hidden": 0,
+      "description": "STU: 「蜘蛛の糸」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/880540b69ea956bb219d2302107f6ced82025c1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "ACH_065",
+      "defaultvalue": 0,
+      "displayName": "目録制覇",
+      "hidden": 0,
+      "description": "STU: 「蜘蛛の糸」にて猫又からの仕事をすべて達成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/7b1692a6ac2d07951fa5462e01fdb36c7fc68768.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ACH_066",
+      "defaultvalue": 0,
+      "displayName": "ようこそ渋谷へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/62f3c9f6a1f8c89fb726e230f31fa20ed3d807b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1475810/e2827b1029d5b0f879c06adec8b80203e2ee1ea2.jpg",
+      "percent": "22.2"
+    }
+  ]
+}

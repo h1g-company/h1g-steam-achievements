@@ -1,0 +1,462 @@
+{
+  "appid": 1793030,
+  "wiki": "minstrelsong",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ClearWithAllDS",
+      "defaultvalue": 0,
+      "displayName": "真の力を超えた者",
+      "hidden": 0,
+      "description": "ディステニィストーンを全て捧げた状態でサルーインを撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/de6be20514a91f50dc48e1f69d17fab800a59f3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/897d60c7b21c34d0dd75b16a03d7bfe57b957aaf.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "Clear",
+      "defaultvalue": 0,
+      "displayName": "それぞれの英雄譚",
+      "hidden": 0,
+      "description": "8人の主人公のうち、1人をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "ClearSaruin",
+      "defaultvalue": 0,
+      "displayName": "破壊の神を討つ者",
+      "hidden": 0,
+      "description": "サルーインを撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "38.8"
+    },
+    {
+      "name": "ClearDes",
+      "defaultvalue": 0,
+      "displayName": "死者の王を討つ者",
+      "hidden": 0,
+      "description": "デスを撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/36274b3afeeff6b18108b9dd9e9b91a2a1bd5d07.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ClearSherah",
+      "defaultvalue": 0,
+      "displayName": "闇の女王を討つ者",
+      "hidden": 0,
+      "description": "シェラハを撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "PartyDarkAldra",
+      "defaultvalue": 0,
+      "displayName": "悲恋の魔術士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "PartyMonica",
+      "defaultvalue": 0,
+      "displayName": "帝国親衛隊の騎士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "PartyFlamma",
+      "defaultvalue": 0,
+      "displayName": "騎士団の術法顧問",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "PartyMarine",
+      "defaultvalue": 0,
+      "displayName": "ウコムのしもべ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "PartySheryl",
+      "defaultvalue": 0,
+      "displayName": "不幸を呼ぶ女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "PartySilver",
+      "defaultvalue": 0,
+      "displayName": "伝説の海賊",
+      "hidden": 0,
+      "description": "海賊シルバーを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/36274b3afeeff6b18108b9dd9e9b91a2a1bd5d07.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "ClearRg",
+      "defaultvalue": 0,
+      "displayName": "煉獄・回廊1000階到達",
+      "hidden": 0,
+      "description": "煉獄の1000階に辿り着いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "Haolahn",
+      "defaultvalue": 0,
+      "displayName": "語り尽くしました！",
+      "hidden": 0,
+      "description": "詩人の語りを全部聞いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "Oberon",
+      "defaultvalue": 0,
+      "displayName": "妖精王の祝福",
+      "hidden": 0,
+      "description": "妖精の森の玉座にすべての精霊珠を捧げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "ClassLevel6",
+      "defaultvalue": 0,
+      "displayName": "修練の極み",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "AlbeltBusin",
+      "defaultvalue": 0,
+      "displayName": "ミルザの遺品",
+      "hidden": 0,
+      "description": "武神の鎧を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "ClearMummy",
+      "defaultvalue": 0,
+      "displayName": "全員避難！",
+      "hidden": 0,
+      "description": "全ての乗客を避難させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "ClearSoulDrain",
+      "defaultvalue": 0,
+      "displayName": "魂の冒涜は許さない",
+      "hidden": 0,
+      "description": "ソウルドレインを追放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "ClearJewelBeast",
+      "defaultvalue": 0,
+      "displayName": "宝石獣を討つ者",
+      "hidden": 0,
+      "description": "ジュエルビーストを撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "PartyStatus70",
+      "defaultvalue": 0,
+      "displayName": "実力者",
+      "hidden": 0,
+      "description": "パーティメンバーのステータスパラメータの一つを70以上にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/0221551e55def2b302255aedd7ac05fac193b6b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/3d198af858bffbd1099842c7e4bc946065ddffeb.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "IceSword",
+      "defaultvalue": 0,
+      "displayName": "ねんがんの　アイスソードをてにいれたぞ！",
+      "hidden": 0,
+      "description": "アイスソードを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "Renkei5",
+      "defaultvalue": 0,
+      "displayName": "美しい連携がいま、はじまる！",
+      "hidden": 0,
+      "description": "メンバー5人による連携を発生させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "39.9"
+    },
+    {
+      "name": "SplFusion",
+      "defaultvalue": 0,
+      "displayName": "術研究の徒",
+      "hidden": 0,
+      "description": "合成術を1つ作り出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "45.4"
+    },
+    {
+      "name": "SoubiCustomize",
+      "defaultvalue": 0,
+      "displayName": "改造はじめました！",
+      "hidden": 0,
+      "description": "武器や防具の補強や強化等をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "58.7"
+    },
+    {
+      "name": "RgCharaAll",
+      "defaultvalue": 0,
+      "displayName": "彼岸の先に…",
+      "hidden": 0,
+      "description": "冥府で姿を見せるキャラクターを登場させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "29.2"
+    },
+    {
+      "name": "DesDeal",
+      "defaultvalue": 0,
+      "displayName": "命の取り引き",
+      "hidden": 0,
+      "description": "デスから代償と引き換えに何かを得た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "FormationAll",
+      "defaultvalue": 0,
+      "displayName": "神々との親交",
+      "hidden": 0,
+      "description": "すべての陣を発生させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "LegendClass",
+      "defaultvalue": 0,
+      "displayName": "受け継がれし職能",
+      "hidden": 0,
+      "description": "いずれかの伝説クラスを名乗った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "ShopLevelMax",
+      "defaultvalue": 0,
+      "displayName": "買物王",
+      "hidden": 0,
+      "description": "３つのショップレベルを最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "ClearKajuen",
+      "defaultvalue": 0,
+      "displayName": "今年は大豊作だ！",
+      "hidden": 0,
+      "description": "アルツール果樹園イベントをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "Ruby",
+      "defaultvalue": 0,
+      "displayName": "ルビーの守護者",
+      "hidden": 0,
+      "description": "火のルビーを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "43.3"
+    },
+    {
+      "name": "Aquamarine",
+      "defaultvalue": 0,
+      "displayName": "アクアマリンの守護者",
+      "hidden": 0,
+      "description": "水のアクアマリンを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "Topaz",
+      "defaultvalue": 0,
+      "displayName": "トパーズの守護者",
+      "hidden": 0,
+      "description": "土のトパーズを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "Opal",
+      "defaultvalue": 0,
+      "displayName": "オパールの守護者",
+      "hidden": 0,
+      "description": "風のオパールを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "40.7"
+    },
+    {
+      "name": "Diamond",
+      "defaultvalue": 0,
+      "displayName": "ダイアモンドの守護者",
+      "hidden": 0,
+      "description": "光のダイアモンドを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "Blackdiamond",
+      "defaultvalue": 0,
+      "displayName": "ブラックダイアの守護者",
+      "hidden": 0,
+      "description": "闇のブラックダイアを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "43.9"
+    },
+    {
+      "name": "Moonstone",
+      "defaultvalue": 0,
+      "displayName": "ムーンストーンの守護者",
+      "hidden": 0,
+      "description": "気のムーンストーンを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "42.9"
+    },
+    {
+      "name": "Obsidian",
+      "defaultvalue": 0,
+      "displayName": "オブシダンの守護者",
+      "hidden": 0,
+      "description": "邪のオブシダンソードを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "Emerald",
+      "defaultvalue": 0,
+      "displayName": "エメラルドの守護者",
+      "hidden": 0,
+      "description": "魔のエメラルドを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "36.1"
+    },
+    {
+      "name": "Amethyst",
+      "defaultvalue": 0,
+      "displayName": "アメジストの守護者",
+      "hidden": 0,
+      "description": "幻のアメジストを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "ClearGoldMine",
+      "defaultvalue": 0,
+      "displayName": "全員救出！",
+      "hidden": 0,
+      "description": "ゴールドマイン鉱山で逃げ遅れた人々を全員助けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "DeclineHonorDecoration",
+      "defaultvalue": 0,
+      "displayName": "名誉より金",
+      "hidden": 0,
+      "description": "名誉騎士の称号を辞退した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ClearDknWithNeidhart",
+      "defaultvalue": 0,
+      "displayName": "カヤキス レビタ",
+      "hidden": 0,
+      "description": "ナイトハルトで竜騎士を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "WarriorOfNieca",
+      "defaultvalue": 0,
+      "displayName": "ニーサの戦士",
+      "hidden": 0,
+      "description": "ニーサの洞窟で全員に「ニーサの戦士」と呼ばれた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "30.7"
+    },
+    {
+      "name": "Treasure",
+      "defaultvalue": 0,
+      "displayName": "お宝発見！",
+      "hidden": 0,
+      "description": "財宝を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "GameOverNeville",
+      "defaultvalue": 0,
+      "displayName": "嘘つきって大嫌いなの",
+      "hidden": 0,
+      "description": "合言葉を間違えてゲームオーバーになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/5c7825e0ff52ed150ba62b0f0c9177a45d851237.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1793030/438b7159869d2e5540b2d7b7bd5c0945c0a77024.jpg",
+      "percent": "16.2"
+    }
+  ]
+}

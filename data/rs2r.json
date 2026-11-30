@@ -1,0 +1,498 @@
+{
+  "appid": 2455640,
+  "wiki": "rs2r",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TRTrophyComplete",
+      "defaultvalue": 0,
+      "displayName": "栄冠の全制覇",
+      "hidden": 0,
+      "description": "全ての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/84c0d86d1db5f30cc911078db0b9c5faf415c6ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/795a009da6ea6bf3588ea6ce9f09c163bad7f690.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "TRGerardRevenge",
+      "defaultvalue": 0,
+      "displayName": "伝承法の力",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/adf0f8348e9f8c60f42534cc5793c90e8f0f9c5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e52f7d0a99eb6e0e1c71636ad28be99f134ad0b9.jpg",
+      "percent": "83.0"
+    },
+    {
+      "name": "TRCatHelp",
+      "defaultvalue": 0,
+      "displayName": "要塞の奪還者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/226fcf08562c45cc86277cc8dc81b6ba14725da3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/a55ad406b6215e1da82f11fc09a38516cec493fb.jpg",
+      "percent": "75.4"
+    },
+    {
+      "name": "TRDefeatCyfreet",
+      "defaultvalue": 0,
+      "displayName": "禍根を断つ者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/5db9399dbeccc80cb5d1168803d7ccb1253debc5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/927f10531965799f0d4e955b43969b3928c6ea6e.jpg",
+      "percent": "66.4"
+    },
+    {
+      "name": "TRAntsOutbreak",
+      "defaultvalue": 0,
+      "displayName": "女王を討つ者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/03b329fd5207bd0242d90ce1dd2112945ef8c3e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e0144eaf4ef9f2dde9b45482b084b10d1a66aabe.jpg",
+      "percent": "58.6"
+    },
+    {
+      "name": "TRLastEmperor",
+      "defaultvalue": 0,
+      "displayName": "その皇帝の名は…",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/4ef187eda12bb1bf0740a946fb66fd840bf9ac6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c867434e81c1ba41c8d78bd8de27e323db1d259e.jpg",
+      "percent": "49.9"
+    },
+    {
+      "name": "TRRealQueen",
+      "defaultvalue": 0,
+      "displayName": "真の女王を討つ者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c2b50dc149d3184fe47fdbc1b0b580799a56d6ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e6c5cd6f91e5cbe90274c624abc1f53ebfb751ba.jpg",
+      "percent": "47.8"
+    },
+    {
+      "name": "TRDefeatKzinssie",
+      "defaultvalue": 0,
+      "displayName": "仇討！クジンシー撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/23aaae93efe9f95a25bb123481f10cc5bb137ea4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/24cb8a380277f0eef95a6f4f06fe3a4b488f5962.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "TRDefeatBokhohn",
+      "defaultvalue": 0,
+      "displayName": "覇業！ボクオーン撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/06a681985d3ad421c620958b08206553992adf86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c7b396447a57db17561c18b0611d287ab5cb0507.jpg",
+      "percent": "56.2"
+    },
+    {
+      "name": "TRDefeatDantarg",
+      "defaultvalue": 0,
+      "displayName": "偉功！ダンターグ撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/2aac1148eb31a6f02c7e33034539053a6c807407.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/336365f1261b26b685c50495332fb8b51f024ebe.jpg",
+      "percent": "61.1"
+    },
+    {
+      "name": "TRDefeatNoel",
+      "defaultvalue": 0,
+      "displayName": "武勲！ノエル撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e1efa4938684d5242e7ca6329dfc0c96805ee402.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/b2f4c064f98c08b99b69b641d15d60808b7f63f5.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "TRDefeatRocbouquet",
+      "defaultvalue": 0,
+      "displayName": "勇名！ロックブーケ撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/b945b13d4069a2b68ff9c5a6172530d7d191e678.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/de8e8fb936f3f1c0d758a5175c582f8fc500ed12.jpg",
+      "percent": "51.2"
+    },
+    {
+      "name": "TRDefeatWagnas",
+      "defaultvalue": 0,
+      "displayName": "快挙！ワグナス撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/aa168a7b6f4504f6dfec2b460f9c3acc49a1038c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/0b7306f735ad7b35c3f77f724d1b86e40d4459c3.jpg",
+      "percent": "49.1"
+    },
+    {
+      "name": "TRDereatSubier",
+      "defaultvalue": 0,
+      "displayName": "燦然！スービエ撃破！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/f4faea644a7281d3ba1977e60ce0903991f3bf81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/ba2003780f12cca57e8bd7b9cb1447be31ea1b65.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "TRHeroicTale",
+      "defaultvalue": 0,
+      "displayName": "最後の皇帝の祈り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c66f61cd560bf4e2b4dd60097c0b331cb22e9b6e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e41eac6629f129988bb397c20f8fdf5ccea97274.jpg",
+      "percent": "43.9"
+    },
+    {
+      "name": "TRClearHard",
+      "defaultvalue": 0,
+      "displayName": "勇猛果敢の皇帝",
+      "hidden": 0,
+      "description": "難易度オリジナル以上でクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/4f75fabf8df9d9424e9208a47d81131a62fdb724.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/046dd687e35acaf5d1dd250d861a0860711bc470.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "TRClearRomancing",
+      "defaultvalue": 0,
+      "displayName": "獅子奮迅の皇帝",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/d7bb03531bc3d4ca4c15ed28556d058b67f2f580.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/fb759091e4e5470a72f7e4f14a3a0bf8fbd583cf.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "TRDefeatVictor",
+      "defaultvalue": 0,
+      "displayName": "本当の別れ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/25ed31cc865e847132b4d80975f616ac5258bd07.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/ee140eb24e00d7c3f355cb077daf648008756c7a.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "TRDefeatDreadQueen",
+      "defaultvalue": 0,
+      "displayName": "最恐の女王を討つ者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/a992277ec34a45faf0b5abe6433976c481238e61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/34a03558c56e2020d5901c397bbebabd0f3863a3.jpg",
+      "percent": "36.1"
+    },
+    {
+      "name": "TRFirstOverDrive",
+      "defaultvalue": 0,
+      "displayName": "オーバードライブ！",
+      "hidden": 0,
+      "description": "初めて仲間と連携攻撃を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/012669c270582c9dfa6cda1dcd5d3e66b564f6d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/894e6d5928feb9c06d32099bcc2849c1256f79a0.jpg",
+      "percent": "95.4"
+    },
+    {
+      "name": "TRAllOverDrive",
+      "defaultvalue": 0,
+      "displayName": "オールオーバードライブ！！",
+      "hidden": 0,
+      "description": "初めて5連携を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/be9c80a14b05a145ef7eacede3418d855c2212f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/717c8918628243f57134f988b7cc454d32acfe63.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "TREquipmentDevelopment",
+      "defaultvalue": 0,
+      "displayName": "開発初心者",
+      "hidden": 0,
+      "description": "初めて鍛冶屋で開発した装備を受け取った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/003003603980f850c60a14541e7bc74145862125.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/66375f5a43296ab759af3893767c9fe274e15ee6.jpg",
+      "percent": "77.3"
+    },
+    {
+      "name": "TRManyEquipmentDevelopment",
+      "defaultvalue": 0,
+      "displayName": "開発探究者",
+      "hidden": 0,
+      "description": "50種類の装備を開発して受け取った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/0a750913fe51938f24d735d49f49b05d2f6b0fb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/d91f2777919c03e6fd814a65a95ab9fe6f7a92a3.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "TRJuniorMagician",
+      "defaultvalue": 0,
+      "displayName": "下級魔術師",
+      "hidden": 0,
+      "description": "初めて術法を閃いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/92eed2d3e0ebd243e9d44d281459369c446f1667.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/09ff35a795a4d807613a5defd37e0c009168ba8c.jpg",
+      "percent": "84.7"
+    },
+    {
+      "name": "TRSeniorMagician",
+      "defaultvalue": 0,
+      "displayName": "上級魔術師",
+      "hidden": 0,
+      "description": "10種類の術法を閃いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/74fe2c1e7df1b845c684b19431cd38d4a53f9fe1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/0dec93e4ceb0bc53b49d9a4ef44b491c5b8e51cb.jpg",
+      "percent": "67.2"
+    },
+    {
+      "name": "TRSyntheticMagic",
+      "defaultvalue": 0,
+      "displayName": "新魔術誕生",
+      "hidden": 0,
+      "description": "初めて合成術を修得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/6f740ee22d45d757df49ced37ecd90d75ce93527.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/7dc877655d4455b4d0329e1c6294359d0fe2be4f.jpg",
+      "percent": "63.9"
+    },
+    {
+      "name": "TRWitchcraftResearcher",
+      "defaultvalue": 0,
+      "displayName": "合成術の研究者",
+      "hidden": 0,
+      "description": "10種類の合成術を修得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/35898670f81ae9b6c3757968f045f9b249d25500.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/9850d7375e7c47637fcf71398c43184dde14e5a9.jpg",
+      "percent": "49.8"
+    },
+    {
+      "name": "TRClassesFellow",
+      "defaultvalue": 0,
+      "displayName": "駆け出し皇帝",
+      "hidden": 0,
+      "description": "初めて新しいクラスを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c4e2ffa798c10b1f2eff5fe7e27b3ec3dc37f6cd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/6acee1918f5eb0e0e56d2446b0478f7a6d988c79.jpg",
+      "percent": "86.1"
+    },
+    {
+      "name": "TRClassesFellow2",
+      "defaultvalue": 0,
+      "displayName": "名高き皇帝",
+      "hidden": 0,
+      "description": "15種類のクラスを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/3f1b1db2fd878eb6ed2454472d0866ba92ce5948.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e64f8dd52371bed4aa07cef243b56873173773be.jpg",
+      "percent": "54.7"
+    },
+    {
+      "name": "TRClassesFellow3",
+      "defaultvalue": 0,
+      "displayName": "天下の皇帝",
+      "hidden": 0,
+      "description": "全てのクラスを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/48fc18d3f73ac413651639c51edd513ae59e3346.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/a9369ba09f1dde5e4857518ece9fa81e4f0bf7c6.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "TRBattleFormation",
+      "defaultvalue": 0,
+      "displayName": "陣形見習い",
+      "hidden": 0,
+      "description": "初めて新しい陣形を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e959869f902a2f5492b01df9735a486aa85a81b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c288dbe4e76eef2e042d8019db1f376037ceebf2.jpg",
+      "percent": "75.5"
+    },
+    {
+      "name": "TRBattleFormation2",
+      "defaultvalue": 0,
+      "displayName": "陣形コレクター",
+      "hidden": 0,
+      "description": "15種類の陣形を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/8de09617f5b3b53bef02852f6c0d671297a7555f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e73f8360250b85f272c65032b389584a0512b168.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "TRBattleFormation3",
+      "defaultvalue": 0,
+      "displayName": "陣形マスター",
+      "hidden": 0,
+      "description": "全ての陣形を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e7181593b90abbf7912b4b3c52464b6928691b6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/975145e611be0db0be10ca86502447417c05740b.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "TRGetAbillity",
+      "defaultvalue": 0,
+      "displayName": "アビリティ見習い",
+      "hidden": 0,
+      "description": "初めてアビリティを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c234c3a330bbf41d64d2b937dda9f2d0d0c32b2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/5e10c5043ee04a10cdead930a06d95d87300eb51.jpg",
+      "percent": "78.3"
+    },
+    {
+      "name": "TRGetAbillity2",
+      "defaultvalue": 0,
+      "displayName": "アビリティマニア",
+      "hidden": 0,
+      "description": "アビリティを30種類獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/2cb1578c746399d4c0ea7920b9f1d3a606ab4adf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/16d7fde494cb9df649feb443202fbe39c28cabb7.jpg",
+      "percent": "42.9"
+    },
+    {
+      "name": "TRGetAbillity3",
+      "defaultvalue": 0,
+      "displayName": "アビリティスペシャリスト",
+      "hidden": 0,
+      "description": "アビリティを50種類獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/774d5f64e7d39dc81bcdca631eade753f02f3453.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/4c1cda208197d7649bec565df6dbeae43946db5e.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "TRAbilityInheritance",
+      "defaultvalue": 0,
+      "displayName": "極意化の先駆者",
+      "hidden": 0,
+      "description": "初めてアビリティを極意化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/31f793cd61d3da516426dfce364c12e1b8cc3a05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/a207478db5fc781bbcd8786b5c0dcd8f03c3d8e4.jpg",
+      "percent": "57.0"
+    },
+    {
+      "name": "TRAbilityInheritance3",
+      "defaultvalue": 0,
+      "displayName": "極意化の達人",
+      "hidden": 0,
+      "description": "全てのアビリティを極意化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/23881ef90b10f775c15b74a74cf633e2762b4d5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c27a583c5df9da3281225f237160fe38293e0eed.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "TRInspiration",
+      "defaultvalue": 0,
+      "displayName": "ピコーン！",
+      "hidden": 0,
+      "description": "初めて技を閃いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/27fd26f37df4f8592aaffe171c2b89b49c7e8c5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/dd75534a250a56cdff5214d00c03694175171065.jpg",
+      "percent": "95.0"
+    },
+    {
+      "name": "TRInspiration2",
+      "defaultvalue": 0,
+      "displayName": "ピコピコーン！",
+      "hidden": 0,
+      "description": "技を50種類閃いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/f5df21f65deca45182c476ddb77ecc76a5b754db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/465b1731f85a35d9166dea1bc3bf23c052777856.jpg",
+      "percent": "63.3"
+    },
+    {
+      "name": "TRInspiration3",
+      "defaultvalue": 0,
+      "displayName": "ピコピコピコーン！",
+      "hidden": 0,
+      "description": "技を100種類閃いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/3e1af595d8f9413efd6bce90d4f64502687d287d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/8df477c934df2854378f9866c17c0108ae8fe2d2.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "TRQuittingApprentice",
+      "defaultvalue": 0,
+      "displayName": "見切った！",
+      "hidden": 0,
+      "description": "初めて技/術を見切った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/74d28b12bd98c789d5d2ea21aab25c9d217634ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/49b7f1b51703fc8cbbe04cd7ccd6a05c7f2a11f9.jpg",
+      "percent": "83.4"
+    },
+    {
+      "name": "TRCityDevelopment3",
+      "defaultvalue": 0,
+      "displayName": "麗しの都アバロン",
+      "hidden": 0,
+      "description": "全ての都市開発を最大レベルで完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/fa4c392c0e4e31e703fc95739531913ec4274173.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/1ed658459cbfcf6f517a1fcb49a4343069a2e492.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "TRTeacher",
+      "defaultvalue": 0,
+      "displayName": "せんせいの弟子入門",
+      "hidden": 0,
+      "description": "初めてせんせいを見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/cb6f13c518d8f04a7aec36af5895dca124fb21c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/d52dc2e98898aa8e6fc64cda8cb48da6fae9c369.jpg",
+      "percent": "82.3"
+    },
+    {
+      "name": "TRTeacher2",
+      "defaultvalue": 0,
+      "displayName": "せんせいの一番弟子",
+      "hidden": 0,
+      "description": "せんせいを全ての箇所で見つけた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/e8a371e25a789ff870f08c6645bdf3bbcc2f1512.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/5fb1fcee468722fdb809b24afb493627e351454a.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "TRManySevenHeroesTruth",
+      "defaultvalue": 0,
+      "displayName": "七英雄の真実",
+      "hidden": 0,
+      "description": "七英雄の記憶を全て集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/d7a45d1417fda3d23ccea740f455e945cc3fa5fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/31312a121898b06fb07e744988794c012d823ce1.jpg",
+      "percent": "42.5"
+    },
+    {
+      "name": "TRManyRegionalManagement",
+      "defaultvalue": 0,
+      "displayName": "全土統一！",
+      "hidden": 0,
+      "description": "ワールドマップを完成させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/62b6ec0abd79469d487cfdbdd0941b60932c7408.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/2e8672b8c2b7e818474d7b9aba2768c5b5a3f088.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "TRRomaSaGa2Expert",
+      "defaultvalue": 0,
+      "displayName": "ロマサガ2マイスター",
+      "hidden": 0,
+      "description": "アバロン帝国大学の全ての試験に合格した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/84492e9fc698da5901f5f61b4635c99ac849214a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/678f336efd1125a3a2b39a6c432dda51609f4be5.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "TRCoppeliaBreak",
+      "defaultvalue": 0,
+      "displayName": "涙を拭いて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/f2756365936ad2e8740f19c41e918115daf009f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/448325759a756de9b8247a24ba07d76e7d4a5b3b.jpg",
+      "percent": "30.3"
+    },
+    {
+      "name": "TRRudonnFeeding",
+      "defaultvalue": 0,
+      "displayName": "ルドン送り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/5a8f391bb4163fbe4897bc2f334390f0d4840d78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/f6f3d2dfaf33669a0b5650bb550e912f4073fdde.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "TRConfusion",
+      "defaultvalue": 0,
+      "displayName": "とんらん？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/c5913cc652f2d992ea8e2cca69aca58a22da1bd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2455640/ff495ddb07390ec6317b7437d0ffd6945c7e5a2c.jpg",
+      "percent": "82.2"
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "appid": 1295270,
+  "wiki": "saga_frontier_re",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ClearAll",
+      "defaultvalue": 0,
+      "displayName": "8つの物語",
+      "hidden": 0,
+      "description": "8人の主人公を使用しクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/e1e9ffddac61ec1e6622ef3223665fb5e0ed3f84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/dd257be33e9bd41cbac46b0a56f3a4ece36c5139.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "ClearRyuto",
+      "defaultvalue": 0,
+      "displayName": "なんとかなるさ！",
+      "hidden": 0,
+      "description": "リュートでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/0231bd6421c49373566902e992735b98cf1fb53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "ClearKoon",
+      "defaultvalue": 0,
+      "displayName": "さよならマーグメル",
+      "hidden": 0,
+      "description": "クーンでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/0231bd6421c49373566902e992735b98cf1fb53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "ClearBlueRouge",
+      "defaultvalue": 0,
+      "displayName": "宿命の双子",
+      "hidden": 0,
+      "description": "ブルーorルージュでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "ClearT260G",
+      "defaultvalue": 0,
+      "displayName": "ただいまタイム隊長",
+      "hidden": 0,
+      "description": "T260Gでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ClearRed",
+      "defaultvalue": 0,
+      "displayName": "正義の使者",
+      "hidden": 0,
+      "description": "レッドでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ClearEmilia",
+      "defaultvalue": 0,
+      "displayName": "チャペルの下で",
+      "hidden": 0,
+      "description": "エミリアでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "ClearAselus",
+      "defaultvalue": 0,
+      "displayName": "数奇な運命",
+      "hidden": 0,
+      "description": "アセルスでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "ClearFuse",
+      "defaultvalue": 0,
+      "displayName": "捜査官",
+      "hidden": 0,
+      "description": "ヒューズでエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "PartyAll",
+      "defaultvalue": 0,
+      "displayName": "カリスマ",
+      "hidden": 0,
+      "description": "仲間にできるすべての者を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "PartyFrontier",
+      "defaultvalue": 0,
+      "displayName": "フロンティア",
+      "hidden": 0,
+      "description": "レッド・ブルー・エミリア・クーン・T260・アセルス・リュート・ヒューズを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "PartyIRPO",
+      "defaultvalue": 0,
+      "displayName": "IRPO隊員",
+      "hidden": 0,
+      "description": "レン・ドール・ラビット・サイレンス・コットンを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "PartyGradius",
+      "defaultvalue": 0,
+      "displayName": "秘密組織",
+      "hidden": 0,
+      "description": "ルーファス・アニー・ライザを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "45.6"
+    },
+    {
+      "name": "PartyMystics",
+      "defaultvalue": 0,
+      "displayName": "華麗なる妖魔の日々",
+      "hidden": 0,
+      "description": "ゾズマ・白薔薇・イルドゥン・零・メサルティム・時の君・ヌサカーン・サイレンスを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/0231bd6421c49373566902e992735b98cf1fb53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "PartyMeka",
+      "defaultvalue": 0,
+      "displayName": "機械仕掛けの仲間たち",
+      "hidden": 0,
+      "description": "レオナルド・ナカジマ零式・BJ&K・特殊工作車・pzkwV・T260・ラビットを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "PartyMonster",
+      "defaultvalue": 0,
+      "displayName": "モンスター",
+      "hidden": 0,
+      "description": "サンダー・朱雀・スライム・麒麟・赤カブ・済王・クーン・コットンを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/0231bd6421c49373566902e992735b98cf1fb53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "PartyFeionMeiren",
+      "defaultvalue": 0,
+      "displayName": "赤い糸",
+      "hidden": 0,
+      "description": "フェイオン・メイレンを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "PartyCaptHamilton",
+      "defaultvalue": 0,
+      "displayName": "特別戦闘任務艦",
+      "hidden": 0,
+      "description": "艦長を仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/9f9a5ee5f3595d103e017d204d56c78e793431fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "PartyRouge",
+      "defaultvalue": 0,
+      "displayName": "宿命を背負いし者",
+      "hidden": 0,
+      "description": "ルージュを仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/0231bd6421c49373566902e992735b98cf1fb53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/aa90241cc49cf54c29180b85ac41c7a4ecf636c9.jpg",
+      "percent": "51.9"
+    },
+    {
+      "name": "RegionAll",
+      "defaultvalue": 0,
+      "displayName": "領域を知る者",
+      "hidden": 0,
+      "description": "すべてのリージョンに訪れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/0231bd6421c49373566902e992735b98cf1fb53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/1210020ec8d5aa3aa0c84384288093a9111087a6.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "Renkei5First",
+      "defaultvalue": 0,
+      "displayName": "技術点",
+      "hidden": 0,
+      "description": "初めて連携技で5連携した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "Tenbai",
+      "defaultvalue": 0,
+      "displayName": "転売屋",
+      "hidden": 0,
+      "description": "金の売却で一定額以上儲けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "HyouiSwordGun",
+      "defaultvalue": 0,
+      "displayName": "無差別憑依",
+      "hidden": 0,
+      "description": "グリランドリーor魔銃に憑依された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "Hirameki",
+      "defaultvalue": 0,
+      "displayName": "閃き",
+      "hidden": 0,
+      "description": "初めて技を閃いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "82.4"
+    },
+    {
+      "name": "ChangeFirst",
+      "defaultvalue": 0,
+      "displayName": "初吸収",
+      "hidden": 0,
+      "description": "初めてモンスターに変身した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "60.6"
+    },
+    {
+      "name": "MysticItemFirst",
+      "defaultvalue": 0,
+      "displayName": "初憑依",
+      "hidden": 0,
+      "description": "初めて妖魔武具にモンスターを憑依させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "54.9"
+    },
+    {
+      "name": "WPMaster",
+      "defaultvalue": 0,
+      "displayName": "WP達人",
+      "hidden": 0,
+      "description": "技王冠が初めてついた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "65.9"
+    },
+    {
+      "name": "JPMaster",
+      "defaultvalue": 0,
+      "displayName": "JP達人",
+      "hidden": 0,
+      "description": "術王冠が初めてついた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "TanzerFirst",
+      "defaultvalue": 0,
+      "displayName": "飲み込まれし者",
+      "hidden": 0,
+      "description": "初めてタンザーに飲み込まれた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "44.9"
+    },
+    {
+      "name": "BattleMania",
+      "defaultvalue": 0,
+      "displayName": "バトルマニア",
+      "hidden": 0,
+      "description": "開発2部で仮面の魔神を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "Millionaire",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "所持金10万クレジット越えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "Waza100",
+      "defaultvalue": 0,
+      "displayName": "技を極めし者",
+      "hidden": 0,
+      "description": "100回、技を使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "65.1"
+    },
+    {
+      "name": "Jyutsu100",
+      "defaultvalue": 0,
+      "displayName": "術を極めし者",
+      "hidden": 0,
+      "description": "100回、術を使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "CardAll",
+      "defaultvalue": 0,
+      "displayName": "アルカナ・タロー",
+      "hidden": 0,
+      "description": "秘術の資質を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "RuneAll",
+      "defaultvalue": 0,
+      "displayName": "ルーンの石",
+      "hidden": 0,
+      "description": "印術の資質を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "MekaBodyAll",
+      "defaultvalue": 0,
+      "displayName": "ボディマニア",
+      "hidden": 0,
+      "description": "メカボディタイプすべてに変更した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "Mariche",
+      "defaultvalue": 0,
+      "displayName": "不可知生命体",
+      "hidden": 0,
+      "description": "モンスター変身にて、マリーチにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "BlackDragon",
+      "defaultvalue": 0,
+      "displayName": "雪山のガーディアン",
+      "hidden": 0,
+      "description": "モンスター変身にて、黒竜にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "Abyssbat",
+      "defaultvalue": 0,
+      "displayName": "古の魔物",
+      "hidden": 0,
+      "description": "イクストルを撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "LPItemAll",
+      "defaultvalue": 0,
+      "displayName": "生命を捧げし者",
+      "hidden": 0,
+      "description": "LPを消費して入手できるアイテムをすべて購入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "BuyAll",
+      "defaultvalue": 0,
+      "displayName": "ショッピング王",
+      "hidden": 0,
+      "description": "店売りアイテムを全種類購入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "Virgil",
+      "defaultvalue": 0,
+      "displayName": "ヴァジュイールご満悦",
+      "hidden": 0,
+      "description": "ヴァジュイール戦2ターンクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "ShadowAll",
+      "defaultvalue": 0,
+      "displayName": "影法師",
+      "hidden": 0,
+      "description": "陰術の資質を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "LightAll",
+      "defaultvalue": 0,
+      "displayName": "光の線",
+      "hidden": 0,
+      "description": "陽術の資質を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "49.1"
+    },
+    {
+      "name": "BossBattleChain",
+      "defaultvalue": 0,
+      "displayName": "限界バトル",
+      "hidden": 0,
+      "description": "ボスバトルチェーンで最強状態を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Dullahan",
+      "defaultvalue": 0,
+      "displayName": "不死族の長",
+      "hidden": 0,
+      "description": "モンスター変身にて、デュラハンにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
+      "percent": "12.5"
+    }
+  ]
+}

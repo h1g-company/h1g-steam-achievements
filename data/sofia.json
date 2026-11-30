@@ -1,0 +1,199 @@
+{
+  "appid": 3326660,
+  "wiki": "sofia",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_01",
+      "defaultvalue": 0,
+      "displayName": "はじめての捜査",
+      "hidden": 0,
+      "description": "はじめてソフィアに質問をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/762cbcecaef302ee4e20dc68a57d41c16a4a724e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "94.7"
+    },
+    {
+      "name": "ACH_02",
+      "defaultvalue": 0,
+      "displayName": "真相解明への第一歩",
+      "hidden": 0,
+      "description": "はじめてクエスチョンを解決した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/8cb88fa0ca79b84ddaf0629b064548ac3a031562.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "91.3"
+    },
+    {
+      "name": "ACH_03",
+      "defaultvalue": 0,
+      "displayName": "気に入るといいが……",
+      "hidden": 0,
+      "description": "はじめてソフィアたちに差し入れを贈った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/95b69d0a45be6f64f559d1e201b226e82e2951c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "84.6"
+    },
+    {
+      "name": "ACH_04",
+      "defaultvalue": 0,
+      "displayName": "S-O-F-I-A",
+      "hidden": 0,
+      "description": "ソフィアの中に眠るすべての人格と出会った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/415f4b6784c7664cc05dde8a350e7b381371778d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "68.6"
+    },
+    {
+      "name": "ACH_05",
+      "defaultvalue": 0,
+      "displayName": "虚空を見つめる者",
+      "hidden": 0,
+      "description": "取り調べ画面を見続けたまま、１分間なにも捜査を行わなかった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/7db68998ad9c84893f8801107f94f1c079f43978.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "54.9"
+    },
+    {
+      "name": "ACH_06",
+      "defaultvalue": 0,
+      "displayName": "取り調べはお手のもの",
+      "hidden": 0,
+      "description": "ソフィアたちと300回以上会話した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/f22640a7ad91e4c2bb43491470ae1573e2485969.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "ACH_07",
+      "defaultvalue": 0,
+      "displayName": "信じてたのに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/729851812f88b8beb0fbc36062226bc8909ccbe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "ACH_08",
+      "defaultvalue": 0,
+      "displayName": "あの子が助かるのなら",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/828569a7eb749e392a7a20512b374b9cb59089e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "33.3"
+    },
+    {
+      "name": "ACH_09",
+      "defaultvalue": 0,
+      "displayName": "私にできることを",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/43fbe1d8f69513f1ce994a0aaf7de800dbf4e8a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "ACH_10",
+      "defaultvalue": 0,
+      "displayName": "冒険に行ってくるよ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/33f5a9d3149e8225bbf88935f8db3d02c320cba3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "ACH_11",
+      "defaultvalue": 0,
+      "displayName": "また、ひとりぼっち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/98fd858a8228ca17109c0f03330abba51cf2c2d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACH_12",
+      "defaultvalue": 0,
+      "displayName": "迷宮入り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/0e69c53071e447b867a387c2ab134a27cc0610c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "56.7"
+    },
+    {
+      "name": "ACH_13",
+      "defaultvalue": 0,
+      "displayName": "法の下の正義",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/ebbc8108c80d8cb0e45cb54a506c86d46ebbc00b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACH_14",
+      "defaultvalue": 0,
+      "displayName": "二度目のはじめまして",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/54b0357cd3a1d68c7516cf7cf95c2e560fa6bea3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "47.4"
+    },
+    {
+      "name": "ACH_15",
+      "defaultvalue": 0,
+      "displayName": "優秀な捜査官",
+      "hidden": 0,
+      "description": "すべてのクエスチョンを解決した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/8451c1514fa7f65055e1f4a0d1323e9498ae8766.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "59.7"
+    },
+    {
+      "name": "ACH_16",
+      "defaultvalue": 0,
+      "displayName": "お気遣いありがとう",
+      "hidden": 0,
+      "description": "すべてのアイテムをソフィアたちに差し入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/38236767b587283c9870439bf49644d3cd9bba4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "ACH_17",
+      "defaultvalue": 0,
+      "displayName": "資料は揃った",
+      "hidden": 0,
+      "description": "捜査記録の情報をすべて解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/fd52f8345eaa09545d0a4d143ffc84dfb1f01d28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "ACH_18",
+      "defaultvalue": 0,
+      "displayName": "これが私のすべて",
+      "hidden": 0,
+      "description": "キーワードマップをすべて解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/ea6dd2aa29fe3c94b0fb3adeb22647e2e919516d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "ACH_19",
+      "defaultvalue": 0,
+      "displayName": "ソフィアは嘘と引き換えに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/8010dcbaaff1d26542e0aa8ac9c4b6c27cc303e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "ACH_20",
+      "defaultvalue": 0,
+      "displayName": "記憶の欠片",
+      "hidden": 0,
+      "description": "スチルアルバムをすべて解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/318c77c5c8b25f7c9bddd503340678896159bab3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3326660/6e14c02da9646f3b4680b20811ce411fe80e6f1b.jpg",
+      "percent": "18.2"
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "appid": 1060210,
+  "wiki": "zettai-zetsumei4",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_00",
+      "defaultvalue": 0,
+      "displayName": "夏の思い出",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/5db57e76e1efef79615c7835fc6937bd5c6d435d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/fb0150be934c820cf10f9d13912187c0e023ecff.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "TROPHY_01",
+      "defaultvalue": 0,
+      "displayName": "絶望の一日目",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/fbcdadd4e97668b852fb8f631cd18bd08e028327.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/b1564042d41f4cd267ea1c8d3040b6fc89182fbc.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "TROPHY_02",
+      "defaultvalue": 0,
+      "displayName": "悲哀の二日目",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/83eb6c6334477f6786855225fe2cd438d941f651.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/6d810923f5bb6eeaab8c79f0361953a1f9feefd9.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "TROPHY_03",
+      "defaultvalue": 0,
+      "displayName": "再会の三日目",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/44e30f256832a96971a63d89ccbe56f65c3e4dfd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/5218896696eefbac8c1cca9da1ee3497c8304b4b.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "TROPHY_04",
+      "defaultvalue": 0,
+      "displayName": "逃亡の四日目",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/79ed06ae78a54b95c85f9c505368c75ed4e47812.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/b60b79f0476a6a4bc45c98272ed8b6f992214f90.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "TROPHY_05",
+      "defaultvalue": 0,
+      "displayName": "復興の五日目",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/41f1fc58b5d1b343a267c765f31e7c1c801b2276.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/82e4d0acbaefa00ffc890fbd136591d57dced5d9.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "TROPHY_06",
+      "defaultvalue": 0,
+      "displayName": "そして六日目",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/d0fa01cdb6b52747d42d5791cbf8bcc9a3a0a92b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/4a0f4b72def50359c34797f802cdb6c20db6e866.jpg",
+      "percent": "25.9"
+    },
+    {
+      "name": "TROPHY_07",
+      "defaultvalue": 0,
+      "displayName": "決断の時・被災都市からの脱出＿飛行場",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/cb403e4ff52b962710d7b45551864c52e45b2b09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/68becf6d87f64a1ea7bfb5fa217f064fcdac2a49.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "TROPHY_08",
+      "defaultvalue": 0,
+      "displayName": "決断の時・被災都市からの脱出＿副都心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/bd58a45706a6582b2bb99adda090db63449ff199.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/7a17a9dfe880c7ff1e213a996e79bdec66321b12.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "TROPHY_09",
+      "defaultvalue": 0,
+      "displayName": "不倒の人",
+      "hidden": 0,
+      "description": "転倒しそうなところで、危うく踏ん張った回数が３回を達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/f8e54c344d4068d637fe69632d9218b804492e82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/8cdab3cb0848cf831f391150bb71d638530b81ba.jpg",
+      "percent": "59.6"
+    },
+    {
+      "name": "TROPHY_10",
+      "defaultvalue": 0,
+      "displayName": "その一言が人生を変える",
+      "hidden": 0,
+      "description": "善行、悪行ポイントの合計が１０００ポイント以上になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/c55609394b50e3cbcbd3ab8f5911def10c7a6aaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/f97792179e2f526bf31cf121f36136d297fbfa5e.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "TROPHY_11",
+      "defaultvalue": 0,
+      "displayName": "足が棒のようだ…",
+      "hidden": 0,
+      "description": "被災した都市を１万歩を越えて歩き続けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/2021c9d40065616fba17954677346e34de4f2f87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/8183dab3f01af738d058665449f51bbefd574c21.jpg",
+      "percent": "54.2"
+    },
+    {
+      "name": "TROPHY_12",
+      "defaultvalue": 0,
+      "displayName": "コスチュームコレクター",
+      "hidden": 0,
+      "description": "コスチュームを１５種類以上取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/2300a40ba824c83752dfa6d4498c00105916e36b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/c8bdc4ad2135d8a836d90ccfca23eb24fd3255f2.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "TROPHY_13",
+      "defaultvalue": 0,
+      "displayName": "コンパスコレクター",
+      "hidden": 0,
+      "description": "コンパスを２２種類以上取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/6b4f2b16b6165f4da61ed847ea7d10c9e9cafecc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/fc58c40281ce4532718a5e3f7f48ef677452bb4b.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "TROPHY_14",
+      "defaultvalue": 0,
+      "displayName": "総資産１億円以上",
+      "hidden": 0,
+      "description": "所持金とアイテムの資産価値の合計が１億円以上になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/54513c955da90a9e6892d7930a16dceefa75d90d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/9cdd143f0987e8dc64566da31b04e3c5e36057a3.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "TROPHY_15",
+      "defaultvalue": 0,
+      "displayName": "腹が減っては生き延びられぬ",
+      "hidden": 0,
+      "description": "食料アイテムを食べて、空腹を解消した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/82fa6141c8121b0d41a05db5f0557f84f01d2382.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/eea19dd5f60cba43f08a43b9b5b00e87712ef69a.jpg",
+      "percent": "55.2"
+    },
+    {
+      "name": "TROPHY_16",
+      "defaultvalue": 0,
+      "displayName": "渇いた体にこの一本",
+      "hidden": 0,
+      "description": "飲料アイテムを飲んで、のどの渇きを潤した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/f342aec1df4e7d26b0a9edb0ab74bb1d85c56a9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/7dac1ffddda1c01911201d57956bcf5f436c002f.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "TROPHY_17",
+      "defaultvalue": 0,
+      "displayName": "有り合わせの工夫",
+      "hidden": 0,
+      "description": "組み立ててアイテムを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/7289b741c654a47ec6fc6e66dc301b9b4a40c173.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/f3964efa5ac105297d2ad3bb3ab3a8a610ba0cef.jpg",
+      "percent": "39.8"
+    },
+    {
+      "name": "TROPHY_18",
+      "defaultvalue": 0,
+      "displayName": "ちょっとお花摘みに…",
+      "hidden": 0,
+      "description": "排泄行為を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/fd56f7c03a6b82ac5513608ca67a464d5ed70dd5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/de744bdf41bb58b25f9d7c373d3c76506741413b.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "TROPHY_19",
+      "defaultvalue": 0,
+      "displayName": "初めての協力者",
+      "hidden": 0,
+      "description": "困難な状況を乗り越えるための協力者を見つけた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/32b8ccfb5012fc47df6b100235e9235891c82bea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/029e968bc699be5ef41e22c249cd772361bb8c50.jpg",
+      "percent": "71.3"
+    },
+    {
+      "name": "TROPHY_20",
+      "defaultvalue": 0,
+      "displayName": "何を入れようか…",
+      "hidden": 0,
+      "description": "初めてリュックを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/1b688065ac486f46de51567e8eaaa29dc200e77d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/0fa0d40149cab78a19afd15cc1c8f154b03e3e2f.jpg",
+      "percent": "79.7"
+    },
+    {
+      "name": "TROPHY_21",
+      "defaultvalue": 0,
+      "displayName": "五階段の都市伝説",
+      "hidden": 0,
+      "description": "この街で有名な都市伝説、「五階段の呪い」を体験した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/a4440248e969ae8a3bd1647546256c15e4f47e4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/2f75c97ebfab6d20cf8473e8307ae01aed01c67e.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "TROPHY_22",
+      "defaultvalue": 0,
+      "displayName": "お礼のキス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/4f4fb64cd457416170c8beb2a1e06f6ea71f3290.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/e674d83ef7fe79c8c7e5f3f3d3697bc89ed2b77d.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "TROPHY_23",
+      "defaultvalue": 0,
+      "displayName": "高校教師の残したもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/1aeaff363f739f0aa95ce15d308893bb0ad7880e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/8d6ee9a1ce4d99e0f634922acc6bcb4ed68b9d05.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "TROPHY_24",
+      "defaultvalue": 0,
+      "displayName": "宝石女からの愛",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/6780a961c910a0f9a96779d64e997dc8f51ef58b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/ab5ffa89ae083ce218a4157d790392a7c0cc218a.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "TROPHY_25",
+      "defaultvalue": 0,
+      "displayName": "ライバル会社の情報",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/da55085599d2f4de2e90e4aebf27e25598721372.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/1d3b9c3ab0d74e94d5513e98715594a23b2c3da3.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "TROPHY_26",
+      "defaultvalue": 0,
+      "displayName": "イタリアンレストランの情熱",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/f06b0f36510ac12541ab4a090c61455e465a8864.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/348604e8356ff0ffc820adc49f1297fb9d30f622.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "TROPHY_27",
+      "defaultvalue": 0,
+      "displayName": "腹ペコのネコ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/40242e5402ee0da353c25b60e43508038981ff9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/4028ad390b2a8202a03f3d837b6821335cd92139.jpg",
+      "percent": "29.6"
+    },
+    {
+      "name": "TROPHY_28",
+      "defaultvalue": 0,
+      "displayName": "顔の広い若者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/01ae896a98c0b1b5f0d777d45471a36d3c3b3530.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/a8a43f4ffd70230ffdabfa52bc2c42826d0f66b9.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "TROPHY_29",
+      "defaultvalue": 0,
+      "displayName": "被災地の悪党",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/9f9c63d817dfa57b294016db9fc79f300fb945a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/4314abd350947d590036e2e85d062a19587f53de.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "TROPHY_30",
+      "defaultvalue": 0,
+      "displayName": "恋人たちの再会",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/13015baa0b6463fecef10dcd0cb1f69a86730918.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/8cc730ede6dfd3c429fd608abf20d7ec933d39f3.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "TROPHY_31",
+      "defaultvalue": 0,
+      "displayName": "タイトル変更権の発動",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/7ea34c4f7c91a4f093cba99a735b6c8009f16f4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/2ea376d903fcc148709b90c5ce590a2a4f487645.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "TROPHY_32",
+      "defaultvalue": 0,
+      "displayName": "水中探索",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/b5cbe2315ac79301879ac778daca8e3e36e152ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/57d593aacfba1cae280bb02c73b82312e74c276b.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "TROPHY_33",
+      "defaultvalue": 0,
+      "displayName": "ストリートミュージシャンからのお願い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/f81c64ca4b9fda37ef2eb744ec932a8f886ed1f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/978f190552356e78ed4ab4a088172bc4cfec108f.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "TROPHY_34",
+      "defaultvalue": 0,
+      "displayName": "導きの人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/34444042a22e6c90511a3f9231c9e7c1eaa9ece0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/2899b0b0ea31aac0e83d1fafbcefa67d509215b1.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "TROPHY_35",
+      "defaultvalue": 0,
+      "displayName": "奇跡の水",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/fdd35bd4afa71ab4f2ea46e973c61e794b70cf8e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/c85f213ce3b24f6ee155287b8478bb7a489f7a00.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "TROPHY_36",
+      "defaultvalue": 0,
+      "displayName": "私のくーちゃん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/afc541f1cb63eca9b2602b30cc3534c9cb2071c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/1797c256f96cb41befdb9f5ba6ad2e3b3397677d.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "TROPHY_37",
+      "defaultvalue": 0,
+      "displayName": "復興は始まっている",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/8bef15922e1420b750a304366f3a21175a59cdb7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/71c18310b8bf683cb43be0a9e3c61f50ec86c484.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "TROPHY_38",
+      "defaultvalue": 0,
+      "displayName": "初めての簡易風呂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/a5507b183a2230961e287a86ed9529eb4d970bea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/b0ded7d0823e5898398101d0d774e19bf7539952.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "TROPHY_39",
+      "defaultvalue": 0,
+      "displayName": "ロマンス？友情？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/ac5dd876c0dd36422302f28f9aac4b688b323591.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/efbc879a4801f3687b5b90c557781e2e2f4be28a.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "TROPHY_40",
+      "defaultvalue": 0,
+      "displayName": "ライターからの依頼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/04a168c87a80d8dd429ee8ca7c7191f60373eddd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/15588cba17edf12ce43119ec74cea25b54cd09de.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "TROPHY_41",
+      "defaultvalue": 0,
+      "displayName": "悪党を懲らしめる",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/cb02f74ca2b57efb06397d226698c06ffc6de716.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/f58f90722e1b7fc24cf4bcecb821826c826a7b7d.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "TROPHY_42",
+      "defaultvalue": 0,
+      "displayName": "弥生からの手紙",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/bcdc672bd535d7b1142a2d4722d6be387ad5aacf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1060210/668f83f9e8dbf8610c67d0a1ef88aa1f02abbc48.jpg",
+      "percent": "14.2"
+    }
+  ]
+}

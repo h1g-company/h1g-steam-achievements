@@ -1,0 +1,558 @@
+{
+  "appid": 2362050,
+  "wiki": "heroaca_aj",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "GuardSuccess100",
+      "defaultvalue": 0,
+      "displayName": "俺たちが禦ぐ！",
+      "hidden": 0,
+      "description": "ガードを100回成功させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/1fba888bae11f1626496bc6039153cf789ac5d7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/31adab081d92697a2019568c2bd4668f4b712fb4.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "ChangeUse10",
+      "defaultvalue": 0,
+      "displayName": "日々の研鑽",
+      "hidden": 0,
+      "description": "チェンジを10回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/3bdaad492fa5e39937813dfed2bca7487d8f8ac8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/979717ea25bb78bf984e5b9ef1af2bed2178db50.jpg",
+      "percent": "88.7"
+    },
+    {
+      "name": "ChangeUse50",
+      "defaultvalue": 0,
+      "displayName": "俺も役に立ちたい",
+      "hidden": 0,
+      "description": "チェンジを50回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/64e8a7cb157be9a3fa9e5e21aed36ef4520c28a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/c29c5cb1c5cc366192b5d3a8c002f14aee7b25d9.jpg",
+      "percent": "65.9"
+    },
+    {
+      "name": "RisingUse10",
+      "defaultvalue": 0,
+      "displayName": "心までは操れない",
+      "hidden": 0,
+      "description": "ライジングを10回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/884b807b51373a93ce63bf8754ff3e4362b961d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/31f6e81157b77de65336392153cd063789a7d416.jpg",
+      "percent": "71.9"
+    },
+    {
+      "name": "PlusUltraCombo",
+      "defaultvalue": 0,
+      "displayName": "仲良くなればいいんスね",
+      "hidden": 0,
+      "description": "プルスウルトラコンボをHITさせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/a87a17d8d43be8f367afb84a9a4d0408fe4108be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/8c88a1a423e88888c8b11779baf8862034234a50.jpg",
+      "percent": "84.5"
+    },
+    {
+      "name": "FreeBattleStage9",
+      "defaultvalue": 0,
+      "displayName": "世界は広いんやで",
+      "hidden": 0,
+      "description": "フリーバトルで9種類のステージで対戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/bb7d924323924828e4f03270cf61539df5fe1b33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/ebe46bf25d1b81a85f23a6c78f631eb4f560095b.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "Card100",
+      "defaultvalue": 0,
+      "displayName": "取り戻すために、戦うよ！",
+      "hidden": 0,
+      "description": "カードを100枚獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/3323db3bbd4d8abded8bde57d81b3321fd5851b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/520210450208b3e67a85f57decce027f39bdcd15.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "Card300",
+      "defaultvalue": 0,
+      "displayName": "食べれば食べるほど",
+      "hidden": 0,
+      "description": "カードを300枚獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/8c696b96b52027f332de8dde2bdf71d68dc2add3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/e51cb9a0156cfc79510cf8092a969710d9aae2a2.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "PlayerCustomization100",
+      "defaultvalue": 0,
+      "displayName": "梅雨ちゃんと呼んで",
+      "hidden": 0,
+      "description": "プレイヤーカスタマイズで100個の解放条件を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/1c97831546fc887d5db5a82a91361e13749bfa85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/c5bcf1c1678786713320beb956d77848023cf2a5.jpg",
+      "percent": "51.7"
+    },
+    {
+      "name": "PlayerCustomization200",
+      "defaultvalue": 0,
+      "displayName": "コス着て外出りゃヒーローなんだ",
+      "hidden": 0,
+      "description": "プレイヤーカスタマイズで200個の解放条件を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/13c66e0e8f4ec5dd7c88e10af0c44db65a1604f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/9a003f51712d9af8e6df0573770bce28f748cb93.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "PlayerCustomization300",
+      "defaultvalue": 0,
+      "displayName": "おめーはずっと俺のヒーローだバカ！",
+      "hidden": 0,
+      "description": "プレイヤーカスタマイズで300個の解放条件を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/533c5b2e0c8d9d12b2bbac4622ccd4cd0d3c9c95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/e11e5be3a22d9931ed365720ed1d41e4e91ce995.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "PlayerCustomization400",
+      "defaultvalue": 0,
+      "displayName": "とりまやりますかー",
+      "hidden": 0,
+      "description": "プレイヤーカスタマイズで400個の解放条件を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/73b64dcd0347e047a1d477b8720c68e15e3d8c55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/491d2ec45ddd0e32765435a80bb7ac9a0fdd7148.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "CharacterCustomization150",
+      "defaultvalue": 0,
+      "displayName": "頑張ろ！",
+      "hidden": 0,
+      "description": "キャラクターカスタマイズのアイテムを150個所持した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/6f5e3ea3693eec358ada7d34b34357cd9d8c4caa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/3d852f9be1e76368ae6e64ab5f505c9133987115.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "CharacterCustomization250",
+      "defaultvalue": 0,
+      "displayName": "前よりもっと良くなるように",
+      "hidden": 0,
+      "description": "キャラクターカスタマイズのアイテムを250個所持した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/6a81e33b3f0c67e6124ae383f6360499e9dbc4a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/99f884fd06d9c344927cfb0f69682a394d341f4f.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "CharacterCustomization350",
+      "defaultvalue": 0,
+      "displayName": "発明がサポート科のヒーロー活動",
+      "hidden": 0,
+      "description": "キャラクターカスタマイズのアイテムを350個所持した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/c2086573f175d5de8c042ab043217caa402cfced.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/21655fad6eff38ccbb2e3a4a9c59b016c73cddf0.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "CharacterCustomization450",
+      "defaultvalue": 0,
+      "displayName": "煌めく憧憬",
+      "hidden": 0,
+      "description": "キャラクターカスタマイズのアイテムを450個所持した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/919d1ae52e213a3eae82234a0c35f6a58ce1b754.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/3c5095d0f4927c45e2cbdb302f15d21a807b591b.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "Emblem25",
+      "defaultvalue": 0,
+      "displayName": "だからメルシーと言ったんだ",
+      "hidden": 0,
+      "description": "エンブレムを25個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/99bc79a9f78c4f55fc0f1fdcc9ceafc67ae1dc79.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/fa8c88747db7b95b02e8ebb5232cbdb757c63218.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "Emblem50",
+      "defaultvalue": 0,
+      "displayName": "よりどりみどりかよ…!!",
+      "hidden": 0,
+      "description": "エンブレムを50個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/740b19975e01baf461959b320f6abf8423c33e8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/5492d0063abf5bd13ba0164bc104deae59354fc0.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "Emblem75",
+      "defaultvalue": 0,
+      "displayName": "我々風になっている！",
+      "hidden": 0,
+      "description": "エンブレムを75個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/a19cd4323ccbf8f350dad55a048980c4e769cd49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/d4bb1be284f16c08c70ce97810b8fd629590b017.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "Emblem100",
+      "defaultvalue": 0,
+      "displayName": "観光名物じゃねぇんだよ…",
+      "hidden": 0,
+      "description": "エンブレムを100個獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/f9d3852755075a31dbe107a64380d7a6d7a0f737.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/29bb8893a33253039cc17102a62e592ca6cb9c08.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "Story1Clear",
+      "defaultvalue": 0,
+      "displayName": "君はまだヒーローになれる",
+      "hidden": 0,
+      "description": "ストーリー「皆がヒーローになるまでの物語」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/6c23716b285a479a574c70521f5ccce0a4a76803.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/198489e8d0f65a3de504250678a344403914abcc.jpg",
+      "percent": "66.8"
+    },
+    {
+      "name": "Story2Clear",
+      "defaultvalue": 0,
+      "displayName": "勝たなきゃあなぁ",
+      "hidden": 0,
+      "description": "ストーリー「スーパーハイパークソハメステージ」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/bd8ae00df72e2e836cb12644c4b53326998f84ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/602d43320acddc14e96c987c4cbe8e427fde239d.jpg",
+      "percent": "59.8"
+    },
+    {
+      "name": "Story3Clear",
+      "defaultvalue": 0,
+      "displayName": "血なんて一生くれてやる",
+      "hidden": 0,
+      "description": "ストーリー「BATTLE FLAME」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/2a1c47961baca125edea8e1596a2651268109ac8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/fb66f998fe255cfa9291ee7325d196e6861406b7.jpg",
+      "percent": "51.3"
+    },
+    {
+      "name": "Story4Clear",
+      "defaultvalue": 0,
+      "displayName": "大変だけど頑張るよ",
+      "hidden": 0,
+      "description": "ストーリー「エン」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/bf29a87d2a6cfd2a71afc7182d47622585988359.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/fa3590fb0f0b3df1410364fd9e538051ba82debb.jpg",
+      "percent": "52.3"
+    },
+    {
+      "name": "Story5Clear",
+      "defaultvalue": 0,
+      "displayName": "いいや怒りが収まらん",
+      "hidden": 0,
+      "description": "ストーリー「ここだ!!」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/44ff6ba02dc63d4affc7ef7538dbe4603a54f74e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/fe626cd2d0eab0608d2fd708e41196af2f37d619.jpg",
+      "percent": "48.4"
+    },
+    {
+      "name": "Story6Clear",
+      "defaultvalue": 0,
+      "displayName": "まだ強力な助っ人が控えてる",
+      "hidden": 0,
+      "description": "ストーリー「炎」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/0c6bfc36922455f8f047aae7e01a05d4cd4f19d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/64ef68d4d4ce2c9077aa6b1473ffc0637fd512af.jpg",
+      "percent": "40.7"
+    },
+    {
+      "name": "Story7Clear",
+      "defaultvalue": 0,
+      "displayName": "僕がもう壊したんだよ",
+      "hidden": 0,
+      "description": "ストーリー「しつこい」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/419872a579f6aabd426eb685000fc970f2eb3cb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/a954eaa1933d3f8fe4a55675db1ad0c56040fb92.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "Story8Clear",
+      "defaultvalue": 0,
+      "displayName": "私が来た",
+      "hidden": 0,
+      "description": "ストーリー「I AM HERE」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/c1a95ab8b5066c6245c93b7631e9d5d0ddc3fcca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/2643e323b2fd332b7be6f865d7cf3f8b4ef71f60.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "Story9Clear",
+      "defaultvalue": 0,
+      "displayName": "夢のバトン",
+      "hidden": 0,
+      "description": "ストーリー「The End of An Era, Andー」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/5bc25a7a77e82ed257f198f110b5bcca749f20ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/0fe15c392583711f1685724a687d16bae648ed81.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "Story10Clear",
+      "defaultvalue": 0,
+      "displayName": "彼に報いる為ならば",
+      "hidden": 0,
+      "description": "ストーリー「緑谷出久：ライジング」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/a850e33c05e1effdb48cb8b2394336c87e404520.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/ceeea73ec1194a962a6de2c26f9691fd459ae0b9.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "StoryAllClear",
+      "defaultvalue": 0,
+      "displayName": "All's Justice",
+      "hidden": 0,
+      "description": "ストーリーチャプターをすべてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/20e298e8ae52be152e9fccec5cbcbdc3cf87349a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/0f0a3bad7290ba1fd6aa852b9c91870751c2bad6.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "TeamUpMissionAvailableCharacters10",
+      "defaultvalue": 0,
+      "displayName": "A組パラダイス",
+      "hidden": 0,
+      "description": "チームアップミッションで使用可能キャラクターを合計10人にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/e904e3817792f2dc01fb63e3d79f006fcb32f9d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/df148118e397f67e5a7ed49d6cc5838162caedc8.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "TeamUpMissionAvailableCharacters20",
+      "defaultvalue": 0,
+      "displayName": "実況に行くぜ！",
+      "hidden": 0,
+      "description": "チームアップミッションで使用可能キャラクターを合計20人にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/503276443216d19d90bcc8b593f8283ac3c2982e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/e0067c95741b79754670e382f47548fcaa69eda2.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ArchivesBattle1Clear",
+      "defaultvalue": 0,
+      "displayName": "俺が見ておく、やるぞ",
+      "hidden": 0,
+      "description": "アーカイブスバトル「雄英襲撃事件」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/469ab32a4f3b4d59c49159805f948979b3b5b2ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/b59f6bc3488d7eff5c0e0b7abac8750333c9c352.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "ArchivesBattle2Clear",
+      "defaultvalue": 0,
+      "displayName": "俺が本当のヒーローになれるまで",
+      "hidden": 0,
+      "description": "アーカイブスバトル「ヒーロー殺しの噂」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/c1d1340808726758faa5cd721e0ad084483eb112.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/5c22e7517557ad77d935a9364fc4f7e77486a544.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "ArchivesBattle3Clear",
+      "defaultvalue": 0,
+      "displayName": "全ては、死柄木弔のために…",
+      "hidden": 0,
+      "description": "アーカイブスバトル「神野の悪夢」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/b9bc11e0e75cb0060453690726068463cc9af8c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/ac7898c0c3644b3ec172294b824b4407ab2e4b66.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "ArchivesBattle4Clear",
+      "defaultvalue": 0,
+      "displayName": "自分が傷つく方が楽だもんな",
+      "hidden": 0,
+      "description": "アーカイブスバトル「想いの力は100%」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/836d3ba8b9c90b690f7a7ab87c42cb87a9a83364.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/b509db2ea243e98e5738ded99c5eadca6929a958.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ArchivesBattle5Clear",
+      "defaultvalue": 0,
+      "displayName": "オ前は強いノか？",
+      "hidden": 0,
+      "description": "アーカイブスバトル「始まりのスタンディング」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/57acceb6f98ebd9795420361addded1583ae94b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/89e220fcc93c961ee1db22f6a883e024239d8985.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ArchivesBattle6Clear",
+      "defaultvalue": 0,
+      "displayName": "皆が一緒にいてくれるから",
+      "hidden": 0,
+      "description": "アーカイブスバトル「黒いヒーロー」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/fbf14c47c4acd628988a38032f0881fabdfe75bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/93c7bcd50efd82f0e0bff8f09086b569d7e1c399.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ArchivesBattleClear3min",
+      "defaultvalue": 0,
+      "displayName": "君は私をどうしたい？",
+      "hidden": 0,
+      "description": "アーカイブスバトルでいずれかのチャプターを3分以内でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/c0eec8d428de3755db2d898929572add09d91c7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/68ce4077063557c93e1fa21e9c125a68b4f61d30.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "ArchivesBattleClear1min",
+      "defaultvalue": 0,
+      "displayName": "脱兎の如く",
+      "hidden": 0,
+      "description": "アーカイブスバトルでいずれかのチャプターを1分以内でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/41ff0c1d819b7c2641dcea50d2a46ecd544f9b70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/8509a03a470926556889bdb16fa080ddfe8eac03.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "HeroesDiary10",
+      "defaultvalue": 0,
+      "displayName": "ヒーローが暇を持て余す世の中にしたい",
+      "hidden": 0,
+      "description": "ヒーローズダイアリーを10個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/6295fe10c3a0f31268165449fee41fafac2cc00e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/0931e4570c70980aaf50febc98fb462d5a5df2b3.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "HeroesDiary30",
+      "defaultvalue": 0,
+      "displayName": "任せた！　不安だ！",
+      "hidden": 0,
+      "description": "ヒーローズダイアリーを30個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/36123013b9cd9bd5b764c5cd45c1d1cbc14fc24f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/07ee21338e3e6672555199b57184de38ef02a5da.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "TeamUpMissionClearSubMission10",
+      "defaultvalue": 0,
+      "displayName": "皆のサポートに行かなきゃ",
+      "hidden": 0,
+      "description": "チームアップミッションのサブミッションを10個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/83acf87e2c061543c2deb6160152fb9b3746260e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/61bc15e07850442df9ebf9eebe36f950c0055b05.jpg",
+      "percent": "13.4"
+    },
+    {
+      "name": "TeamUpMissionClearSubMission50",
+      "defaultvalue": 0,
+      "displayName": "あいつは真正面から立ち向かった",
+      "hidden": 0,
+      "description": "チームアップミッションのサブミッションを50個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/609463d73395e7345c7e4ab5cf27499d902ef4e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/d29811b6b3a4f8dc96ae82f820451c47d3fad040.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "TeamUpMissionUniqueMissionClear10",
+      "defaultvalue": 0,
+      "displayName": "人を笑顔にできるかもしれない",
+      "hidden": 0,
+      "description": "チームアップミッションのユニークミッションを10個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/45b1f340b8f70f069e88166d1891059c2330f30c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/33ef93a232c4a4989cb8f806ee0e75b4c0e9f811.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "TeamUpMissionUniqueMissionClear20",
+      "defaultvalue": 0,
+      "displayName": "来る明日を守ろうとする者たち",
+      "hidden": 0,
+      "description": "チームアップミッションのユニークミッションを20個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/62b09c470285ba9c8e6c68734866380fe3834a13.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/ecfee719eefeb035abf577f1e6cde53f6c9030be.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "TeamUpMissionAssistCharacter10",
+      "defaultvalue": 0,
+      "displayName": "全員で行けて良かったね",
+      "hidden": 0,
+      "description": "チームアップミッションのアシストキャラクターを累計10人集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/987d848b89c03b21fd291a0a97a406ca15cc8335.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/596254c28e97c191300526f199e3964bded66201.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "TeamUpMissionChapter5000",
+      "defaultvalue": 0,
+      "displayName": "弱音吐くワケないでしょう",
+      "hidden": 0,
+      "description": "チームアップミッションでいずれかのチャプターを5000pt以上でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/ada3793e12155f9b71e0a9f50a47aabffc899a52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/f9c497d2a72ded31eaa9272ad94f38ef1f645788.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "TeamUpMissionChapter10000",
+      "defaultvalue": 0,
+      "displayName": "こっちにも勝機はあるってね！",
+      "hidden": 0,
+      "description": "チームアップミッションでいずれかのチャプターを10000pt以上でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/1427d40827a52ce484bbebf797b91a2219726759.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/5c9b2115a1f28e86acbd81d62cd57df3587a9a29.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "TeamUpMission1Clear",
+      "defaultvalue": 0,
+      "displayName": "ショーには協力者が不可欠なんでな",
+      "hidden": 0,
+      "description": "チームアップミッション「仮想空間」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/039a46ac91147af0d6c0559c370bdba77cc4d15d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/983c892c53cc1d629fe90f4a8b2ed7b6058f22a0.jpg",
+      "percent": "59.1"
+    },
+    {
+      "name": "TeamUpMission2Clear",
+      "defaultvalue": 0,
+      "displayName": "二段構えのオペレーション",
+      "hidden": 0,
+      "description": "チームアップミッション「編み出せ 秘策」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/780b6e1be99a909c737c2c9514b0f511a66a59ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/90e1039f58adf80415f81dae768fa0bba8ab197b.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "TeamUpMission3Clear",
+      "defaultvalue": 0,
+      "displayName": "偶々同じクラスになっただけ",
+      "hidden": 0,
+      "description": "チームアップミッション「示せ 矜持」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/fe960f562b643f47259e4d96ba855a8ae8b1ff67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/5c45797a7230030ee18f3da5520b516b0d2889f9.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "TeamUpMission4Clear",
+      "defaultvalue": 0,
+      "displayName": "全員が目的成就に命を懸ける",
+      "hidden": 0,
+      "description": "チームアップミッション「切り開け 活路」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/df1554bee0370ac426965ecb9b24111ec61126db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/0a75163e9faf1aa598289dc0f389109125112f0f.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "TeamUpMission5Clear",
+      "defaultvalue": 0,
+      "displayName": "よう！　遊ぼうぜ！",
+      "hidden": 0,
+      "description": "チームアップミッション「まとめろ 最終演習」をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/01670055b5c908677cef1fe7a75a438381cd222a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2362050/663fef7a58aae4f6831fb96d94a80671629a10cb.jpg",
+      "percent": "3.3"
+    }
+  ]
+}

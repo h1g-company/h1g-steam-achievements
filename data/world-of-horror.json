@@ -1,0 +1,227 @@
+{
+  "appid": 913740,
+  "wiki": "world-of-horror",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_FATALFRAME",
+      "defaultvalue": 0,
+      "displayName": "FATAL FRAME",
+      "hidden": 0,
+      "description": "Take a picture of a GHOST enemy",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/f2c6c710eb057f3995a72f4d7000d85348375122.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/5a44ac0261fccd8824178a398cc0c16292507773.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "ACHIEVEMENT_HAIRCUT",
+      "defaultvalue": 0,
+      "displayName": "1-800-EXTE",
+      "hidden": 0,
+      "description": "Get a new haircut",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/efce18895b2c9f9c56ad5ca592d24ed6253b268a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/e86c63c4f1ca74709d663c428f9f0051b1414187.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "ACHIEVEMENT_LABCOAT",
+      "defaultvalue": 0,
+      "displayName": "IT'S MINE NOW",
+      "hidden": 0,
+      "description": "Find the LAB COAT",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/ae2902ee5e864495435600846791eedf58087da7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/0b388f7383d88b1705371987b23ebb0a946b8d32.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "ACHIEVEMENT_RUMU",
+      "defaultvalue": 0,
+      "displayName": "OH HI MIKU",
+      "hidden": 0,
+      "description": "Defeat the RUMU GHOST",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/b66061d6df24f795942676d9d3c494970df510b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/1376b48017b1a476cd9e46c028c7fded244bbb0d.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_GLASSBONES",
+      "defaultvalue": 0,
+      "displayName": "GLASS BONES",
+      "hidden": 0,
+      "description": "Have your STRENGTH drop to 0",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/43db2080cd77c76f2adacb0b18bca312e04c4aa2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/fb1172b56c72dfd2e51c7a8256f72387aec77cf0.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "ACHIEVEMENT_BEAVER",
+      "defaultvalue": 0,
+      "displayName": "POLISH BEAVER",
+      "hidden": 0,
+      "description": "Bite the BARK WOMAN",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/ed6f1c8a6669b4fefb3d8056f346a57dfb095545.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/a81adcfe67d33aa32b65a3ed5619e22fd9e48970.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACHIEVEMENT_HITOMI",
+      "defaultvalue": 0,
+      "displayName": "DOOMED REUNION",
+      "hidden": 0,
+      "description": "Find HITOMI (again)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/cc4c71e6b6a3b2a4c4e28f101d7c474ec788f83a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/b4b89243dace58d4c67717ceecf05afd3c14ecf2.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "ACHIEVEMENT_YOICHI",
+      "defaultvalue": 0,
+      "displayName": "TAX FRAUD",
+      "hidden": 0,
+      "description": "Have 30+ FUNDS",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/a9cdbb0e07b6377aad99783ac3ebefc122787634.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/9f9a96d804cf3843757dd7d65620bd61bb73d8d7.jpg",
+      "percent": "0.2"
+    },
+    {
+      "name": "ACHIEVEMENT_EELS",
+      "defaultvalue": 0,
+      "displayName": "EELS? WHAT EELS?",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/c3a5424ca72b4f6d67242f34ef87e5b6172cd576.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/8f5ac0de0d4aa9c2d28250aa5cb63dc7ec75ce34.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACHIEVEMENT_DOG",
+      "defaultvalue": 0,
+      "displayName": "I JUST NEED A SLED NOW",
+      "hidden": 0,
+      "description": "Have two dog followers",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/9e3e8138a9301eea3a4b64703a4d54a47bf1bf86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/62d87b8b1b89e89df6f3e98c48503c7bc740dceb.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACHIEVEMENT_DARKWATER",
+      "defaultvalue": 0,
+      "displayName": "THE DARKEST OF WATERS",
+      "hidden": 0,
+      "description": "Complete the [DARK WATER] challenge on HARBINGER OF DOOM difficulty",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/5551955c0300d6beb7ef02e65863b1c4d8fdfb59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/cbf9e8760a80e83fba2c59253f47bca730390f1f.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "I - TRANSFER STUDENT",
+      "hidden": 0,
+      "description": "Unlock 10% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/a0bbd43ec4536445eb31ed32818c12f3df83754d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/bd677dbc24412fe9df36278211bd7cdf9c48d1af.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "II - SWIMMING TEAM CAPTAIN",
+      "hidden": 0,
+      "description": "Unlock 20% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/a40838a27c9fc7dffc69d9e64d5979f94573d602.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/9eb5f1fc1e4333c47c6a0273a7f7fa1cdfd56481.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "III - YAKUZA DRIVER",
+      "hidden": 0,
+      "description": "Unlock 30% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/4f1b5566e5b8dfcb8053754e08366cf9057bfac9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/65501ecc39407c9a3f6ba7b366a0fb43038f4661.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "IV - TEEN IDOL",
+      "hidden": 0,
+      "description": "Unlock 40% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/22f0f6754e4e18e960ab473bd20d285649e8d416.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/0e32f8c615d4fa3cc03e1d694349754c928ab637.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_50",
+      "defaultvalue": 0,
+      "displayName": "V - PHOTOGRAPHER",
+      "hidden": 0,
+      "description": "Unlock 50% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/d2f0233f0e2f4387f8e00d8b4c32cd3393a416ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/c057d7169f2b1164cfb1af781ea57c25d796dddf.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "ACHIEVEMENT_60",
+      "defaultvalue": 0,
+      "displayName": "VI - MED STUDENT",
+      "hidden": 0,
+      "description": "Unlock 60% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/844ab20001ae1c2392a0df032a5a57690050f60d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/84893fe4c618265d7ba0a6be07366f67c2b73a55.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_70",
+      "defaultvalue": 0,
+      "displayName": "VII - RIOTER",
+      "hidden": 0,
+      "description": "Unlock 70% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/d3d59c268168c16b7fdee80af797d32de56c8890.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/22f4fb65d2cb0058c2343993868899f8770e1f5c.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "ACHIEVEMENT_80",
+      "defaultvalue": 0,
+      "displayName": "VIII - HUNTER'S DAUGHTER",
+      "hidden": 0,
+      "description": "Unlock 80% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/92ea7aae1845b6cdb6662f103abf2d26898c9d0d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/3d8d7f446d122edacf7300829d8d1a4572f99f63.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ACHIEVEMENT_90",
+      "defaultvalue": 0,
+      "displayName": "IX - PRIEST",
+      "hidden": 0,
+      "description": "Unlock 90% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/647f6d9db3f27f51e82f14648e04bd2939043df9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/32c93a6b5567a73228b51ccbf37710acf1ceef7f.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "ACHIEVEMENT_100",
+      "defaultvalue": 0,
+      "displayName": "X - WITCH",
+      "hidden": 0,
+      "description": "Unlock 100% of all in-game content",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/640e8bce518e6bb9e39797335dc6b1edf5073a12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/269cfddce5ca6f16d8f950c5dcae9305057d787d.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACHIEVEMENT_STE",
+      "defaultvalue": 0,
+      "displayName": "[I SEE YOU]",
+      "hidden": 0,
+      "description": "Meet SOMETHING TRULY EVIL",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/a120d09f1d8676c4127dc06f707a991c5b9512cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/913740/4effefd169bcb5a7a8efebe1da963013e0fdfc03.jpg",
+      "percent": "0.3"
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "appid": 1641660,
+  "wiki": "rpgolf-legends",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "i_like_tutorials_too",
+      "defaultvalue": 0,
+      "displayName": "チュートリアル大好き",
+      "hidden": 0,
+      "description": "戦闘のチュートリアルが始まる前にゴルフのチュートリアルでカップにボールを入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/903830d477bca4f13e5816da39fe55ed37b6af9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/ac011c803c9204d203be485cd414fbfd2e4f30ee.jpg",
+      "percent": "72.8"
+    },
+    {
+      "name": "that_is_a_lot_of_crabs",
+      "defaultvalue": 0,
+      "displayName": "カニ三昧",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/bf39280bb94dbf3405618ee3b17cb7accf0d02f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/0a70030add878d8bdb579e81863c8b716da88114.jpg",
+      "percent": "71.0"
+    },
+    {
+      "name": "that_is_really_a_lot_of_crabs",
+      "defaultvalue": 0,
+      "displayName": "カニまみれ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/20b696e91c3241437bed83b9d4023e9e4b49c897.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/4d5de7d6a6fcc4f99ba0c965ad6aa33c094af305.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "please_stop",
+      "defaultvalue": 0,
+      "displayName": "もうやめて！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/1658b77ada0816562cbe8fd2b01105caa4f5784c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/cd9c523a1c5a5787e8d328bc5d859fef66e5f81b.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "a_first_par",
+      "defaultvalue": 0,
+      "displayName": "初めてのPAR",
+      "hidden": 0,
+      "description": "PARを達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/cb5f058ef0eb2e8ea3e79831dd0f549285304d94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/fcaa969fd7c94913d38188c5476fffacf2a92d6b.jpg",
+      "percent": "62.0"
+    },
+    {
+      "name": "you_are_doing_good",
+      "defaultvalue": 0,
+      "displayName": "ナイスゲーム",
+      "hidden": 0,
+      "description": "BIRDIEを達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/faea5f63d938ee4f3422fe7893ed98cd78e3f6dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/0fcd192b695bb88212baac5693b1f5e652d3c2f6.jpg",
+      "percent": "65.8"
+    },
+    {
+      "name": "thats_impressive",
+      "defaultvalue": 0,
+      "displayName": "ミラクルゲーム",
+      "hidden": 0,
+      "description": "EAGLEを達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/b5da0cdcdb46beca053bd0476d15cf9909cde3b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/f4935531081696d28a420559a098d8498df163e2.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "sniper",
+      "defaultvalue": 0,
+      "displayName": "スナイパー",
+      "hidden": 0,
+      "description": "HOLE IN ONEを達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/0f66e0f826f613bcce13a69fc2b3ea7d146c76b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/c33d823ad14b98500382b8ee9137efb7c005bf93.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "forest_hero",
+      "defaultvalue": 0,
+      "displayName": "森の英雄",
+      "hidden": 0,
+      "description": "森エリアの全ホールを解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/8e729b72742a94c7ae445d17b4ddf5f6a49c63f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/66dc216da452f2e9ba0e489b191f00be81b907a2.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "swamp_hero",
+      "defaultvalue": 0,
+      "displayName": "沼地の英雄",
+      "hidden": 0,
+      "description": "沼地エリアの全ホールを解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/a8fce81ed61cc3bda03943f98be4a12e3b3883e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/3a00120ee3d312c2cbfdbee46783eed5bc58db30.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "desert_hero",
+      "defaultvalue": 0,
+      "displayName": "砂漠の英雄",
+      "hidden": 0,
+      "description": "砂漠エリアの全ホールを解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/4271216a29c263b5c5942b0cd0eb658ff8ad00c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/518c5b41cb59d97b57744696a06c1204db2bab5d.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "tundra_hero",
+      "defaultvalue": 0,
+      "displayName": "ツンドラの英雄",
+      "hidden": 0,
+      "description": "ツンドラエリアの全ホールを解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/846c7a1ee6cc569c88240fa8e06e80b86e41ef93.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/d17d794849c62927899cd18aa0199df5dd05a4e2.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "sky_island_hero",
+      "defaultvalue": 0,
+      "displayName": "スカイ島の英雄",
+      "hidden": 0,
+      "description": "スカイ島エリアの全ホールを解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/06c65b65012601e88357686f0d9511ca0b5c0a52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/c7627d725d4c651d86e0ceea9280d095f755a9b6.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "retrowave_hero",
+      "defaultvalue": 0,
+      "displayName": "レトロウェーブの英雄",
+      "hidden": 0,
+      "description": "レトロウェーブエリアの全ホールを解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/bdb14257ea7f097ee27dcdcabc1a39d410650cb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/2e796003c614075a61cbf67a3db6a81967b0ead4.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "golf_newbie",
+      "defaultvalue": 0,
+      "displayName": "ゴルフ初心者",
+      "hidden": 0,
+      "description": "ゴルフトーナメントで１回勝った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/5f7fd27168535c78449971888a4a672e26cde814.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/0e3054ec7ffb1f58f8c68c2b978645f79169f993.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "golf_legend",
+      "defaultvalue": 0,
+      "displayName": "伝説のゴルファー",
+      "hidden": 0,
+      "description": "各エリアのゴルフトーナメントで１回勝った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/945fe9984ec88b85c392157abb8d4cf44bfd4106.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/2ec0c87deef1df79c4bcb3269b9b5e15b2317411.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "challenger",
+      "defaultvalue": 0,
+      "displayName": "挑戦者",
+      "hidden": 0,
+      "description": "マッチプレイトーナメントで１回勝った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/ba5e01c9b6ab61b651c62aea389b11ee7744f295.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/a93efa27d80cb5126c8237d568b5f62010bc170b.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "nemesis",
+      "defaultvalue": 0,
+      "displayName": "絶対的存在",
+      "hidden": 0,
+      "description": "マッチプレイトーナメントで６回勝った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/d1fd272731b4e5e7474eb96d58fd17af93d881e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/65768604031e981a0e207018e450b4c36e369868.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "start_somewhere",
+      "defaultvalue": 0,
+      "displayName": "さぁ、始めよう",
+      "hidden": 0,
+      "description": "初めてクエストをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/e53e51b45819761a5b2904586414dbbc6b22cff3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/4fc62101473f2316ac0ef06b731350280c69e1bf.jpg",
+      "percent": "90.9"
+    },
+    {
+      "name": "the_answer",
+      "defaultvalue": 0,
+      "displayName": "全ての答え",
+      "hidden": 0,
+      "description": "全てのクエストをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/0c26db628c3081fc408ab66832da1e087862df43.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/6c29c23b7142c8b6d784bb61c557745de8cf6cf0.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "hunter",
+      "defaultvalue": 0,
+      "displayName": "ハンター",
+      "hidden": 0,
+      "description": "モンスターを100匹倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/8baf914ef16b557807bcbeff082f66fa073100c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/339566a884c04d62e5aa0dbf0d0e7d4e6bec1aae.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "treasure_seeker",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "50個の宝箱から宝を入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/4dbbc0a562044fbc237d1044bb6499702e32b83f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/c802e909cf3e8391dc513ce0000065c867f0fef0.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "master_crafter",
+      "defaultvalue": 0,
+      "displayName": "クラフトマスター",
+      "hidden": 0,
+      "description": "クラフトを42回した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/9204853b72926f26a4315d4fe87bd7eafee1a92a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/06fb03a9cef1de4b2749aa690745dcb9a1f29517.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "golf_saviour",
+      "defaultvalue": 0,
+      "displayName": "ゴルフの救世主",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/da61a4475eb6b1bf06231126b0c35f94e490abff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/43f0e7a4c822f0732bff3db09339c42bdac7a1c1.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ball_collector",
+      "defaultvalue": 0,
+      "displayName": "ボール収集家",
+      "hidden": 0,
+      "description": "全ての色のボールを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/a8ab26cd7852634f52ab6ceba8a8c88a99671d90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/1d82699eaf4946d2c20e469495c86e4c7608d109.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "too_many_clubs",
+      "defaultvalue": 0,
+      "displayName": "多すぎるゴルフクラブ",
+      "hidden": 0,
+      "description": "全てのゴルフクラブセットを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/fc80f9e40040c207713a518fcd76578e99cf3fd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/734bb0ce41ce8037697eb4f242ec4d07cc55b62b.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "delegate",
+      "defaultvalue": 0,
+      "displayName": "使者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/429af4d024fa87c525fb5ad62f67c6d1fbf4bc97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/47adcbc4a1b100cd46edcce0b114305ca38c7ab4.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "science_is_fun",
+      "defaultvalue": 0,
+      "displayName": "楽しい科学",
+      "hidden": 0,
+      "description": "ミュージアムの生物を全て解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/fd61ee44679dea67a0cd7efba5dfda52ce14b60f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/6705047ee562188c25a3806f60a3cc2616d66337.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "cup_in",
+      "defaultvalue": 0,
+      "displayName": "カップイン",
+      "hidden": 0,
+      "description": "グリーンの外からボールを転がすことなくカップに入れた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/5053bb7448044b69033b300ce9c79fc9821485bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/305740e6a36262ddf0c6c3ec1d299e6aaf16ddd0.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "fish_master",
+      "defaultvalue": 0,
+      "displayName": "釣り名人",
+      "hidden": 0,
+      "description": "全ての魚を釣った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/16e552bdc6307d3e382c0aace29252c99e914dda.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/d393b0519147a2318e011e3a80f85335722fa861.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "pro_fisherman",
+      "defaultvalue": 0,
+      "displayName": "釣りプロ",
+      "hidden": 0,
+      "description": "釣りトーナメントで勝った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/1fef3affec18417ca950737187a1a103354b2941.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/dc9b3bedd522a1814f142b0c2b2562c5c7ea2a56.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "nice_roll",
+      "defaultvalue": 0,
+      "displayName": "ナイスロール！",
+      "hidden": 0,
+      "description": "ソウルセットを入手した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/6801bcce0b7144dd70039423ea583c369daa3b2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/d07c439146b99f1408a5f0c81dd368bbde7c79d3.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "oldskool",
+      "defaultvalue": 0,
+      "displayName": "オールドスクール",
+      "hidden": 0,
+      "description": "8ビット風ゴルフゲームをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/fcd5d527b11c9636071e4c2cb4695c8969461f71.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/5163498085aa7a6fed3a1a2c5600203d1e413988.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "cheater",
+      "defaultvalue": 0,
+      "displayName": "チート！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/967282e91961375431d62850e4aa1ec84e2b3410.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/2618cba2a7a4573c759c7238d0ce89bea3f73fa5.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "you_monster",
+      "defaultvalue": 0,
+      "displayName": "怪物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/b21eb8a4bbb2ede3402d834112a98cf6b9d0a5fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/ee9ca274d628b6c890cdb4635d8ac15cab95cf94.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "realtor",
+      "defaultvalue": 0,
+      "displayName": "不動産業者",
+      "hidden": 0,
+      "description": "家を買った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/c3d4e955283720b2a876bfd8e1b798914a206c21.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/17d2ceccd0960f7d11483a38c4fec3216e55bef1.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "cart_are_fun",
+      "defaultvalue": 0,
+      "displayName": "楽しいゴルフカート",
+      "hidden": 0,
+      "description": "全てのエリアでゴルフカートをレンタルした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/cb6f6a38c0e0a8db40ba4a994fea5a7fcf6338df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/b8d56a1d86c6e775c386a543b3e47b1b975f31b7.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "is_that_a_shadow",
+      "defaultvalue": 0,
+      "displayName": "巨大な影",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/1ff2fbe2d6c12da93c37859c566a3e196d91617b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/4e0ed03fa4bba6ccb7dd1ffdff333e99521adf83.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "the_choice",
+      "defaultvalue": 0,
+      "displayName": "大いなる選択",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/88c3e74a555ded0ed4ea42913185a87f66aa09fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/a1c4bd367edfc72ce425a2dedea4a0ec4e3e60fe.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "you_nosy_thing",
+      "defaultvalue": 0,
+      "displayName": "好奇心旺盛",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/83e447fc851cf55919ffa17c11d89e592a392860.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1641660/320055e8c5c59c660baca002cae9df841cf5da75.jpg",
+      "percent": "4.5"
+    }
+  ]
+}

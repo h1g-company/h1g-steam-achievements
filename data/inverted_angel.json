@@ -1,0 +1,198 @@
+{
+  "appid": 2894960,
+  "wiki": "inverted_angel",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "BAD01",
+      "defaultvalue": 0,
+      "displayName": "RECONNECTION ",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/2ce53997e64e0803d17c900fb6af21be3fe72a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/85aba24126cdce9a4756df5172058745fd54d6cc.jpg",
+      "percent": "65.5"
+    },
+    {
+      "name": "ENDminus1",
+      "defaultvalue": 0,
+      "displayName": "Invalid Angel",
+      "hidden": 0,
+      "description": "私はあなたの恋人",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/3f5701af749c33fa88b6a3a9afe32435a64cc45a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/0dcfebea0f55d1aa1ee3e1c37cff7dd37758bcfd.jpg",
+      "percent": "63.9"
+    },
+    {
+      "name": "END01",
+      "defaultvalue": 0,
+      "displayName": "Chocolate Hideout",
+      "hidden": 0,
+      "description": "やたら綺麗に汚れた記憶",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/62633f0c4d8772c9ce1a7c0805170e441caf7934.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/0dcfebea0f55d1aa1ee3e1c37cff7dd37758bcfd.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "END02",
+      "defaultvalue": 0,
+      "displayName": "Scarlet Icecream",
+      "hidden": 0,
+      "description": "あまくてすっぱい味がしたの",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/2acca17868ccb890048730c6f1455ad5fd3ddd7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/0dcfebea0f55d1aa1ee3e1c37cff7dd37758bcfd.jpg",
+      "percent": "50.0"
+    },
+    {
+      "name": "END03",
+      "defaultvalue": 0,
+      "displayName": "Fool on the Sugar Board",
+      "hidden": 0,
+      "description": "死んで治すほどでない馬鹿でありたい",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/989c76e37037ca48381c5ecdf1eeb97c0b0970ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/0dcfebea0f55d1aa1ee3e1c37cff7dd37758bcfd.jpg",
+      "percent": "50.1"
+    },
+    {
+      "name": "END04",
+      "defaultvalue": 0,
+      "displayName": "Higher Girl Pudding",
+      "hidden": 0,
+      "description": "女子力は自分のために",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/c17c3da4de3e30d4fc7e79ec270d3aceaa1814cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/0dcfebea0f55d1aa1ee3e1c37cff7dd37758bcfd.jpg",
+      "percent": "50.6"
+    },
+    {
+      "name": "END05",
+      "defaultvalue": 0,
+      "displayName": "Cheesecake Hallucination",
+      "hidden": 0,
+      "description": "明後日の方向の綺麗な明日を",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/c9a6f1d6e7c8503c3eb25b7ad3acad734e002b84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/0dcfebea0f55d1aa1ee3e1c37cff7dd37758bcfd.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "END06",
+      "defaultvalue": 0,
+      "displayName": "Rusty Caramel Cage",
+      "hidden": 0,
+      "description": "みんな生活が人質みたい",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/6838d62030bc0ccd54914260e8ef95296890af33.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/0dcfebea0f55d1aa1ee3e1c37cff7dd37758bcfd.jpg",
+      "percent": "47.6"
+    },
+    {
+      "name": "END0",
+      "defaultvalue": 0,
+      "displayName": "Inverted Angel",
+      "hidden": 0,
+      "description": "天使は足音が鳴らない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/361c46ab0dc68c9075e867d246817a9495167ae9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/67171fb7d4a681bab577b464dc59d77a6355437c.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "BAD07",
+      "defaultvalue": 0,
+      "displayName": "DISCONNECTION",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/7d42b9565f3968b48fd972be84ce3fb2a70e660c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/8ee6e52fdac9d06fcb69094ae7da478fd072e158.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "BAD02",
+      "defaultvalue": 0,
+      "displayName": "NAIL&BAIL",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/2ce53997e64e0803d17c900fb6af21be3fe72a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/85aba24126cdce9a4756df5172058745fd54d6cc.jpg",
+      "percent": "66.7"
+    },
+    {
+      "name": "BAD03",
+      "defaultvalue": 0,
+      "displayName": "OVERCONNECTION",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/2ce53997e64e0803d17c900fb6af21be3fe72a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/85aba24126cdce9a4756df5172058745fd54d6cc.jpg",
+      "percent": "56.9"
+    },
+    {
+      "name": "BAD04",
+      "defaultvalue": 0,
+      "displayName": "PLUGOUT",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/7d42b9565f3968b48fd972be84ce3fb2a70e660c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/8ee6e52fdac9d06fcb69094ae7da478fd072e158.jpg",
+      "percent": "52.8"
+    },
+    {
+      "name": "BAD05",
+      "defaultvalue": 0,
+      "displayName": "TIMEOUT",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/2ce53997e64e0803d17c900fb6af21be3fe72a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/85aba24126cdce9a4756df5172058745fd54d6cc.jpg",
+      "percent": "59.6"
+    },
+    {
+      "name": "BAD06",
+      "defaultvalue": 0,
+      "displayName": "CHECKMATE",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/7d42b9565f3968b48fd972be84ce3fb2a70e660c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/8ee6e52fdac9d06fcb69094ae7da478fd072e158.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "BAD00",
+      "defaultvalue": 0,
+      "displayName": "DISCOURTEOUS",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/2ce53997e64e0803d17c900fb6af21be3fe72a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/85aba24126cdce9a4756df5172058745fd54d6cc.jpg",
+      "percent": "45.7"
+    },
+    {
+      "name": "BAD09",
+      "defaultvalue": 0,
+      "displayName": "PARALLELCONNECTION",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/7d42b9565f3968b48fd972be84ce3fb2a70e660c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/8ee6e52fdac9d06fcb69094ae7da478fd072e158.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "BAD08",
+      "defaultvalue": 0,
+      "displayName": "NOISEREDUCTION ",
+      "hidden": 0,
+      "description": "",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/2ce53997e64e0803d17c900fb6af21be3fe72a80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/85aba24126cdce9a4756df5172058745fd54d6cc.jpg",
+      "percent": "50.9"
+    },
+    {
+      "name": "END_1st",
+      "defaultvalue": 0,
+      "displayName": "First Role",
+      "hidden": 0,
+      "description": "１つ目の真相に到達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/87e8d3b89ff26794506a78c0f57da39d87a28db4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2894960/8627142886dcdf6dec358eb8dd0a97af61374dbb.jpg",
+      "percent": "68.8"
+    }
+  ]
+}

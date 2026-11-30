@@ -1,0 +1,188 @@
+{
+  "appid": 2191490,
+  "wiki": "pokegaku3",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "KAIROKUN",
+      "defaultvalue": 0,
+      "displayName": "ｸﾞﾚｰﾄﾃｨｰﾁｬｰカイロくん",
+      "hidden": 0,
+      "description": "カイロくん先生を発見した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ENDING",
+      "defaultvalue": 0,
+      "displayName": "感謝しかありません…",
+      "hidden": 0,
+      "description": "立派な学校を長年経営した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "PRESTIGIOUS",
+      "defaultvalue": 0,
+      "displayName": "こんな学校、私も行きたい！",
+      "hidden": 0,
+      "description": "名門学園になった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "29.8"
+    },
+    {
+      "name": "EMPLOY",
+      "defaultvalue": 0,
+      "displayName": "歩む道は人それぞれ",
+      "hidden": 0,
+      "description": "生徒が30種類の職業に就職した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "FESTIVAL",
+      "defaultvalue": 0,
+      "displayName": "甘酸っぱい青春の思い出",
+      "hidden": 0,
+      "description": "学園祭を初めて開催した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "TRANSFER",
+      "defaultvalue": 0,
+      "displayName": "ドキがムネムネします",
+      "hidden": 0,
+      "description": "初めて転校生を迎え入れた証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0975a78e35c0aad9f868ee4eeaab4996eee54c87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/892b192a0b702cdda9ee490f55e2f5836bd47b23.jpg",
+      "percent": "82.7"
+    },
+    {
+      "name": "PRESTIGIOUS_3",
+      "defaultvalue": 0,
+      "displayName": "みんなの憧れの学園",
+      "hidden": 0,
+      "description": "優秀学園になった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "PRESTIGIOUS_1",
+      "defaultvalue": 0,
+      "displayName": "期待が集まる学園",
+      "hidden": 0,
+      "description": "発展学園になった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0975a78e35c0aad9f868ee4eeaab4996eee54c87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/892b192a0b702cdda9ee490f55e2f5836bd47b23.jpg",
+      "percent": "51.8"
+    },
+    {
+      "name": "EMPLOY_20",
+      "defaultvalue": 0,
+      "displayName": "個性あふれる卒業生",
+      "hidden": 0,
+      "description": "生徒が20種類の職業に就職した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0975a78e35c0aad9f868ee4eeaab4996eee54c87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/892b192a0b702cdda9ee490f55e2f5836bd47b23.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "EMPLOY_10",
+      "defaultvalue": 0,
+      "displayName": "就職もサポートします",
+      "hidden": 0,
+      "description": "生徒が10種類の職業に就職した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0975a78e35c0aad9f868ee4eeaab4996eee54c87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/892b192a0b702cdda9ee490f55e2f5836bd47b23.jpg",
+      "percent": "37.0"
+    },
+    {
+      "name": "SPOT_50",
+      "defaultvalue": 0,
+      "displayName": "学園にして楽園",
+      "hidden": 0,
+      "description": "人気スポットを50種同時に配置した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "SPOT_10",
+      "defaultvalue": 0,
+      "displayName": "居心地がいいね！",
+      "hidden": 0,
+      "description": "人気スポットを10種同時に配置した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "TEACHER_ALL_MAX",
+      "defaultvalue": 0,
+      "displayName": "学園で皆が成長する",
+      "hidden": 0,
+      "description": "全ての教員の要望を達成してLvも最大になった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "STUDENT_ALL",
+      "defaultvalue": 0,
+      "displayName": "みんなの願いを叶えてあげましょう",
+      "hidden": 0,
+      "description": "全ての生徒の要望を達成した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "CONTEST_ALL",
+      "defaultvalue": 0,
+      "displayName": "天下無双",
+      "hidden": 0,
+      "description": "コンクールを全制覇した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "COUPLE_10",
+      "defaultvalue": 0,
+      "displayName": "ドキッとドキドキ",
+      "hidden": 0,
+      "description": "カップルが10組誕生した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "TOP_EXAM_5",
+      "defaultvalue": 0,
+      "displayName": "天才たちの学び舎",
+      "hidden": 0,
+      "description": "試験で全国1位を5回達成した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "GOLDEN",
+      "defaultvalue": 0,
+      "displayName": "ぴかぴかゴールデン",
+      "hidden": 0,
+      "description": "金のカイロ君を建設した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2191490/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "7.5"
+    }
+  ]
+}

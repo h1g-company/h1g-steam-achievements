@@ -1,0 +1,58 @@
+{
+  "appid": 2738050,
+  "wiki": "escalator",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_DOLL",
+      "defaultvalue": 0,
+      "displayName": "お人形遊び",
+      "hidden": 0,
+      "description": "play with dolls",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/1c473fc451c3989685d874409be43dfca709ddd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/f20bdde6b8a9f9940310fa9663c04cd34a336f6b.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "ACH_WATER_MELON",
+      "defaultvalue": 0,
+      "displayName": "サーカスイカ",
+      "hidden": 0,
+      "description": "watermelon circus",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/1c473fc451c3989685d874409be43dfca709ddd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/f20bdde6b8a9f9940310fa9663c04cd34a336f6b.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "ACH_MANNERS",
+      "defaultvalue": 0,
+      "displayName": "マナー違反",
+      "hidden": 0,
+      "description": "bad manners",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/1c473fc451c3989685d874409be43dfca709ddd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/f20bdde6b8a9f9940310fa9663c04cd34a336f6b.jpg",
+      "percent": "61.7"
+    },
+    {
+      "name": "ACH_ALL",
+      "defaultvalue": 0,
+      "displayName": "ぜんぶ見つけた",
+      "hidden": 0,
+      "description": "found everything",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/1c473fc451c3989685d874409be43dfca709ddd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/f20bdde6b8a9f9940310fa9663c04cd34a336f6b.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "ACH_GONE",
+      "defaultvalue": 0,
+      "displayName": "バイバイ",
+      "hidden": 0,
+      "description": "gone",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/df710e9e97c699e604cf849278b92e32a9399673.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2738050/a01725bd02a12962b0503ed11e2c039e18f0260d.jpg",
+      "percent": "14.6"
+    }
+  ]
+}

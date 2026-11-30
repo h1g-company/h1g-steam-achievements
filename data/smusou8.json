@@ -1,0 +1,442 @@
+{
+  "appid": 730310,
+  "wiki": "smusou8",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "真・三國無双",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/f250da8e1cfd184b0e7bed814cd42f8291da71e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/31d7076cb28e2cfe98c0f453eb6f9b6bf31f1684.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "TROPHY_HYAKKARYOURAN",
+      "defaultvalue": 0,
+      "displayName": "百花繚乱",
+      "hidden": 0,
+      "description": "すべての武将を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/991d339935315faeb4346b5782ba4255ed0716eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/3aed49b73b2e1bc4a5a9cd365650ce9f2f61ed0c.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "TROPHY_BUNOITADAKI",
+      "defaultvalue": 0,
+      "displayName": "武の頂",
+      "hidden": 0,
+      "description": "合計１０００００人を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/f93760f9e1fe24f08b6a9c13d356b9cba2f8594b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/e0409a6bbd41a54f3158123610e14cc475d657d5.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "TROPHY_KIWAMESIMONO",
+      "defaultvalue": 0,
+      "displayName": "極めし者",
+      "hidden": 0,
+      "description": "いずれかの武将のレベルを最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/ea1e49f8d8712b7d2754095481c53207b58c9fa0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/b84ecc94419a278a5f7f3d9fdc4c665fc266eb32.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "TROPHY_KAIRIKIMUSOU",
+      "defaultvalue": 0,
+      "displayName": "怪力無双",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/54faf396e604e213303c7377bab43dc2d2549b81.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/55bfe1b49dfce2381c4cabff5b50697df51139b3.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "TROPHY_TENMA",
+      "defaultvalue": 0,
+      "displayName": "天馬",
+      "hidden": 0,
+      "description": "いずれかの馬のレベルを最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/9d03387742240d691a9050b511b0b16785424e9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/9e85db58ddd0a0a457d6705c985d93f6fa7c49d6.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "TROPHY_KINDENGYOKUROU",
+      "defaultvalue": 0,
+      "displayName": "金殿玉楼",
+      "hidden": 0,
+      "description": "所持金が９００００以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/65c19b03bbb8db4fcaa1a29697e7cc2779e93e8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/bfb67af1f6faa2f69160edb48b8200b37dd7e5e0.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "TROPHY_KIZUNANOTAKAMARI",
+      "defaultvalue": 0,
+      "displayName": "絆の高まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/a616694be4772cd4d4c2fd3b6cfa7f4a8f9d0c2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/96a15a5549e1639b088ac5b9da0b4d053a8c802e.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "TROPHY_SENKYAKUBANRAI",
+      "defaultvalue": 0,
+      "displayName": "千客万来",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/e83540e8f3a5f89fa4919872eca7a64d27d06175.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/92971de10dece2affc4bea0b4c8d2d04e09f7313.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "TROPHY_GIDEN",
+      "defaultvalue": 0,
+      "displayName": "魏伝",
+      "hidden": 0,
+      "description": "魏勢力のストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/1eb477472e28400a794729da337685ace4366824.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/b1cf58ead2ef709da54462538c35df18ad726338.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "TROPHY_GODEN",
+      "defaultvalue": 0,
+      "displayName": "呉伝",
+      "hidden": 0,
+      "description": "呉勢力のストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/e4489f226167c21e4aa709d56bc32a05943669fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/bfbf044d405e041b77af7ab2804b5a25d1c9f946.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "TROPHY_SHOKUDEN",
+      "defaultvalue": 0,
+      "displayName": "蜀伝",
+      "hidden": 0,
+      "description": "蜀勢力のストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/60a1f4200665cf8cbc372a0c2e3c0eda60a18a1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/f4f9be7bface2f487f26a37be2fa28079b50b161.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "TROPHY_SHINDEN",
+      "defaultvalue": 0,
+      "displayName": "晋伝",
+      "hidden": 0,
+      "description": "晋勢力のストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/221f8de86610102c987fd7c6da6021b88d9b5e8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/e0c9ac5644298d3671467b231b6e76abf622cd6e.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "TROPHY_GAIDEN",
+      "defaultvalue": 0,
+      "displayName": "外伝",
+      "hidden": 0,
+      "description": "魏・呉・蜀・晋以外の勢力でストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/d681b8ce28b5c9c0ba03da66cb906c96f05dd02d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/a4f2e42731da9405829bc884a4373bef52783aa0.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "TROPHY_SUGOUDEKARIUDO",
+      "defaultvalue": 0,
+      "displayName": "凄腕狩人",
+      "hidden": 0,
+      "description": "狩猟ポイント５０００以上を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/3507156fba49aa1565cdb4e3c21cf817efc56657.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/4261103dce4579bf3047ab98f82da7b59c386fa8.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "TROPHY_TUDOUEIKETU",
+      "defaultvalue": 0,
+      "displayName": "集う英傑",
+      "hidden": 0,
+      "description": "合計４５人以上の武将を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/bf28811a82eedff44fe5eb59aaffaaadc49714ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/013bc95fef458afc49121ca061a4b25280461f97.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "TROPHY_HAKURANKYOUKI",
+      "defaultvalue": 0,
+      "displayName": "博覧強記",
+      "hidden": 0,
+      "description": "事典「合戦」をすべて埋めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/be77ebfdedb5b7d878ede44409e5e8977b2cffd6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/489ade11b0d4c8ff1db2f7b161fa498f4f8b32b9.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "TROPHY_NANSENHOKUBA",
+      "defaultvalue": 0,
+      "displayName": "南船北馬",
+      "hidden": 0,
+      "description": "地点を全体の７５％以上発見した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/4f70e6eec533781d1deb693d5ad92b168a96e6fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/1525826b0b9fb59078c59408ae26f29c76efae64.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "TROPHY_HEIMONSESSOKU",
+      "defaultvalue": 0,
+      "displayName": "兵聞拙速",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/dabe11c019882da7b14b4fc53bf8c1493b69b1da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/39a89add20581fb6873381236e944f674a5c1925.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "TROPHY_IKKITOUSEN",
+      "defaultvalue": 0,
+      "displayName": "一騎当千",
+      "hidden": 0,
+      "description": "１つの戦場で１０００人以上撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/4f0804acefff75c7c3426deea4421b4d0fa95018.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/0d1854226a97200d148f71aa4ce135363cd893c8.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "TROPHY_JINBAITTAI",
+      "defaultvalue": 0,
+      "displayName": "人馬一体",
+      "hidden": 0,
+      "description": "馬上攻撃で合計１０００人撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/71d71e1fd3b46e5528e45a4e1b8eb25c6387c5e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/4d54b81abe26c70bc452dca3ecd99e5b46551463.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "TROPHY_TAIYOUWOIRUMONO",
+      "defaultvalue": 0,
+      "displayName": "太陽を射る者",
+      "hidden": 0,
+      "description": "射撃で１０００人以上撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/0c60939386a0c90f28883dce9871d6a023524fe8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/3ca008089e36e32c2554db0792142b9fb4770a45.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "TROPHY_HYAPPATUHYAKUTYUU",
+      "defaultvalue": 0,
+      "displayName": "百発百中",
+      "hidden": 0,
+      "description": "射撃で合計１００人撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/5ffeb2b3eb84055a80613f9d90df3954df46636e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/c6afbeb3c703cf0963c3f97d7a1de416c3ff33f5.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "TROPHY_SIDENISSEN",
+      "defaultvalue": 0,
+      "displayName": "紫電一閃",
+      "hidden": 0,
+      "description": "奇襲で合計１００人撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/826087c72cba295c3a23b0de7643a17e75038197.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/b1c9c440b1f50dccaaf4e57312a57aa22ca1b7b7.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "TROPHY_HAKAISYA",
+      "defaultvalue": 0,
+      "displayName": "破壊者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/d685d56268f9c4fa3fd9b8489b4e2d70f1adce80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/fc5e9278107b4610f18ba6924cb3f31ff6100f40.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "TROPHY_SIPUUDOTOU",
+      "defaultvalue": 0,
+      "displayName": "疾風怒涛",
+      "hidden": 0,
+      "description": "１０００チェインを達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/083e657041bb5e0f861de2c7d8aede815428a6d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/e89a17936f35433c247232641afab8633af9ee27.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "TROPHY_TORINOYOUNI",
+      "defaultvalue": 0,
+      "displayName": "鳥のように",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/6e98dfae95784a9feee6d5bcf7e0a21957b0ec09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/f5d82cb07e16c9da0e55b8318bf3f127e5f9206b.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "TROPHY_UTITAOSUMONO",
+      "defaultvalue": 0,
+      "displayName": "打ち倒す者",
+      "hidden": 0,
+      "description": "強敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/7a02c978d1cebf56324036fbece188388ebda568.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/8a10d5d3c49ae37674167ab4af4f4d303516749c.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "TROPHY_SYOKOKUMANYUU",
+      "defaultvalue": 0,
+      "displayName": "諸国漫遊",
+      "hidden": 0,
+      "description": "地点を全体の３５％以上発見した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/ea353e12a94f4d0d5be3b0a76d6e09b2f36c6df9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/5a80ac30738f73ea275c1c3d0f127cc9423d638c.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "TROPHY_MOYOUGAE",
+      "defaultvalue": 0,
+      "displayName": "模様替え",
+      "hidden": 0,
+      "description": "家具を１０種類以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/f8ec78233ad2583117dae67d19d85216b0a3fb17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/0a3c45f64302831fdf70e5dd7f5aa1c65644878b.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "TROPHY_SYUUSYUUKA",
+      "defaultvalue": 0,
+      "displayName": "蒐集家",
+      "hidden": 0,
+      "description": "宝玉を２０種類以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/1487221410a6de2ccef7bfe84bf75f097836012e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/3557bd0475bb885dc8394fd2afb5f8849c528dce.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "TROPHY_SIKOUNOHITOHURI",
+      "defaultvalue": 0,
+      "displayName": "至高の一振り",
+      "hidden": 0,
+      "description": "初めて上級武器を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/c7771c43907075585efeefe16ff2fca8e80602b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/36112ec6ec530ba509256eaa3b50cc12afdd2ad5.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "TROPHY_BUGEIHYAPPAN",
+      "defaultvalue": 0,
+      "displayName": "武芸百般",
+      "hidden": 0,
+      "description": "武器を３０種類以上収集した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/8471545328f64c1ceef99f3ece94ba1443f99bc8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/d6f3ce6fdf6591670521e7d8bad3b0b67d63179f.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "TROPHY_KIYOUNATESAKI",
+      "defaultvalue": 0,
+      "displayName": "器用な手先",
+      "hidden": 0,
+      "description": "錬成を合計１００回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/2d5aa57a9b935591f9939d63264fd3fe8655c22d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/7fffc1a78c42d980ce9fceb3e3350d4ddace550a.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "TROPHY_DANKINNOMAJIWARI",
+      "defaultvalue": 0,
+      "displayName": "断金の交わり",
+      "hidden": 0,
+      "description": "いずれかの武将との絆が最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/4b1dfd738cddde336905427bfc43f6f5285d140e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/d8fa710c1143638c05f750e76ef2a0e070a92bda.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "TROPHY_KAKUREGA",
+      "defaultvalue": 0,
+      "displayName": "隠れ処",
+      "hidden": 0,
+      "description": "初めて隠れ処を所有した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/8e39e26745f57d988af5ce71946cab9cc6da47d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/31f9506726c84f1c091e88f74c14112d8124329b.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "TROPHY_BISYOKUKA",
+      "defaultvalue": 0,
+      "displayName": "美食家",
+      "hidden": 0,
+      "description": "料理を合計１００回食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/3310916ffc4394094a7d0de56b37bea193545704.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/adcd546da10c71bb24dc9450cd19649b9f368b0c.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "TROPHY_TURIBITO",
+      "defaultvalue": 0,
+      "displayName": "釣り人",
+      "hidden": 0,
+      "description": "釣りで合計３０回アイテムを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/7638e183c8c2744b326e39ca35c64eaabded7969.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/51fe208d209f2020f8a622540a0e267971055ad3.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "TROPHY_DIMITINASAGYOU",
+      "defaultvalue": 0,
+      "displayName": "地道な作業",
+      "hidden": 0,
+      "description": "罠箱で合計３０回アイテムを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/866f9b5d2ec2ec8a0a2663805a1c58d77990112c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/542cdb1b99e18fc9f9e39b104b1798b420e20053.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "TROPHY_HUUKOUMEIBI",
+      "defaultvalue": 0,
+      "displayName": "風光明媚",
+      "hidden": 0,
+      "description": "初めて景勝地を発見した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/4db4e28443e8badf462877b9c31e497ae46e7837.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/256de03c98ed3a322d00bdb8550cb079daab9e53.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "TROPHY_EIKETUNOKISEKI",
+      "defaultvalue": 0,
+      "displayName": "英傑の軌跡",
+      "hidden": 0,
+      "description": "初めてストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/9b1964b437992e87f5fc1688ea5b190b88118ab2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/aa9734ac5805ff75211b713d198edc76e14f56ec.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "TROPHY_JIDAINOOWARI",
+      "defaultvalue": 0,
+      "displayName": "時代の終わり",
+      "hidden": 0,
+      "description": "初めて主要任務を完了した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/8622efeffb5645f8d6299affd4282105d0397651.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/b4691f1643590f63bf679aafdfcf8b81cc118756.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "TROPHY_ARATANANAKAMA",
+      "defaultvalue": 0,
+      "displayName": "新たな仲間",
+      "hidden": 0,
+      "description": "初めて武将を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/93854408bd58f275eddbeeee509965afc9212a8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/e2b249a6ec4d0389e60736ec83dd23189c66fc65.jpg",
+      "percent": "29.8"
+    },
+    {
+      "name": "TROPHY_KUNRENSYUURYOU",
+      "defaultvalue": 0,
+      "displayName": "訓練終了",
+      "hidden": 0,
+      "description": "いずれかの勢力でチュートリアルをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/4ff21b1270ce2f006e7bf7bd4e054ccd7b350f72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730310/0c373dc167a9801e31e23b0b355c5a8e49d18bb8.jpg",
+      "percent": "23.8"
+    }
+  ]
+}

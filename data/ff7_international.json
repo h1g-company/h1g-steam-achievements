@@ -1,0 +1,318 @@
+{
+  "appid": 3837340,
+  "wiki": "ff7_international",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "A01_FirstBattle",
+      "defaultvalue": 0,
+      "displayName": "初勝利",
+      "hidden": 0,
+      "description": "最初の戦闘にて勝利",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/ad932a6c74ca2ac5e33bd61e6e3c02a7be695a13.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/a741df71520c8c0105d37804f564654d064ee6ef.jpg",
+      "percent": "75.9"
+    },
+    {
+      "name": "A02_Braver",
+      "defaultvalue": 0,
+      "displayName": "リミットブレイク",
+      "hidden": 0,
+      "description": "初めてリミット技を使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/2add4bbd1969fe8e1d9fa57b50a1cf774d58396c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/0f963f0436f1282a9eab65ef1cda04b6b80a1c0c.jpg",
+      "percent": "63.9"
+    },
+    {
+      "name": "A03_DonCorneo",
+      "defaultvalue": 0,
+      "displayName": "完璧な女装",
+      "hidden": 0,
+      "description": "ドン・コルネオに3人の中からクラウドが選ばれる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/73046015784feb9695dfefdef8c557dd1c945c94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/1b8d692d2549fea758d29e4c58b371a33a277fa7.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "A04_Summon",
+      "defaultvalue": 0,
+      "displayName": "駆け出し召喚士",
+      "hidden": 0,
+      "description": "初めて召喚獣を召喚する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/40fb84fde31c0094c1b30ea9496022368e3c5127.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/6dd6ce57a8afadabf749038adc5aaa5a1b86f1ed.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "A05_MasterMateria",
+      "defaultvalue": 0,
+      "displayName": "マテリアマスター",
+      "hidden": 0,
+      "description": "マテリアのどれかひとつをLv5にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/ee1d95d605c5b35b06f707739a06e62e3d3e7b22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/d3b72f1ab5b19a0a6f56364e7f52a976b0f28250.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "A06_Bromance",
+      "defaultvalue": 0,
+      "displayName": "独特な感性",
+      "hidden": 0,
+      "description": "ゴールドソーサーでバレットとデートする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/e44df3ac33a47fa82d5638f6efa876b3328ca735.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/e28ee594cb7175ce9a46b472da7c84b445c1e0b7.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "A07_Chocochampion",
+      "defaultvalue": 0,
+      "displayName": "素晴らしい騎手",
+      "hidden": 0,
+      "description": "チョコボレースで優勝する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/aa48754136d229c4ffb5bfa264f0bef90bc2caae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/cb504fda1319f03638f1b175cdc4b6f2171a2e9e.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "A08_CorelAngel",
+      "defaultvalue": 0,
+      "displayName": "高速ライダー",
+      "hidden": 0,
+      "description": "ゴールドソーサーのGバイクで10050点以上を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/2af12a54732db3903b24bc5393b8df25a249177b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/9fd81e11ba79d3a37c4644ffb2763c431addc639.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "A09_Yuffie",
+      "defaultvalue": 0,
+      "displayName": "ユフィ",
+      "hidden": 0,
+      "description": "ユフィがパーティに加わる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/56c6aac4f989809c1aac92c546c2031b9278f1ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/1bb7563e034ad517157532ee3114f0dbd110b6c8.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "A10_Vincent",
+      "defaultvalue": 0,
+      "displayName": "ヴィンセント",
+      "hidden": 0,
+      "description": "ヴィンセントがパーティに加わる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/1ffa342ffa013267716124b7948a9faf2b4f089e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/f30e068f7ab8d6d48d65017a0dad0a932ede4d3c.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "A11_Leviathan",
+      "defaultvalue": 0,
+      "displayName": "リヴァイアサン",
+      "hidden": 0,
+      "description": "「リヴァイアサン」マテリアを取得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/dea0034cca606e5c714f59df3d639df33a3a55cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/d9ccf9907a25cc0421b3aa0bb80456aefa2532f4.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "A12_Bahamut",
+      "defaultvalue": 0,
+      "displayName": "バハムート",
+      "hidden": 0,
+      "description": "「バハムート」マテリアを取得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/6808bdfb435b6b88e001549f12692ec27e84dad8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/6baa17a65c6dad4735f7367991e7a26446b7991b.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "A13_FaillureIsAnOption",
+      "defaultvalue": 0,
+      "displayName": "痛い敗北",
+      "hidden": 0,
+      "description": "全滅する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/be7b06d83ac2eecfb02aa019140d5e83abb9491e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/da55c6630383621976171779a29b79d13380a189.jpg",
+      "percent": "28.4"
+    },
+    {
+      "name": "A14_MasterOfGil",
+      "defaultvalue": 0,
+      "displayName": "ギルマスター",
+      "hidden": 0,
+      "description": "99,999,999ギルを取得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/fd3e5741648be5fd38815675987590f9e615037b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/4cf8dd695edf67ee55d24a8844084b9e5175c638.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "A15_TopLevel",
+      "defaultvalue": 0,
+      "displayName": "トップレベル",
+      "hidden": 0,
+      "description": "一人をLv99にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/dbbf62a71e9230e78fffddeecc696b53f3d44dd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/234e4dd509681bb5b4d4c70c057aa0ef8815234f.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "A16_BahamutZero",
+      "defaultvalue": 0,
+      "displayName": "バハムート零式",
+      "hidden": 0,
+      "description": "「バハムート零式」マテリアを取得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/7f8866f8364b0baf79506a4ed77b351d87a4b16a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/ae9e1c0c9c5a7d17161223d3fcca7974ec2c0c3e.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "A17_KnightsOfTheRound",
+      "defaultvalue": 0,
+      "displayName": "ナイツオブラウンド",
+      "hidden": 0,
+      "description": "「ナイツオブラウンド」マテリアを取得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/c9093c14b2996fca75a16a7bbd5bf85f3a754b92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/4d6ef41f06ebd123015835f561595259b2f68a4e.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "A18_Omnislash",
+      "defaultvalue": 0,
+      "displayName": "超究武神覇斬",
+      "hidden": 0,
+      "description": "クラウドが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/d74e6dca811243d7c50978212e56294e14404946.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/97c11006fa88de7064f003f624f395d595345345.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "A19_Catastrophe",
+      "defaultvalue": 0,
+      "displayName": "カタストロフィ",
+      "hidden": 0,
+      "description": "バレットが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/b495aaa6f91251778fda7a5253b69c6ec9b02fc2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/7b8d862d74f79ab244c6908b09a30a08efa566c4.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "A20_FinalHeaven",
+      "defaultvalue": 0,
+      "displayName": "ファイナルヘヴン",
+      "hidden": 0,
+      "description": "ティファが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/30b8378092b9fe0e36f3adfc66e37b647b1f1372.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/9313e83679d7ff1e65b02e4463739b2bd632e32c.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "A21_GreatGospel",
+      "defaultvalue": 0,
+      "displayName": "大いなる福音",
+      "hidden": 0,
+      "description": "エアリスが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/b420f8f3bfe488f57aff129baefae0e6e5381170.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/b139a1fd5616390c11771fa929f22c1b0eca8881.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "A22_CosmoMemory",
+      "defaultvalue": 0,
+      "displayName": "コスモメモリー",
+      "hidden": 0,
+      "description": "レッドXIIIが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/05d7c9a038c2d464012ac2ddbd459c01e91b6b19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/6aa2791f1e8952dbd51de55d4af071a0cc4969f5.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "A23_AllCreation",
+      "defaultvalue": 0,
+      "displayName": "森羅万象",
+      "hidden": 0,
+      "description": "ユフィが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/1d1415bcafc4b3e639937805746dbb321a3d453d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/d8ad118b20403b84beac5df635acf1e0623718c5.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "A24_Slots",
+      "defaultvalue": 0,
+      "displayName": "スロット",
+      "hidden": 0,
+      "description": "ケット・シーが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/cca88512ac3a9312bc1664dd16b03286d802283f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/6173db1b75a2ca5bf74c084732f73205d2ef8c0a.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "A25_Chaos",
+      "defaultvalue": 0,
+      "displayName": "カオス",
+      "hidden": 0,
+      "description": "ヴィンセントが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/dc4e97baeb371a0ed4caf759d847c7659d19293e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/4700df5e84bd72e5423a9cf508493006147b4f2a.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "A26_Highwind",
+      "defaultvalue": 0,
+      "displayName": "ハイウインド",
+      "hidden": 0,
+      "description": "シドが究極リミット技を習得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/bbec2ae56c6b997f79f0aa83d9e0542521b3f75f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/ba25f68c8f55d596666f0a5e5c8ba9cb19dc1dd2.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "A27_FinishFF7",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア",
+      "hidden": 0,
+      "description": "FINAL FANTASY VIIクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/2103dd89c42453a84bad3fc904d677383a25d62f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/ca8bd4b581ccccdcc4baa66c60cf3c5357a762c6.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "A28_MasterInvocation",
+      "defaultvalue": 0,
+      "displayName": "召喚マスター",
+      "hidden": 0,
+      "description": "「マスターしょうかん」マテリアを取得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/f20dc87190ddb48c7bb5b1550745f88815019e36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/a0dbf9edd0cf9f7d6df5130cc4ab880a907fb645.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "A29_DiamondWeapon",
+      "defaultvalue": 0,
+      "displayName": "ダイヤウェポン",
+      "hidden": 0,
+      "description": "ダイヤウェポンを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/1737e42112a276e99ff6cd53b97533501e2a7615.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/983c4df0579295d7dbc66e84d137c9a71040a512.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "A30_RubyWeapon",
+      "defaultvalue": 0,
+      "displayName": "ルビーウェポン",
+      "hidden": 0,
+      "description": "ルビーウェポンを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/2a61d4433f2f5657119b1dc3e297fbf8658c862d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/0d3a94302808f18b2628b773903d12ae51c0777a.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "A31_EmeraldWeapon",
+      "defaultvalue": 0,
+      "displayName": "エメラルドウェポン",
+      "hidden": 0,
+      "description": "エメラルドウェポンを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/6cff57e5edb809e741447c7aebd18c22098b5ac0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3837340/1beea69e99aba12f1dea07340174be15a6013dc5.jpg",
+      "percent": "5.3"
+    }
+  ]
+}

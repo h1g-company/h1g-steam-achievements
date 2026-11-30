@@ -1,0 +1,338 @@
+{
+  "appid": 2101190,
+  "wiki": "oni",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TrophySoulStrike_01",
+      "defaultvalue": 0,
+      "displayName": "心通連撃20コンボ",
+      "hidden": 0,
+      "description": "心通連撃20コンボきめろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "TrophySoulStrike_02",
+      "defaultvalue": 0,
+      "displayName": "心通連撃35コンボ",
+      "hidden": 0,
+      "description": "心通連撃35コンボきめろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "TrophyVacuum_01",
+      "defaultvalue": 0,
+      "displayName": "風丸で100回心吸引",
+      "hidden": 0,
+      "description": "風丸で100回心を吸引しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "TrophyVacuum_02",
+      "defaultvalue": 0,
+      "displayName": "風丸で500回心吸引",
+      "hidden": 0,
+      "description": "風丸で500回心を吸引しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "TrophyDefeatEnemy_01",
+      "defaultvalue": 0,
+      "displayName": "敵500体撃破",
+      "hidden": 0,
+      "description": "敵を500体撃破しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "TrophyDefeatEnemy_02",
+      "defaultvalue": 0,
+      "displayName": "敵1000体撃破",
+      "hidden": 0,
+      "description": "敵を1000体撃破しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "TrophyDefeatKioni_01",
+      "defaultvalue": 0,
+      "displayName": "希鬼3体捕獲",
+      "hidden": 0,
+      "description": "希鬼を3体捕獲しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "TrophyDefeatKioni_02",
+      "defaultvalue": 0,
+      "displayName": "希鬼9体捕獲",
+      "hidden": 0,
+      "description": "希鬼を9体捕獲しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "TrophySpiritSame_01",
+      "defaultvalue": 0,
+      "displayName": "魂を12救魂する",
+      "hidden": 0,
+      "description": "魂を12救魂しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "TrophyFindDoll_01",
+      "defaultvalue": 0,
+      "displayName": "呪いのお札を2枚見つける",
+      "hidden": 0,
+      "description": "森の中にある呪いのお札を2枚見つけろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "TrophyRareKinoko_01",
+      "defaultvalue": 0,
+      "displayName": "希キノコを5本採る",
+      "hidden": 0,
+      "description": "島にある希キノコを5本採れ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "TrophyAllPants_01",
+      "defaultvalue": 0,
+      "displayName": "全てのパンツを揃える",
+      "hidden": 0,
+      "description": "島にある全てのパンツを揃えろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "TrophyFindTomb_01",
+      "defaultvalue": 0,
+      "displayName": "那由多姫の墓を探せ",
+      "hidden": 0,
+      "description": "島の墓地にある那由多姫の墓を探せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "TrophyAllSpirit_01",
+      "defaultvalue": 0,
+      "displayName": "全ての魂を救魂する",
+      "hidden": 0,
+      "description": "島にある全ての魂を救魂しろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "TrophyAllWeapon_01",
+      "defaultvalue": 0,
+      "displayName": "全ての武器を揃える",
+      "hidden": 0,
+      "description": "島にある全ての武器を揃えろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "TrophyAllTreasure_01",
+      "defaultvalue": 0,
+      "displayName": "全ての宝箱を開ける",
+      "hidden": 0,
+      "description": "島にある全ての宝箱を開けろ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "TrophyEpisode_01",
+      "defaultvalue": 0,
+      "displayName": "風丸との出会い",
+      "hidden": 0,
+      "description": "風丸との出会いのシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "73.8"
+    },
+    {
+      "name": "TrophyEpisode_02",
+      "defaultvalue": 0,
+      "displayName": "銭助との再会",
+      "hidden": 0,
+      "description": "銭助との再会のシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "TrophyEpisode_03",
+      "defaultvalue": 0,
+      "displayName": "うり坊との出会い",
+      "hidden": 0,
+      "description": "うり坊との出会いのシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "TrophyEpisode_04",
+      "defaultvalue": 0,
+      "displayName": "空太と少女",
+      "hidden": 0,
+      "description": "空太と少女のシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "50.0"
+    },
+    {
+      "name": "TrophyEpisode_05",
+      "defaultvalue": 0,
+      "displayName": "名前を教えて",
+      "hidden": 0,
+      "description": "名前を教えてのシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "TrophyEpisode_06",
+      "defaultvalue": 0,
+      "displayName": "桃と豆腐",
+      "hidden": 0,
+      "description": "桃と豆腐のシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "TrophyEpisode_07",
+      "defaultvalue": 0,
+      "displayName": "花",
+      "hidden": 0,
+      "description": "花のシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "TrophyEpisode_08",
+      "defaultvalue": 0,
+      "displayName": "一緒に遊ぼう",
+      "hidden": 0,
+      "description": "一緒に遊ぼうのシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "TrophyEpisode_09",
+      "defaultvalue": 0,
+      "displayName": "修行は続く",
+      "hidden": 0,
+      "description": "修行は続くのシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "TrophyEpisode_10",
+      "defaultvalue": 0,
+      "displayName": "約束",
+      "hidden": 0,
+      "description": "約束のシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "TrophyEpisode_11",
+      "defaultvalue": 0,
+      "displayName": "最後の戦いへ",
+      "hidden": 0,
+      "description": "最後の戦いへのシーンを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "TrophyBossMiddle_01",
+      "defaultvalue": 0,
+      "displayName": "狛犬阿を倒せ",
+      "hidden": 0,
+      "description": "守護者、狛犬阿を倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "TrophyBossArea_01",
+      "defaultvalue": 0,
+      "displayName": "分多を倒せ",
+      "hidden": 0,
+      "description": "伝説の小鬼、分多を倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "TrophyBossMiddle_02",
+      "defaultvalue": 0,
+      "displayName": "狛犬吽を倒せ",
+      "hidden": 0,
+      "description": "守護者、狛犬吽を倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "TrophyBossArea_02",
+      "defaultvalue": 0,
+      "displayName": "力也を倒せ",
+      "hidden": 0,
+      "description": "伝説の小鬼、力也を倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "TrophyBossMiddle_03",
+      "defaultvalue": 0,
+      "displayName": "大蛇を倒せ",
+      "hidden": 0,
+      "description": "守護者、大蛇を倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "TrophyBossArea_03",
+      "defaultvalue": 0,
+      "displayName": "時操を倒せ",
+      "hidden": 0,
+      "description": "伝説の小鬼、時操を倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/40644fd40d2415a75a38ec7f2794028e8df7c053.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2101190/57b0745de4600e518cd93caf4ad5534cfdebcb7f.jpg",
+      "percent": "9.4"
+    }
+  ]
+}

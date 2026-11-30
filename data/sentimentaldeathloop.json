@@ -1,0 +1,211 @@
+{
+  "appid": 2346580,
+  "wiki": "sentimentaldeathloop",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ID01",
+      "defaultvalue": 0,
+      "displayName": "タイムリープ",
+      "hidden": 0,
+      "description": "タイムリープした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/931752d6e9241318e37c750c9e705acd0846a1aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/900ef0d51dc1f75221f5b1e117fb6fcf520ab5af.jpg",
+      "percent": "89.3"
+    },
+    {
+      "name": "ID02",
+      "defaultvalue": 0,
+      "displayName": "明音",
+      "hidden": 0,
+      "description": "明音が合流した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/b53015e0d8eb49480aae4a60bd454393ec631373.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/c16e08ef814a305e32aa7bf8752fd7e5042b484b.jpg",
+      "percent": "81.2"
+    },
+    {
+      "name": "ID03",
+      "defaultvalue": 0,
+      "displayName": "涼楓",
+      "hidden": 0,
+      "description": "涼楓が合流した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/088b6182257f430242249739ab594fa288f9db7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/0a84f8ea39d2a19e86fc058db416ffdfab677461.jpg",
+      "percent": "52.8"
+    },
+    {
+      "name": "ID04",
+      "defaultvalue": 0,
+      "displayName": "３人",
+      "hidden": 0,
+      "description": "３人が揃った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/7c95a7b4aa68811a2ee835d781d630c3a54bc59c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/24d9c9b41fd3f553c2cb0b6bac0529ac5af07ce1.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "ID05",
+      "defaultvalue": 0,
+      "displayName": "書斎",
+      "hidden": 0,
+      "description": "書斎に入った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/f7c9bd1e48c7baaf7f4ae803c53e6c75f4aab09c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/f3ca6ea3a58e62166ec5a0d40f77ff4d429bd7e3.jpg",
+      "percent": "49.0"
+    },
+    {
+      "name": "ID06",
+      "defaultvalue": 0,
+      "displayName": "和室",
+      "hidden": 0,
+      "description": "和室に入った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ab8373372b2bafc666ce6cc06995030d2fb0296.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/7f668779e6770bf02ee57e6ff5aa953c3d81602b.jpg",
+      "percent": "49.7"
+    },
+    {
+      "name": "ID07",
+      "defaultvalue": 0,
+      "displayName": "パスワード１",
+      "hidden": 0,
+      "description": "部屋のＰＣのパスワードを解除した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/d38212972983bcf6b06bf14f57267c025cea18cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/14222f77988c72d70496e63e276a9cb419c2bfff.jpg",
+      "percent": "58.1"
+    },
+    {
+      "name": "ID08",
+      "defaultvalue": 0,
+      "displayName": "パスワード２",
+      "hidden": 0,
+      "description": "書斎のＰＣのパスワードを解除した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/c7ef1c159dadd6fce873e1fe1abd9b9f88c965a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/b29ec92a35d057f35a1d053a72d775786366c160.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "ID09",
+      "defaultvalue": 0,
+      "displayName": "書斎２",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/3edcd1db104d89b774e2c97d2ca23f8f823d28d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ec7fa0a6238ae605f3bbb0cd0f52a07e9a96ed6.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "ID10",
+      "defaultvalue": 0,
+      "displayName": "細工箱",
+      "hidden": 0,
+      "description": "細工箱のパズルをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/dcaac64305e49187d6943810507493dfaaf81e0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/1ee89cf6d55a46d06113dd9126e72d01ef7f1d6b.jpg",
+      "percent": "49.2"
+    },
+    {
+      "name": "ID11",
+      "defaultvalue": 0,
+      "displayName": "ブレーカー",
+      "hidden": 0,
+      "description": "ブレーカーを戻した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/02a1dcf59f814208f8d4b76e43cefb98ac6501bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8dbc60b7de2af40cd2cd2f53baa7b27148b22b26.jpg",
+      "percent": "48.4"
+    },
+    {
+      "name": "ID12",
+      "defaultvalue": 0,
+      "displayName": "キッチン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/23893093693984632cfd50b0b9c2d212a526d959.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ec7fa0a6238ae605f3bbb0cd0f52a07e9a96ed6.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "ID13",
+      "defaultvalue": 0,
+      "displayName": "ロープ",
+      "hidden": 0,
+      "description": "ロープの罠に引っ掛けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/12d9a03914e7a275140a1261d463fc4cd9b604ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/a0fe8430505be01b2fda687fdec5e5909f5b08e6.jpg",
+      "percent": "55.1"
+    },
+    {
+      "name": "ID14",
+      "defaultvalue": 0,
+      "displayName": "とりもち",
+      "hidden": 0,
+      "description": "とりもちに引っ掛けた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/eae9fd6049186c52565aef67edf1b42d574deb42.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/94a1fa64b88c21936de6b5b647cb7f6516b3f828.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "ID15",
+      "defaultvalue": 0,
+      "displayName": "強力とりもち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/30b54c49c9d17dcdc132aa2137be9398078b1ee2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ec7fa0a6238ae605f3bbb0cd0f52a07e9a96ed6.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "ID16",
+      "defaultvalue": 0,
+      "displayName": "隠れる",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/e91d93bfc172f57f25fea6250c8f2a356680eb74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ec7fa0a6238ae605f3bbb0cd0f52a07e9a96ed6.jpg",
+      "percent": "53.4"
+    },
+    {
+      "name": "ID17",
+      "defaultvalue": 0,
+      "displayName": "逃げ切り",
+      "hidden": 0,
+      "description": "逃げきり成功。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8d0e9a147238a54d3eddc130b3e88a127b36fd7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/c5bb4bd99f8e58c4a5be72bd2ab2e979019df00a.jpg",
+      "percent": "48.7"
+    },
+    {
+      "name": "ID18",
+      "defaultvalue": 0,
+      "displayName": "乃愛",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/0c379faf30bf7ad0ea9f2b558a9e910fce077a00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ec7fa0a6238ae605f3bbb0cd0f52a07e9a96ed6.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "ID19",
+      "defaultvalue": 0,
+      "displayName": "４人",
+      "hidden": 0,
+      "description": "４人揃った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/d913357be79944cdfb94985f6592dab003ee62bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/d920793fb09396a878e68dfde14b20270aeb4673.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "ID20",
+      "defaultvalue": 0,
+      "displayName": "音夢",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/1cee88ea042fcbf96068a49818c79a60802f3385.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ec7fa0a6238ae605f3bbb0cd0f52a07e9a96ed6.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "ID21",
+      "defaultvalue": 0,
+      "displayName": "璃波",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/71cfd675dcc28f890d1f77835bdfea3cf01a2fcf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2346580/8ec7fa0a6238ae605f3bbb0cd0f52a07e9a96ed6.jpg",
+      "percent": "21.6"
+    }
+  ]
+}

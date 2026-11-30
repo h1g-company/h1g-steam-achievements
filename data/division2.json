@@ -1,0 +1,788 @@
+{
+  "appid": 2221490,
+  "wiki": "division2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TCTD2_Ach_1",
+      "defaultvalue": 0,
+      "displayName": "チェックイン",
+      "hidden": 0,
+      "description": "グランドワシントンホテルでハイエナからエレノア・ソイヤーを救出する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/248f54f45b22a10464ff10efa823ad9dfbe6ba87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/be4e8bb27cc769b8bc4b5a436f15e313c095d7b5.jpg",
+      "percent": "59.6"
+    },
+    {
+      "name": "TCTD2_Ach_2",
+      "defaultvalue": 0,
+      "displayName": "金庫室を開けろ",
+      "hidden": 0,
+      "description": "エアフォースワンからハイエナが盗んだものを発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8c560e09170e231916f9edfbfbf7afa9976e8531.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/5fe21c073a4e4112bb7047b04b2ef50e0a2efe46.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "TCTD2_Ach_3",
+      "defaultvalue": 0,
+      "displayName": "バンカーバスター",
+      "hidden": 0,
+      "description": "フェデラル・エマージェンシー・バンカーで必要となるSHDネットワークの設備を回収する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/26afdeee23835c8f6a5813397d28942c67e3c8a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/be9017a7233b3aa968e86783f492303b056fd28e.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "TCTD2_Ach_4",
+      "defaultvalue": 0,
+      "displayName": "診断書",
+      "hidden": 0,
+      "description": "DCD本部でアウトキャストの活動を停止させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0f9d9e5677940f018d71888581bd1b0c5c165103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/aa6ce598b6a7cfa2bb6e793187969beebfc93749.jpg",
+      "percent": "27.6"
+    },
+    {
+      "name": "TCTD2_Ach_5",
+      "defaultvalue": 0,
+      "displayName": "脱獄",
+      "hidden": 0,
+      "description": "アメリカ歴史博物館で尋問データを回収する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0c03f493ecf3f177a61fab3cf6372de6155987a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/62123085a5732069699f02587522e803a1fa07e3.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "TCTD2_Ach_6",
+      "defaultvalue": 0,
+      "displayName": "グローバルコミュニケーション",
+      "hidden": 0,
+      "description": "宇宙局本部でSHDの衛星ネットワークを復旧させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/48ff35b5e4d7875c7bce92fcbee32ff69c43ca47.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/33cbd5945c2a139e41ff2b35e7c96377712dc65e.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "TCTD2_Ach_7",
+      "defaultvalue": 0,
+      "displayName": "知らしめよ",
+      "hidden": 0,
+      "description": "トゥルーサンズからビューポイント博物館を奪い、支配下に置く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7244235d990907b9e3452cbde2d5213ff6869123.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/4b5987f3235aa0d3d768bab52a17a230619f3295.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "TCTD2_Ach_8",
+      "defaultvalue": 0,
+      "displayName": "シーズンチケット",
+      "hidden": 0,
+      "description": "ディストリクトユニオンアリーナのハイエナ評議会を排除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/b98ef6fae6664365e84c68c03e880eef5baa8424.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7e8c3b0854731a80b105f21651534f3c3bd4b3fa.jpg",
+      "percent": "21.3"
+    },
+    {
+      "name": "TCTD2_Ach_9",
+      "defaultvalue": 0,
+      "displayName": "戦略的回収",
+      "hidden": 0,
+      "description": "ポトマックイベントセンターでアウトキャストのブレインを確保する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/bdee2d910f9f5c9db7e6eff8f48225492f32f6ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/f749500cf5a429c7e79de07a4eb22a48a65a91a2.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "TCTD2_Ach_10",
+      "defaultvalue": 0,
+      "displayName": "荒れ果てた地へ",
+      "hidden": 0,
+      "description": "ルーズベルト島のアウトキャストの拠点を確保する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8c1e8e2f85e05bc517ba660f277a5668aec854b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c56fa76da902f480fbaf9bbf07898291e139ffaf.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "TCTD2_Ach_11",
+      "defaultvalue": 0,
+      "displayName": "一般教書演説",
+      "hidden": 0,
+      "description": "キャピトル・ビルからトゥルーサンズを駆逐する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/cd56b0ec66c8aa09ef27be1cccb510a3f5b57a5d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0c2f9979c0292eddc5a095fdd052c5be24a7e595.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "TCTD2_Ach_12",
+      "defaultvalue": 0,
+      "displayName": "ハードな道のり",
+      "hidden": 0,
+      "description": "全てのミッションを難易度ハード以上で完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/00e3969333b55fd6d6d685c87fb8d6057c6ff193.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/46f1d0156aa3d5c917f617e9ac3b40755cc27cbe.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "TCTD2_Ach_13",
+      "defaultvalue": 0,
+      "displayName": "DC再建",
+      "hidden": 0,
+      "description": "全てのコミュニティを完全にアップグレードする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/95a4674341444c3c69c5e46c19469f7201b4c1a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/b4821ff6a8d8cb455face404a1e647e4e3ae0672.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "TCTD2_Ach_14",
+      "defaultvalue": 0,
+      "displayName": "脱がして倒す",
+      "hidden": 0,
+      "description": "タンクのアーマーを全て破壊し、その後タンクを排除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/811cfecf5995725c1315e049f5bf455a6a5053a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/242814995f715a57de9413dcb5274a4b334a2dca.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "TCTD2_Ach_15",
+      "defaultvalue": 0,
+      "displayName": "指揮とコントロール",
+      "hidden": 0,
+      "description": "DCでコントロールポイントを20ヶ所見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0ba360b375303334bf1eafa15008c721e5d3f8c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8905c3b1fa6f1ee617b37f5b82fbe4c41f320cec.jpg",
+      "percent": "27.5"
+    },
+    {
+      "name": "TCTD2_Ach_16",
+      "defaultvalue": 0,
+      "displayName": "グループセラピー",
+      "hidden": 0,
+      "description": "グループで誰もダウンせずにコントロールポイントを占拠する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/19549cc5ef0b947563936acf18bc01ce7301946f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/2f696bd84c1337322e5d4a2e3a3e8ca7dc832a15.jpg",
+      "percent": "35.6"
+    },
+    {
+      "name": "TCTD2_Ach_17",
+      "defaultvalue": 0,
+      "displayName": "友の危機",
+      "hidden": 0,
+      "description": "救助の要請に応じてエージェントを蘇生する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/a396b12ee15b54c32ad1b8c9073c67e7547be10d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/f05e5a828f217da1a50b4fc605ad08c8d3c2b50b.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "TCTD2_Ach_18",
+      "defaultvalue": 0,
+      "displayName": "助けて！",
+      "hidden": 0,
+      "description": "援護の要請をする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/69b762c6ed5a5cfee806336665b1df30b65c2d60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/f56868966cd82b7427eb2a67c756b44427ddb5e0.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "TCTD2_Ach_19",
+      "defaultvalue": 0,
+      "displayName": "お揃いですね、サー！",
+      "hidden": 0,
+      "description": "オープンワールドでいずれかのカードのセットを集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/948a4cfffb7d00a320628a32d7df359cf389afd6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/e5118e46575b8587a4301b511885b31d1b78dedb.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "TCTD2_Ach_20",
+      "defaultvalue": 0,
+      "displayName": "ドラマの刑事",
+      "hidden": 0,
+      "description": "車のボンネットを滑って横切る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c0579cd471f321e1e77c20864335ab59600ec5ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/d9370098b8f9d4d5e945200591a1876301a56ee3.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "TCTD2_Ach_21",
+      "defaultvalue": 0,
+      "displayName": "ネガティブ・ラモス！",
+      "hidden": 0,
+      "description": "敵のメディックの除細動器を撃ってショック状態にする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7f161b561402ee77c4b11af253b442bee2ec68c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/80e133256fbf68b1386f369fa30f98ec1bc49c0c.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "TCTD2_Ach_22",
+      "defaultvalue": 0,
+      "displayName": "パッチワーク",
+      "hidden": 0,
+      "description": "コメンデーションでパッチを10個獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/549a2ca70540761301d07be179add5410ce67a19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/825288522e5d51c702f482fe4b50baf70b0e6a5a.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "TCTD2_Ach_23",
+      "defaultvalue": 0,
+      "displayName": "恵まれたエージェント",
+      "hidden": 0,
+      "description": "材料を集めて味方を助ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/dbcded2323975def6deb24c3fec9ab3351808b4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ecd6d5015599f1d26aad6af4f2f10e471326c95e.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "TCTD2_Ach_24",
+      "defaultvalue": 0,
+      "displayName": "ダークゾーン:セーフハウス",
+      "hidden": 0,
+      "description": "ダークゾーンでセーフハウスへ行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/a3e7c86241d0174ec274e7761db2a75f0b923425.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/84b90e38d0ff71ef2bf01ac66189c62cff14de78.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "TCTD2_Ach_25",
+      "defaultvalue": 0,
+      "displayName": "ダークゾーン:回収",
+      "hidden": 0,
+      "description": "各ダークゾーンでアイテムを1個ずつ回収する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/b05d523ce3b5a5c1824f0ac60339a34a3f1057c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ee6af5f922267c7b7491d97fc86f7f04c5a3fb04.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "TCTD2_Ach_26",
+      "defaultvalue": 0,
+      "displayName": "ダークゾーン:排除",
+      "hidden": 0,
+      "description": "各ダークゾーンでローグエージェントを排除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/3568f067c4e8424e8a77efff1be184862990f5e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/dafed1c83700dc3433fb220910be7821724fe54e.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "TCTD2_Ach_27",
+      "defaultvalue": 0,
+      "displayName": "卓越した存在",
+      "hidden": 0,
+      "description": "スカーミッシュかドミネーションのマッチで勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/d82f35d8061a89e659e1f8b8094cb62929976cf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/648583f46ba4ae55aeda5c05d616645f36973b6a.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "TCTD2_Ach_28",
+      "defaultvalue": 0,
+      "displayName": "クラッシュ・オブ・クラン",
+      "hidden": 0,
+      "description": "クランの仲間とともにコンフリクトで別のクランと対戦する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/bde715a794ea4e2b235d8fec96ba4bc720855c66.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/012bbc8e0bca1337109d24251cf5210b5ec2aeb0.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "TCTD2_Ach_29",
+      "defaultvalue": 0,
+      "displayName": "大物狙い",
+      "hidden": 0,
+      "description": "各セーフハウスの懸賞金を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c5cb315d7f928e9e9e24bd7806cb089e8c1a54eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ddbf610f5320cba7d4187f50d3dc50389cd53325.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "TCTD2_Ach_30",
+      "defaultvalue": 0,
+      "displayName": "サインハンター",
+      "hidden": 0,
+      "description": "各シグネチャーウェポン(クロスボウ、スナイパーライフル、グレネードランチャー)で敵を1人倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/af7bf42a72c07e6ae9cd04f84371574bdf4e40e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ef11eedbd697154614445ee2e82a473a772d9d00.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "TCTD2_Ach_31",
+      "defaultvalue": 0,
+      "displayName": "膝に矢を受けて",
+      "hidden": 0,
+      "description": "クロスボウで10人の敵の足を撃つ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/e475a3941b256af8ab9d44678c3cfd90c5324586.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7504b0d645abca969a02eecb065c53fb39314e50.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "TCTD2_Ach_32",
+      "defaultvalue": 0,
+      "displayName": "一段上のエージェント",
+      "hidden": 0,
+      "description": "レベル30に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/5b000ed1a1d8f8bb0390f995440fcac96490321e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/6d0bc30d7f7f3b63597e0cab833e7f22c5b95d95.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "TCTD2_Ach_33",
+      "defaultvalue": 0,
+      "displayName": "数こそ力",
+      "hidden": 0,
+      "description": "クランを作成または参加する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7c80abbe6635609dda14e675e37256689bd5d332.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/74705538ded303689c2fac290fa13031f711db0a.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "TCTD2_Ach_34",
+      "defaultvalue": 0,
+      "displayName": "後の世のために",
+      "hidden": 0,
+      "description": "フォトモードで4人のエージェントのグループ写真を撮る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/e84f8cfad8f32e4d3544920443fe971c7b0a255d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/bb0cfde7ad7a476b49a4a23f756dc834cd840952.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "TCTD2_Ach_35",
+      "defaultvalue": 0,
+      "displayName": "クラフト好きの収集家",
+      "hidden": 0,
+      "description": "設計図を20種類集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/818b477e00fa035c6f8e1aa07b446d22a8bcd5ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0265515ec89e025c3f5ba485e16768bd1a9ba344.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "TCTD2_Ach_36",
+      "defaultvalue": 0,
+      "displayName": "エキゾチックな味わい",
+      "hidden": 0,
+      "description": "エキゾチックの武器かアイテムを作成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c2c9fbb8b0fae6f7c128b88fdb7b243800a8396e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c84b0ffa5d46ced418f455bbf8d347ab67071f73.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "TCTD2_Ach_37",
+      "defaultvalue": 0,
+      "displayName": "特殊装備",
+      "hidden": 0,
+      "description": "スペシャリゼーションを初めて装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/89c9ab940bb4183b565943dca547cd8b5fe31198.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8d10f827ccb9e31eec89dd019b2324ebfc92e185.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "TCTD2_Ach_38",
+      "defaultvalue": 0,
+      "displayName": "ベスト・オブ・ベスト",
+      "hidden": 0,
+      "description": "スペシャリゼーションを完全にアップグレードする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/e475a3d75e29a418ed1a3fd2ff1b121d1a07d37f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8eb948e365fd44426f317a31a1120c46082b991f.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "TCTD2_Ach_39",
+      "defaultvalue": 0,
+      "displayName": "プロジェクトマネージメント",
+      "hidden": 0,
+      "description": "シアターとキャンパスコミュニティの両方でプロジェクトを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/a2eac3fc18b5afca4035c5361011d38253ee570d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/58ab2e3f7e908c67427e9a7066c6c20f05daf38b.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "TCTD2_Ach_40",
+      "defaultvalue": 0,
+      "displayName": "スキルの王",
+      "hidden": 0,
+      "description": "各スキルを装備して使う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/e6264262bcd0f22a438847c58eb620defbd12aa8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/3657806028d941409f07471bb9cdf0c580a1bbdb.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "TCTD2_Ach_41",
+      "defaultvalue": 0,
+      "displayName": "攻めの装い",
+      "hidden": 0,
+      "description": "各スロットに最上級またはそれ以上の品を装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/72922c73b3fff8e4d1fdadb935217949695aa6ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/bfec859d23b17e956b8316b8adcca4c1f3814239.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "TCTD2_Ach_42",
+      "defaultvalue": 0,
+      "displayName": "ダークゾーン:占領時の強奪",
+      "hidden": 0,
+      "description": "占領ダークゾーンで回収品を強奪する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/d5450d424da7abbada8e9d92ef79b791f325965d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0613c8f255a19a44b734e95f7c59cbade665cb2e.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "TCTD2_Ach_43",
+      "defaultvalue": 0,
+      "displayName": "ワシントンの襲撃者",
+      "hidden": 0,
+      "description": "8人のプレイヤーグループでレイドのオペレーション・ダークアワーズを全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/fcbc56f07e0cf317ee79ba2832ce859a6f3178aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/92ea5bc4122840df64e9821a6205c4d83cdc4c21.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "TCTD2_Ach_44",
+      "defaultvalue": 0,
+      "displayName": "檻の動物",
+      "hidden": 0,
+      "description": "マニング国立動物園でエミリーン・ショーを排除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c7e533fec19694e104bb6d3410fb25fdddf2fc77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/48a0814bbd1dda58dbda8bbc6c8738dd3a8b7ed1.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "TCTD2_Ach_45",
+      "defaultvalue": 0,
+      "displayName": "自国への撤退",
+      "hidden": 0,
+      "description": "キャンプ・ホワイトオークのオペレーションに参加する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/860e9fb4b30c4081063c7f0915fe7f58828af76b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c5fbd8335d863913d07d6175a53e2a33b2dc2ad5.jpg",
+      "percent": "15.6"
+    },
+    {
+      "name": "TCTD2_Ach_46",
+      "defaultvalue": 0,
+      "displayName": "ドリルダウン",
+      "hidden": 0,
+      "description": "ペンタゴンでブラックタスクの目的を探り、それを阻止する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/50cb4cfef1b5aaa9ba15314c4abc07930ea7338c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0e849fbbee3ed6a709863dc1627b0bd41f0bff18.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "TCTD2_Ach_47",
+      "defaultvalue": 0,
+      "displayName": "リアクター奪取",
+      "hidden": 0,
+      "description": "ペンタゴン地下のDARPAの研究所から灌流バイオリアクターを回収する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/6b697d010a97b002f27d1330822b7e2211fe8079.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/b775744bdc514e04f8b617816073218122da0520.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "TCTD2_Ach_48",
+      "defaultvalue": 0,
+      "displayName": "サム・アップ",
+      "hidden": 0,
+      "description": "イライジャ・サムナーを倒してチェルネンコの救出に成功する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8e64ec7686cadf18cdd5480fe6abb3ec5fb3c9f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/2faa5abb65794e6f916d61127e1b88af9426926b.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "TCTD2_Ach_49",
+      "defaultvalue": 0,
+      "displayName": "譲れない獲物",
+      "hidden": 0,
+      "description": "ドロレス・ジョーンズがローグディビジョンエージェントのアーロン・キーナーを捕獲または殺害するのを防ぐ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/540819410e4e534a0518afd1c0d7e6fb335925fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7317f4d102673ab9da8dca7c8c5a2a4b70101bda.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "TCTD2_Ach_50",
+      "defaultvalue": 0,
+      "displayName": "脱獄",
+      "hidden": 0,
+      "description": "トラップを全て乗り越えテオ・パーネルを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c759e6530d685d183e9694dfdd0ee6025ea26495.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/a0751e147289c10ec61a99afc7740c1f2168567d.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "TCTD2_Ach_51",
+      "defaultvalue": 0,
+      "displayName": "地下深部",
+      "hidden": 0,
+      "description": "クリーナーズの掘削機を停止させ、ハビエル・カジカを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/59fa0220b376dc9056f5c7c2344cc5ae4fcfde34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/a4f74d1f19d3310e3d85d51f546c47e8838cfa7b.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "TCTD2_Ach_52",
+      "defaultvalue": 0,
+      "displayName": "株価急落",
+      "hidden": 0,
+      "description": "ニューヨーク証券取引所でジェームズ・ドラゴフを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/02f314b7d8dcd226d32885dfceb1c78cbefefe96.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/52e47d7d2662bd6940308d84141ed4e511cd1117.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "TCTD2_Ach_53",
+      "defaultvalue": 0,
+      "displayName": "沸点",
+      "hidden": 0,
+      "description": "クリーナーズの石油精製所を停止させ、ヴィヴィアン・コンリーを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/adfd64c225d9cb06590f8fe1022afeae469c43a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/3f3f8b8903dcb0185f97ac0c5e5cae6412271b1d.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "TCTD2_Ach_54",
+      "defaultvalue": 0,
+      "displayName": "解放",
+      "hidden": 0,
+      "description": "ミサイルの発射を阻止し、アーロン・キーナーを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7de03b5527367b99ba1745a697e65bea75b7fe9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/43873d1a64e8105ce57c6e24a1bef9b6f0bba343.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "TCTD2_Ach_55",
+      "defaultvalue": 0,
+      "displayName": "オールモスト・ア・バンド",
+      "hidden": 0,
+      "description": "1つ以上のディレクティブが有効な状態で、ニューヨークでメインミッションをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/70443caad6f787379b84932bd83bf7f01cb535c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/b0ee2cf14d99ac6d09e2a1b6439bb6d4152e2f87.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "TCTD2_Ach_56",
+      "defaultvalue": 0,
+      "displayName": "自由の女神が見守る中で",
+      "hidden": 0,
+      "description": "マンハントをクリアしてアーロン・キーナーを倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ec3b8f742b2cb647d6d2368a46057b85b14f6f37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/b39b7a4cc422f395c31a5b61d328ee23e0129c13.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "TCTD2_Ach_57",
+      "defaultvalue": 0,
+      "displayName": "極端なマンハント",
+      "hidden": 0,
+      "description": "難易度チャレンジ以上でシーズンマンハントミッションを完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/42559a6fbd2d179c44435eb945eff4ff3666590e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/18eca63266e5d6b4dc6b3817f93f2dedeccef05f.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "TCTD2_Ach_58",
+      "defaultvalue": 0,
+      "displayName": "ドアを閉めろ (再び)",
+      "hidden": 0,
+      "description": "カバー中に車のドアを2つ閉める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ff4e103b161c7c09f2cb4f85f5158f6ba21fa12f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/063067d16918c18d791043b7b7f87212d781570c.jpg",
+      "percent": "58.9"
+    },
+    {
+      "name": "TCTD2_Ach_59",
+      "defaultvalue": 0,
+      "displayName": "丘の向こう",
+      "hidden": 0,
+      "description": "いずれかのエージェントでレベル40に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/6e2fbb2b95427624095356911ed862c23ba7a552.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c483f56e67360e9f48a3cf5617d1a5031779a146.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "TCTD2_Ach_60",
+      "defaultvalue": 0,
+      "displayName": "アイアンブレーカーズ",
+      "hidden": 0,
+      "description": "8人のプレイヤーグループでレイド「オペレーション・アイアンホース」を全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/28e76e38fcddb2d7a33846a225f1873787731cd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8b64e72b2854b8c97a0ca60e6dd7866923ca1316.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "TCTD2_Ach_61",
+      "defaultvalue": 0,
+      "displayName": "ブルックリン・ブレイン",
+      "hidden": 0,
+      "description": "「スマートカバー」スキルを解除して使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/40eda134c4781cffc19a466333aaaa1ebb88ae68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7803f447dfdedcab53ebd9eb799b65cabcaebef4.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "TCTD2_Ach_62",
+      "defaultvalue": 0,
+      "displayName": "ブルックリン・コントローラー",
+      "hidden": 0,
+      "description": "ブルックリンで4つのコントロールポイントを発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/00cd7a9e458100d892be3d71c4d947760ca2f0b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/b537903a3d85a4d92524a2a7bcbd1a1ffa4d7357.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "TCTD2_Ach_63",
+      "defaultvalue": 0,
+      "displayName": "ブルックリンの賞金稼ぎ",
+      "hidden": 0,
+      "description": "ブルックリンで各セーフハウスの懸賞金を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/4f592c583240f7100db141f22eb8df3b4b0cb937.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/dda50659f2b2b7533af761bfba2a1aeff7b503d1.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "TCTD2_Ach_64",
+      "defaultvalue": 0,
+      "displayName": "ブルックリン・ローカル",
+      "hidden": 0,
+      "description": "ブルックリンでセーフハウスへ行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8215392349ee6038e7ca9b9b64ff639a95e88158.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/6fbd12835d165a0f94e42a1010af961e086bebeb.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "TCTD2_Ach_65",
+      "defaultvalue": 0,
+      "displayName": "ブルックリン・バディ",
+      "hidden": 0,
+      "description": "ブルックリンで援護を要請する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/dbc0f57c6c03db500377aa3a80d0d8c1819aa66e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/588667c4f9c65877b6a054bf92880226e6b64ff5.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "TCTD2_Ach_66",
+      "defaultvalue": 0,
+      "displayName": "ブルックリン・バックアップ",
+      "hidden": 0,
+      "description": "ブルックリンで救助の要請に応じて仲間のエージェントを蘇生する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/5465981bf76cd049d86150682db72fb74a916e39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/cda26a41f04c3dc1fe20e74a7047e353e279ecd2.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "TCTD2_Ach_67",
+      "defaultvalue": 0,
+      "displayName": "故郷の英雄",
+      "hidden": 0,
+      "description": "ブルックリンのメインおよびサブロケーションをすべて解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/e824f568b39b8b62220426a603744c88a04e66a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/4c1463928904661e32b7919b19b5b1ad95859dfd.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "TCTD2_Ach_68",
+      "defaultvalue": 0,
+      "displayName": "タワーの仲間たち",
+      "hidden": 0,
+      "description": "アッパー・ウエストサイドのイントロミッションを完了",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/aaebb3e1dfb9d782d2a4d093fde4558a08a20d90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c6c08bfd41a81c67ecff9312ccd75c1dfb6caf1a.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "TCTD2_Ach_69",
+      "defaultvalue": 0,
+      "displayName": "街といえばマンハッタン",
+      "hidden": 0,
+      "description": "アッパー・ウエストサイドのメインミッションをすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/79fc885c5ca52b55c836193243b77c7b27353fcf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/99df492fcdcac5920dea9dc90ae7037fa40dd709.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "TCTD2_Ach_70",
+      "defaultvalue": 0,
+      "displayName": "いつでも力になる",
+      "hidden": 0,
+      "description": "アッパー・ウエストサイドのサイドミッションを全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ab7d17d9a09b5a1ccfeaa66352dc7743cb9de6a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/ee7375e53ac7c6d8444c30e80570a622e2d098e0.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "TCTD2_Ach_71",
+      "defaultvalue": 0,
+      "displayName": "ホーム・スイート・ホーム",
+      "hidden": 0,
+      "description": "アッパー・ウエストサイドでセーフハウスにアクセスする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c690f422b344d0328d185d6924c18eddbc8d1108.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/3a8a94c0dc1760b208140ef52941400e703ebe7b.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "TCTD2_Ach_72",
+      "defaultvalue": 0,
+      "displayName": "誰を呼ぶ？",
+      "hidden": 0,
+      "description": "アッパー・ウエストサイドで援護を要請する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/6eb810a5500736ed21d44fbbc609d6367b9e40d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0df073f9a17402142bfe35abead1aaaa1625fe54.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "TCTD2_Ach_73",
+      "defaultvalue": 0,
+      "displayName": "商売道具",
+      "hidden": 0,
+      "description": "新たに解除したスキル「ハウル」を装備して使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/7b561ba6a8c52124f523477651a882845f689458.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/aaac1fbf6dfe9681baf97789da3014170b37f2be.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "TCTD2_Ach_74",
+      "defaultvalue": 0,
+      "displayName": "誰が犬を放した？",
+      "hidden": 0,
+      "description": "ミッション「ワン・コロンバスサークル」で、アーマーキットを使用せずにケルベロスとそのウォーハウンドを撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/72589f4092b7a31202fd2c87e1973381a86857b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/01ca1c823b8aff7fb1e450b2c48c9c0df7414d76.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "TCTD2_Ach_75",
+      "defaultvalue": 0,
+      "displayName": "一瞬の勝負",
+      "hidden": 0,
+      "description": "ミッション「マジェスティック」で、1分以内に爆弾を解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8eff5de317e2bc02e4641248581a79f5b26547b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/14e6fa631292ff8ff6c59eefdac59d16324b6009.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "TCTD2_Ach_76",
+      "defaultvalue": 0,
+      "displayName": "FiDiからSoHoまで…",
+      "hidden": 0,
+      "description": "アッパー・ウエストサイドの全てコントロールポイントを発見する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/34cbffeb9cec4b538aba1cab4b77c26052063e27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/5446cf975c42eb5807dea3f2282fb1d84de30837.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "TCTD2_Ach_77",
+      "defaultvalue": 0,
+      "displayName": "真価の解放",
+      "hidden": 0,
+      "description": "いずれかのコンパニオンのシグネチャーアビリティの最終クラスを解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/8189716c7f053e79f2dcab8737bbd03681cfeb08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/97f31b7e358edbf8cfc6a6519ff51926304ed003.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "TCTD2_Ach_78",
+      "defaultvalue": 0,
+      "displayName": "タレントショー",
+      "hidden": 0,
+      "description": "いずれかのコンパニオンのタレントを全て解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/6c96623ac48fe1cd2abb134ab29dde33a78bf2f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/97c47e99651e6d1ebdc3f2602382bca19774bf8c.jpg",
+      "percent": "0.7"
+    }
+  ]
+}

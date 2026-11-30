@@ -1,0 +1,508 @@
+{
+  "appid": 1392960,
+  "wiki": "bokumono_olive",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_10101",
+      "defaultvalue": 0,
+      "displayName": "クワの使い手",
+      "hidden": 0,
+      "description": "畑を50回耕そう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/465bc59499cf914a16573efc33362b247e82ff95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/7fc259b66e77ef0cb9340217b2db9128937d1bf3.jpg",
+      "percent": "50.3"
+    },
+    {
+      "name": "ACHIEVEMENT_10201",
+      "defaultvalue": 0,
+      "displayName": "水の注ぎ手",
+      "hidden": 0,
+      "description": "畑に50回水をやろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/5d323e273c3a00051d7ab0ca986c47fe208a72d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/6e553095b58bd7170ff030d1a020ac73dcd1e3c8.jpg",
+      "percent": "62.7"
+    },
+    {
+      "name": "ACHIEVEMENT_10301",
+      "defaultvalue": 0,
+      "displayName": "野菜博士",
+      "hidden": 0,
+      "description": "野菜や作物を50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/fe7e6c7a08991570ffc9d08cdeab866e27b1741a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/05a522efe681ad8e59c2d55a3dee02c00e17e4c8.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "ACHIEVEMENT_10303",
+      "defaultvalue": 0,
+      "displayName": "華麗なる人",
+      "hidden": 0,
+      "description": "花を50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/4438023231a8684aaaf7ed9369e962345203081d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/435c8fa24db55c5d252ae788ae227fe3ae2ebb89.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "ACHIEVEMENT_10305",
+      "defaultvalue": 0,
+      "displayName": "もぎとり名人",
+      "hidden": 0,
+      "description": "果樹を50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/fd22a1dd055a5d9ddc0a0d665ea4dc1a237dd66c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/47b13f36bb129a4f7f3664390c66545c0a2c8602.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ACHIEVEMENT_10307",
+      "defaultvalue": 0,
+      "displayName": "きのこ研究家",
+      "hidden": 0,
+      "description": "きのこを50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/f71bb17237e67476fdf96e8f88889f6fe35201ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/23d5607319895eed4e541d21dd942d169d1f69d7.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACHIEVEMENT_10309",
+      "defaultvalue": 0,
+      "displayName": "ハチと一緒",
+      "hidden": 0,
+      "description": "ハチの巣蜜を50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/60d5e2bc67341660aa98d004460562bb8bf7fba0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/22a9e6102f1f4f7a4ad8a353ea216b52a26710ae.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACHIEVEMENT_10311",
+      "defaultvalue": 0,
+      "displayName": "乳しぼり",
+      "hidden": 0,
+      "description": "ミルクを50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/a2fc3f28ec66c5617fb3af5a0b5bae6a9f032a08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/b8c8fbb4e534ed02ea60a2031bc00d24512640c3.jpg",
+      "percent": "31.1"
+    },
+    {
+      "name": "ACHIEVEMENT_10313",
+      "defaultvalue": 0,
+      "displayName": "産みたて卵",
+      "hidden": 0,
+      "description": "卵を50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/0ed0a40592c915bbb590e53ef8628c707d1d1aab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/2f0de56aa29109db5490b1e45b2618146c5a6f22.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "ACHIEVEMENT_10315",
+      "defaultvalue": 0,
+      "displayName": "モフモフ",
+      "hidden": 0,
+      "description": "毛を50回収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/9aa6f537ebf2d0369ee6551aed4e0eed13757596.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/2d85058008369d01f3dcda13be7622af9272b91f.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACHIEVEMENT_10401",
+      "defaultvalue": 0,
+      "displayName": "野菜を極めしもの",
+      "hidden": 0,
+      "description": "最高品質の野菜を収穫しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/d343dafa552a097eae93a982f22db5121db1ad7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/634df716b3e293d2d8b575089a6c1f2da5234f28.jpg",
+      "percent": "18.3"
+    },
+    {
+      "name": "ACHIEVEMENT_10501",
+      "defaultvalue": 0,
+      "displayName": "伐採人",
+      "hidden": 0,
+      "description": "木を100回伐採しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/57195bbc4769ddbc14e21598e2928ccbec3d1bd4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/262f269179ea9f75e82a241b151be99897efc226.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "ACHIEVEMENT_10601",
+      "defaultvalue": 0,
+      "displayName": "きれい好き",
+      "hidden": 0,
+      "description": "草を100回刈ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/e6d79b501df4a95d969575e7408c7c30bbc07ef6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/31d93c74afafea6eb4515ec8fc0f96c61578b24f.jpg",
+      "percent": "60.8"
+    },
+    {
+      "name": "ACHIEVEMENT_10701",
+      "defaultvalue": 0,
+      "displayName": "力持ち",
+      "hidden": 0,
+      "description": "岩を100回壊そう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/567a3863530f88a460daaf20ccd801fd8480cfb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/c1da9d2366149f135679ce064fdfbd3dc0b705a2.jpg",
+      "percent": "59.8"
+    },
+    {
+      "name": "ACHIEVEMENT_10801",
+      "defaultvalue": 0,
+      "displayName": "孤高の釣り人",
+      "hidden": 0,
+      "description": "魚を50回釣ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/2c496a5647a417ed4e5abaae9663b3ab84fb9ea3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/9349877064fcc1cb163183bb397a2e5f9f372725.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "ACHIEVEMENT_10901",
+      "defaultvalue": 0,
+      "displayName": "レジェンドフィッシャー",
+      "hidden": 0,
+      "description": "最高品質の魚を釣ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/03b4636da60e2e8683cdd2e7f8e57ef92f3e16f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/c595bd466e201395cd0ab3fc1b8a47dcc48ba332.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "ACHIEVEMENT_11101",
+      "defaultvalue": 0,
+      "displayName": "浄化活動",
+      "hidden": 0,
+      "description": "50回かいぼりしよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/0295b52e3601e145e638c605286ab058cc209ae6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/83bb37ef19e046692c07b743c59bc81242ffcfce.jpg",
+      "percent": "49.2"
+    },
+    {
+      "name": "ACHIEVEMENT_11205",
+      "defaultvalue": 0,
+      "displayName": "新たな生命",
+      "hidden": 0,
+      "description": "どうぶつのタネ付けを1回しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/b9668c8d92fad83894905eb8edd0a8873f51152c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/68c97a767c865f48976bf9c5798d8d8d7a906250.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "ACHIEVEMENT_11401",
+      "defaultvalue": 0,
+      "displayName": "おうちでクッキング",
+      "hidden": 0,
+      "description": "料理を20回しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/c24dfb8326f59fcf2896d6260686449a18ba9fcd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/af755559f23551f7d6355cc64ce0c34453f4ab66.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "ACHIEVEMENT_11502",
+      "defaultvalue": 0,
+      "displayName": "ものづくりの頂点",
+      "hidden": 0,
+      "description": "クラフトで2000個のアイテムを作ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/f916c6e24f1399e73b36bc8f192abfbcc4b065b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/d8b69a9867463cd18c7ffc6d403c5d41b41a760e.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACHIEVEMENT_11803",
+      "defaultvalue": 0,
+      "displayName": "鉱山制覇・上級",
+      "hidden": 0,
+      "description": "自宅から遠くにある鉱山の最下層を目指そう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/b9f0624cc94a6c569659554c717132386a41d3e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/6f128f7857ae94272bc19a177c5db60f6e1438a2.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "ACHIEVEMENT_12001",
+      "defaultvalue": 0,
+      "displayName": "おしゃべり上手",
+      "hidden": 0,
+      "description": "住人と50回会話しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/ac613d167f20e12d961c52abb9cd2a2393972c86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/1de47496d1d937f5b57eeed8bcdaa70adedf3371.jpg",
+      "percent": "51.5"
+    },
+    {
+      "name": "ACHIEVEMENT_12102",
+      "defaultvalue": 0,
+      "displayName": "博識",
+      "hidden": 0,
+      "description": "アイテムを5000個手に入れよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/5e2b08dbc4c4051647c6e4a38edd4fd16754cd38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/1a691969bbd4707c2119df7d48c47fb6c4027b54.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "ACHIEVEMENT_12201",
+      "defaultvalue": 0,
+      "displayName": "おしゃれな人",
+      "hidden": 0,
+      "description": "服飾品を10個作ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/c6dd22bc4513a3d576bed5574150b908a452c852.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/2904410543ffd7e15e5f4470b42948c697ee4f8e.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "ACHIEVEMENT_12303",
+      "defaultvalue": 0,
+      "displayName": "ワイルドビデオグラファー",
+      "hidden": 0,
+      "description": "21種類の野生どうぶつをカメラで撮ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/ffd08b0cbf578c859bd759ff7fe98fb84a5084ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/b0dcbf370eb6ded1b3738ecc997d933c483e3787.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVEMENT_12403",
+      "defaultvalue": 0,
+      "displayName": "道具に愛を",
+      "hidden": 0,
+      "description": "道具を28回アップグレードしよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/f4f3de4581a704f171353db312aa78aa6f242a1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/673e0be4de14accc3e854e033173c91ec1aadeb2.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "ACHIEVEMENT_12601",
+      "defaultvalue": 0,
+      "displayName": "ここからすべてが始まる",
+      "hidden": 0,
+      "description": "すべてのスキルを習得しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/55a37febd2b35316ad45ba4b8d34d808e112e89d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/a1a66e3251a037f23fb97052ad9bd9c014d01bb4.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "ACHIEVEMENT_12702",
+      "defaultvalue": 0,
+      "displayName": "極めの到達点",
+      "hidden": 0,
+      "description": "すべてのスキルを最大までレベルアップ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/f56f0b5634b1a5da00f630b0f2693e97c33035b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/ce821b3af29f333b5f20686e2a371b9738310662.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACHIEVEMENT_14001",
+      "defaultvalue": 0,
+      "displayName": "告白のとき",
+      "hidden": 0,
+      "description": "住人に告白しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/b8cbe3d9801c793f3e56813dbd229b2a0e4df36b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/0a58aa299a32de5a2ced77edd91fdec7763ac4f7.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "ACHIEVEMENT_14101",
+      "defaultvalue": 0,
+      "displayName": "プロポーズのとき",
+      "hidden": 0,
+      "description": "住人にプロポーズしよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/4582179b7f8853f4cb4af86710f94341f7d99ea6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/0a84dd9ca4ce2fb7dbe1bbda4d4afa747e2bf3ed.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACHIEVEMENT_14201",
+      "defaultvalue": 0,
+      "displayName": "ふたりの結晶",
+      "hidden": 0,
+      "description": "子どもを授かろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/de357d8846e9844295705c1fb3a4b41fa05d3688.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/420ec23d22694fda5e4d36388a11afda10004dfd.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACHIEVEMENT_14501",
+      "defaultvalue": 0,
+      "displayName": "いつまでも",
+      "hidden": 0,
+      "description": "パートナーとの仲をより一層深めよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/b0a4bf77954256e325f9d6d6d121d283b5d7ec5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/59b848da2a30f8e80d33b16d6d342d8fe4a1fd63.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACHIEVEMENT_14601",
+      "defaultvalue": 0,
+      "displayName": "エサをくれる人",
+      "hidden": 0,
+      "description": "どうぶつを飼ってみよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/a9c1c4ae533a835630b2fee6e224b5376438a38f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/1c55bbf1934862d90ead3c20b6988a5918548d47.jpg",
+      "percent": "71.2"
+    },
+    {
+      "name": "ACHIEVEMENT_14901",
+      "defaultvalue": 0,
+      "displayName": "はじめまして",
+      "hidden": 0,
+      "description": "ペットを飼ってみよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/7cf6bacbd05c762ef69aa3b6b0533bef41274e2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/7f94a8f4b6de17441ce3dac527ed79c72cdf8b49.jpg",
+      "percent": "48.8"
+    },
+    {
+      "name": "ACHIEVEMENT_15101",
+      "defaultvalue": 0,
+      "displayName": "究極の料理",
+      "hidden": 0,
+      "description": "究極品質の料理を作ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/78713b938eb8e12cb3e63176ae61d15ff385c15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/1347761356ec3e0853472ad13ddc007f4897c87d.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "ACHIEVEMENT_15202",
+      "defaultvalue": 0,
+      "displayName": "大富豪",
+      "hidden": 0,
+      "description": "総出荷額100,000G",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/9f448b81485e0361b792d21ff64e3f72704a0ec9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/222eb9bf811cb8c0e10f0b4ebd27fc86a70b3da9.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "ACHIEVEMENT_15205",
+      "defaultvalue": 0,
+      "displayName": "お金稼ぎ",
+      "hidden": 0,
+      "description": "1日で10,000G稼ごう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/17d2b7ca26023bc69e00c529785b00ca66270630.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/62f7f999b2e4f0a1cd600df5e4e31419ce91b9eb.jpg",
+      "percent": "44.3"
+    },
+    {
+      "name": "ACHIEVEMENT_15401",
+      "defaultvalue": 0,
+      "displayName": "ようこそコロポンの村へ",
+      "hidden": 0,
+      "description": "コロポンの村に訪れよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/c62235375c64c07949d1e142deae76f565cc5f31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/62751469c1f8a2c92dd6373b9682d3f67a0409ce.jpg",
+      "percent": "57.7"
+    },
+    {
+      "name": "ACHIEVEMENT_15501",
+      "defaultvalue": 0,
+      "displayName": "博物館の担い手",
+      "hidden": 0,
+      "description": "博物館の寄贈をコンプリートしよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/dad46dab7c5c508a5fce26813e420e63e25e2336.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/648d7013588561756485ca5b5419db577e78226f.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_15801",
+      "defaultvalue": 0,
+      "displayName": "スピードアップ！",
+      "hidden": 0,
+      "description": "乗り物に乗ろう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/98eceeb2e2635f7ec751f73fbbc0c2fe86a9ba70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/3cc3c3ea798c01179c622815287f986407298755.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "ACHIEVEMENT_15901",
+      "defaultvalue": 0,
+      "displayName": "コレクター",
+      "hidden": 0,
+      "description": "図鑑を900種類埋めよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/90e7c596616c9f9bdc960dd65269abc867fbe97e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/aaae2e13674a0586d71f0d2c8424ba707bb40879.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVEMENT_16001",
+      "defaultvalue": 0,
+      "displayName": "新たな大地へ",
+      "hidden": 0,
+      "description": "壊れた橋を修復しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/2f515545fc1f953df983a484f1b781ad81f791e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/14d918e56cf03268c0a34b36d49ef65d41a1c3a3.jpg",
+      "percent": "61.7"
+    },
+    {
+      "name": "ACHIEVEMENT_16002",
+      "defaultvalue": 0,
+      "displayName": "開拓はまだまだ続く",
+      "hidden": 0,
+      "description": "大きな倒木を撤去しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/3531a87e7986a42a2aa0ace0520b281f85a28bab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/05e043cdde541d1c8dce92ec995bc031d3581231.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "ACHIEVEMENT_16003",
+      "defaultvalue": 0,
+      "displayName": "大いなる開拓者",
+      "hidden": 0,
+      "description": "水耕プラントを修復しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/15eebaa7eea805bb96a9c06970a2561990f971df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/43a7065e921f52990cf5ff3e1a5ab566eab38f5a.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACHIEVEMENT_16004",
+      "defaultvalue": 0,
+      "displayName": "ログハウスのあるじ",
+      "hidden": 0,
+      "description": "自宅をログハウスにしよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/4ac4227a8ee5eece575ceec115c618007922b8d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/e2854032ea6c457616bf7c579209ce6878c70aef.jpg",
+      "percent": "64.2"
+    },
+    {
+      "name": "ACHIEVEMENT_16007",
+      "defaultvalue": 0,
+      "displayName": "豪華な家のあるじ",
+      "hidden": 0,
+      "description": "自宅を豪華な家にしよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/b0bceb961be637753a1aae126c937109a422ac31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/d0f59ce965ce6240b83958c1b0f4a93848bf8d30.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "ACHIEVEMENT_16008",
+      "defaultvalue": 0,
+      "displayName": "久しぶりの再会",
+      "hidden": 0,
+      "description": "バイクを修復しよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/8b04951dd1758db72f1f585ce9cdc60460a4681b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/4182e60a731167fd63161e5d227076c67f1c4742.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "ACHIEVEMENT_16010",
+      "defaultvalue": 0,
+      "displayName": "グルメと共に",
+      "hidden": 0,
+      "description": "ダイスキーの依頼をすべてクリアしよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/fd8cb24c96a96321fb05d58cc4ff0b8d315d976e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/ccfde3f94f32526e871d02f56f597da4e46f3295.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ACHIEVEMENT_16019",
+      "defaultvalue": 0,
+      "displayName": "街発展の立役者",
+      "hidden": 0,
+      "description": "街を最大まで発展させよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/c8873a42747937ebef12b70f797c970304036819.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/8a6baa08a4e1ac3c26ffdf5ccd4f3c7170b57618.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "ACHIEVEMENT_16101",
+      "defaultvalue": 0,
+      "displayName": "牧場経営1周年",
+      "hidden": 0,
+      "description": "牧場生活を1年続けよう",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/3efd79a5fcc251fc0e007054f1dadc72ff27426c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1392960/2df69dbdc60d3adc03d7def7b13f216a700e3cec.jpg",
+      "percent": "14.9"
+    }
+  ]
+}

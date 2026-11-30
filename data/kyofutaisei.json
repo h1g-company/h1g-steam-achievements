@@ -1,0 +1,47 @@
+{
+  "appid": 3906770,
+  "wiki": "kyofutaisei",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "診断済み",
+      "hidden": 0,
+      "description": "恐怖耐性診断テストを受ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/578737d46ec01fbf760810bbe5031198d7bd11fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/5823b76a0d25aa28264a38b732f87259c7ff9398.jpg",
+      "percent": "85.7"
+    },
+    {
+      "name": "ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "300点",
+      "hidden": 0,
+      "description": "300点を達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/897b3a2f7cb028fd58a40fc69fa88e11c9822283.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/4b9b984ab6c34ffef3eb1cfe0109222b59e5a91e.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "退場",
+      "hidden": 0,
+      "description": "能力テスト後に退場させられる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/5fd56cebbb8150b7cdba97869da7257b3521a108.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/9272f5d7b3e8c2f30cf09fc65684e73a8609475e.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACHIEVEMENT_UsaUsa",
+      "defaultvalue": 0,
+      "displayName": "うさうさはっぴー！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/ca0b2a8c1aacdadefe1e0905e128e8692c8d7b56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3906770/eb7659f816113f96693ef4f24b78337ac577653f.jpg",
+      "percent": "9.0"
+    }
+  ]
+}

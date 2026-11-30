@@ -1,0 +1,617 @@
+{
+  "appid": 3061810,
+  "wiki": "ryu-ga-gotoku8_pirate",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "龍が如く８外伝",
+      "hidden": 0,
+      "description": "全ての実績を揃えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ce695bfdf035c586699b233846ac4722bbb2a8ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "MAIN_STORY_1",
+      "defaultvalue": 0,
+      "displayName": "ストーリークリア１",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3f48bc68eb9f0b1d630af06c70d18ea5bd13d25c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "83.8"
+    },
+    {
+      "name": "MAIN_STORY_2",
+      "defaultvalue": 0,
+      "displayName": "ストーリークリア２",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/8b8c264b4254f231fa97e932dc888988beb5c81d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "58.3"
+    },
+    {
+      "name": "MAIN_STORY_3",
+      "defaultvalue": 0,
+      "displayName": "ストーリークリア３",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/1d8cd07c47994d81f6d80e4895f42697ee05bef2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "49.8"
+    },
+    {
+      "name": "MAIN_STORY_4",
+      "defaultvalue": 0,
+      "displayName": "ストーリークリア４",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3185456699ac74bbc7544ee3494a244aee1db087.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "MAIN_STORY_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "まだまだ人生は、続くでぇ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/a49783ef3f431efc4a54a2b6edd489068fe28b7b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "44.1"
+    },
+    {
+      "name": "SKILL_A",
+      "defaultvalue": 0,
+      "displayName": "かけだしの狂犬",
+      "hidden": 0,
+      "description": "能力強化で能力を１０個以上習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/20a1bdb191438b490589faaee76e8e8570b26364.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "79.0"
+    },
+    {
+      "name": "SKILL_B",
+      "defaultvalue": 0,
+      "displayName": "なかなかの狂犬",
+      "hidden": 0,
+      "description": "能力強化で能力を２０個以上習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/432e950c8d66cf45a6bb81270dfd544d494a047e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "66.3"
+    },
+    {
+      "name": "SKILL_C",
+      "defaultvalue": 0,
+      "displayName": "かなりの狂犬",
+      "hidden": 0,
+      "description": "能力強化で能力を４０個以上習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/0957a070c9a2bda7451916f71a66000e2260ce15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "54.7"
+    },
+    {
+      "name": "SKILL_D",
+      "defaultvalue": 0,
+      "displayName": "すっごい狂犬",
+      "hidden": 0,
+      "description": "能力強化で能力を６０個以上習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/988985cc416e1ed7f13d6bca2d58a3f5e055c1b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "GADGET_A",
+      "defaultvalue": 0,
+      "displayName": "ブーメラン愛用者",
+      "hidden": 0,
+      "description": "カトラスブーメランを敵に１００回以上使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/2c1fd60ec607eddb28b4e22b039d9b143f0826fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "41.7"
+    },
+    {
+      "name": "GADGET_B",
+      "defaultvalue": 0,
+      "displayName": "ワイヤーフック愛用者",
+      "hidden": 0,
+      "description": "ワイヤーフックを敵に５０回以上使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/bbbd72d925649660dc2dcec37e3aaeb23497c8d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "GADGET_C",
+      "defaultvalue": 0,
+      "displayName": "チャージガン愛用者",
+      "hidden": 0,
+      "description": "チャージガンを敵に５０回以上使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/9f7c45ba0c6a7b121a8671bcb3339ff7213d5041.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "44.1"
+    },
+    {
+      "name": "ULTIMATE_HACT_A",
+      "defaultvalue": 0,
+      "displayName": "たくさん真島",
+      "hidden": 0,
+      "description": "累計５６体以上の分身を出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/6b84ac8239b0b2a4c2363b802d32f48a637918d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "30.8"
+    },
+    {
+      "name": "ULTIMATE_HACT_B",
+      "defaultvalue": 0,
+      "displayName": "神を呼び出せちゃう男",
+      "hidden": 0,
+      "description": "すべての呪神楽器で神を呼び出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/0913773b196606fb4aec2b666ce10510c6495eab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "ULTIMATE_HACT_C",
+      "defaultvalue": 0,
+      "displayName": "いつでもどこでも神頼み",
+      "hidden": 0,
+      "description": "呪神楽器で神を累計３０回以上呼び出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ce20e0143aeb373e83efd8cb53c240a81fa7b607.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "RING",
+      "defaultvalue": 0,
+      "displayName": "オシャレは指先から",
+      "hidden": 0,
+      "description": "指輪を１０本全ての指に同時にはめた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/49c548b0fa09ed49e68c80a340c9fcdace8e45db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "52.3"
+    },
+    {
+      "name": "BOUNTY_A",
+      "defaultvalue": 0,
+      "displayName": "バウンティハンター",
+      "hidden": 0,
+      "description": "賞金首ミッションを２０個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/fb00fd523f031601c51a90bc2455474a4fe615c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "54.5"
+    },
+    {
+      "name": "BOUNTY_B",
+      "defaultvalue": 0,
+      "displayName": "スーパー・バウンティハンター",
+      "hidden": 0,
+      "description": "賞金首ミッションを５０個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/06b2991aca43a1ead07bde47525c10a00c27da6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "RANK_FAME_A",
+      "defaultvalue": 0,
+      "displayName": "一人前海賊団",
+      "hidden": 0,
+      "description": "名声獲得でランクが「一人前海賊団」に上がった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/5d7fc859e6addbbf7c7f24487e584b8516c81f3e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "72.6"
+    },
+    {
+      "name": "RANK_FAME_B",
+      "defaultvalue": 0,
+      "displayName": "有名海賊団",
+      "hidden": 0,
+      "description": "名声獲得でランクが「有名海賊団」に上がった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/bdfde18866aadc5daf57692709d649d5a724de55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "65.0"
+    },
+    {
+      "name": "RANK_FAME_C",
+      "defaultvalue": 0,
+      "displayName": "超大物海賊団",
+      "hidden": 0,
+      "description": "名声獲得でランクが「超大物海賊団」に上がった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/941aa592dde99f106d19f9f0ef2d40a058069404.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "60.7"
+    },
+    {
+      "name": "RANK_FAME_D",
+      "defaultvalue": 0,
+      "displayName": "伝説の海賊団",
+      "hidden": 0,
+      "description": "名声獲得でランクが「伝説の海賊団」に上がった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/7bcf87c8922ffba079bdcc39337e8d4296f444ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "55.5"
+    },
+    {
+      "name": "MEMBER_A",
+      "defaultvalue": 0,
+      "displayName": "ようこそ！　ゴロー海賊団へ",
+      "hidden": 0,
+      "description": "ゴロー海賊団のメンバーを３０人以上集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/00962ba01f60c541fadfc724a1ae6ea384d31733.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "61.9"
+    },
+    {
+      "name": "MEMBER_B",
+      "defaultvalue": 0,
+      "displayName": "躍進！　ゴロー海賊団",
+      "hidden": 0,
+      "description": "ゴロー海賊団のメンバーを５０人以上集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/8bbb351e723d7df615d42902da60a3f78b9d6d49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "50.9"
+    },
+    {
+      "name": "MEMBER_C",
+      "defaultvalue": 0,
+      "displayName": "最強！　ゴロー海賊団",
+      "hidden": 0,
+      "description": "ゴロー海賊団のメンバーを８０人以上集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/e0efe8e659c7a983a3d37790ec8e2b5ec7b1efda.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "KIZUNA_A",
+      "defaultvalue": 0,
+      "displayName": "ノアとの絆",
+      "hidden": 0,
+      "description": "ノアとの絆ドラマをすべて見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/65124393d1158cb340b01bd6fe2ea7a4775bbad1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "37.2"
+    },
+    {
+      "name": "KIZUNA_B",
+      "defaultvalue": 0,
+      "displayName": "男たちの絆",
+      "hidden": 0,
+      "description": "ノア以外のメンバーとの絆ドラマを全て見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/7966e20c2796046fbcf1cb2feec94e2f56074a97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "ARENA_A",
+      "defaultvalue": 0,
+      "displayName": "ニュースター・オブ・コロシアム",
+      "hidden": 0,
+      "description": "パイレーツコロシアムで１０種類の大会を制覇した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/5374ee80d62ce2c1e7a7255f43f40289d0cca9b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "47.9"
+    },
+    {
+      "name": "ARENA_B",
+      "defaultvalue": 0,
+      "displayName": "エース・オブ・コロシアム",
+      "hidden": 0,
+      "description": "パイレーツコロシアムで２０種類の大会を制覇した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/be2d6547a6e7c7d603467f2d5310548f37a119f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "34.5"
+    },
+    {
+      "name": "ARENA_C",
+      "defaultvalue": 0,
+      "displayName": "マスター・オブ・コロシアム",
+      "hidden": 0,
+      "description": "パイレーツコロシアムで３０種類の大会を制覇した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/525bed30bae627ae3eee9adb24e141d073fef41e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "AMON",
+      "defaultvalue": 0,
+      "displayName": "レジェンド・オブ・コロシアム",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/99438ffe287370f49cfae61dcdfec4c5a09c346f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "DEVIL_A",
+      "defaultvalue": 0,
+      "displayName": "ロッカ島の死闘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/549775b386d516212557e9a796aaa3b751c5e785.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "60.8"
+    },
+    {
+      "name": "DEVIL_B",
+      "defaultvalue": 0,
+      "displayName": "アタリ島の死闘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/9be1b4652254b6ef655af20d5b604573e391b992.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "DEVIL_C",
+      "defaultvalue": 0,
+      "displayName": "フレイムヘヴンの死闘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3e68e114b4a56e87ff6a80a6d9ecfe65b95825bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "DEVIL_D",
+      "defaultvalue": 0,
+      "displayName": "コールドヘヴンの死闘",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/b5a2f87837bd90170fac7d864e57ba53e5469177.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "37.7"
+    },
+    {
+      "name": "DEVIL_E",
+      "defaultvalue": 0,
+      "displayName": "我ら、ゴロー海賊団！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/1d26c4aacc85edd33064212b8ee1ee7638c5d191.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "36.8"
+    },
+    {
+      "name": "ADVENTURER",
+      "defaultvalue": 0,
+      "displayName": "俺は冒険家",
+      "hidden": 0,
+      "description": "１０種類の島を攻略した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/9f00f57dfc1a7279b3cf1eb8d69e705180ee4f22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "TREASURE_A",
+      "defaultvalue": 0,
+      "displayName": "駆け出しトレジャーハンター",
+      "hidden": 0,
+      "description": "財宝を１０種類入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/b11ef2781c1d547a443861c59f8e100762afe77c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "60.0"
+    },
+    {
+      "name": "TREASURE_B",
+      "defaultvalue": 0,
+      "displayName": "一流トレジャーハンター",
+      "hidden": 0,
+      "description": "財宝を４０種類入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3cffe46e48604dead038226bda4f059894484eb2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "36.8"
+    },
+    {
+      "name": "GORO_SHIP",
+      "defaultvalue": 0,
+      "displayName": "俺のゴロー丸",
+      "hidden": 0,
+      "description": "ゴロー丸の見た目変更用のパーツを５０個以上揃えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/eaef112e8ebd0d2bab6f6e83065a99bd9b59c93b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "MAKE_WEAPON",
+      "defaultvalue": 0,
+      "displayName": "ジュリちゃん大好き",
+      "hidden": 0,
+      "description": "ジュリの店で３種類の大砲を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ee799124931f49b063acffedf54fa12245219212.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "51.6"
+    },
+    {
+      "name": "ROCKET",
+      "defaultvalue": 0,
+      "displayName": "ロケラン・スナイパー",
+      "hidden": 0,
+      "description": "ロケットランチャーで敵船を５隻撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/a535aa45ab9ef0ab025640fde1ea7904ca8c08fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "21.2"
+    },
+    {
+      "name": "COOKING",
+      "defaultvalue": 0,
+      "displayName": "家庭的な一面",
+      "hidden": 0,
+      "description": "すべての料理を作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/e844b7188916e61a40a7360f1513a6c0071d8710.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "COORDINATE_A",
+      "defaultvalue": 0,
+      "displayName": "脱・ダサイ男",
+      "hidden": 0,
+      "description": "２０種類以上のコーディネートアイテムを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/a8b9f88ebdbf8ffbe15276fdff6ccacb4d0e7597.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "63.3"
+    },
+    {
+      "name": "COORDINATE_B",
+      "defaultvalue": 0,
+      "displayName": "ファッションリーダー",
+      "hidden": 0,
+      "description": "５０種類以上のコーディネートアイテムを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/1e6676bb6997bcd9e52373eee04878c28de8aa68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "COORDINATE_C",
+      "defaultvalue": 0,
+      "displayName": "シャレオツ・マスター",
+      "hidden": 0,
+      "description": "１００種類以上のコーディネートアイテムを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aeb15111be69c66d32764efd25cb23d341959301.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "29.6"
+    },
+    {
+      "name": "PHOTORALLY",
+      "defaultvalue": 0,
+      "displayName": "思い出のホノルルシティ",
+      "hidden": 0,
+      "description": "フォトラリーで３０種類の写真をとった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/4c5e30fd01c023a334d047277ca391163b2df597.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "47.8"
+    },
+    {
+      "name": "KAONAJIMI",
+      "defaultvalue": 0,
+      "displayName": "社交性の鬼",
+      "hidden": 0,
+      "description": "アロハリンクスで５０人とフレンドになった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/f002fd1481df330c41252baa91b1c40f9cbc0bb2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "58.5"
+    },
+    {
+      "name": "FOOK_MOVE",
+      "defaultvalue": 0,
+      "displayName": "フックで動いちゃうぞ",
+      "hidden": 0,
+      "description": "ワイヤーフックを使って２０回移動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/62ee901e969355263ddbd265eb73327acb625bd4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "FOOK_GET",
+      "defaultvalue": 0,
+      "displayName": "フックで捕まえちゃうぞ",
+      "hidden": 0,
+      "description": "ワイヤーフックを使って虫や魚を３０匹捕まえた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ae7ea78ee17b98c6e6b8830d315331a631d657e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "SUBSTORY_A",
+      "defaultvalue": 0,
+      "displayName": "寄り道もする人",
+      "hidden": 0,
+      "description": "１０個以上のサブストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ec08fb24af246c63283ac4735b69234c373167c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "55.7"
+    },
+    {
+      "name": "SUBSTORY_B",
+      "defaultvalue": 0,
+      "displayName": "寄り道こそ本道",
+      "hidden": 0,
+      "description": "２０個以上のサブストーリーをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/f8e1da632b953a7d65f44894a686a6c6a8b7f315.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "MINATOKU",
+      "defaultvalue": 0,
+      "displayName": "憧れのミナト区系女子",
+      "hidden": 0,
+      "description": "ミナト区系女子とのパーティーを終え、真実の愛に辿り着いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/07e525897eee559e44ab0d9f9fad993184f08f17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "PLAY_ALL_SPOT",
+      "defaultvalue": 0,
+      "displayName": "船長は遊び人",
+      "hidden": 0,
+      "description": "１０種類以上のプレイスポットで遊んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/65c3932fbdbd4c811e85746b8d7d3063890b67e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "DRAGON_CART",
+      "defaultvalue": 0,
+      "displayName": "ハワイ最速への道",
+      "hidden": 0,
+      "description": "ドラゴンカートの３種類のカップで優勝した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/966fdb146739c5e7d3b3e70d4bdaef2d9830ce10.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "KARAOKE_SEA",
+      "defaultvalue": 0,
+      "displayName": "念願の船上カラオケ",
+      "hidden": 0,
+      "description": "ゴロー丸の船上でカラオケを楽しんだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/8c3d154e2544769489f7cf790e0ba51c1ff778d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "31.2"
+    },
+    {
+      "name": "QUALIFICATION",
+      "defaultvalue": 0,
+      "displayName": "目指せ！　インテリ海賊王",
+      "hidden": 0,
+      "description": "ライセンススクールで５種類以上の資格を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/b4975dd534783ee7b6f0087e5b5ddb2c2f9fe6af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "39.6"
+    },
+    {
+      "name": "DELIVERY_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "クレイジー船長",
+      "hidden": 0,
+      "description": "クレイジーデリバリーの全コースをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/d9c12fcc8857f75823dcf4a85189c4f5fb04525b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "BANBAN_batting",
+      "defaultvalue": 0,
+      "displayName": "タルを壊しまくる男",
+      "hidden": 0,
+      "description": "バンバン・バッティングセンターで累計１５００個のタルを破壊した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/f9753e1cb2f4f6a926cb66108867d061352aba28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "GORO_kingdom",
+      "defaultvalue": 0,
+      "displayName": "あつまれ！　ゴロー王国",
+      "hidden": 0,
+      "description": "７匹の動物をペットにした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/21e99b28754b497236da8416ad6bb5807f2fdbd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "GOLD_BALL",
+      "defaultvalue": 0,
+      "displayName": "ここに２つの金玉があるじゃろ？",
+      "hidden": 0,
+      "description": "金玉を２つ以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/58010ec54e23ae2e9d274ea98f943689d675c2ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aa725a62e4cafb4ecc1f6abc8aee619c6b9ecc65.jpg",
+      "percent": "39.4"
+    }
+  ]
+}

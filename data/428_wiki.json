@@ -1,0 +1,278 @@
+{
+  "appid": 648590,
+  "wiki": "428_wiki",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "428_ACHIEVEMENT_0",
+      "defaultvalue": 0,
+      "displayName": "KOK名誉メンバー",
+      "hidden": 0,
+      "description": "全てのトロフィーを取得した！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/636625c6953049013ae58275c85a878a3b75544a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "428_ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "全ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "ゲーム中に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/3c5946b52b3cc96a4380e2872b0602887f29ee1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "428_ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "カナン編読了",
+      "hidden": 0,
+      "description": "カナン編を読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/d392ffe8772a2f15f5a958da30d5faf19c00d920.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "428_ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "ＮＥＶＥＲ ＥＮＤＳ",
+      "hidden": 0,
+      "description": "真エンディングをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/d392ffe8772a2f15f5a958da30d5faf19c00d920.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "30.8"
+    },
+    {
+      "name": "428_ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "エコ吉編読了",
+      "hidden": 0,
+      "description": "エコ吉編を読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/d392ffe8772a2f15f5a958da30d5faf19c00d920.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "428_ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "陰謀編読了",
+      "hidden": 0,
+      "description": "陰謀編を読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/3c5946b52b3cc96a4380e2872b0602887f29ee1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "428_ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "真の陰謀編読了",
+      "hidden": 0,
+      "description": "真の陰謀編を読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/3c5946b52b3cc96a4380e2872b0602887f29ee1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "428_ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "１０時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１０時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/a040909d5a8d241602e98ad9948a8803040d9ae8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "428_ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "１１時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１１時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/a040909d5a8d241602e98ad9948a8803040d9ae8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "428_ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "１２時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１２時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/a040909d5a8d241602e98ad9948a8803040d9ae8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "428_ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "１３時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１３時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/552a01feb68578257b5e42a88a6e57ec406684eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "428_ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "１４時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１４時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/a040909d5a8d241602e98ad9948a8803040d9ae8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "428_ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "１５時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１５時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/552a01feb68578257b5e42a88a6e57ec406684eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "428_ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "１６時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１６時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/552a01feb68578257b5e42a88a6e57ec406684eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "428_ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "１７時ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１７時に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/552a01feb68578257b5e42a88a6e57ec406684eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "428_ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "１８時以降ＢＡＤＥＮＤコンプリート",
+      "hidden": 0,
+      "description": "１８時以降に存在する全ＢＡＤＥＮＤを読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/552a01feb68578257b5e42a88a6e57ec406684eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "428_ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "ＴＨＥ ＥＮＤ",
+      "hidden": 0,
+      "description": "エンディング（？）をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/a040909d5a8d241602e98ad9948a8803040d9ae8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "428_ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "鈴音編読了",
+      "hidden": 0,
+      "description": "鈴音編を読んだ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/552a01feb68578257b5e42a88a6e57ec406684eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "428_ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "全スペシャルエピソード開放",
+      "hidden": 0,
+      "description": "全スペシャルエピソードを開放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/552a01feb68578257b5e42a88a6e57ec406684eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "428_ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "１０時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１０時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/514514f92011c11fca5e93efbcdcee02ae24a4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "66.3"
+    },
+    {
+      "name": "428_ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "１１時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１１時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/6092b1dd5bc4214b968cfb89e49bba121cc8a18a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "52.2"
+    },
+    {
+      "name": "428_ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "１２時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１２時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/514514f92011c11fca5e93efbcdcee02ae24a4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "428_ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "１３時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１３時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/514514f92011c11fca5e93efbcdcee02ae24a4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "428_ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "１４時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１４時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/514514f92011c11fca5e93efbcdcee02ae24a4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "428_ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "１５時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１５時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/514514f92011c11fca5e93efbcdcee02ae24a4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "428_ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "１６時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１６時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/514514f92011c11fca5e93efbcdcee02ae24a4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/f3594f27312438485b4dd006ac09dc2b5c82cf68.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "428_ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "１７時クリア",
+      "hidden": 0,
+      "description": "全登場人物が１７時のシナリオをクリア。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/514514f92011c11fca5e93efbcdcee02ae24a4d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/648590/35bfb01a287b15d6a295f8f0a40ae39bc44f06a5.jpg",
+      "percent": "37.6"
+    }
+  ]
+}

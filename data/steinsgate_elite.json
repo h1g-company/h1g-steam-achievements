@@ -1,0 +1,245 @@
+{
+  "appid": 819030,
+  "wiki": "steinsgate_elite",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "COMPLETE_ALL",
+      "defaultvalue": 0,
+      "displayName": "スカイクラッドの観測者",
+      "hidden": 0,
+      "description": "STEINS;GATE ELITEをやり尽くす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/517a0e43916b1b7920a5a2562c09cf7c1d578bd1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "PASS_00",
+      "defaultvalue": 0,
+      "displayName": "始まりと終わりのプロローグ",
+      "hidden": 0,
+      "description": "プロローグクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/c6333b333ca207569a618f1d494cf141d04db0c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "58.0"
+    },
+    {
+      "name": "PASS_01",
+      "defaultvalue": 0,
+      "displayName": "時間跳躍のパラノイア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/4f0867a728866a7a975b4a26c06c3af0b9005436.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "PASS_02",
+      "defaultvalue": 0,
+      "displayName": "空理彷徨のランデヴー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/b90f412d19a53c2617a0b0299f421becb61fed78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "PASS_03",
+      "defaultvalue": 0,
+      "displayName": "蝶翼のダイバージェンス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/2f761729dd2a412a107983c243a6fa621141a35e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "PASS_04",
+      "defaultvalue": 0,
+      "displayName": "夢幻のホメオスタシス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/adca51d7befdb9f99dac0ed02e90ba87e46f05a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "PASS_05",
+      "defaultvalue": 0,
+      "displayName": "時空境界のドグマ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/c8fdbb7eed751042a21eb7d33a42cee26e96c5a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "PASS_06",
+      "defaultvalue": 0,
+      "displayName": "形而上のネクローシス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/60c0eb1f6644e2c75b4a0d1c80d9931ad50965c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "PASS_07",
+      "defaultvalue": 0,
+      "displayName": "虚像歪曲のコンプレックス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/860ae3b7c68adfc20c663e95d68a419c4c25eb48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "PASS_08",
+      "defaultvalue": 0,
+      "displayName": "自己相似のアンドロギュノス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/686d69edbff170a2c790e4bbc1f3cfc7a6d30f1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "PASS_09",
+      "defaultvalue": 0,
+      "displayName": "無限連鎖のアポトーシス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/80da2b1d57239d88952d206825ed439dbc13b6fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "18.2"
+    },
+    {
+      "name": "PASS_10",
+      "defaultvalue": 0,
+      "displayName": "開闢の最終ミッション",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/aac45543fbe656e7655b4423644e4fa7a8bec2a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "CLEAR_SG",
+      "defaultvalue": 0,
+      "displayName": "境界面上のシュタインズゲート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/ae8166b1f2ce69851888c85ed0bad6830f11ec5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "ENABLE_CRS_ROUTE",
+      "defaultvalue": 0,
+      "displayName": "天才少女のメランコリィ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/30ea55b0a2943ca367fb1f5ad043e1bc68847b2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "CLEAR_K",
+      "defaultvalue": 0,
+      "displayName": "因果律のメルト",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/bf1c26820308eb192186847947465b8fc24a1839.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "CLEAR_M",
+      "defaultvalue": 0,
+      "displayName": "透明のスターダスト",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/616ebc8cff3f53291a1d620485938c436ac19b57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/0d267439d7a24329ddd980ac0c39fe9fcf182ec1.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "CLEAR_S",
+      "defaultvalue": 0,
+      "displayName": "不可逆のリブート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/3ac3f6d65e013ea862f9b793817e67404d851704.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "CLEAR_L",
+      "defaultvalue": 0,
+      "displayName": "背徳と再生のリンク",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/61a7ac62b6014d8dbe264ae7cd120b9ac554617d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "CLEAR_F",
+      "defaultvalue": 0,
+      "displayName": "分離喪失のジャメヴュ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/64ec6c05e4045c6c664bae64004096a0a70a94e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "CLEAR_ALL",
+      "defaultvalue": 0,
+      "displayName": "全ての世界線をコンプリート",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/f1a17dccf6c386a7bb0664e48d068d0eaaa68a8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "READ_ALL_TIPS",
+      "defaultvalue": 0,
+      "displayName": "洽覧深識のバイブル",
+      "hidden": 0,
+      "description": "全TIPSを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/f576e29a72ec90774ce430d9a8e004c1ed73e90a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "RM_KURISU",
+      "defaultvalue": 0,
+      "displayName": "不連続性のクオリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/bd2a21488c8fdc9f4585514a29e1cca3c1c0a32e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "RM_MAYURI",
+      "defaultvalue": 0,
+      "displayName": "黒歴史のパッション",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/cff25ef0d4de5dedd9678d782f5aa068da222de1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "RM_SUZUHA",
+      "defaultvalue": 0,
+      "displayName": "女戦士のプライド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/76d876227b4a4cbc5363c2197a216066e6e912d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "16.8"
+    },
+    {
+      "name": "RM_LUKA",
+      "defaultvalue": 0,
+      "displayName": "暴虐のシスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/973e0c92bbefecb2fb7c953d1c2ac779df6177f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "RM_FARIS",
+      "defaultvalue": 0,
+      "displayName": "猫のティータイム",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/442ac9a053a9022371f36376d77aadb2a7018621.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/819030/1152d8d6a02ead31f59e47b086bf7acd8fbb7e40.jpg",
+      "percent": "12.2"
+    }
+  ]
+}

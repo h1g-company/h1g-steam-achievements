@@ -1,0 +1,356 @@
+{
+  "appid": 889600,
+  "wiki": "caligula_od",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACH_01",
+      "defaultvalue": 0,
+      "displayName": "The Caligula Effect: Overdose",
+      "hidden": 0,
+      "description": "全ての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/3dcde87f6ae64615da77fd24d1bd91881e227ab1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/1f052f182d8e9ee0e3ccf6e63fe3046d790063b4.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACH_02",
+      "defaultvalue": 0,
+      "displayName": "ようこそメビウスへ",
+      "hidden": 0,
+      "description": "μからの呼びかけに答える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "90.0"
+    },
+    {
+      "name": "ACH_03",
+      "defaultvalue": 0,
+      "displayName": "秘めた想いを力へ",
+      "hidden": 0,
+      "description": "最初の戦闘を経験する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/a37c66607f09fcc97b50340ef900ab9876633d57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/3ed81e8133474515a4988bc5c51bbf1ceae36382.jpg",
+      "percent": "86.9"
+    },
+    {
+      "name": "ACH_04",
+      "defaultvalue": 0,
+      "displayName": "さあ帰宅部活動開始だ",
+      "hidden": 0,
+      "description": "帰宅部として活動を開始する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "83.4"
+    },
+    {
+      "name": "ACH_05",
+      "defaultvalue": 0,
+      "displayName": "モラトリアムを終えに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "42.3"
+    },
+    {
+      "name": "ACH_06",
+      "defaultvalue": 0,
+      "displayName": "自分らしさを求めて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "ACH_07",
+      "defaultvalue": 0,
+      "displayName": "欲望と規律",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/beb688b9a2ac26eaf1d95f093267a71207c461f4.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "ACH_08",
+      "defaultvalue": 0,
+      "displayName": "些細なきっかけ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "ACH_09",
+      "defaultvalue": 0,
+      "displayName": "隠された真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "ACH_10",
+      "defaultvalue": 0,
+      "displayName": "過去の栄光",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACH_11",
+      "defaultvalue": 0,
+      "displayName": "理想の自分",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/34f89583c9268825a413489f375bdbe4d64077e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "ACH_12",
+      "defaultvalue": 0,
+      "displayName": "正義の在り方",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "ACH_13",
+      "defaultvalue": 0,
+      "displayName": "純粋な彼女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACH_14",
+      "defaultvalue": 0,
+      "displayName": "一途すぎる想い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "ACH_15",
+      "defaultvalue": 0,
+      "displayName": "望みの果てに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "ACH_16",
+      "defaultvalue": 0,
+      "displayName": "心の奥に",
+      "hidden": 0,
+      "description": "誰かのキャラクターエピソードを完遂する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/ec8b8e8d26ac33897b466b5613c9cd1c5c37169e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/09685786b0d73e86c1e430a14dae2ce62b54c588.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACH_17",
+      "defaultvalue": 0,
+      "displayName": "帰りたい理由",
+      "hidden": 0,
+      "description": "帰宅部全員のキャラクターエピソードを完遂する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/ec8b8e8d26ac33897b466b5613c9cd1c5c37169e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/09685786b0d73e86c1e430a14dae2ce62b54c588.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "ACH_18",
+      "defaultvalue": 0,
+      "displayName": "部長の決断",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/5b0a1c73552026b24116ab867654afe36a86816c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/52611ee1e5aeeeaf80fb4d52fdb8894a39854c37.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "ACH_19",
+      "defaultvalue": 0,
+      "displayName": "μの願い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/da164ea4e145d9909581dd55f545b55df540eb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/62eccbde3edf8c337d0e16208337205cda697a78.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "ACH_20",
+      "defaultvalue": 0,
+      "displayName": "ふたつの視点",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/158e741af93d9a9dff73894fa02b9a9225e9ec1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "ACH_21",
+      "defaultvalue": 0,
+      "displayName": "初仕事",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/158e741af93d9a9dff73894fa02b9a9225e9ec1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACH_22",
+      "defaultvalue": 0,
+      "displayName": "変態トリオ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/158e741af93d9a9dff73894fa02b9a9225e9ec1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "ACH_23",
+      "defaultvalue": 0,
+      "displayName": "憎しみの理由",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/158e741af93d9a9dff73894fa02b9a9225e9ec1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACH_24",
+      "defaultvalue": 0,
+      "displayName": "残念なカリスマ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/158e741af93d9a9dff73894fa02b9a9225e9ec1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ACH_25",
+      "defaultvalue": 0,
+      "displayName": "おわりのはじまり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/8aa8f064d00996515c63a03871c382853c68048a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "ACH_26",
+      "defaultvalue": 0,
+      "displayName": "かつての仲間たちへ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/158e741af93d9a9dff73894fa02b9a9225e9ec1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "ACH_27",
+      "defaultvalue": 0,
+      "displayName": "全てを無に還す者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/158e741af93d9a9dff73894fa02b9a9225e9ec1e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eea049fb555e85c08849f6604c16ec87c43130cc.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACH_28",
+      "defaultvalue": 0,
+      "displayName": "歌に籠められた想いたち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/5b0a1c73552026b24116ab867654afe36a86816c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/52611ee1e5aeeeaf80fb4d52fdb8894a39854c37.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACH_29",
+      "defaultvalue": 0,
+      "displayName": "生まれ変わり",
+      "hidden": 0,
+      "description": "男性主人公と女性主人公でメインシナリオクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/52bf1de9e59d98bff92c5f18f2b527f3cefde581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/ab81ade7fafd0bbf0b0d1eb1586c5bca148a8f31.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACH_30",
+      "defaultvalue": 0,
+      "displayName": "友達に囲まれた世界",
+      "hidden": 0,
+      "description": "友達が100人超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/6e5f5e8ab51a28fa2bdf73d4e13e1ce7ad8bc9c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/e92b66f33e9b4a82bf1dd24417dcbe8e4ce18f4c.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "ACH_31",
+      "defaultvalue": 0,
+      "displayName": "親友に囲まれた世界",
+      "hidden": 0,
+      "description": "親密度★の友人が100人超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/deca990395e01c5014b0682b91c7ca384d308e53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/146a6f5606e22445454482b8574a439963a03c1d.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACH_32",
+      "defaultvalue": 0,
+      "displayName": "学校の真実",
+      "hidden": 0,
+      "description": "21クラスの首謀者の謎を解き明かす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/bf28eccfd308d9fe391ca63dc0dbbdac226829f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/eb10a8bd94a781228335af31a65c0a1148d2a9ef.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACH_33",
+      "defaultvalue": 0,
+      "displayName": "抱えきれない烙印",
+      "hidden": 0,
+      "description": "スティグマを300個以上集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/3f61d33bd9e1aea0b0d355cc7bd8383e8201ed19.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/8ba5d5ada7907512595ed302a79f507c4088d05e.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "ACH_34",
+      "defaultvalue": 0,
+      "displayName": "強さとは",
+      "hidden": 0,
+      "description": "主人公のレベルが50を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/a37c66607f09fcc97b50340ef900ab9876633d57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/3ed81e8133474515a4988bc5c51bbf1ceae36382.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "ACH_35",
+      "defaultvalue": 0,
+      "displayName": "世界の探索者",
+      "hidden": 0,
+      "description": "不審な痕跡をコンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/0b489150ec9a185845cf2a54cc70c118073f8088.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/8ba5d5ada7907512595ed302a79f507c4088d05e.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACH_36",
+      "defaultvalue": 0,
+      "displayName": "仲良しグループ",
+      "hidden": 0,
+      "description": "フィールドWIREを10回以上見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/683f3a02f2d975b68e6aa4cca86765e2af004558.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/659062bd4dc236d7162e231d1a626fda3d91788c.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "ACH_37",
+      "defaultvalue": 0,
+      "displayName": "チャットの達人",
+      "hidden": 0,
+      "description": "グループWIREを10回以上送信する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/683f3a02f2d975b68e6aa4cca86765e2af004558.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/889600/659062bd4dc236d7162e231d1a626fda3d91788c.jpg",
+      "percent": "13.1"
+    }
+  ]
+}

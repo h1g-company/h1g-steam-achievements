@@ -1,0 +1,68 @@
+{
+  "appid": 1933990,
+  "wiki": "burger",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "KAIROKUN",
+      "defaultvalue": 0,
+      "displayName": "8bitロボットが愛したバーガー店",
+      "hidden": 0,
+      "description": "カイロくんが来店した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "GAMECLEAR",
+      "defaultvalue": 0,
+      "displayName": "老舗バーガー店になりました",
+      "hidden": 0,
+      "description": "長年バーガー店を経営した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/66f24df99f0977ae175fd3e4c969e650666647af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/ff49529b52aac4bab06ea33a5ed29bde686e7e82.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "RANK5",
+      "defaultvalue": 0,
+      "displayName": "バーガー協会の会長もﾆｯｺﾘ",
+      "hidden": 0,
+      "description": "ランク5になった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "SALES_TOP",
+      "defaultvalue": 0,
+      "displayName": "もう右に出るお店はいない",
+      "hidden": 0,
+      "description": "売上ランキング1位になった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "CONTEST_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "審査員のほっぺが落ちました",
+      "hidden": 0,
+      "description": "「ハンバーガー上級」コンテストで優勝した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/0111f92ca1b73aaceafb18302ff0296dabce5e78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/1feef6ca33a531d48e68f6fe76d471f1b065a0e1.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "BURGER_CREATE",
+      "defaultvalue": 0,
+      "displayName": "オリジナルバーガーの第一歩",
+      "hidden": 0,
+      "description": "初めてハンバーガーを開発した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/0975a78e35c0aad9f868ee4eeaab4996eee54c87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1933990/892b192a0b702cdda9ee490f55e2f5836bd47b23.jpg",
+      "percent": "78.8"
+    }
+  ]
+}

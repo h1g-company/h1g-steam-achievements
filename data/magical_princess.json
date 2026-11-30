@@ -1,0 +1,1008 @@
+{
+  "appid": 3562120,
+  "wiki": "magical_princess",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "ACV_0",
+      "defaultvalue": 0,
+      "displayName": "一番かわいい私の娘",
+      "hidden": 0,
+      "description": "ゲームを開始する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/6bcf17235584629752086e9506f95a65f487693d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "98.1"
+    },
+    {
+      "name": "ACV_1",
+      "defaultvalue": 0,
+      "displayName": "涙を拭いて",
+      "hidden": 0,
+      "description": "コロネのハンカチを入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/e893c5f59af3d385655c9aa507cd4ab99f539805.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "91.4"
+    },
+    {
+      "name": "ACV_2",
+      "defaultvalue": 0,
+      "displayName": "はじまりの鐘が鳴る",
+      "hidden": 0,
+      "description": "王立魔導学園に入学する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/fbbc79e2d502e946bdb40eb4c931a102f7ede0f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "88.4"
+    },
+    {
+      "name": "ACV_3",
+      "defaultvalue": 0,
+      "displayName": "紅い月の夜",
+      "hidden": 0,
+      "description": "紅い月の夜に参戦する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/004c245717dca921d89825535bc1554a18490081.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "81.8"
+    },
+    {
+      "name": "ACV_4",
+      "defaultvalue": 0,
+      "displayName": "真のレディ",
+      "hidden": 0,
+      "description": "街の復旧作業を手伝う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a848192d0a55b1157b5b1e7a459be56e7151370c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "81.7"
+    },
+    {
+      "name": "ACV_5",
+      "defaultvalue": 0,
+      "displayName": "魔導結界",
+      "hidden": 0,
+      "description": "ベーグルの塔で結界を張る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/3f8b57de59e63d5aa0066b4e931f3088f3c69d72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "75.7"
+    },
+    {
+      "name": "ACV_6",
+      "defaultvalue": 0,
+      "displayName": "剣聖の戦い",
+      "hidden": 0,
+      "description": "フィロの戦いを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/aa84cb01dd60884adf7f35e6a0785d566023d877.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "74.2"
+    },
+    {
+      "name": "ACV_7",
+      "defaultvalue": 0,
+      "displayName": "父親のいない夜",
+      "hidden": 0,
+      "description": "父親の帰りを待つ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/78f37bf3b37be75f26e22c2eeadd8adebd81e7b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "72.8"
+    },
+    {
+      "name": "ACV_8",
+      "defaultvalue": 0,
+      "displayName": "繰り返される運命",
+      "hidden": 0,
+      "description": " ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/7d6209f60d0f4b562873da4bdc7cd0b7e2295125.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "65.5"
+    },
+    {
+      "name": "ACV_9",
+      "defaultvalue": 0,
+      "displayName": "永劫回帰",
+      "hidden": 0,
+      "description": " ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/256c9c6e0cce17338643e496ab9eebd5301512ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "69.6"
+    },
+    {
+      "name": "ACV_10",
+      "defaultvalue": 0,
+      "displayName": "新しい学年",
+      "hidden": 0,
+      "description": "2年生になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/91a8e26c7f80b035ed28f7a4a476e4fef3dca52c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "77.8"
+    },
+    {
+      "name": "ACV_11",
+      "defaultvalue": 0,
+      "displayName": "最後の学年",
+      "hidden": 0,
+      "description": "3年生になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0a2faa21a790a08db00b7a588c2a5d631a94a7f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "73.1"
+    },
+    {
+      "name": "ACV_12",
+      "defaultvalue": 0,
+      "displayName": "成績優秀な一年生",
+      "hidden": 0,
+      "description": "成績優秀で1年生を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/e51ac97ff3540c241b4507e0fb271746667ce20b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "65.8"
+    },
+    {
+      "name": "ACV_13",
+      "defaultvalue": 0,
+      "displayName": "成績優秀な二年生",
+      "hidden": 0,
+      "description": "成績優秀で2年生を終える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/f342c181b3940f633295e731157173482ef2072d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "57.9"
+    },
+    {
+      "name": "ACV_14",
+      "defaultvalue": 0,
+      "displayName": "学園の星",
+      "hidden": 0,
+      "description": "首席で卒業する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/acb59b925194a4002aa69c35a728be7c0a7cd2f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "ACV_15",
+      "defaultvalue": 0,
+      "displayName": "目指せ剣の道",
+      "hidden": 0,
+      "description": "剣術クラス「グラディウス」に所属する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/ae75530c9c8b92a9470081928baa7c237632a5a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "ACV_16",
+      "defaultvalue": 0,
+      "displayName": "魔法に導かれて",
+      "hidden": 0,
+      "description": "魔術クラス「マギア」に所属する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/26918ce39106565625da40be22045462ba8c86ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "67.9"
+    },
+    {
+      "name": "ACV_17",
+      "defaultvalue": 0,
+      "displayName": "華の舞台へ",
+      "hidden": 0,
+      "description": "社交クラス「ノービリス」に所属する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/456a21323bd65efe3746121a98db6b9740a14cd0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "53.7"
+    },
+    {
+      "name": "ACV_18",
+      "defaultvalue": 0,
+      "displayName": "剣の学びを終えて",
+      "hidden": 0,
+      "description": "剣術クラス「グラディウス」で卒業する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/8f6c43daf3921be1f796659c900798ed897b0af8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "46.2"
+    },
+    {
+      "name": "ACV_19",
+      "defaultvalue": 0,
+      "displayName": "魔法の頂き",
+      "hidden": 0,
+      "description": "魔術クラス「マギア」で卒業する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/3bf5ba3e903fdec559835ccd48bcbe0d2c4b848c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "51.6"
+    },
+    {
+      "name": "ACV_20",
+      "defaultvalue": 0,
+      "displayName": "社交界の華",
+      "hidden": 0,
+      "description": "社交クラス「ノービリス」で卒業する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/28f0d069f3c3c0a7dd43d81040a10e85f05cfa7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "40.5"
+    },
+    {
+      "name": "ACV_21",
+      "defaultvalue": 0,
+      "displayName": "コッペンと一緒に",
+      "hidden": 0,
+      "description": "クロワと5回デートに行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/50641fc50f298781c2cb89b4e8af7b76e827df8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACV_22",
+      "defaultvalue": 0,
+      "displayName": "甘くて白い魔法",
+      "hidden": 0,
+      "description": "ショコラと5回デートに行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/404ac02caea477a86f7060641e90d78b39bfe275.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "ACV_23",
+      "defaultvalue": 0,
+      "displayName": "青い花と友情の盾",
+      "hidden": 0,
+      "description": "フランと5回デートに行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/62983663d6baf74e9f0417fb0957d131e997f5fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "ACV_24",
+      "defaultvalue": 0,
+      "displayName": "女王と刻む時",
+      "hidden": 0,
+      "description": "コロネリアと5回デートに行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/96d90d752b5103fcb31e921096ca118c7131a932.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "ACV_25",
+      "defaultvalue": 0,
+      "displayName": "ハープに誘われて",
+      "hidden": 0,
+      "description": "シャイルと5回デートに行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/b0d87ecdca8d34a37a5d54dc337ae403f9480b4c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "20.9"
+    },
+    {
+      "name": "ACV_26",
+      "defaultvalue": 0,
+      "displayName": "影の刃の隣で",
+      "hidden": 0,
+      "description": "ハシスと5回デートに行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/21c939b29a11b2b78f7e97d88f306b01ab148722.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "38.8"
+    },
+    {
+      "name": "ACV_27",
+      "defaultvalue": 0,
+      "displayName": "本には書いてないこと",
+      "hidden": 0,
+      "description": "ノアと5回デートに行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/39c694fff69e230654eac11a566888b19488c208.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "ACV_28",
+      "defaultvalue": 0,
+      "displayName": "コッペパンと、あなたと",
+      "hidden": 0,
+      "description": "クロワの好感度が最高になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/8f38a02ab82cee84471ee6441166819e7739a628.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "ACV_29",
+      "defaultvalue": 0,
+      "displayName": "白き微笑のそばで",
+      "hidden": 0,
+      "description": "ショコラの好感度が最高になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/10616832f8587101055d7702aef0d27bcbe7c13e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "29.9"
+    },
+    {
+      "name": "ACV_30",
+      "defaultvalue": 0,
+      "displayName": "盾より堅い絆",
+      "hidden": 0,
+      "description": "フランの好感度が最高になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/bebe2904b161caa353c3dedb0dd15b3f950e718a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "ACV_31",
+      "defaultvalue": 0,
+      "displayName": "女王と肩を並べて",
+      "hidden": 0,
+      "description": "コロネリアの好感度が最高になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/86fe911d6e5bb565aaa3298da0566f24797c0d2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "39.2"
+    },
+    {
+      "name": "ACV_32",
+      "defaultvalue": 0,
+      "displayName": "音に恋して",
+      "hidden": 0,
+      "description": "シャイルの好感度が最高になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/4d624d6b10d2fe019f50093e8e398109e3ffdf1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "ACV_33",
+      "defaultvalue": 0,
+      "displayName": "夜と共に歩む",
+      "hidden": 0,
+      "description": "ハシスの好感度が最高になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/ce6e33edcb501742967d5caa6c6f8448aab0f94a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "ACV_34",
+      "defaultvalue": 0,
+      "displayName": "好きに、証明なんていらない",
+      "hidden": 0,
+      "description": "ノアの好感度が最高になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0f8f84e36c51adb30b936852590c4ff70dc24097.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "ACV_35",
+      "defaultvalue": 0,
+      "displayName": "鋼鉄の肉体",
+      "hidden": 0,
+      "description": "体力がS＋ランクになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/fe1fab4670f789b8707719562a34584c9aea92ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "42.4"
+    },
+    {
+      "name": "ACV_36",
+      "defaultvalue": 0,
+      "displayName": "知識の覇者",
+      "hidden": 0,
+      "description": "知力がS＋ランクになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/c77942411bcdb59e2d60c7470a18f458b2e0175d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "ACV_37",
+      "defaultvalue": 0,
+      "displayName": "至高のカリスマ",
+      "hidden": 0,
+      "description": "魅力がS＋ランクになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/b0871ce48116b49f63a48c7a1709388c219d0d76.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "ACV_38",
+      "defaultvalue": 0,
+      "displayName": "創造の頂",
+      "hidden": 0,
+      "description": "感性がS＋ランクになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/b8c008939993c9147f42ff91a04184339f679f7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "30.8"
+    },
+    {
+      "name": "ACV_39",
+      "defaultvalue": 0,
+      "displayName": "お父さん大好き",
+      "hidden": 0,
+      "description": "家族仲が100になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a09b3eced1753cd887e754876fdc13aaac178b49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "80.0"
+    },
+    {
+      "name": "ACV_40",
+      "defaultvalue": 0,
+      "displayName": "お金大好き",
+      "hidden": 0,
+      "description": "累計10000ゴールド獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/7b0883ee9b24dea1b2a9d8aba5bc36355836d10d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "75.0"
+    },
+    {
+      "name": "ACV_41",
+      "defaultvalue": 0,
+      "displayName": "お金大大大好き",
+      "hidden": 0,
+      "description": "累計50000ゴールド獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/99c3881342577a758ec3769c5e70ba73e96cabff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "ACV_42",
+      "defaultvalue": 0,
+      "displayName": "闇に魅入られて",
+      "hidden": 0,
+      "description": "善悪バランスが30以下になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/1ab8355ba9553597ddd8898b77af25833de84b43.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "ACV_43",
+      "defaultvalue": 0,
+      "displayName": "光に祝福されて",
+      "hidden": 0,
+      "description": "善悪バランスが70以上になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/5ae241aaf836f086b01a61fa06d6877a0e448e46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "ACV_44",
+      "defaultvalue": 0,
+      "displayName": "鍛錬の向こう側へ",
+      "hidden": 0,
+      "description": "体力関連の授業を全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/bcfeb6e7f0ece0d7859673942fde0d6337017305.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "52.0"
+    },
+    {
+      "name": "ACV_45",
+      "defaultvalue": 0,
+      "displayName": "賢者への階段",
+      "hidden": 0,
+      "description": "知力関連の授業を全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/59f6a45e8d338304dbab6a2a2872ccdd76aab8c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "54.1"
+    },
+    {
+      "name": "ACV_46",
+      "defaultvalue": 0,
+      "displayName": "美しさの秘訣",
+      "hidden": 0,
+      "description": "魅力関連の授業を全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/5292e73e9435d4f9d8353257ac0aba1ea563d04f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "43.4"
+    },
+    {
+      "name": "ACV_47",
+      "defaultvalue": 0,
+      "displayName": "表現者の目覚め",
+      "hidden": 0,
+      "description": "感性関連の授業を全て完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/68cdcd6cce665e5321fbb4777b485b39dd0a9679.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "31.5"
+    },
+    {
+      "name": "ACV_49",
+      "defaultvalue": 0,
+      "displayName": "真面目だけが正解じゃない",
+      "hidden": 0,
+      "description": "授業をサボる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/542fb2eb748b3c2303959ff63436aef9dafad234.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "ACV_50",
+      "defaultvalue": 0,
+      "displayName": "究極のパン職人",
+      "hidden": 0,
+      "description": "パン屋のバイトでパン焼きレベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/948c2d5d024c04b4a4d5b95a54f3da5593dddcb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "22.8"
+    },
+    {
+      "name": "ACV_51",
+      "defaultvalue": 0,
+      "displayName": "禁断のレシピ",
+      "hidden": 0,
+      "description": "脱法パン屋のバイトで脱法パン焼きレベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/36bb2f38c3005fa1099eeb08a849b82b946aa451.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "ACV_52",
+      "defaultvalue": 0,
+      "displayName": "女将の背中が見えた",
+      "hidden": 0,
+      "description": "食堂のバイトでシェフレベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0c050f8dac10b0191ca6234c804c7d7624183ffb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "ACV_53",
+      "defaultvalue": 0,
+      "displayName": "火加減は気合いで",
+      "hidden": 0,
+      "description": "居酒屋のバイトでマッドシェフレベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/05f89b6b1fcec4bd1f9c5983e63ac55a97ace8ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "ACV_54",
+      "defaultvalue": 0,
+      "displayName": "鉄と汗の記録",
+      "hidden": 0,
+      "description": "騎士団の訓練所で上級訓練レベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/16ec51be0e1363cd7167ebf87ff5d37a21965b86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "37.1"
+    },
+    {
+      "name": "ACV_55",
+      "defaultvalue": 0,
+      "displayName": "貴族のたしなみ",
+      "hidden": 0,
+      "description": "庭園で高級お茶会レベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/051ae3c4e07e50701d2f36d5a3f4d3e53d49b737.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ACV_56",
+      "defaultvalue": 0,
+      "displayName": "グリーンハンド",
+      "hidden": 0,
+      "description": "農場で収穫の手伝いレベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a52589b03c1cf7a0b43d2e8f44065e1a4f5e5e58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "ACV_57",
+      "defaultvalue": 0,
+      "displayName": "慈善の心",
+      "hidden": 0,
+      "description": "教会に10000ゴールド寄付する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a50e0e850a91dd1793e8e05ae4ddfea0af46be2c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "ACV_58",
+      "defaultvalue": 0,
+      "displayName": "禁書の探究者",
+      "hidden": 0,
+      "description": "図書館の禁書研究レベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/33daedee81121f388efa41445652597905e5d8df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "ACV_59",
+      "defaultvalue": 0,
+      "displayName": "色彩の魔法",
+      "hidden": 0,
+      "description": "美術室の作品制作レベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/2530d1b9a840a4b764d47c56ffe60fdcf67393ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "ACV_60",
+      "defaultvalue": 0,
+      "displayName": "魂の楽譜",
+      "hidden": 0,
+      "description": "音楽室の作品制作レベル5になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/1a5bce8c4fae7c4bac0393c683f34fd77a93f2f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "ACV_61",
+      "defaultvalue": 0,
+      "displayName": "バレなきゃセーフ理論",
+      "hidden": 0,
+      "description": "「盗む」が成功する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/8411766d3a8162b2a4c4d9a624fc33c376ebfd89.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "42.1"
+    },
+    {
+      "name": "ACV_62",
+      "defaultvalue": 0,
+      "displayName": "セールは戦場だ",
+      "hidden": 0,
+      "description": "セール中に買い物をする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/f2cd7df0f0dc1994d518b4334a4b8725bf88cc45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "77.6"
+    },
+    {
+      "name": "ACV_63",
+      "defaultvalue": 0,
+      "displayName": "うれしいボーナス",
+      "hidden": 0,
+      "description": "バイトでボーナスを得る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/016bbcd8145b651e84cc01d501e1f98b47a0a869.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "74.8"
+    },
+    {
+      "name": "ACV_64",
+      "defaultvalue": 0,
+      "displayName": "コレクター見習い",
+      "hidden": 0,
+      "description": "累計50種類のアイテムを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/b7a26e5aa9d0046c4e8f052a6fc7e4484f3c9344.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "63.4"
+    },
+    {
+      "name": "ACV_65",
+      "defaultvalue": 0,
+      "displayName": "一人前のコレクター",
+      "hidden": 0,
+      "description": "累計100種類のアイテムを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a3a22b54cd06cbc6085b460486c349569ec775fd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "23.6"
+    },
+    {
+      "name": "ACV_66",
+      "defaultvalue": 0,
+      "displayName": "月夜の寄り道",
+      "hidden": 0,
+      "description": "夜に出歩く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/2bd399555844b37007cb7702909b20566a71b28a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "86.3"
+    },
+    {
+      "name": "ACV_67",
+      "defaultvalue": 0,
+      "displayName": "こんな夜に、どこへ行くの？",
+      "hidden": 0,
+      "description": "紅い月の夜に出歩く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/da1725f0e2f3f98f7b04baddad5c934a434e7a7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "69.7"
+    },
+    {
+      "name": "ACV_68",
+      "defaultvalue": 0,
+      "displayName": "ゼニメガネ",
+      "hidden": 0,
+      "description": "ソフィから買い物をする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/c8c842bb11f9380ee1ed7466e10e93ad1097e070.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "ACV_69",
+      "defaultvalue": 0,
+      "displayName": "小さな料理人",
+      "hidden": 0,
+      "description": "料理を10回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/c7cebf08f0575f36919a20d2fee9ef04dcbbddd4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "70.1"
+    },
+    {
+      "name": "ACV_70",
+      "defaultvalue": 0,
+      "displayName": "キッチンの覇者",
+      "hidden": 0,
+      "description": "料理を50回行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/e448fec7cf88c3c426ee59a6f99067765cd644b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "ACV_71",
+      "defaultvalue": 0,
+      "displayName": "全てを知る料理人",
+      "hidden": 0,
+      "description": "全ての料理を作成する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/3f6cd7bc3dcb1403e221a672a8c0d741bd7cab92.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "ACV_72",
+      "defaultvalue": 0,
+      "displayName": "森に挑む者",
+      "hidden": 0,
+      "description": "古代樹の森 第1層を踏破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/e26091df760f488f15001a4e587aba91547793e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "76.8"
+    },
+    {
+      "name": "ACV_73",
+      "defaultvalue": 0,
+      "displayName": "樹海を切り拓く者",
+      "hidden": 0,
+      "description": "古代樹の森 第3層を踏破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/e4e12e69e5a777e8360396228de7b5025833ca55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "69.0"
+    },
+    {
+      "name": "ACV_74",
+      "defaultvalue": 0,
+      "displayName": "古き森を制す者",
+      "hidden": 0,
+      "description": "古代樹の森 第5層を踏破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/2db4d18d73e25403fa9026b142488caa55f9a124.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "48.1"
+    },
+    {
+      "name": "ACV_75",
+      "defaultvalue": 0,
+      "displayName": "駆け出しの一太刀",
+      "hidden": 0,
+      "description": "敵を20体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/3915b6c65034bb98ac3a74d568f4dd8470254aaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "78.0"
+    },
+    {
+      "name": "ACV_76",
+      "defaultvalue": 0,
+      "displayName": "戦場を駆ける者",
+      "hidden": 0,
+      "description": "敵を200体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/fee7340f8e3a40554c925f92fdce984e5d6a9cb0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "32.6"
+    },
+    {
+      "name": "ACV_77",
+      "defaultvalue": 0,
+      "displayName": "一閃のインパクト",
+      "hidden": 0,
+      "description": "一度の攻撃で5000ダメージを出す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/ad01705b8e3b17cc0586e2640a1131e0a85c9d32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "46.0"
+    },
+    {
+      "name": "ACV_79",
+      "defaultvalue": 0,
+      "displayName": "悪い子、はじめました",
+      "hidden": 0,
+      "description": "悪イベントを1つ見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/ec42ef130428a93fef27b8365e093585cdca4843.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "76.8"
+    },
+    {
+      "name": "ACV_80",
+      "defaultvalue": 0,
+      "displayName": "悪い子、極まりました",
+      "hidden": 0,
+      "description": "全ての悪イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/b6f3da9b0e92d74bf22b1b7723ffe0ee744cb578.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "ACV_81",
+      "defaultvalue": 0,
+      "displayName": "友達と一緒に",
+      "hidden": 0,
+      "description": "友情イベントを1つ見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/01bfeef276e52702ddfad45744c5bb4dd6a7a104.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "71.5"
+    },
+    {
+      "name": "ACV_82",
+      "defaultvalue": 0,
+      "displayName": "全ての絆を紡いで",
+      "hidden": 0,
+      "description": "全ての友情イベントを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/1587261553beab9d4a847a24febf646d413527f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "ACV_83",
+      "defaultvalue": 0,
+      "displayName": "学園祭の主役",
+      "hidden": 0,
+      "description": "学園祭で優勝する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/994930a7e9b32fbc179140c544085c09348af4a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "63.1"
+    },
+    {
+      "name": "ACV_84",
+      "defaultvalue": 0,
+      "displayName": "祝祭のスター",
+      "hidden": 0,
+      "description": "ブレッドフェスで優勝する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/cbacb99e08b9efc50883cd583231faac4d8b2606.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "46.6"
+    },
+    {
+      "name": "ACV_85",
+      "defaultvalue": 0,
+      "displayName": "女神はほほえんでいた",
+      "hidden": 0,
+      "description": "豊穣の女神に出会う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/fb61486622ea99b4027662087266f60d4d6a0bb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "ACV_86",
+      "defaultvalue": 0,
+      "displayName": "物語の終わり、そして始まり",
+      "hidden": 0,
+      "description": "エンディングを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/f110cdd0d21f9be39d368a69810d7fd828529022.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "70.3"
+    },
+    {
+      "name": "ACV_87",
+      "defaultvalue": 0,
+      "displayName": "パンの匂いに包まれて",
+      "hidden": 0,
+      "description": "クロワとのパートナーエンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/2278405960a60e48c7fd57be8aa459f570baeec4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "ACV_88",
+      "defaultvalue": 0,
+      "displayName": "永遠の誓い",
+      "hidden": 0,
+      "description": "フランとのパートナーエンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/88890f358140f3fe13078950bb0f5ca6247c8f78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACV_89",
+      "defaultvalue": 0,
+      "displayName": "スイートライフ",
+      "hidden": 0,
+      "description": "ショコラとのパートナーエンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/7eabfad5cc92eaef034731ac36ba27ca9d73000b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "20.9"
+    },
+    {
+      "name": "ACV_90",
+      "defaultvalue": 0,
+      "displayName": "君と奏でる未来",
+      "hidden": 0,
+      "description": "シャイルとのパートナーエンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/088c21a1dc4b7d8b52489fbeb8288f4e82da65db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACV_91",
+      "defaultvalue": 0,
+      "displayName": "光を選んだ理由",
+      "hidden": 0,
+      "description": "ハシスとのパートナーエンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/46c6fa25fbeda683cb611dfbffbef556e760f389.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "ACV_92",
+      "defaultvalue": 0,
+      "displayName": "君のとなりが特等席",
+      "hidden": 0,
+      "description": "ノアとのパートナーエンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a67a203e3708dc18185d4f8944980d044f9367d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ACV_93",
+      "defaultvalue": 0,
+      "displayName": "二人の女王",
+      "hidden": 0,
+      "description": " ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/d4ce74d023522abe5055b4c688735a698f9e80df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "ACV_94",
+      "defaultvalue": 0,
+      "displayName": "ひとりで選んだ未来",
+      "hidden": 0,
+      "description": "パートナー無しのエンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a617516af46da7a9c88858c67c51914ff4a5116e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "57.3"
+    },
+    {
+      "name": "ACV_95",
+      "defaultvalue": 0,
+      "displayName": "選ばれし生き方",
+      "hidden": 0,
+      "description": "☆3の職業エンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/a05ef9f1023746e9059de86e8c2b8cf7ffe84711.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "ACV_96",
+      "defaultvalue": 0,
+      "displayName": "誇りを宿す者",
+      "hidden": 0,
+      "description": "☆4の職業エンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/25b58992a962d46655e661bab1ab47ba2281e159.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "51.0"
+    },
+    {
+      "name": "ACV_97",
+      "defaultvalue": 0,
+      "displayName": "伝説は全て此処に",
+      "hidden": 0,
+      "description": "☆5の職業エンドを見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/e97f9ed1d695a1da5cba4b3409959200e6b4093e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "50.4"
+    },
+    {
+      "name": "ACV_98",
+      "defaultvalue": 0,
+      "displayName": "星を継ぐもの",
+      "hidden": 0,
+      "description": " ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/5cc632ba6c1a3e254921c01462eff9915505d9f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "ACV_99",
+      "defaultvalue": 0,
+      "displayName": "全てを越えて、あなたへ",
+      "hidden": 0,
+      "description": " ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/1d947f8ab93c41e8b07d0331171d381049096b91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "ACV_100",
+      "defaultvalue": 0,
+      "displayName": "路上の伝説",
+      "hidden": 0,
+      "description": "ストリートファイトで最後の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/99b55a3b45d3a2dd8a0699ef055c8ec3d1f48524.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "35.7"
+    },
+    {
+      "name": "ACV_103",
+      "defaultvalue": 0,
+      "displayName": "いろんな所へ行ったね",
+      "hidden": 0,
+      "description": "全ての家族旅行に行く",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/b1524fa8c534f9e9d255b3890bebf0d407b99ec0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3562120/0616198c71d07827fc9d99f99b0710691340b88d.jpg",
+      "percent": "20.1"
+    }
+  ]
+}

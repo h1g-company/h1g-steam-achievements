@@ -1,0 +1,242 @@
+{
+  "appid": 2244160,
+  "wiki": "tristia_legacy",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_0",
+      "defaultvalue": 0,
+      "displayName": "プロスぺロ発明工房開業",
+      "hidden": 0,
+      "description": "プロスぺロ発明工房開業",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/d7a4bd97a3fba48d271b28e8f8650a9ea3518e74.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/fae80329f64496143f447e688953aebf8a8e15f0.jpg",
+      "percent": "90.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "初めての研究",
+      "hidden": 0,
+      "description": "アイテムを研究した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/99e2c8f1da451c8230a3166974a9b570284feb2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/0c8d21cbd0800de355dac6ccefc1a7a322ccacc4.jpg",
+      "percent": "86.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "初めての制作",
+      "hidden": 0,
+      "description": "アイテムを制作した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/996945c5fd6c4e1aa3b8a805541befd89c9092ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/d17146cf564ee7e23bd9d6ac8c56f71bbe4ae013.jpg",
+      "percent": "83.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "失敗は成功のもと",
+      "hidden": 0,
+      "description": "製作を失敗した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/56182495de57975f0a8249caa028fc6034afa9a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/4c8df865c50fde8f13b572e818661dc1cfa9fa24.jpg",
+      "percent": "78.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "公共施設ビギナー",
+      "hidden": 0,
+      "description": "公共施設が5個建設された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/5835e10384dcde757adcb65446752ac47cbedc9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/179f8a64b95a35802fa9df416576f558052d9572.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "公共施設エキスパート",
+      "hidden": 0,
+      "description": "公共施設が10個建設された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/40e440a7da115b02c44ea26decd27fa952c2c205.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/749fb3b572ecded023f9e680d340f78cde8fd4a9.jpg",
+      "percent": "35.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "公共施設マスター",
+      "hidden": 0,
+      "description": "公共施設が全て建設された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/7807887bc3f66ef8671c041d9a570ea898c4326a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/2a88f547dd567bae4387e71d9a9bdcd33dea964a.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "工房士ビギナー",
+      "hidden": 0,
+      "description": "アイテムを50個種類集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/1a4f9450902ee9dff7f8d8402e18dabff3738811.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/4d4bcd25eb9a2d36c09be5a4871b63968d626821.jpg",
+      "percent": "64.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "工房士ノービス",
+      "hidden": 0,
+      "description": "アイテムを100個種類集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/57dd1a985e0acf5fefff5d87b7aabbc61d86e5c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/753a83022d03db325900c03f75a896314babb035.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "工房士エキスパート",
+      "hidden": 0,
+      "description": "アイテムを200個種類集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/6e5ac4a8848d2de500dafa78642049ccdf07e73b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/8364ace500e7f81a69db2400ecafcab7abfac438.jpg",
+      "percent": "26.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "工房士マスター",
+      "hidden": 0,
+      "description": "アイテムをコンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/1e4ad9fe6165a0045479160a0db56601f55b2433.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/73ff2f29ffd8d291ff6aa880a43b7a4eb0aedad1.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "少し賑やかな街",
+      "hidden": 0,
+      "description": "街の人口が10000人を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/5c2fa87f29ea7c8c484154f81c3de206e003d80d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/5fcb3134ac92498abccd0417f1fcec592ec92e6e.jpg",
+      "percent": "62.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "賑やかな街",
+      "hidden": 0,
+      "description": "街の人口が20000人を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/23f88b8e896e4fded11444e5b0cacfb6e75ea6d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/d41c460be7c5d42703cf19d640b4c88a37ede7f0.jpg",
+      "percent": "50.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "立派な都市",
+      "hidden": 0,
+      "description": "街の人口が30000人を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/8e5dfbdd784ad852bef0a3aca3e8f805a457733f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/5beae86c8a45e5dc11016706fca6aa958eac2f7a.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "大都市トリスティア",
+      "hidden": 0,
+      "description": "街の人口が40000人を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/3b918b173956e287b2d5956b9c9e3c874607957a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/c98b005ab6b6025944decc3155a99fdadb2870b3.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "フォーリィとお泊まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/cf5a9031cb260baca559578bb0421cb8b40fdf05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/5c6ef29fb3770e99c38142805cae1bd5cb0830ce.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "ネネとお泊まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/f683f974fc7da9ebe60b509da096c87b00f58944.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/56c2520501ea3a67acafbd2906837612640576fa.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "ラファルーとお泊まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/b99efa2071d1eacf9cb3af3710e0738633828755.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/cffdb4027accab6e20dd74a29e7f253484fe263e.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "レイグレットとお泊まり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/16ac947483403468d33d47214d14fe2319cb56d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/6454625edd45e71482fd37dbc9b44e42c762c82b.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "ノーマルエンド",
+      "hidden": 0,
+      "description": "ノーマルエンド",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/031f2c8ccddb77529531bee1b71784a4b9c98069.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/967e06d176a03ff62ed8c07208a95d27decc36a0.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "占領エンド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/d28823c643756591d9308d61e025d90b0e73b41b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/e574d68280fdfc26eb9f8e944bc315cb7d59f063.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "ドラゴンエンド",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/36575752b4e575576c7c44bf176cb07de8cb90ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/720e9bef73a13eea3a433b5125fb6be00750383c.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "アルバムコンプリート",
+      "hidden": 0,
+      "description": "アルバムをコンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/1e06972f72018ed4e92398e585c65987824c4510.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/dfab8aac4fc7e145a008b2ee40a262ebf4af233b.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "バッドエンド",
+      "hidden": 0,
+      "description": "ゲームオーバー",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/4f92677791e363a7adec90bc78624e71d8c38725.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/dc3a67872f610c285ddaae4916007662027efedb.jpg",
+      "percent": "4.2"
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "appid": 610190,
+  "wiki": "musou_stars",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TROPHY_000",
+      "defaultvalue": 0,
+      "displayName": "プラチナ☆スター",
+      "hidden": 0,
+      "description": "すべての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/dee6eb0590b43e0a2fef3de534c11b24143890a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "TROPHY_001",
+      "defaultvalue": 0,
+      "displayName": "はじめの一歩",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/1e87fd56796e5bcae9f9fd9c8bd47eeb7607e897.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "74.8"
+    },
+    {
+      "name": "TROPHY_002",
+      "defaultvalue": 0,
+      "displayName": "新たなる王・環",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/d9b350e43b7b573fc6b074d3283d214ae01512bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "TROPHY_003",
+      "defaultvalue": 0,
+      "displayName": "新たなる王・刹那",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/c105d32e87990448550bc8f6f97413a1b05a3c01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "TROPHY_004",
+      "defaultvalue": 0,
+      "displayName": "新たなる王・志貴",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/b96b92ce4244cf70e5447f6dd401a9ca2d8aa9e1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "TROPHY_005",
+      "defaultvalue": 0,
+      "displayName": "世界を救いし英雄たち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/fe01415d5b599a0ee9d2fcfb5364b57218f042d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "TROPHY_006",
+      "defaultvalue": 0,
+      "displayName": "清らなる女神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/fa4b7cdb12b6071773a94fb963a7eeee3e5cdc95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "TROPHY_007",
+      "defaultvalue": 0,
+      "displayName": "ただ、守るために",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/f42580db2cce2aa77813947a547be5d4f52a888f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "TROPHY_008",
+      "defaultvalue": 0,
+      "displayName": "奪われし記憶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/94a57f1e3ad51519732a0209cde357d02ca56a8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "TROPHY_009",
+      "defaultvalue": 0,
+      "displayName": "鬼神のほかに立つ者はなし",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/26e8ac9f09fc79db8f658a2b240e0b7fda16a27c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "TROPHY_010",
+      "defaultvalue": 0,
+      "displayName": "帰還、そして",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/c88bb48b914d48ee897bde946b1c8fa9e7f08e1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "TROPHY_011",
+      "defaultvalue": 0,
+      "displayName": "譲られし天下",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/33b788a5f46050c620a9887aee4b789d28da7034.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "TROPHY_012",
+      "defaultvalue": 0,
+      "displayName": "輝く異世界アイドル",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/8783781443dccc486ed7431e47c25a74e8598f77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "TROPHY_013",
+      "defaultvalue": 0,
+      "displayName": "可憐に舞う蝶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4cb4912a2cf45495eb4adc20f4fe15125003fbfa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "TROPHY_014",
+      "defaultvalue": 0,
+      "displayName": "真の英雄",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/bb976de2288aa2b0dc5b9bb698f67e2823451093.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "TROPHY_015",
+      "defaultvalue": 0,
+      "displayName": "二度と会えなくとも",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/bb730f727494bd9c9c8d5dc515b92b98f6065bef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "TROPHY_016",
+      "defaultvalue": 0,
+      "displayName": "永遠の別離",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/f7b91a8adfa49486186b3c3405751ef3d62925be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "TROPHY_017",
+      "defaultvalue": 0,
+      "displayName": "フィーバータイム",
+      "hidden": 0,
+      "description": "１回のバトルで無双フィーバーを３回以上発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/6259de128ce86bbd2edabb3692f341f9ec8d9cab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "33.2"
+    },
+    {
+      "name": "TROPHY_018",
+      "defaultvalue": 0,
+      "displayName": "アクションスター",
+      "hidden": 0,
+      "description": "全キャラクターのアクションがすべて解放された",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/229dd4e97795ad371b8883058733416ed7f2ffac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "TROPHY_019",
+      "defaultvalue": 0,
+      "displayName": "守護霊との絆のように",
+      "hidden": 0,
+      "description": "合体スキルを発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/de1389621ecdb676763cd8099e5c6139b90966df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "TROPHY_020",
+      "defaultvalue": 0,
+      "displayName": "最後はド派手に",
+      "hidden": 0,
+      "description": "必殺技のダメージでバトルをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/d4b180fb2dc8aeacad38272ff97501ea7878bf90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "62.4"
+    },
+    {
+      "name": "TROPHY_021",
+      "defaultvalue": 0,
+      "displayName": "どきどきウォッチング",
+      "hidden": 0,
+      "description": "すべてのキャラクターの風呂場イベントをみた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/2a8278aaa6cee77f49429e60d532badf07c28ac6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "TROPHY_022",
+      "defaultvalue": 0,
+      "displayName": "激烈に熱い仲",
+      "hidden": 0,
+      "description": "いずれかのキャラクターとの友好度が最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/de01b71918341f1795b53f183b3354c972b4a137.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "TROPHY_023",
+      "defaultvalue": 0,
+      "displayName": "出会えた運命に、感謝",
+      "hidden": 0,
+      "description": "いずれかのキャラクターですべてのキャラクターとの友好度が最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/cb0c282c1c4e23384614f35d2cb4533a8b40907b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "TROPHY_024",
+      "defaultvalue": 0,
+      "displayName": "戦いは……終わらない！",
+      "hidden": 0,
+      "description": "いずれかのキャラクターのレベルが最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/c86c5b0a0389269626832d454e1e69151ff95ca6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "TROPHY_025",
+      "defaultvalue": 0,
+      "displayName": "たーる！",
+      "hidden": 0,
+      "description": "たるを調べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/7f9e4d6d6c050d52b62dd70ff5fffdd46f81a2fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "TROPHY_026",
+      "defaultvalue": 0,
+      "displayName": "あとはもう堕ちるだけよ",
+      "hidden": 0,
+      "description": "聖域でいずれかのキャラクターとの３段階目の会話イベントを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/32d0e5b9f946357ad352461a6ef50d31b92b5d95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "TROPHY_027",
+      "defaultvalue": 0,
+      "displayName": "素材の声が聞こえる！？",
+      "hidden": 0,
+      "description": "素材を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/1ce7d7d9e5777ebac8521da782a61c079b0679df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "87.9"
+    },
+    {
+      "name": "TROPHY_028",
+      "defaultvalue": 0,
+      "displayName": "世界一周１０秒の旅",
+      "hidden": 0,
+      "description": "ストーリーモードを３時間以内でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/b6937d584c5cfe10ab9663838e902700ba1d6c04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "TROPHY_029",
+      "defaultvalue": 0,
+      "displayName": "猫神さま",
+      "hidden": 0,
+      "description": "所持金が１０００００以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/2d3fe7f2112ccf0dede299193d32aaef42574934.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "32.0"
+    },
+    {
+      "name": "TROPHY_030",
+      "defaultvalue": 0,
+      "displayName": "大陸踏破",
+      "hidden": 0,
+      "description": "ワールドマップのすべての領域を解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/008479b0a7274ac075d335aab8772291a894c0e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "TROPHY_031",
+      "defaultvalue": 0,
+      "displayName": "無双☆スターズ is my life.",
+      "hidden": 0,
+      "description": "すべてのストーリー・ヒーロー・ドラマティックバトルをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/96062c464f126d4f4e43f949944d4c38d2544a7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "TROPHY_032",
+      "defaultvalue": 0,
+      "displayName": "神速",
+      "hidden": 0,
+      "description": "いずれかのバトルを２分以内にクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/da2f5bed726c5acba5c2d1a36364741b61662323.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "TROPHY_033",
+      "defaultvalue": 0,
+      "displayName": "生きるために、私は殺す",
+      "hidden": 0,
+      "description": "いずれかのバトルをノーダメージでクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/d7a8bde14aa34d8cba8403904afcb7064d0ae6cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "41.8"
+    },
+    {
+      "name": "TROPHY_034",
+      "defaultvalue": 0,
+      "displayName": "頼れる仲間",
+      "hidden": 0,
+      "description": "１回のバトルで、ヒーロースキルで武将を８人以上撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/382c57c5237b7614e04c5cc62915c92fcbfaa10e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "TROPHY_035",
+      "defaultvalue": 0,
+      "displayName": "ねこ様ランチ",
+      "hidden": 0,
+      "description": "１回のバトルで肉まんを１０個以上食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/496047f3a494917701a7055f4e60aed59ea4dbb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "TROPHY_036",
+      "defaultvalue": 0,
+      "displayName": "助けてください！",
+      "hidden": 0,
+      "description": "１回のバトルで味方を５回以上救援した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/17fe7a5258238308e77d9e428f49e6f6fbcf75bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "TROPHY_037",
+      "defaultvalue": 0,
+      "displayName": "ランドロールガード",
+      "hidden": 0,
+      "description": "１回のバトルで５０００以上の経験値を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/6500e7b9737cec6434f8610661c0fd7ceffe4ab6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/610190/4fd6c3c7bc5173eb90a488a56a778efa775b5381.jpg",
+      "percent": "76.1"
+    }
+  ]
+}

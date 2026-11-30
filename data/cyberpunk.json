@@ -1,0 +1,557 @@
+{
+  "appid": 1091500,
+  "wiki": "cyberpunk",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "TheFool",
+      "defaultvalue": 0,
+      "displayName": "愚者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/7975d6e5d790b88f030195e3b1a38e49a5de1c8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "88.6"
+    },
+    {
+      "name": "TheLovers",
+      "defaultvalue": 0,
+      "displayName": "恋人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/25bab7e2288262ad801664e62f241e2839edb457.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "67.4"
+    },
+    {
+      "name": "TheHermit",
+      "defaultvalue": 0,
+      "displayName": "隠者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/d1e79618b612be87bff4f5c70b1e825e37b05540.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "50.5"
+    },
+    {
+      "name": "TheWheelOfFortune",
+      "defaultvalue": 0,
+      "displayName": "運命の輪",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/61c7ccea74b66ef3f5d51c078d900d930346e74a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "53.9"
+    },
+    {
+      "name": "TheHightPriestess",
+      "defaultvalue": 0,
+      "displayName": "女教皇",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/8f5eacf50eb2ad11fe9dbd1d3a98c306d54ff545.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "45.3"
+    },
+    {
+      "name": "TheWorld",
+      "defaultvalue": 0,
+      "displayName": "世界",
+      "hidden": 0,
+      "description": "メインストーリーをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/25c57ecea783efc3f9d04eec43401264ed5eb9b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "TheDevil",
+      "defaultvalue": 0,
+      "displayName": "悪魔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/e63819b5dc0e127a2535e4fd76f726b1ba442afa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "TheStar",
+      "defaultvalue": 0,
+      "displayName": "星",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/96506dab554565fd3dc78446a6df17040b353f16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "TheSun",
+      "defaultvalue": 0,
+      "displayName": "太陽",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/8bf8ad71b62614b329eab2bac069724d34d69b27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "16.8"
+    },
+    {
+      "name": "Temperance",
+      "defaultvalue": 0,
+      "displayName": "節制",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/c81713b7813e1675add335a1ce778588b70d09f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "FollowingTheRiver",
+      "defaultvalue": 0,
+      "displayName": "保護と奉仕",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/a51caf46e315b285be58a7d6cf7013a7b0c44a41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "BornToBeWild",
+      "defaultvalue": 0,
+      "displayName": "破天荒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/3ac542374888a4a57a2ef35fb2bf3a5546daaaca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "UnderPressure",
+      "defaultvalue": 0,
+      "displayName": "ジュディ VS ナイトシティ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/0a1df4318c75f42845fc3a1a28739d8acea3b7e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "QueenOfTheHighway",
+      "defaultvalue": 0,
+      "displayName": "流浪の民",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/ce6eab1ce0ee6621350749c53e4bace6518e3056.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "BushidoAndChill",
+      "defaultvalue": 0,
+      "displayName": "恋の武士道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/ddedbfc44a125a864027e504de48fde92751c7b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "NeverFadeAway",
+      "defaultvalue": 0,
+      "displayName": "Breathtaking",
+      "hidden": 0,
+      "description": "かつてジョニー・シルヴァーハンドが所有していたアイテムをすべて入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/27664ed21cfe3db65108a6ed1b25e383a6aafdb8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "YipMan",
+      "defaultvalue": 0,
+      "displayName": "初歩的なことだよ",
+      "hidden": 0,
+      "description": "ワトソンの依頼と「NCPDスキャナー」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/b7512099ad421258b91b49ab12d46ffd2bb948da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "IAmMaxTac",
+      "defaultvalue": 0,
+      "displayName": "俺が法律だ",
+      "hidden": 0,
+      "description": "「サイバーサイコ目撃」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/0b89d8dacb03eabb93041f02e623729ca3e4c41b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "ThisIsPacifica",
+      "defaultvalue": 0,
+      "displayName": "パシフィカから愛を込めて",
+      "hidden": 0,
+      "description": "パシフィカの依頼と「NCPDスキャナー」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/c2294767a5ee7ef08429307a739f99e51e453a97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "NoMansLand",
+      "defaultvalue": 0,
+      "displayName": "荒地",
+      "hidden": 0,
+      "description": "バッドランズの依頼と「NCPDスキャナー」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/58f6286727bb4a5a43a373149ff1ede77345b1a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "LittleTokyo",
+      "defaultvalue": 0,
+      "displayName": "リトルトーキョー",
+      "hidden": 0,
+      "description": "ウエストブルックの依頼と「NCPDスキャナー」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/96ca1665384409e4a0ea76cc7271021da58cc896.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "LikeFatherLikeSon",
+      "defaultvalue": 0,
+      "displayName": "ミーン・ストリート",
+      "hidden": 0,
+      "description": "ヘイウッドの依頼と「NCPDスキャナー」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/f95b51e241c93e045c9adea4e199d2980b972b6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "TradeUnion",
+      "defaultvalue": 0,
+      "displayName": "ジャングル",
+      "hidden": 0,
+      "description": "サントドミンゴの依頼と「NCPDスキャナー」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/3162cccaaaa83b1f5b3fe50af30a74d6a1541298.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "Bladerunner",
+      "defaultvalue": 0,
+      "displayName": "街の灯",
+      "hidden": 0,
+      "description": "シティ・センターの依頼と「NCPDスキャナー」をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/31d389c6630c86434f193e7645cc78d22a790bff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "Cyberjunkie",
+      "defaultvalue": 0,
+      "displayName": "全身換装",
+      "hidden": 0,
+      "description": "各器官系および身体部位にインプラントを1つ以上インストールする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/a3acd634e21dea672bb35c0d6a9707ff5079aed1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "43.4"
+    },
+    {
+      "name": "GunKata",
+      "defaultvalue": 0,
+      "displayName": "“ガン”フー",
+      "hidden": 0,
+      "description": "接近戦で、リボルバーまたはピストルを使用して敵3体を素早くキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/96b9d0c95bc80867a61a2870c6ddec9ab424f728.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "MasterRunner",
+      "defaultvalue": 0,
+      "displayName": "クリスマスツリー攻撃",
+      "hidden": 0,
+      "description": "デーモンを3つ以上アップロードしてブリーチプロトコルをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/8af08786073d0d2ba2374f00eb6bd876c593891e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "43.1"
+    },
+    {
+      "name": "Specialist",
+      "defaultvalue": 0,
+      "displayName": "優等生",
+      "hidden": 0,
+      "description": "任意のスキルで最大レベルに到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/a9109d1262f0121dd2c4369a5cbbdde0b7c347bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "Gunslinger",
+      "defaultvalue": 0,
+      "displayName": "ガンスリンガー",
+      "hidden": 0,
+      "description": "リボルバーを使って、敵が投げたグレネードを空中で撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/d13a7170dd835e73cf30a7ee6da0ebf3670c23a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "TwoHeadsOneBullet",
+      "defaultvalue": 0,
+      "displayName": "一撃二殺",
+      "hidden": 0,
+      "description": "スナイパーライフルの1発で敵2体をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/26d6c25c2ca7e5877b26347fc05f5eb2dd504bbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ThatIsSoHardForTheKnees",
+      "defaultvalue": 0,
+      "displayName": "ハードランディング",
+      "hidden": 0,
+      "description": "サイバーウェア「バーサーク」発動中に、スーパーヒーローランディングを使用して敵2体をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/514ebb07bb23ed93234a4f299761db840d06bbbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "Roleplayer",
+      "defaultvalue": 0,
+      "displayName": "スタニスラフスキー・システム",
+      "hidden": 0,
+      "description": "ライフパス特有の会話選択肢を10回使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/943a38cb96238b7b020672cf360d9e763dcf6feb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "51.0"
+    },
+    {
+      "name": "Gearhead",
+      "defaultvalue": 0,
+      "displayName": "エンスー",
+      "hidden": 0,
+      "description": "購入可能な乗り物をすべて入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/7ae50754d5cf0c37a73c2e0d4e88410cd51dd5b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "HandyMan",
+      "defaultvalue": 0,
+      "displayName": "工匠",
+      "hidden": 0,
+      "description": "レジェンダリーアイテムを3つクラフトする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/0b30a85424064ad230d3d0b0101fb2f4c731366d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "NotTheMobile",
+      "defaultvalue": 0,
+      "displayName": "デーモン・イン・ザ・シェル",
+      "hidden": 0,
+      "description": "クイックハック「強制自爆」1回で敵3体をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/b3d81a567599dacdbf32fa024e4d9baafc19599b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "MaxPain",
+      "defaultvalue": 0,
+      "displayName": "クイック・アンド・デッド",
+      "hidden": 0,
+      "description": "時間の流れが遅くなった状態で敵50体をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/7d368314167adc79672ac5ccb090704352f7f733.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "MustBeTheRats",
+      "defaultvalue": 0,
+      "displayName": "ポルターガイスト",
+      "hidden": 0,
+      "description": "敵に気づかれることなく、クイックハック「かく乱」を30回使用する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/9f6b540aa3fa924f3600afdff35a763e75454c8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "VForVendetta",
+      "defaultvalue": 0,
+      "displayName": "V フォー・ヴェンデッタ",
+      "hidden": 0,
+      "description": "「予備心臓」で蘇生した後、5秒以内に自分を殺した相手をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/5d34ce9108d8ac3018a1de3a2a485956bb7a9109.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "TrueSoldier",
+      "defaultvalue": 0,
+      "displayName": "真の兵士",
+      "hidden": 0,
+      "description": "遠隔武器で敵300体をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/2f63e6b9c0774f8f63b9f053ba9ec145e90c678c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "TrueWarrior",
+      "defaultvalue": 0,
+      "displayName": "真の戦士",
+      "hidden": 0,
+      "description": "近接武器で敵100体をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/714db842d4bbf426994d8cc7450769e75c47da8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "31.8"
+    },
+    {
+      "name": "Denied",
+      "defaultvalue": 0,
+      "displayName": "因果応報",
+      "hidden": 0,
+      "description": "グレネードを投げてきた相手をキルまたは無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/33a8a122a08532ec727598142e6b5689ae7eed8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "66.1"
+    },
+    {
+      "name": "Fortuneteller",
+      "defaultvalue": 0,
+      "displayName": "旅する愚者",
+      "hidden": 0,
+      "description": "サイドジョブ「Fool on the Hill/丘の上の愚者」のタロットグラフィティを全て見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/5fe10094d667c5f6da21589aad5c8ebd07f0e78b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "20.9"
+    },
+    {
+      "name": "GetMeThereScottie",
+      "defaultvalue": 0,
+      "displayName": "フリークエントフライヤー",
+      "hidden": 0,
+      "description": "ファストトラベルのデータ端末をすべて見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/f5aa6c12eef1c0e2a3d102ebf01b3a1048bd6b20.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/961e51e8bd9e1ec292687055b6d1a4486b0e124d.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "YouKnowWhoIAm",
+      "defaultvalue": 0,
+      "displayName": "アフターライフのレジェンド",
+      "hidden": 0,
+      "description": "クレド最大値に達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/997859e0c89dda10f11a091a566999e68e6f9ce3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/35a05a2c50d604f54724d65b7fdf6f9ee71fe88c.jpg",
+      "percent": "41.9"
+    },
+    {
+      "name": "KingOfTheCups",
+      "defaultvalue": 0,
+      "displayName": "カップのキング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/51413a8a5e4f2e9de1c2d76b87d5c7980c9f7344.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "KingOfThePentacles",
+      "defaultvalue": 0,
+      "displayName": "ペンタクルのキング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/172f9e9e8e3b8eaeae2bb84feb87127b58353dba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "KingOfTheWands",
+      "defaultvalue": 0,
+      "displayName": "ワンドのキング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/ad8075ab98162f93a200fc6a8c55cccf4c8d1b1d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "KingOfTheSwords",
+      "defaultvalue": 0,
+      "displayName": "ソードのキング",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/c6e7c9cc51fde9a554fcf07e5f1114edcc4090c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "TheTower",
+      "defaultvalue": 0,
+      "displayName": "塔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/c3c3b1235ae0dde8783ea38bf696c7269a63b3cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "Kingmaker",
+      "defaultvalue": 0,
+      "displayName": "スピンドクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/b2c92946b6ac64d267e486616ad9a55d7364b4eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "AllThePresidentsMen",
+      "defaultvalue": 0,
+      "displayName": "大統領の陰謀",
+      "hidden": 0,
+      "description": "マイヤーズ大統領を救出する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/3945a4e6479605ab55c7dae52857e040d118d5c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "DirtyWork",
+      "defaultvalue": 0,
+      "displayName": "汚れ仕事",
+      "hidden": 0,
+      "description": "ドッグタウンの依頼をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/d02f68667532c5497561799ccb2dae4692cad14d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "HydraIsDead",
+      "defaultvalue": 0,
+      "displayName": "審判の日",
+      "hidden": 0,
+      "description": "「大規模犯罪活動」のボスを3体無力化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/dffa26250fa32ba85772c75eec4fd7d8765fe157.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "EasyComeEasyGo",
+      "defaultvalue": 0,
+      "displayName": "悪銭身につかず",
+      "hidden": 0,
+      "description": "アラサカの医療トラックを盗むか、エル・キャピタンに10台の乗り物を引き渡す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/594432b0da5af1d3cc01394cc853c04abb5baf4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "IHateSpider",
+      "defaultvalue": 0,
+      "displayName": "アラクノフォビア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/cf77d0555d0222cdcbe7fb19a7e38871c820f230.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "RelicMaster",
+      "defaultvalue": 0,
+      "displayName": "レリックマスター",
+      "hidden": 0,
+      "description": "Relicパークツリーのパークをすべて解除する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/79b4c15ba2ec5fa27e4cac0a19cb740cbb53b5ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "DogtownLaw",
+      "defaultvalue": 0,
+      "displayName": "最重要指名手配",
+      "hidden": 0,
+      "description": "ドッグタウンで最重要指名手配犯になる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/6d73d22167309783b6128282dbd00154df5fb0ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1091500/030b090723c739fcfbcdef35390ff0b491732705.jpg",
+      "percent": "7.5"
+    }
+  ]
+}

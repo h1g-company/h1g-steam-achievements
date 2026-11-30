@@ -1,0 +1,352 @@
+{
+  "appid": 322630,
+  "wiki": "mind0",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "eTROPHY_000",
+      "defaultvalue": 0,
+      "displayName": "真相を知る者",
+      "hidden": 0,
+      "description": "すべてを満たしたMIND使いに与えられる証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/18d1d481af9d359606fec52d0b0e753c98a0644e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/74ca3b5f20d43d093cc534f1ea23972910313316.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "eTROPHY_001",
+      "defaultvalue": 0,
+      "displayName": "動きだす街",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/39ae26fe9521d20add443b246335723332655f40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/73cab5cd7bf4be59661048c18f7cc2e5c627c7a4.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "eTROPHY_002",
+      "defaultvalue": 0,
+      "displayName": "空間のその先へ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/f7630c3e2d7fad9476207b597dbcbd759ad31df7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/419f3b0ea968dc936fbca659e7f7bd76f3485a51.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "eTROPHY_003",
+      "defaultvalue": 0,
+      "displayName": "加速する暴走",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/d60bfbc8f105a82caf567b5be0cfe0d1da85cc5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/eeeb866495e38a1c55a7fa8ecd9087c342ea9ef2.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "eTROPHY_004",
+      "defaultvalue": 0,
+      "displayName": "芽吹",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/4b1b9e0d12fcd45297ad2d6c298804ca212238ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/b5db3090af24555e39becb73a2819e22da89c5da.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "eTROPHY_005",
+      "defaultvalue": 0,
+      "displayName": "背中を押す力",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/deffe09664167fc5ba0726686adc91ff92dd656a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/10bcf989109771b8b91a17662c373f1f232e45a8.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "eTROPHY_006",
+      "defaultvalue": 0,
+      "displayName": "この手で打ち砕く",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/a4640c0caae0f6ef88d3b5db6a3549e8d3b67cd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/4c57d3647a481a7dd853648aa915428d3fccb1b1.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "eTROPHY_007",
+      "defaultvalue": 0,
+      "displayName": "黄昏よりの訪問者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/c1e4bfea3a11bee0bc356c702e1e3c398c7786f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/a0bb7da1678286de14ec0bcd95e9d74fa8f19cf1.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "eTROPHY_008",
+      "defaultvalue": 0,
+      "displayName": "別れ、そして再会",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/dc0be00e94e427f5e8c1355c2d718ce6bf1da33e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/8016bdf3c7f86105048d025d9b0e7f6b764ee9dd.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "eTROPHY_009",
+      "defaultvalue": 0,
+      "displayName": "狂気の侵食",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/e4b13b1091914efba83d1faaa6672cefe94dbf02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/987a1fdd5eadddd0f7c95f9fed5bc61a1916c99a.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "eTROPHY_010",
+      "defaultvalue": 0,
+      "displayName": "溶けて行く境界線",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/8683088001597936ac11a350c84a14fe0556d5e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/8c4acffcf28429e4fd424f0ddd5ab6e72951ce60.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "eTROPHY_011",
+      "defaultvalue": 0,
+      "displayName": "対峙",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/d5031503a1a069daa4594caab63f8a509eaa0af3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/0f85f425474dbea353670bf9e4863c411b321b4a.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "eTROPHY_012",
+      "defaultvalue": 0,
+      "displayName": "砂の城",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/d41203e86b4962ecb92aa73109763933e4687291.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/e0b1dd22885829b23d802abe222dd04197c555a4.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "eTROPHY_013",
+      "defaultvalue": 0,
+      "displayName": "人間らしく",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/2785d9c25bee093e5513fe7dab2af458bb7817f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/e5d9142187906a8ee1e15eaa1384f58ee0f3b72e.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "eTROPHY_014",
+      "defaultvalue": 0,
+      "displayName": "暗雲を消し去れ",
+      "hidden": 0,
+      "description": "難易度EXPERTでクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/4fef663b730f57ca7fa473a0a515229764e7b6a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/054a559080ef9b350c3efc92a5195ed14b1bd29a.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "eTROPHY_015",
+      "defaultvalue": 0,
+      "displayName": "バーストコンダクター",
+      "hidden": 0,
+      "description": "バーストモードを10回発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "12.8"
+    },
+    {
+      "name": "eTROPHY_016",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "ビッグスラッガーを10回取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "eTROPHY_017",
+      "defaultvalue": 0,
+      "displayName": "爆裂ハンター",
+      "hidden": 0,
+      "description": "敵のLIFEの50%を超えるダメージでトドメをさした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "eTROPHY_018",
+      "defaultvalue": 0,
+      "displayName": "完全無欠の追放者",
+      "hidden": 0,
+      "description": "ノーダメージを100回取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "eTROPHY_019",
+      "defaultvalue": 0,
+      "displayName": "閃光の狩人",
+      "hidden": 0,
+      "description": "クイックバトルを50回取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "eTROPHY_020",
+      "defaultvalue": 0,
+      "displayName": "ラッキーストライカー",
+      "hidden": 0,
+      "description": "撃破ボーナスを25回取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "eTROPHY_021",
+      "defaultvalue": 0,
+      "displayName": "意気投合",
+      "hidden": 0,
+      "description": "MINDガードを10回発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "24.7"
+    },
+    {
+      "name": "eTROPHY_022",
+      "defaultvalue": 0,
+      "displayName": "戦いは日常",
+      "hidden": 0,
+      "description": "100回エンカウントした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "eTROPHY_023",
+      "defaultvalue": 0,
+      "displayName": "MINDブレイカー",
+      "hidden": 0,
+      "description": "敵を1000体撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "eTROPHY_024",
+      "defaultvalue": 0,
+      "displayName": "混沌を狩る者",
+      "hidden": 0,
+      "description": "すべての敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/71c9b1222c1384dc3cd94994f05a152b8ecae152.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/71c9b1222c1384dc3cd94994f05a152b8ecae152.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "eTROPHY_025",
+      "defaultvalue": 0,
+      "displayName": "友との絆",
+      "hidden": 0,
+      "description": "スキルカードをすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/617682d8cbe0b29add6f1dee2c887f0fffae3e93.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/30fd3f3e84cbb60268d57354bd150f35578f0325.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "eTROPHY_026",
+      "defaultvalue": 0,
+      "displayName": "守りは完ぺき",
+      "hidden": 0,
+      "description": "防具をすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/81ef8360e5b37e84211c51966b7aae98f5f73fb7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ea8c0d5c133d6b31a1ed6d0d22e2fdebebb5632e.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "eTROPHY_027",
+      "defaultvalue": 0,
+      "displayName": "歩く身代金",
+      "hidden": 0,
+      "description": "装飾品をすべて集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/76f037f1e55bf7f68c37e4a2f2ca370bedbcad7d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/b58c56eabcc3e75e778efd5d1816ae8106822445.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "eTROPHY_028",
+      "defaultvalue": 0,
+      "displayName": "狂精神界の案内人",
+      "hidden": 0,
+      "description": "すべてのダンジョンフロアに進入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/be02e560b2dc1b3e093a1600d5e136c5a81ab6d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/8316e4dace0895a15b1898d9a61c9129dab2bf62.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "eTROPHY_029",
+      "defaultvalue": 0,
+      "displayName": "親分肌",
+      "hidden": 0,
+      "description": "サブシナリオを10個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "eTROPHY_030",
+      "defaultvalue": 0,
+      "displayName": "仕事人",
+      "hidden": 0,
+      "description": "すべてのサブシナリオをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/89e0c32108ce12cc5722c0a7ec5c31ced304c831.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/9a9d51a8962a258a77895881d8970fabd8b326a4.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "eTROPHY_031",
+      "defaultvalue": 0,
+      "displayName": "買い物好き",
+      "hidden": 0,
+      "description": "10万円分の買い物をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "eTROPHY_032",
+      "defaultvalue": 0,
+      "displayName": "商売上手",
+      "hidden": 0,
+      "description": "売却価格の総額が10万円を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "eTROPHY_033",
+      "defaultvalue": 0,
+      "displayName": "一攫千金",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/86bd0d8e454cb7812635890b59be1fb5b689d8f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/ebb6648bbfa05aebde2198f7eb903ef8e007eff6.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "eTROPHY_034",
+      "defaultvalue": 0,
+      "displayName": "背中で語る言葉",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/031a8f0fe35f7a7d9f52d442852e0d3bd7b10d3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/44320d105616785e08c07779e12863a82d10d59f.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "eTROPHY_035",
+      "defaultvalue": 0,
+      "displayName": "武を極めし者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/f92ab42066b4bac31b8dced3ea9c362774880c35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322630/e9226198d844edd46538fc351e214072514377ad.jpg",
+      "percent": "2.4"
+    }
+  ]
+}

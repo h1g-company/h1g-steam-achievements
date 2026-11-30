@@ -1,0 +1,432 @@
+{
+  "appid": 883710,
+  "wiki": "biohazard_re2",
+  "updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "achievements": [
+    {
+      "name": "NEW_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "死者の街へようこそ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/61eab059da93026fdff6dd4597ee87c5939f0929.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/16cfc49d01344913528c25ea11df2bfcd1b1f1cf.jpg",
+      "percent": "94.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "女神の道しるべ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/a5d811701a15e70663870ba8090ba3edd839c2db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/344901183389ff857a45107de3db2392a78c54df.jpg",
+      "percent": "73.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "止まない雨",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/ab84120df2eba29bccf04126ae964cc78156d800.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/daa3a064dbc6ad8df91428abef1f24381a824e91.jpg",
+      "percent": "61.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "ハッキング完了",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/336e45714c8663d4ffe536c81a127176f520af48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/72e3001bd2d83d6b1d48eb84fd0bbfd707bf7d42.jpg",
+      "percent": "56.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "ハイドアンドシーク",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/9d01963c061a56e39036f76183402229289eb38a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/68137cf8f35ea7d33adf9c030d5e43be66149bdc.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "シャワー浴びたい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/ab7edacd0e7478f1338800d50034798edbf94f68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/f70fb485b16f860001f46b601010274e6e77203f.jpg",
+      "percent": "57.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "ニューヒーロー誕生",
+      "hidden": 0,
+      "description": "レオン編をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/6fd6449a3aa8909f9760cd5899e78b00846357c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/aec9f3abc08a82e4c9fef76857cc4c24a2816bf8.jpg",
+      "percent": "52.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "ニューヒロイン誕生",
+      "hidden": 0,
+      "description": "クレア編をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/2873cc97e0f7b05fa24f09c60cc64156a170f506.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/de5f3ab49300507accbc11e6d9e12916d38a2d13.jpg",
+      "percent": "36.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "アンブレラをぶっ潰す",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/d8eb06689661e95b79fc5c63ac5c43269f680000.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/8c5e050107b73a7fface6abb85313c67bced0b25.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_10",
+      "defaultvalue": 0,
+      "displayName": "サバイバルの基本",
+      "hidden": 0,
+      "description": "アイテムの組み合わせを行う",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/d2d4e533f6e7a3cfb8542de5861ff63a60ca7bb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/bfd40eddd6e65342e2e6dc4f6e2560c7da82bf93.jpg",
+      "percent": "86.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_11",
+      "defaultvalue": 0,
+      "displayName": "懐は深く",
+      "hidden": 0,
+      "description": "アイテムスロットを拡張する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/bdfb992554bb57f830f2e43e26abd3d12f9446b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/349f8fda66b0c0da8408af3217349175694c6701.jpg",
+      "percent": "83.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_12",
+      "defaultvalue": 0,
+      "displayName": "カスタマイズ",
+      "hidden": 0,
+      "description": "武器を改造する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/7d9dc81dd117b596a8ec59ea4effd8b3f2e513b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/ac81d1aac560967fa91f6ecde8c6bb642481ca4f.jpg",
+      "percent": "80.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_13",
+      "defaultvalue": 0,
+      "displayName": "銃はいらない",
+      "hidden": 0,
+      "description": "ナイフで敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/7468ff9d6c6df2343d3d0b8f8c3344520c98d97c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/5109ef152d19b00fa88fbeb388b4e8f7580330d7.jpg",
+      "percent": "61.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_14",
+      "defaultvalue": 0,
+      "displayName": "これでも喰らえ！",
+      "hidden": 0,
+      "description": "サブウェポンで反撃する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/bbd4b9a77110bb46a086094efd26e0f1ba264b35.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/097e7946db247778282a711f9a57d3425f9c0b7e.jpg",
+      "percent": "85.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_15",
+      "defaultvalue": 0,
+      "displayName": "戸締り用心",
+      "hidden": 0,
+      "description": "窓を木材でふさぐ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/d7570d2b0804260afde59a5e004b1ab94dcb711f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/00656d288d73778ddebd815daae2788afed1d492.jpg",
+      "percent": "83.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_16",
+      "defaultvalue": 0,
+      "displayName": "害獣駆除",
+      "hidden": 0,
+      "description": "Mr.ラクーンを破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/548c76314fd3d707f1ca32857115eec89d4e4c90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/66adfa87b4ffbcd3f4d6a6a425399d9f08545e15.jpg",
+      "percent": "65.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_17",
+      "defaultvalue": 0,
+      "displayName": "記憶力セーフ",
+      "hidden": 0,
+      "description": "ポータブルセーフを開ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/ded65e5f81af37b77079efc0f8ec2f44be2082c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/a0c881a8a273caa266584ebc3975489731240066.jpg",
+      "percent": "78.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_18",
+      "defaultvalue": 0,
+      "displayName": "初犯",
+      "hidden": 0,
+      "description": "ダイヤルキー/金庫を開錠する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/be77cb4504a04bf791bca1d7c3582467cdd3f406.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/18e5df7c9912c633d8924b3715f96e60fdc32686.jpg",
+      "percent": "82.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_19",
+      "defaultvalue": 0,
+      "displayName": "召し上がれ",
+      "hidden": 0,
+      "description": "敵がくわえた手榴弾を撃ちぬく",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/c731f2e9235b77b2ec34f5e4fc885b3ee7f716c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/1ff1d42c3309c53047a08350ed5ad23916e994d1.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_20",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "サブウェポンで敵をまとめて3体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/a28fe7c7cde4f333383a69ed3477f4bdfa51f5fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/c7b4314571a1c614e8a2f3c29e017f13e55ca70b.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_21",
+      "defaultvalue": 0,
+      "displayName": "対空砲",
+      "hidden": 0,
+      "description": "ゾンビ犬/リッカーを空中で撃ち落とす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/108335d6cdae6fc845edf8faf513f91fcf6c13d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/72675097b49fed60864ddd72c9cdd81312059003.jpg",
+      "percent": "55.4"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_22",
+      "defaultvalue": 0,
+      "displayName": "ひっくりカエル",
+      "hidden": 0,
+      "description": "リッカーの聴覚を麻痺させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/f329c20eafa527a3bf8c77c3918211bcd598b91b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/965afd7e7c5821b3bec4b3363e304ef01cea574e.jpg",
+      "percent": "56.9"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_23",
+      "defaultvalue": 0,
+      "displayName": "見たな！",
+      "hidden": 0,
+      "description": "タイラントの帽子を撃ち落とす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/6479ac999f7cb4a3d10e80240d83db9c8861db14.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/e7fce93b9307da94bf3cdec4aa330722917131dc.jpg",
+      "percent": "57.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_24",
+      "defaultvalue": 0,
+      "displayName": "節電",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/accff53e7dbe2f97c447411908076769736935f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/5e27260933ccfc6183ba611409e6c235f9ab150a.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_25",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハンター",
+      "hidden": 0,
+      "description": "写真のヒントから隠れたアイテムを2つ見つける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/6bc490e1107d1e2f1e781774ece1a792fd0d605a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/d387aef7bc4e443dd4f3c3443bfd1a51a346973d.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_26",
+      "defaultvalue": 0,
+      "displayName": "バックパッカー",
+      "hidden": 0,
+      "description": "アイテムスロットを最大まで拡張する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/829617605cf477626436968af3c5be33f25671c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/0add6a31c17727ae1ebdcc6c0df771a40e8664ab.jpg",
+      "percent": "40.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_27",
+      "defaultvalue": 0,
+      "displayName": "スマートな仕事",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/0d5cda069c33a54d3958ed80fc21baa4e74d477a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/70cf4a9bff07139ea79b950d1665a94271b8a5c1.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_28",
+      "defaultvalue": 0,
+      "displayName": "幼い逃亡者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/dfdbe396ad83b084385fcbcf2270623faa34184e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/faefbe4a5aef0a6015a114cd79fcc88ebe6ad5f1.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_29",
+      "defaultvalue": 0,
+      "displayName": "目にもとまらない",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/71efb8d837583a0c3779f56773270e3d36181244.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/b446f35861802cccb1ecf335aed58434f47e5724.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_30",
+      "defaultvalue": 0,
+      "displayName": "疾風迅雷",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/41c00e9b358ed649503ece2a6150b26003ed06dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/b1095159ee98ebb69ebb698d4911cffbb66d509a.jpg",
+      "percent": "30.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_31",
+      "defaultvalue": 0,
+      "displayName": "読書家",
+      "hidden": 0,
+      "description": "全てのファイルを読む",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/9297e09446a0c9f2ad4b4c3ac910d3127175b042.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/b910c560e396641ff09e3b2b2629495fa13955e1.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_32",
+      "defaultvalue": 0,
+      "displayName": "駆除完了",
+      "hidden": 0,
+      "description": "全てのMr.ラクーンを破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/950ab842956f9669977c27d42f6374b317f67ed3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/7543a0625ae4498e329fb5ccf65c09d9fa9672e2.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_33",
+      "defaultvalue": 0,
+      "displayName": "鍵開け名人",
+      "hidden": 0,
+      "description": "全てのダイヤルキーと金庫を開錠する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/d6a6a438dbe5ff0d1c75d0299414de979ba26f32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/6548f725c0025e4cec6991d4df41df107972213a.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_34",
+      "defaultvalue": 0,
+      "displayName": "レオン“S”ケネディ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/5512bb72e6be423c0c054c9e492319af551176fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/e81a9e434fc6e8f53cf0a4abab4ee3eb36f4cbca.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_35",
+      "defaultvalue": 0,
+      "displayName": "紅蓮のヒロイン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/eb13234e4deee05d1a3eb59426c094cfe0efb624.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/41aa26da4c071e0304e1909825b37f65c347d394.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_36",
+      "defaultvalue": 0,
+      "displayName": "ハードな初日",
+      "hidden": 0,
+      "description": "ゲームモード「HARDCORE」でレオン編をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/3f3e8c925b26bf25f001735fb47156f25153cd2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/d9c56351538306dc368f9a250fc119f8514aca75.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_37",
+      "defaultvalue": 0,
+      "displayName": "ハードな兄探し",
+      "hidden": 0,
+      "description": "ゲームモード「HARDCORE」でクレア編をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/f49b48aad16e4c04e5bac039384382b437dc9f8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/4f0e0ef7c51c05d55bd4196bbb35417d7e709181.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_38",
+      "defaultvalue": 0,
+      "displayName": "エコノミスト",
+      "hidden": 0,
+      "description": "回復アイテムを一度も使わずにクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/72a9c3e37a3ee233d657a92dcca035cf2b955cac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/bfba97631e333d538db38113a82a4b90716112f4.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_39",
+      "defaultvalue": 0,
+      "displayName": "ミニマリスト",
+      "hidden": 0,
+      "description": "アイテムボックスを一度も開かずにクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/babb5dd99fb2ddb5220d5b37397d573e54d83f0d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/e2fdda8b697cd92c82f44bd7472f5f9ab51e6ff4.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_40",
+      "defaultvalue": 0,
+      "displayName": "エコロジスト",
+      "hidden": 0,
+      "description": "歩数を14000歩以内でクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/8b7c1834f8eb6b25d53cfab4ff6ae7b117821ea6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/af08b9421fc2af325aa702174d87180b0810aa10.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_41",
+      "defaultvalue": 0,
+      "displayName": "死神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/d91350129de16ad6c5b2161bfcb5c49fbb1324b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/aedad9eaf7c9dfaadafc2abab3cdd5d4742a5c69.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_42",
+      "defaultvalue": 0,
+      "displayName": "保安官の意地",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/90310066ed37e94d8b7fe95e52244060690bf58a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/85369651e191f64f3163877a08bbbef430b3e97d.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_43",
+      "defaultvalue": 0,
+      "displayName": "珍種駆除",
+      "hidden": 0,
+      "description": "The Ghost Survivorsに隠されたMr.ラクーンを全て破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/939c1dddd3582d05e6dee2881dad587c88ef87c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/9ae15224c7efbffa4d4c51648e2a51628f76ee05.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "NEW_ACHIEVEMENT_1_44",
+      "defaultvalue": 0,
+      "displayName": "ジルの痕跡",
+      "hidden": 0,
+      "description": "ジルからのメモを読む",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/98d9495184eb012891ca6d25064ae9a5bcb5956d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/883710/7957f02f3bf90479ac3425c86de117764a67a6c9.jpg",
+      "percent": "51.0"
+    }
+  ]
+}
