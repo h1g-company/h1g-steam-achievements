@@ -1,0 +1,805 @@
+{
+  "appid": 1902690,
+  "wiki": "fate_sr",
+  "updated_at": "2026-12-01T03:44:41.715781+00:00",
+  "schema_updated_at": "2026-12-01T03:44:41.715781+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "眩き夜に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/855d60cf92926ebaecd9f4ee89e5235f24d701d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "75.3"
+    },
+    {
+      "name": "ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "魔人の狂宴",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/822073f2f01a9fa780bf3360866d8739ad3b896e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "60.4"
+    },
+    {
+      "name": "ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "逆巻く怒濤",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/8f9ae4baea0d942f16915fc5b418b2b52facb585.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "46.5"
+    },
+    {
+      "name": "ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "見えざる魔手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2121c868884bf63afd825d46b9128c9da9b6de02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "修羅の道行",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/f1a886aaff1e213160d40ae69ce958ce9027e133.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "空割れて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/a0210ceeb1fdfbf6a118c2a7e30d830c5272799e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "怨讐の焔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/f598ce3b9fa88d94624fcf945f3622deb94960f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "一条の光",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/476f8e2b666a89759b00e3ef23a07cc7776a2987.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "可惜夜に希う",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/e28027eb57ad356d5c855d5c574e2a3acaaf3e62.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "それぞれの戦い",
+      "hidden": 0,
+      "description": "逸れのサーヴァントの異傳をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/9ae55f81ee6a7454280b0d7acb42d8a550439c56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "儀の裏側",
+      "hidden": 0,
+      "description": "すべての異傳をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/d3c82c7de7b09f8bd08a8311814cb00907fd38b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "強者の証",
+      "hidden": 0,
+      "description": "累計撃破数が5000になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/9b1694d585642a1ea6ea0ab2471319ef6b8d173c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "22.9"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "共鳴る心",
+      "hidden": 0,
+      "description": "共鳴絶技を200回発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/463e2cc7e79c9611199673833a6c370445ddf76f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "37.7"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "怪異討伐",
+      "hidden": 0,
+      "description": "初めて怪異を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/5a4996e42991704310563cf1013964be6e648bb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "80.0"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "魔を断つ刃",
+      "hidden": 0,
+      "description": "初めて大怪異を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/d90961bab20529b722bdb69f18b02c93561c0644.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "23.0"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "人を超えた戦い",
+      "hidden": 0,
+      "description": "初めてサーヴァントに勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/b06c435493ea4a2f9a0149d8ddb12f01c57b6aac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "75.6"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "強者の追憶",
+      "hidden": 0,
+      "description": "初めて回想戦闘で勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/9428c756470ab2073849332f867409da50558cf7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "二天の真髄",
+      "hidden": 0,
+      "description": "すべての型を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/4889115c1c8fc6683410ef832f0bce3846c0518e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "秘奥に至りて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/a5448a57c85297509c4e4b6a138897054b61b208.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "以心伝心",
+      "hidden": 0,
+      "description": "すべての協力技を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ea2a14cb71d986cda6402dd04ce4f787dcc5a878.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "本分ではないが",
+      "hidden": 0,
+      "description": "すべての魔術を習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/e779fcd428957e6356ca6705009d6a7f3652918a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "神秘に浸る",
+      "hidden": 0,
+      "description": "伊織のスキルをすべて習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/142bb5e65b01b1e064ff8f1e77be0f31781ae4ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "戦の申し子",
+      "hidden": 0,
+      "description": "セイバーのスキルをすべて習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/773e077189d9b14b641612df8e5d9846faecf6a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "こっちだ、イオリ！",
+      "hidden": 0,
+      "description": "セイバーを50回ワクワクさせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/09f76a89b721c2cc69fc99a8dae1817076ec179d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "食い道楽",
+      "hidden": 0,
+      "description": "屋台で売られている食べ物を全種類購入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/cc16e32c46434aaf8a06aa6cb09cc1c81c3cd31e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "小さき隣人たち",
+      "hidden": 0,
+      "description": "犬や猫と10回触れ合った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/718dc8fe21b6a28e962fd066d98a9f4963e6dfe9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "62.5"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "一時の共闘",
+      "hidden": 0,
+      "description": "初めて逸れのサーヴァントを帯同した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/dca7e9df70e41d1c1692536e3c75677911155545.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "53.5"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "絆結びし者",
+      "hidden": 0,
+      "description": "すべての逸れサーヴァントと本同盟を結んだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/71d23a28ab7f2e4071b9ffdfeccf1f779f784db4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "貴き幻想",
+      "hidden": 0,
+      "description": "すべての宝具を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/823565263b7193bae84f868150a4c558cb364294.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "大地に眠るモノ",
+      "hidden": 0,
+      "description": "初めて霊脈に接続した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/70ec6f716c8b975363781533db994ef88448bef6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "68.1"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "神算鬼謀",
+      "hidden": 0,
+      "description": "霊地を500回制圧した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/3fd7d01f0ca64d8b4766d66483b0406e4e88b894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "17.0"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "噂の伊達者",
+      "hidden": 0,
+      "description": "魔術拵のすべての部位を付け替えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/f90004d7f4f7a4aef73511f72cf8aad5e168e04b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "69.9"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "蒐集家",
+      "hidden": 0,
+      "description": "すべての魔術拵を入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/d9ea4ffeada737fe4e268cd9f26df764dba41edc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "稀代の名工",
+      "hidden": 0,
+      "description": "仏像を全種類作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/286822f46ea8c277f134a40ef265a106d82d4f77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "これはなかなか",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/82178098d5343dc714a27469a0da389e78dc3558.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "47.9"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "手入れ名人",
+      "hidden": 0,
+      "description": "御刀手入で天晴を取った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/61a0cac6309297f9437295a4ae6cba473e4f2dd9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "60.0"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "江戸の華",
+      "hidden": 0,
+      "description": "初めて喧嘩を仲裁した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/42f0b3325d33a6bddcded497429fafb13a516224.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "54.0"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "渡世の義理",
+      "hidden": 0,
+      "description": "初めて大江戸稼業を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/50d6bb4ccacec8a461958c6db9dcc6c5dc8372c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "67.4"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "町角の一幕",
+      "hidden": 0,
+      "description": "初めて町の試練を達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/d3b448c27981b793d3997bf430d4f402bc80f6e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "78.3"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "拠点構築",
+      "hidden": 0,
+      "description": "初めて工房管理をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ca9695c6629261fa91f62b431b23dee7ea346f86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "68.4"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "魔術師の城",
+      "hidden": 0,
+      "description": "工房レベルが最大になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/7bd965d3d7d85d205f3dc1137422cc131b7b2cdd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "麦粥の誘惑",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/0601054119206a8b82bb8a99bcce07b31f19d48e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "42.0"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "諸国漫遊の旅",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/c017b83adfe6de2c4449241cbe17fb0cc34e005c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "すべてを識る者",
+      "hidden": 0,
+      "description": "雑記帳の項目をすべて埋めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/96ef4aade7329a3b7741d422d23b3ea87ef028c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACHIEVEMENT_0",
+      "defaultvalue": 0,
+      "displayName": "Samurai Remnant",
+      "hidden": 0,
+      "description": "すべての実績を解除した（追加コンテンツを除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/3960058533a6bebc6a4dc3237060f0178a380515.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2b57b1365c550a26cfc92bafab10a8e4cf815b53.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "剣舞照覧",
+      "hidden": 0,
+      "description": "セイバー陣営で「慶安神前試合」に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/918e77724b091f24c27ad7b24a785f7c94463a9c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "火箭照覧",
+      "hidden": 0,
+      "description": "アーチャー陣営で「慶安神前試合」に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2c2325700f890b2f068221a9e9d008c813623616.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "黒槍照覧",
+      "hidden": 0,
+      "description": "ランサー陣営で「慶安神前試合」に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/e8e00e5cfd002f68eef952698ae7e910955a17e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACHIEVEMENT_48",
+      "defaultvalue": 0,
+      "displayName": "鬼騎照覧",
+      "hidden": 0,
+      "description": "ライダー陣営で「慶安神前試合」に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/063cdd1e4c406d8dcb082c87973ee920765d5392.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "ACHIEVEMENT_49",
+      "defaultvalue": 0,
+      "displayName": "災厄到来",
+      "hidden": 0,
+      "description": "キャスター陣営で「慶安神前試合」に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/30353e0972dc105ff933cca08aea87b07f394536.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ACHIEVEMENT_50",
+      "defaultvalue": 0,
+      "displayName": "闇蛇照覧",
+      "hidden": 0,
+      "description": "アサシン陣営で「慶安神前試合」に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/3276cad3f91afb7d53d7e3a6ae87b9bf7dff10db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "ACHIEVEMENT_51",
+      "defaultvalue": 0,
+      "displayName": "兇猛照覧",
+      "hidden": 0,
+      "description": "バーサーカー陣営で「慶安神前試合」に勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/09d1931e77e858cc9583e17db506cc09f18a38ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "9.9"
+    },
+    {
+      "name": "ACHIEVEMENT_52",
+      "defaultvalue": 0,
+      "displayName": "熱狂の渦",
+      "hidden": 0,
+      "description": "闘技場の盛り上がりが最高潮に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/dac8a0d874b79abec7d1cb7a184f56e9fe34be76.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "ACHIEVEMENT_53",
+      "defaultvalue": 0,
+      "displayName": "至高の褒美",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/a600cb42b11aa8f302bfa31c5033fc83adec3a94.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACHIEVEMENT_54",
+      "defaultvalue": 0,
+      "displayName": "王の威光に平伏すがよい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/efc73131e9e8ad1cb203140c4b9302e6b1b3fda5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "ACHIEVEMENT_55",
+      "defaultvalue": 0,
+      "displayName": "追憶再び",
+      "hidden": 0,
+      "description": "新たな回想戦すべてに勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/03480ef55824994bbd1014cbf6297fc06e188c05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACHIEVEMENT_56",
+      "defaultvalue": 0,
+      "displayName": "水炎剣断",
+      "hidden": 0,
+      "description": "新たな協力技「水炎剣断」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/e074d51e99fec75ada5ac3ac78fd7bc8138c49f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "ACHIEVEMENT_57",
+      "defaultvalue": 0,
+      "displayName": "魔術師の要塞",
+      "hidden": 0,
+      "description": "新たな工房管理をすべて行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/bd27d9dc501de459f314a0a6d2d9797369e1f465.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACHIEVEMENT_58",
+      "defaultvalue": 0,
+      "displayName": "辻斬りの怪",
+      "hidden": 0,
+      "description": "『罪を憎んで人を憎まず』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/f5ecb9c611e415c97e3be9672dfb1d4da85730b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ACHIEVEMENT_59",
+      "defaultvalue": 0,
+      "displayName": "追えども逃ぐれども",
+      "hidden": 0,
+      "description": "『悪事、千里を行く』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/73b33f63f0adba7bae7b848377be35856d953bb6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "ACHIEVEMENT_60",
+      "defaultvalue": 0,
+      "displayName": "昨日の友は",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/3abbdd129b7238cf7b73c835c42d1bd97025149b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACHIEVEMENT_61",
+      "defaultvalue": 0,
+      "displayName": "命儚く散りて",
+      "hidden": 0,
+      "description": "『前門の虎、後門の狼』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/e551dba9856d73f460a09d8fbeff6a2c3fcdce6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACHIEVEMENT_62",
+      "defaultvalue": 0,
+      "displayName": "柳生秘剣帖",
+      "hidden": 0,
+      "description": "『我ら剣士ならば』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/edcbcb3812e55414212358e0ca0e9d6253df430b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHIEVEMENT_63",
+      "defaultvalue": 0,
+      "displayName": "柳生新陰にて候",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/b74831bc084adfbb6b9fc71e48301f194c8342b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACHIEVEMENT_64",
+      "defaultvalue": 0,
+      "displayName": "雅のさまたるや",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/9a60f875daf61957123dc1c8cb9c67e3c0ee0213.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACHIEVEMENT_65",
+      "defaultvalue": 0,
+      "displayName": "是にて御免",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2622f22dd727001a74a95c07f082489e970a258e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACHIEVEMENT_66",
+      "defaultvalue": 0,
+      "displayName": "新し物好き",
+      "hidden": 0,
+      "description": "鞘「夜霞銀蒔絵鞘」と柄巻「平巻・宵闇」を強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/12ecf57c31930532545a822fd103697890d915be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACHIEVEMENT_67",
+      "defaultvalue": 0,
+      "displayName": "追憶再び・弐",
+      "hidden": 0,
+      "description": "新たな回想戦すべてに勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/8d028b6a6f6d80daded739f5e3442ccce87cef48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ACHIEVEMENT_68",
+      "defaultvalue": 0,
+      "displayName": "絶なる剣",
+      "hidden": 0,
+      "description": "新たな奥義「絶塵剣」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/4b80a4f93d82e217fe50265a61d2047657f2b1c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVEMENT_69",
+      "defaultvalue": 0,
+      "displayName": "不落の工房",
+      "hidden": 0,
+      "description": "新たな工房管理をすべて行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/f0ac66d1559ace76154501fff06be87ed681bbef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACHIEVEMENT_70",
+      "defaultvalue": 0,
+      "displayName": "神隠し",
+      "hidden": 0,
+      "description": "『花蕾は疾風にて失われ』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/b3eb4d9df88295483716e89e11edfe5913cb681e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACHIEVEMENT_71",
+      "defaultvalue": 0,
+      "displayName": "怪鳥を追って",
+      "hidden": 0,
+      "description": "『飛蛾の火に入るが如し』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/c5240aaf280f437e1dd69683487b1c2040d3e37a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACHIEVEMENT_72",
+      "defaultvalue": 0,
+      "displayName": "矜恃を胸に",
+      "hidden": 0,
+      "description": "『羽撃つ鬼鳥、波立つ大河』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/964430206795d5a920c941bbe25d8fca3c476a9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACHIEVEMENT_73",
+      "defaultvalue": 0,
+      "displayName": "声の正体",
+      "hidden": 0,
+      "description": "『護るも喰らうも親の恩』をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/4e0dff85b7eaf084584f9e7affd12bf9b64b3a3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACHIEVEMENT_74",
+      "defaultvalue": 0,
+      "displayName": "白龍紅鬼演義",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/66f03dc03be12e8253da5f10791a03a506b9bda5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "ACHIEVEMENT_75",
+      "defaultvalue": 0,
+      "displayName": "巣立ちの時",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/d982516065826719fcb5c38e9e844a5702203453.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "ACHIEVEMENT_76",
+      "defaultvalue": 0,
+      "displayName": "風雲翔ける",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/882e1d793bf83bf0f3e40a0247b058182001c544.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "ACHIEVEMENT_77",
+      "defaultvalue": 0,
+      "displayName": "遍く子の為に",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/82e6e92fe98ada006139420a26790b3400368687.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ACHIEVEMENT_78",
+      "defaultvalue": 0,
+      "displayName": "新し物好き・弐",
+      "hidden": 0,
+      "description": "鞘「白龍飾鞘」と柄巻「平巻・楓葉」を強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/634bc1621190bcc32f5e2807f1984c594398839d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHIEVEMENT_79",
+      "defaultvalue": 0,
+      "displayName": "追憶再び・参",
+      "hidden": 0,
+      "description": "新たな回想戦すべてに勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/2383553baa21dd64f05bc1490fed43c23d786a6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ACHIEVEMENT_80",
+      "defaultvalue": 0,
+      "displayName": "猛る激浪",
+      "hidden": 0,
+      "description": "セイバーの新たな共鳴絶技「波濤輪」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/eb83501acf5c320fbc54ee37bfcd4ded3b296e86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACHIEVEMENT_81",
+      "defaultvalue": 0,
+      "displayName": "炎華爛漫",
+      "hidden": 0,
+      "description": "新たな奥義「竜胆閃」を発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/0cabe7261ebc34e4f73b072d5520b48a641507d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1902690/ad905fd811dd2fcf089bbb3f87d3055208fa48f6.jpg",
+      "percent": "4.5"
+    }
+  ]
+}
