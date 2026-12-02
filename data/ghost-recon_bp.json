@@ -1,7 +1,7 @@
 {
   "appid": 2231380,
   "wiki": "ghost-recon_bp",
-  "updated_at": "2026-12-02T05:27:30.186532+00:00",
+  "updated_at": "2026-12-02T15:19:09.911371+00:00",
   "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
   "achievements": [
     {
@@ -12,7 +12,7 @@
       "description": "第1章の終わりに到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/afb5150b6ec23e8c6f61272e7d4580ce14ed2247.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/1010c54c11414a4899bd4513b774d8b9c579f94e.jpg",
-      "percent": "58.6"
+      "percent": "58.7"
     },
     {
       "name": "GRBreakpoint_Ach_2",
@@ -22,7 +22,7 @@
       "description": "第2章の終わりに到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/5c20c6513c37a07ef7ff4589356450efdc3343be.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/43e3316080231099f70b30f2241abc32147563c9.jpg",
-      "percent": "29.7"
+      "percent": "29.8"
     },
     {
       "name": "GRBreakpoint_Ach_3",
@@ -152,7 +152,7 @@
       "description": "2つのクラスを解除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/3de41bb84c1dd14c0c1ffae8baf7cd8e30621068.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/7e5f07c7840447ad26f7e9b74d847ff1896dd9f9.jpg",
-      "percent": "46.4"
+      "percent": "46.5"
     },
     {
       "name": "GRBreakpoint_Ach_16",
@@ -232,7 +232,7 @@
       "description": "スキルメニューでPERKを10解除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/94ec3e9ced866a2154a34817e6ce83bb46141f9a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/f110f6dfa1aa4fa855d69b575f64f905965a22f7.jpg",
-      "percent": "18.9"
+      "percent": "19.0"
     },
     {
       "name": "GRBreakpoint_Ach_24",
@@ -272,7 +272,7 @@
       "description": "異なる地方を20発見する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/9b9de818b4a0eae2556faf493bba13cf03e16f38.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/d05688ae7d7505376ea14617b5138b85a9693e17.jpg",
-      "percent": "12.5"
+      "percent": "12.6"
     },
     {
       "name": "GRBreakpoint_Ach_28",
@@ -372,7 +372,7 @@
       "description": "CO-OPでミッションを3つクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/af0ba5159a9c542e595b7d1fd23c04225aa5aeec.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/553e29b62121ab39130976095670cfd600a1ce5c.jpg",
-      "percent": "22.1"
+      "percent": "22.2"
     },
     {
       "name": "GRBreakpoint_Ach_38",
@@ -402,7 +402,7 @@
       "description": "存在を気づかれずに敵12人を排除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/90cda2596015bc175131da151c8da2c5936d6abc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/c75394beacdf0332f546edaa2e5a4887eb0287e5.jpg",
-      "percent": "53.3"
+      "percent": "53.4"
     },
     {
       "name": "GRBreakpoint_Ach_41",
@@ -422,7 +422,7 @@
       "description": "ロケットランチャー1発で敵を2人排除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/e94f70bd30f78f0fbf9450d82be5a48f90ffeacf.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/1529183c55f5410745db39a9e4dc7e76d0ac23df.jpg",
-      "percent": "18.7"
+      "percent": "18.8"
     },
     {
       "name": "GRBreakpoint_Ach_43",
@@ -462,7 +462,7 @@
       "description": "ハンドガンで5秒以内にヘッドショットを3回決める",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/8f5d0785c1fb4263161b885be0efe4d83aa9fcfd.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/71640b9c9053ccafc4b86ada637c46a98a9b9ca5.jpg",
-      "percent": "25.9"
+      "percent": "26.0"
     },
     {
       "name": "GRBreakpoint_Ach_47",
