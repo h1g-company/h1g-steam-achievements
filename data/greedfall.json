@@ -1,7 +1,7 @@
 {
   "appid": 606880,
   "wiki": "greedfall",
-  "updated_at": "2026-12-01T08:44:49.595134+00:00",
+  "updated_at": "2026-12-02T05:27:30.186532+00:00",
   "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
   "achievements": [
     {
@@ -11,7 +11,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/468cf89a8f694c2ce920fba1bf2e54cc870e2099.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "61.4"
+      "percent": "61.3"
     },
     {
       "name": "FinishMQ05",
@@ -20,7 +20,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/c3b2dbd7029f7fb853901bb82c7d61f8038020d4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "23.4"
+      "percent": "23.3"
     },
     {
       "name": "FinishMQ11A",
@@ -83,7 +83,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/f6a5c9b70ebb10be95713d5681d31870ad02bcc9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "15.5"
+      "percent": "15.4"
     },
     {
       "name": "FinishMQ22",
@@ -92,7 +92,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/908f62df9d34edb3e8ebfd86a5cb6abfb6aff2ca.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "15.4"
+      "percent": "15.3"
     },
     {
       "name": "FinishMQ25",
@@ -175,7 +175,7 @@
       "description": "Complete 20 secondary quests",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/8bffb0eda3e6f5c3b5eb2aff851dcdd0326962c0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "15.3"
+      "percent": "15.2"
     },
     {
       "name": "FinishCompQuests",
@@ -245,7 +245,7 @@
       "description": "Have a good reputation with the natives",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/7f1122d46b88c9836adab692141a38672ddf55ab.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "27.8"
+      "percent": "27.7"
     },
     {
       "name": "ThelemeReputationFull",
@@ -354,7 +354,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/5ea57039b3e80892a36edaf7a37a01a126989a44.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "26.8"
+      "percent": "26.7"
     },
     {
       "name": "KillGuardian2",
@@ -390,7 +390,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/4c63d9d9b00546905419ce7e21c3d31573501ff4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "27.2"
+      "percent": "27.1"
     },
     {
       "name": "KillAnimals",
@@ -410,7 +410,7 @@
       "description": "Kill 600 monsters",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/3c4422b44e7eeb44141e06b0b866f6a7d1e461da.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "17.9"
+      "percent": "17.8"
     },
     {
       "name": "KillHumans",
@@ -430,7 +430,7 @@
       "description": "Empty 100 containers",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/9a57ec18677d4465917819dd6df5d98dc451eea1.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "28.4"
+      "percent": "28.3"
     },
     {
       "name": "CollectRessources",
@@ -540,7 +540,7 @@
       "description": "Craft 10 alchemical elements",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/7518d3b04e8fd1183f4d7b107a0c512f4da91a2d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606880/afd57cc144411b53ae371ead780844d024094861.jpg",
-      "percent": "26.1"
+      "percent": "26.0"
     },
     {
       "name": "FirstAttribute",

@@ -1,7 +1,7 @@
 {
   "appid": 1413480,
   "wiki": "megaten3hd",
-  "updated_at": "2026-12-01T08:44:49.595134+00:00",
+  "updated_at": "2026-12-02T05:27:30.186532+00:00",
   "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
   "achievements": [
     {
@@ -102,7 +102,7 @@
       "description": "１つのダンジョンのオートマップをすべて埋めた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/40cd5a54131e300c8e35fe094c179fbe77812a7a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/a1c9a351464667e14ce805090d3b8a800efb3627.jpg",
-      "percent": "50.9"
+      "percent": "51.0"
     },
     {
       "name": "MAIN_USE_TERMINAL1",
@@ -112,7 +112,7 @@
       "description": "初めてターミナルを使用した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/a0dee78b0242a5b1f2ce2051c9403fd54beb5afc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/a22e0855a8fa91dc6ed721878dcc125950b5a4b2.jpg",
-      "percent": "85.1"
+      "percent": "85.2"
     },
     {
       "name": "MAIN_USE_TERMINAL50",
@@ -172,7 +172,7 @@
       "description": "初めてバッドステータスにかかった",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/f9a4922b64689ee20b39efe27574eee83fe1a8e8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/b986f9f9fc9acbb845cd6f75a30a683b1351eb27.jpg",
-      "percent": "73.2"
+      "percent": "73.3"
     },
     {
       "name": "MAIN_GAMEOVER",
@@ -202,7 +202,7 @@
       "description": "戦闘中の会話で３０体の悪魔を仲魔にした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/69b051e584b908360912bc7069ff01bec3f3f149.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/18547572c6dcf6210f1c4799f6cd7fce09a37edd.jpg",
-      "percent": "22.6"
+      "percent": "22.7"
     },
     {
       "name": "MAIN_AKUMA_GATTAI",
@@ -212,7 +212,7 @@
       "description": "初めて悪魔合体を行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/1071b06dc7971bcbbfda0213eed2504d79c27ee8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/e248aac42f506f57e756ced0bb262c1a9ff69c89.jpg",
-      "percent": "64.1"
+      "percent": "64.2"
     },
     {
       "name": "MAIN_AKUMA_GATTAI50",
@@ -282,7 +282,7 @@
       "description": "主人公（あなた）が初めてレベルアップした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/c92d3f018f57cc4af46fc2cbd975d1d6d2170239.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/4d7fd9b53ea4ce21f3d3234f1c5fec910de0bf4e.jpg",
-      "percent": "82.7"
+      "percent": "82.8"
     },
     {
       "name": "MAIN_CHR_PARAM_MAX_ALL",
@@ -292,7 +292,7 @@
       "description": "主人公（あなた）のパラメータをすべてＭＡＸにした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/c133c8f33a8d9472bb4141de34fdc149db54e747.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/38b4be41b004f28a35fcf6f5deff6fc292a8345b.jpg",
-      "percent": "6.2"
+      "percent": "6.3"
     },
     {
       "name": "MAIN_CHR_PARAM_MAX_NAKAMA",
@@ -332,7 +332,7 @@
       "description": "仲魔が初めてスキルを変異させた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/e3d308e7f43d0df88c655668de5885edb8ee5fb6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/53dcd3f89b1d8d9279444a165e03b6d24ad3b2b5.jpg",
-      "percent": "68.1"
+      "percent": "68.2"
     },
     {
       "name": "MAIN_NAME_ALL",
@@ -372,7 +372,7 @@
       "description": "パズルボーイをすべてクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/09b1c3ad7f3ef7a3eb758aa80041abaebd92954c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1413480/1fc0d07cfe5b1f99dde15a8e11fb1317902093d2.jpg",
-      "percent": "20.5"
+      "percent": "20.6"
     }
   ]
 }

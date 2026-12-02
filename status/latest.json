@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T08:44:49.595134+00:00",
-  "total_registered": 711,
+  "updated_at": "2026-12-02T05:27:30.186532+00:00",
+  "total_registered": 715,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -3556,6 +3556,26 @@
       "wiki": "hajimari",
       "status": "ok",
       "count": 53
+    },
+    {
+      "wiki": "jump-force",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "ryu-ga-gotoku_kiwami",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "shadowverse",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "tsanmh",
+      "status": "ok",
+      "count": 51
     }
   ]
 }

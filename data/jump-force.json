@@ -1,0 +1,500 @@
+{
+  "appid": 816020,
+  "wiki": "jump-force",
+  "updated_at": "2026-12-02T05:27:30.186532+00:00",
+  "schema_updated_at": "2026-12-02T05:27:30.186532+00:00",
+  "achievements": [
+    {
+      "name": "000",
+      "defaultvalue": 0,
+      "displayName": "JUMP FORCE",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/f48d1e9d1f9a5d2a61fee729d41b92c97d73df90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/32362b8e64632ec9f025ea07713846586421151d.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "001",
+      "defaultvalue": 0,
+      "displayName": "悪意の種",
+      "hidden": 0,
+      "description": "Chapter1をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/9583d180298ce76aaa418670bf8636e1e2f93e09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/902483f54312321a494350f9dba62f2bc46f68e5.jpg",
+      "percent": "43.0"
+    },
+    {
+      "name": "002",
+      "defaultvalue": 0,
+      "displayName": "元凶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/3f601a263efe027cfa8dc10ff44172e61ca82f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/678b2d16f2d0e28e382c46865849b7c5c9a2310f.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "003",
+      "defaultvalue": 0,
+      "displayName": "謎の女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/2d0ba0a48c39bd78adc496bbfae7cb3acc6e6d12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/dce8652ea33ccadcd571f307cf005cb474c8745e.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "004",
+      "defaultvalue": 0,
+      "displayName": "魔の手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a99b817db977c1c60c9b6e464d2da0a43703fb5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4a42ffd98c351ac38973a78690baf01baf161104.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "005",
+      "defaultvalue": 0,
+      "displayName": "レプリカ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/1b374aed8ca0a4c5516e9e2a35b362ae324eb50a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4a5c40f78a71dd44715bdc7d5bba651c43d66860.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "006",
+      "defaultvalue": 0,
+      "displayName": "狂宴",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/8e7adad85a6028f84ff9ea9832c1c677d8fe5e9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a8f39c5d33b9d048296b8d483dfe80166c68105d.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "007",
+      "defaultvalue": 0,
+      "displayName": "創造",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/972aac7a2f456aee7bcfb70c6210d6c733f55630.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/89b2ff2c9dee111c948c640581fcd6b165014677.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "008",
+      "defaultvalue": 0,
+      "displayName": "傀儡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/78040e4efcd6d40d0474cc7e6fcdc9fd4951b023.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4f8ef03424abae83706407b3fca86ab7c11b01fe.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "009",
+      "defaultvalue": 0,
+      "displayName": "闇と光",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/17a69e0d099f48ef07eb2362e9eb16428024b49b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/675017487eb81fb0a687f60c9158e175291bf4ca.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "010",
+      "defaultvalue": 0,
+      "displayName": "見習い戦士",
+      "hidden": 0,
+      "description": "フリーミッションのEASYを1回以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/ccc1362df08272484bcd36c124336a83e47b13ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/7e164ff300684d82993f3c47ba4f1b35a814dba5.jpg",
+      "percent": "42.5"
+    },
+    {
+      "name": "011",
+      "defaultvalue": 0,
+      "displayName": "一人前の戦士",
+      "hidden": 0,
+      "description": "フリーミッションのNORMALを1回以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/faeb5a3b9deffcd92d66e8f4fab39fc0e9878837.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/203a8cdbda47f656fff2d7224525626906f667a2.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "012",
+      "defaultvalue": 0,
+      "displayName": "戦いの熟練",
+      "hidden": 0,
+      "description": "フリーミッションのHARDを1回以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/8e7adad85a6028f84ff9ea9832c1c677d8fe5e9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a8f39c5d33b9d048296b8d483dfe80166c68105d.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "013",
+      "defaultvalue": 0,
+      "displayName": "極みの世界",
+      "hidden": 0,
+      "description": "フリーミッションのVERY HARDを1回以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/470db69d325b7c8c19fe6f5d8244234175d59aae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/5fedf406f2c2039844244bd1c9a71c5eed3e3efd.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "014",
+      "defaultvalue": 0,
+      "displayName": "戦いの境地",
+      "hidden": 0,
+      "description": "フリーミッションのEXPERTを1回以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/f531b2052aa1546fc97ae72156561df6638664ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/9484c5a382bc11b86cacd97ae01b60da1e4d131b.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "015",
+      "defaultvalue": 0,
+      "displayName": "見習い卒業",
+      "hidden": 0,
+      "description": "フリーミッションのEASYでSランクを10回以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/292a296e8a61d830f26c3a4b409c64d7a9892593.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/c62cd520bfbf697ea9aed6f0b688176205c2d43f.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "016",
+      "defaultvalue": 0,
+      "displayName": "戦士の素質",
+      "hidden": 0,
+      "description": "フリーミッションのNORMALでSランクを10回以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/292a296e8a61d830f26c3a4b409c64d7a9892593.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/c62cd520bfbf697ea9aed6f0b688176205c2d43f.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "017",
+      "defaultvalue": 0,
+      "displayName": "戦闘の達人",
+      "hidden": 0,
+      "description": "フリーミッションのHARDでSランクを10回以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/09983214ad21e94356b4bc216805fee4353d4e2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/c62cd520bfbf697ea9aed6f0b688176205c2d43f.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "018",
+      "defaultvalue": 0,
+      "displayName": "達人への道",
+      "hidden": 0,
+      "description": "フリーミッションのVERY HARDでSランクを10回以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/292a296e8a61d830f26c3a4b409c64d7a9892593.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/6719324a5db6b09dfd603ea8065dee9dacf5a34c.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "019",
+      "defaultvalue": 0,
+      "displayName": "戦いの極み",
+      "hidden": 0,
+      "description": "フリーミッションのEXPERTでSランクを10回以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/17a69e0d099f48ef07eb2362e9eb16428024b49b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/675017487eb81fb0a687f60c9158e175291bf4ca.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "020",
+      "defaultvalue": 0,
+      "displayName": "目論見書",
+      "hidden": 0,
+      "description": "フリーミッションを100種類以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/0c1bc7bfa7128fa79c07fe651d6b30d1118327be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a321d5331385cfdb8e4485b767091023eba600e6.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "021",
+      "defaultvalue": 0,
+      "displayName": "夢の戦い",
+      "hidden": 0,
+      "description": "エクストラミッションを1回以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/18ca0a34b55625cadce20355421b54a8aca596b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/f3910b5c754b74156705fc308d7740263f12a549.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "022",
+      "defaultvalue": 0,
+      "displayName": "まだまだこれから！",
+      "hidden": 0,
+      "description": "バトルに参加したアバターがレベル10以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/faeb5a3b9deffcd92d66e8f4fab39fc0e9878837.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/203a8cdbda47f656fff2d7224525626906f667a2.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "023",
+      "defaultvalue": 0,
+      "displayName": "頂点を目指して",
+      "hidden": 0,
+      "description": "バトルに参加したアバターがレベル70以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/0c1bc7bfa7128fa79c07fe651d6b30d1118327be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a321d5331385cfdb8e4485b767091023eba600e6.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "024",
+      "defaultvalue": 0,
+      "displayName": "団結せよ！",
+      "hidden": 0,
+      "description": "リザルトで仲間キャラクター10人以上のレベルが10以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/ccc1362df08272484bcd36c124336a83e47b13ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/7e164ff300684d82993f3c47ba4f1b35a814dba5.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "025",
+      "defaultvalue": 0,
+      "displayName": "頼もしき仲間たち",
+      "hidden": 0,
+      "description": "リザルトで仲間キャラクター10人以上のレベルが70以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/5c38169001a5e1e8ed15a0689acbc3e3387804eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/74d2cff9af91f33a7209fa855ff9ad296b260bcf.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "026",
+      "defaultvalue": 0,
+      "displayName": "強化見習い",
+      "hidden": 0,
+      "description": "強化カウンターで1回以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/32c1ca02ea6af95affa25a20d465ba6938ef20a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/135588ce15e5cd26b46ba5a8f206af6431bb1278.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "027",
+      "defaultvalue": 0,
+      "displayName": "強化達人",
+      "hidden": 0,
+      "description": "強化カウンターで50回以上強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/3edfdc5d8b3c459015467ee53f6d53b4cc0ccd9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/89b2ff2c9dee111c948c640581fcd6b165014677.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "028",
+      "defaultvalue": 0,
+      "displayName": "ファッションマスター",
+      "hidden": 0,
+      "description": "アバターの着せ替えパーツを50個以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/3f601a263efe027cfa8dc10ff44172e61ca82f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/678b2d16f2d0e28e382c46865849b7c5c9a2310f.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "029",
+      "defaultvalue": 0,
+      "displayName": "称号マスター",
+      "hidden": 0,
+      "description": "称号を50個以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/1b374aed8ca0a4c5516e9e2a35b362ae324eb50a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4a5c40f78a71dd44715bdc7d5bba651c43d66860.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "030",
+      "defaultvalue": 0,
+      "displayName": "技マスター",
+      "hidden": 0,
+      "description": "技を50個以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/f531b2052aa1546fc97ae72156561df6638664ee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/9484c5a382bc11b86cacd97ae01b60da1e4d131b.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "031",
+      "defaultvalue": 0,
+      "displayName": "技スキルマスター",
+      "hidden": 0,
+      "description": "技スキルを30個以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/3f601a263efe027cfa8dc10ff44172e61ca82f85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/678b2d16f2d0e28e382c46865849b7c5c9a2310f.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "032",
+      "defaultvalue": 0,
+      "displayName": "Jスキルマスター",
+      "hidden": 0,
+      "description": "Jスキルを50個以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/1b374aed8ca0a4c5516e9e2a35b362ae324eb50a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4a5c40f78a71dd44715bdc7d5bba651c43d66860.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "033",
+      "defaultvalue": 0,
+      "displayName": "仲間スキルマスター",
+      "hidden": 0,
+      "description": "仲間スキルを50個以上装備した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/53df8cc21d2f851db49a35b366ca45dcd18e77b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/c837bdba75b1f8bc1f661998a96466dcd9ff4ffd.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "034",
+      "defaultvalue": 0,
+      "displayName": "戦いの始まり",
+      "hidden": 0,
+      "description": "ランクマッチ、または、クイックマッチ、プレイヤーマッチで1回以上勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a99b817db977c1c60c9b6e464d2da0a43703fb5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4a42ffd98c351ac38973a78690baf01baf161104.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "035",
+      "defaultvalue": 0,
+      "displayName": "戦いの幕開け",
+      "hidden": 0,
+      "description": "プレイヤーマッチで1回以上勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a99b817db977c1c60c9b6e464d2da0a43703fb5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4a42ffd98c351ac38973a78690baf01baf161104.jpg",
+      "percent": "18.7"
+    },
+    {
+      "name": "036",
+      "defaultvalue": 0,
+      "displayName": "心の繋がり",
+      "hidden": 0,
+      "description": "他のプレイヤーと30回以上オンライン対戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/9583d180298ce76aaa418670bf8636e1e2f93e09.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/902483f54312321a494350f9dba62f2bc46f68e5.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "037",
+      "defaultvalue": 0,
+      "displayName": "繋がりの先",
+      "hidden": 0,
+      "description": "他のプレイヤーと100回以上オンライン対戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/5c38169001a5e1e8ed15a0689acbc3e3387804eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/74d2cff9af91f33a7209fa855ff9ad296b260bcf.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "038",
+      "defaultvalue": 0,
+      "displayName": "いいことあったかな？",
+      "hidden": 0,
+      "description": "ドロップアイテムを合計10個以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/78040e4efcd6d40d0474cc7e6fcdc9fd4951b023.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/4f8ef03424abae83706407b3fca86ab7c11b01fe.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "039",
+      "defaultvalue": 0,
+      "displayName": "ラッキースター",
+      "hidden": 0,
+      "description": "ドロップアイテムを合計1000個以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/0c1bc7bfa7128fa79c07fe651d6b30d1118327be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a321d5331385cfdb8e4485b767091023eba600e6.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "040",
+      "defaultvalue": 0,
+      "displayName": "チャレンジャー",
+      "hidden": 0,
+      "description": "他のプレイヤーに10回以上対戦を申し込んだ、または、10回以上フレンドを招待し対戦した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/8a6d4b5004f7b833895c1751aa1a2de4b985a0c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/c90d9ce737c66198ca924bb309bf76f65745abaa.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "041",
+      "defaultvalue": 0,
+      "displayName": "貢献者",
+      "hidden": 0,
+      "description": "トータルで100万ゴールド以上消費した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/13aa84aea1f3d7c05a28388f7fd30dd580c527d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/f3910b5c754b74156705fc308d7740263f12a549.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "042",
+      "defaultvalue": 0,
+      "displayName": "ゴールド大王",
+      "hidden": 0,
+      "description": "トータルで100万ゴールド以上獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/3edfdc5d8b3c459015467ee53f6d53b4cc0ccd9f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/89b2ff2c9dee111c948c640581fcd6b165014677.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "043",
+      "defaultvalue": 0,
+      "displayName": "軍団結成",
+      "hidden": 0,
+      "description": "チームプリセットの全ての枠にキャラクターを登録した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/8a6d4b5004f7b833895c1751aa1a2de4b985a0c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/c90d9ce737c66198ca924bb309bf76f65745abaa.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "044",
+      "defaultvalue": 0,
+      "displayName": "みんなのために",
+      "hidden": 0,
+      "description": "消耗品を10回以上使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/53df8cc21d2f851db49a35b366ca45dcd18e77b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/c837bdba75b1f8bc1f661998a96466dcd9ff4ffd.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "045",
+      "defaultvalue": 0,
+      "displayName": "博愛の精神",
+      "hidden": 0,
+      "description": "消耗品を50回以上使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/0c1bc7bfa7128fa79c07fe651d6b30d1118327be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/a321d5331385cfdb8e4485b767091023eba600e6.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "046",
+      "defaultvalue": 0,
+      "displayName": "仲間との絆",
+      "hidden": 0,
+      "description": "仲間スキルでSPを合計500以上使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/32c1ca02ea6af95affa25a20d465ba6938ef20a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/fab3a27bfebfba46d91295367fc745bdc13daa4c.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "047",
+      "defaultvalue": 0,
+      "displayName": "絆の結晶",
+      "hidden": 0,
+      "description": "仲間スキルでSPを合計1000以上使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/470db69d325b7c8c19fe6f5d8244234175d59aae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/5fedf406f2c2039844244bd1c9a71c5eed3e3efd.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "048",
+      "defaultvalue": 0,
+      "displayName": "祭りはこれから！",
+      "hidden": 0,
+      "description": "エモーションを10回以上使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/2d0ba0a48c39bd78adc496bbfae7cb3acc6e6d12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/dce8652ea33ccadcd571f307cf005cb474c8745e.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "049",
+      "defaultvalue": 0,
+      "displayName": "お祭り騒ぎ",
+      "hidden": 0,
+      "description": "エモーションを100回以上使った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/5c38169001a5e1e8ed15a0689acbc3e3387804eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/816020/74d2cff9af91f33a7209fa855ff9ad296b260bcf.jpg",
+      "percent": "1.6"
+    }
+  ]
+}
