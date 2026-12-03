@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T15:19:09.911371+00:00",
-  "total_registered": 716,
+  "updated_at": "2026-12-03T19:58:56.457872+00:00",
+  "total_registered": 717,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -1799,8 +1799,8 @@
     },
     {
       "wiki": "dqm4",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 46
     },
     {
       "wiki": "dbsz",
@@ -3581,6 +3581,11 @@
       "wiki": "ai_the_somnium_files",
       "status": "ok",
       "count": 45
+    },
+    {
+      "wiki": "biohazard_re3",
+      "status": "ok",
+      "count": 32
     }
   ]
 }
