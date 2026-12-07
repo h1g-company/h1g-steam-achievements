@@ -1,0 +1,747 @@
+{
+  "appid": 2215430,
+  "wiki": "ghost-of-tsushima",
+  "updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "schema_updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "achievements": [
+    {
+      "name": "livinglegend",
+      "defaultvalue": 0,
+      "displayName": "生ける伝説",
+      "hidden": 0,
+      "description": "本編の実績を全て獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/e01a411843da6855ef4d484d4d69a727e3849367.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/006383ab5024c3ba91f413bc720f02ff4385fecd.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "_autoGenTrophy_0001",
+      "defaultvalue": 0,
+      "displayName": "伝家の宝刀",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/68d01de21f3622e6027e842d94eef9b71c6be076.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/74312d4a04bea17efdf4f8212b2cd164ea3166fe.jpg",
+      "percent": "92.7"
+    },
+    {
+      "name": "_autoGenTrophy_0002",
+      "defaultvalue": 0,
+      "displayName": "分かれ道",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/72e1d501451a06ca944e98d675b5147f07ac7bf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/0f9c29b93dade9214e33af9bd8a04c81cf92e159.jpg",
+      "percent": "83.4"
+    },
+    {
+      "name": "_autoGenTrophy_0003",
+      "defaultvalue": 0,
+      "displayName": "野犬ども",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/4e4f61b95f11dd772f9c9588c68ee43ae7b18409.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/93747aa61a8ecd716906eda6f56aa0bb1d0f304c.jpg",
+      "percent": "66.1"
+    },
+    {
+      "name": "_autoGenTrophy_0004",
+      "defaultvalue": 0,
+      "displayName": "火を起こせ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/937cefa874bc5365e981425acdd6e5cd32466259.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/65812262f8b8dba988ee8c984063d689b90bc2ac.jpg",
+      "percent": "67.9"
+    },
+    {
+      "name": "_autoGenTrophy_0005",
+      "defaultvalue": 0,
+      "displayName": "再会",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/bf088436f6cd5da8b3512cf888deef70bf49889d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/486164f538dc5e58a3e8d27bc08571eab6d1dd58.jpg",
+      "percent": "60.2"
+    },
+    {
+      "name": "_autoGenTrophy_0006",
+      "defaultvalue": 0,
+      "displayName": "百姓の長",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5e673c378c1f348591879ef8e570874e9a6eaace.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/9e81c1212b47d5e122a8e23d8a7ca5e5951282ad.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "_autoGenTrophy_0007",
+      "defaultvalue": 0,
+      "displayName": "継承者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/213fc19dfa0999f274dc754653d4b636862b02f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/61971b79fdbf4525a3fd43fa8fc0bcb1d8835bde.jpg",
+      "percent": "47.9"
+    },
+    {
+      "name": "_autoGenTrophy_0008",
+      "defaultvalue": 0,
+      "displayName": "残り火",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/6a042ca6cf07454598dcf225ec08c9a72d64b857.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/04a8495e82238812982a07407d80dc0c4f1e1bcb.jpg",
+      "percent": "42.6"
+    },
+    {
+      "name": "_autoGenTrophy_0009",
+      "defaultvalue": 0,
+      "displayName": "冥人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/7f3ca5fe3001c1109d298d96b0b967ec8e6677f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/50af32ee649021c17ef6fe4bdf943707e06d3326.jpg",
+      "percent": "41.8"
+    },
+    {
+      "name": "_autoGenTrophy_0010",
+      "defaultvalue": 0,
+      "displayName": "逃亡仲間",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/69ede24a69e504dc946b6ad0e374d77e7990a8f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/15c0201634bd651cb08cb8ead1c8ce04338a1e30.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "_autoGenTrophy_0011",
+      "defaultvalue": 0,
+      "displayName": "最終決戦",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/71a176bfc4a139c814e72f30b2544fcd1c87c7bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/69d6c10293a3d00dd30e49d916070653583a1bd4.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "_autoGenTrophy_0012",
+      "defaultvalue": 0,
+      "displayName": "もののあはれ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/b65de9d149a3be4d26669e4f7dc59fb219f60b83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/92f9da2cb506f18edd273744deb5961d4af51af5.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "_autoGenTrophy_0013",
+      "defaultvalue": 0,
+      "displayName": "僧兵",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/23ccb04c8c1925c3b36a58e1181975d63841859f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/7f06f79aac181866a9d9c073cb8289379b8ae92d.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "_autoGenTrophy_0014",
+      "defaultvalue": 0,
+      "displayName": "復讐鬼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/22e1065ff1bc68e4409be82f54fcdd1bac7aa825.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/1c7f9d98ce4989768d1a3e923db8fcec24a792bb.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "_autoGenTrophy_0015",
+      "defaultvalue": 0,
+      "displayName": "頑固な弓取",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/6c41189e7ac2125fcd04402f23aae5a1ea901036.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/51603cfbecd0ae3ef67e7d5309484d610b735a09.jpg",
+      "percent": "27.8"
+    },
+    {
+      "name": "_autoGenTrophy_0016",
+      "defaultvalue": 0,
+      "displayName": "強気の野盗",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a3f48938083a09010c997286d93f124ec19ac44a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cb925e786bb6fd1d537d4fda85a172cd69aabc3e.jpg",
+      "percent": "33.0"
+    },
+    {
+      "name": "_autoGenTrophy_0017",
+      "defaultvalue": 0,
+      "displayName": "語り部",
+      "hidden": 0,
+      "description": "伝承をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/45711cd0751df38637918f1d3665a53f19e1fa90.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/1410e78b34fe0601927e8fb5cb9099a1dc9d3d00.jpg",
+      "percent": "26.1"
+    },
+    {
+      "name": "_autoGenTrophy_0018",
+      "defaultvalue": 0,
+      "displayName": "助太刀参上",
+      "hidden": 0,
+      "description": "すべての浮世草を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/116a7d0211dae99f823b66074db6d19bce8ebc53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/4a16903099886dd12f6c604236b7723676725afc.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "_autoGenTrophy_0019",
+      "defaultvalue": 0,
+      "displayName": "太刀の一閃",
+      "hidden": 0,
+      "description": "受け流しの極意で斬り返して二十人の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/47225da4f460f2dcd7557b512a54b9db8ab162d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/fd27cc0c34aaf405b0587f5367e82e00bd5ba7f9.jpg",
+      "percent": "52.7"
+    },
+    {
+      "name": "_autoGenTrophy_0020",
+      "defaultvalue": 0,
+      "displayName": "死人に口なし",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/3d70f2f0c295353b615950f6d6e4221e03ea398b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/fa0c0847b6505cbc564588153dad93221457eea5.jpg",
+      "percent": "46.4"
+    },
+    {
+      "name": "_autoGenTrophy_0021",
+      "defaultvalue": 0,
+      "displayName": "八面六臂",
+      "hidden": 0,
+      "description": "一騎討ちで敵を最大の人数倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a3f03a2322f061e89e1820762482d47f7c9ad445.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/4b7c4b3b3300e925c440fa5d877876a0f6e8fd2e.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "_autoGenTrophy_0022",
+      "defaultvalue": 0,
+      "displayName": "得手勝手",
+      "hidden": 0,
+      "description": "敵を五十回よろめき状態にさせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/6171197fe2c854618cbd419bcbfa731bcb424729.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a3ec12bcf7cd72639303a6cd21fb5c053e903a8f.jpg",
+      "percent": "71.0"
+    },
+    {
+      "name": "_autoGenTrophy_0023",
+      "defaultvalue": 0,
+      "displayName": "武芸者",
+      "hidden": 0,
+      "description": "一対一の戦いに全て勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/e743295af619ad5e035a9b3c5413902e0ea17df2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/8b2bc9f9b4e99a656998ead686493c4db98de452.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "_autoGenTrophy_0024",
+      "defaultvalue": 0,
+      "displayName": "急降下",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/76a864eab6e2aa423fe992d838097850f2bc28cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/f9fadaad7e01fadbce1c60fc161e4125f8804d31.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "_autoGenTrophy_0025",
+      "defaultvalue": 0,
+      "displayName": "一撃必殺",
+      "hidden": 0,
+      "description": "冥人の型で二十人の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/aecdeb1b16778eef8fdb5fc8c3b2dd37582a9298.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/be5f6080e8557183fdd3653801081e9f2a423d30.jpg",
+      "percent": "40.2"
+    },
+    {
+      "name": "_autoGenTrophy_0026",
+      "defaultvalue": 0,
+      "displayName": "時の人",
+      "hidden": 0,
+      "description": "噂を広めて「對馬の冥人」の二つ名を得る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/8fb7e5f6b251293cf605c56c9a3a3b9462a58f99.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/693af7708f169bc7e60d9e13eaad437ae8c86af4.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "_autoGenTrophy_0027",
+      "defaultvalue": 0,
+      "displayName": "勉強家",
+      "hidden": 0,
+      "description": "石、水、風、月の型を会得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/bf0cd1b1d83e4bc9853b17c7844451bd8a642b5f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/b25e0e863e5c8078c760b97cfb010b7fa2c994a7.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "_autoGenTrophy_0028",
+      "defaultvalue": 0,
+      "displayName": "手八丁",
+      "hidden": 0,
+      "description": "冥人の暗具をすべて会得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a74daeea1e92890c0b2f22e401ce0da0f66cdf4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/2931efb5d4eb7f3bc5efd899e9b7025496e4fa5e.jpg",
+      "percent": "38.6"
+    },
+    {
+      "name": "_autoGenTrophy_0029",
+      "defaultvalue": 0,
+      "displayName": "大風の使者",
+      "hidden": 0,
+      "description": "太刀を限界まで鍛える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/d2fcc1ce83cac3dbf8b5a91e93bda17ef00b693a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/8e9adf8247ef5767a70d4287776e104165efddec.jpg",
+      "percent": "34.2"
+    },
+    {
+      "name": "_autoGenTrophy_0030",
+      "defaultvalue": 0,
+      "displayName": "護符蒐集家",
+      "hidden": 0,
+      "description": "護符を六つすべて装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/4e554deda234033e4aa2c81254a79ece7dc415ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/c5653ea14d3859f718e10d108cadd84c7663dd45.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "_autoGenTrophy_0031",
+      "defaultvalue": 0,
+      "displayName": "引く手あまた",
+      "hidden": 0,
+      "description": "贈物を十個受け取る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a9ba280839cd80e2e1cb08048636ca28e19368af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/e012155cece66f2351c2e554568de7e5f81d9e75.jpg",
+      "percent": "49.0"
+    },
+    {
+      "name": "_autoGenTrophy_0032",
+      "defaultvalue": 0,
+      "displayName": "野盗のごとく",
+      "hidden": 0,
+      "description": "兵の装具を三十個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/abf33d48166b80093a7435e6de88dc134465b9e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/7246bed30fa81db8b95a49699a60e269c3fbc9f4.jpg",
+      "percent": "54.4"
+    },
+    {
+      "name": "_autoGenTrophy_0033",
+      "defaultvalue": 0,
+      "displayName": "道を照らせ",
+      "hidden": 0,
+      "description": "対馬のかがり火台すべてに火を灯す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/b2ee789fde24f9fe4fd8598b9ba6095dab69c1c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/11d073498ddf5b740ac77a7ba8b75a6717d7829a.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "_autoGenTrophy_0034",
+      "defaultvalue": 0,
+      "displayName": "ならず者の巣",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/ff99a7e3418401aaa82376529e4694e6c05f5824.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/1d2a21a4066266db159ec3c62f587ce8dc910c17.jpg",
+      "percent": "48.3"
+    },
+    {
+      "name": "_autoGenTrophy_0035",
+      "defaultvalue": 0,
+      "displayName": "神のご加護",
+      "hidden": 0,
+      "description": "すべての神社を詣でる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/724930d8541e5d71bd1db3cc30e17f497e1236d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/fe38112aed80c07f132c34623fd0d0f25e19ab4b.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "_autoGenTrophy_0036",
+      "defaultvalue": 0,
+      "displayName": "目に見えぬ誉れ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/7a5e24a47bf763fc4c051d993647d358dbab0e49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/12688ee3e69f6842d19dc796a44b17c0177788c2.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "_autoGenTrophy_0037",
+      "defaultvalue": 0,
+      "displayName": "捨てる神あれば",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/91277f581447e12995f5c4fd043ac14aa3e5ddc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/81c09625d2cc4c6c3fbe53b9b51cca333b9976f0.jpg",
+      "percent": "64.7"
+    },
+    {
+      "name": "_autoGenTrophy_0038",
+      "defaultvalue": 0,
+      "displayName": "白黒の職人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/bb4be9f3010366807f23295fb401176e8c3b0b1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/3814375b60ac37289410d28bea3ef06debaa2f99.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "_autoGenTrophy_0039",
+      "defaultvalue": 0,
+      "displayName": "須来の装束",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/bb1d5f2bad1290da9278de993104cf519898c2c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/2ee09a5a6f5da5120086f8fc92cd40c8d07897ae.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "_autoGenTrophy_0040",
+      "defaultvalue": 0,
+      "displayName": "倒れし者への哀歌",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/b065a0e8022acfb62947c0ad9771240afe587538.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/1174133899d8ddac64ee78a94e3d93cbb4107186.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "_autoGenTrophy_0041",
+      "defaultvalue": 0,
+      "displayName": "写真家",
+      "hidden": 0,
+      "description": "フォトモードでシーンを設定する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/ef3d1b0d8adcc141fe990c52b52e67f58a9412fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/9db7a9a1eec1685adf8e3562ef118cf21faabe1b.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "_autoGenTrophy_0042",
+      "defaultvalue": 0,
+      "displayName": "本の虫",
+      "hidden": 0,
+      "description": "二十個の文と書状を集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/e0c13d8166dd90af5474786706b411b161101c77.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/683e7f1c78ed45040f07add6225f59ad9b42252b.jpg",
+      "percent": "14.0"
+    },
+    {
+      "name": "_autoGenTrophy_0043",
+      "defaultvalue": 0,
+      "displayName": "彼を知り",
+      "hidden": 0,
+      "description": "蒙古ゆかりの品を二十個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/1c0760772b9f0fbccd92fcc633af4fdeea6bd166.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/75b57c24d7d3aa0b179e730525e849f5c4048448.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "_autoGenTrophy_0044",
+      "defaultvalue": 0,
+      "displayName": "心技体",
+      "hidden": 0,
+      "description": "秘湯、和歌、稲荷の祠、稽古台をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/75aa439f3811c23927c08bf35e26719d72a84ded.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/c16dfb886ad9f82c02d01d5ace93e0fc0f54f037.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "_autoGenTrophy_0045",
+      "defaultvalue": 0,
+      "displayName": "民の長",
+      "hidden": 0,
+      "description": "厳原の占領地を十二カ所 解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/985c34a92848fb93a52fe37bb9aab11369841a3c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/e4915e0024a0ea072c1f1e2a41c1bb5eb2d8cd0c.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "_autoGenTrophy_0046",
+      "defaultvalue": 0,
+      "displayName": "幕開き",
+      "hidden": 0,
+      "description": "厳原の占領地をすべて解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/3aaefc9eba8a6cf6a3c0f6cbdf82548fc9a8edbf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/6e95cb01e48ce6a48e0c0765c9afa964aebdc4aa.jpg",
+      "percent": "34.0"
+    },
+    {
+      "name": "_autoGenTrophy_0047",
+      "defaultvalue": 0,
+      "displayName": "厄介払い",
+      "hidden": 0,
+      "description": "豊玉の占領地を八カ所 解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/905158341770d0e3ea0ec482f887df0602956b39.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a961c26f1ce064a7ac36b2d6a2ab4a8686a301f8.jpg",
+      "percent": "39.0"
+    },
+    {
+      "name": "_autoGenTrophy_0048",
+      "defaultvalue": 0,
+      "displayName": "聖地巡礼",
+      "hidden": 0,
+      "description": "豊玉の占領地をすべて解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/3ec08cbe3c5e6911ee28b403a68bd9f526ce76ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/e89693b037c12959852c5bbfaddce60947df7e9c.jpg",
+      "percent": "26.8"
+    },
+    {
+      "name": "_autoGenTrophy_0049",
+      "defaultvalue": 0,
+      "displayName": "強制退去",
+      "hidden": 0,
+      "description": "上県の占領地を七カ所 解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/d5a3a8d49a5f202efe165ac5ae0ba31a1ca6d132.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/876bb6e1c007af6b85926b8e28b4ad22d0a81de7.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "_autoGenTrophy_0050",
+      "defaultvalue": 0,
+      "displayName": "安息の地",
+      "hidden": 0,
+      "description": "上県の占領地をすべて解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/211ca5602ca5357a4aa96a3bc690db8aa9428613.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/8ba0594d03639f2cad35a4c3853a77a1549cc01c.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "_autoGenTrophy_0051",
+      "defaultvalue": 0,
+      "displayName": "解放者",
+      "hidden": 0,
+      "description": "対馬の占領地をすべて解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/d3bd54b3f72fb343f8d66a13b0038c3b49241efa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/830e196edb8047a98b3e889a4c6d141aa66cc131.jpg",
+      "percent": "21.9"
+    },
+    {
+      "name": "_autoGenTrophy_0052",
+      "defaultvalue": 0,
+      "displayName": "修羅",
+      "hidden": 0,
+      "description": "大禍の物語をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/e63529c11e2d470eff95c02e782fe79043d8c6f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/80648c16fb889b7a0d31f345b162acaf42b59c21.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "_autoGenTrophy_0053",
+      "defaultvalue": 0,
+      "displayName": "鬼神",
+      "hidden": 0,
+      "description": "すべての役目で格が20に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/98ab7d35fd6990f4761430fa70ba306ae630fdc6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/78b7f21dcf49ce79a8bffc74f00ce9aec0271b96.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "_autoGenTrophy_0054",
+      "defaultvalue": 0,
+      "displayName": "剛の者",
+      "hidden": 0,
+      "description": "九死の難易度「黄金」で最後の敵襲を退ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/98ab7d35fd6990f4761430fa70ba306ae630fdc6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/78b7f21dcf49ce79a8bffc74f00ce9aec0271b96.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "_autoGenTrophy_0055",
+      "defaultvalue": 0,
+      "displayName": "はじめの一歩",
+      "hidden": 0,
+      "description": "冥人奇譚の物語を一つ完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5d1efbe90fbd88386a2f859568737b4a280c8925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cbcea8c2cacbbeea0fabb848d95a2d338eceb47f.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "_autoGenTrophy_0056",
+      "defaultvalue": 0,
+      "displayName": "真相解明",
+      "hidden": 0,
+      "description": "一つの難易度で奇譚の物語をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5d1efbe90fbd88386a2f859568737b4a280c8925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cbcea8c2cacbbeea0fabb848d95a2d338eceb47f.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "_autoGenTrophy_0057",
+      "defaultvalue": 0,
+      "displayName": "自己研鑽",
+      "hidden": 0,
+      "description": "格が20に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5d1efbe90fbd88386a2f859568737b4a280c8925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cbcea8c2cacbbeea0fabb848d95a2d338eceb47f.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "_autoGenTrophy_0058",
+      "defaultvalue": 0,
+      "displayName": "再びの幕開け",
+      "hidden": 0,
+      "description": "石仏の獏から物品を購入する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/8aace6505fc760bef986b318fb11ffb00c6de8eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/1d443a32a95de5b7834a0c398bf2693eb491acd2.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "_autoGenTrophy_0059",
+      "defaultvalue": 0,
+      "displayName": "千古の伝承",
+      "hidden": 0,
+      "description": "二周目で仁之道を完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/76896257fee918fac5d416f39d585ba5a5b592a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/01b440bee4bb00ec0b955b55e27394d0ecb9f953.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "_autoGenTrophy_0060",
+      "defaultvalue": 0,
+      "displayName": "過ぎ去りし日々",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/bdd613b3d12b65313e7845a4f09f8e00767e9bf5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/13e423b1ad52e85078515eda1a098b59bf34f786.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "_autoGenTrophy_0061",
+      "defaultvalue": 0,
+      "displayName": "呉越同舟",
+      "hidden": 0,
+      "description": "壱岐の物語をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/3709db8ada32e697e83c1149192e1be67ccf4900.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/369f70cea14d68f7841b2d2c65ab124251e332e7.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "_autoGenTrophy_0062",
+      "defaultvalue": 0,
+      "displayName": "衆生のため",
+      "hidden": 0,
+      "description": "噂を広めて「家督を継ぐ者」の二つ名を得る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/f04308734eae467bc633763aa4764101dab6ac8f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/c1eeb10569048e83566e2f77a8520b31a03571ed.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "_autoGenTrophy_0063",
+      "defaultvalue": 0,
+      "displayName": "汚名返上",
+      "hidden": 0,
+      "description": "オオタカを倒し、蒙古の占領地をすべて潰して壱岐を解放する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/6ac1ea804c525e13bd7a470fd9f156a0fc24950b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/2957f930a6be06cd51302d463b2b4a6822abd7b8.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "_autoGenTrophy_0064",
+      "defaultvalue": 0,
+      "displayName": "過去という宝",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/3cc8074b01e63eb08458816cfe53ba14671d401f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5cf9122fe2d8b27fe710a5fa89c3ac8c6a04efe3.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "_autoGenTrophy_0065",
+      "defaultvalue": 0,
+      "displayName": "正への挽歌",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/d6a5af6c22d7a9db158a9f9f3e162d396ac278a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/8e05040bdb573b8f52518730cde2b1e1d36147c3.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "_autoGenTrophy_0066",
+      "defaultvalue": 0,
+      "displayName": "白紙の物語",
+      "hidden": 0,
+      "description": "「進行状況」に記載されない物語を発見して、すべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/716adab1145bc01a3acb7039b09c6a0754197e23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/ba3e2b44b84a7f75ace9d9a1edc7c0b334f6c646.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "_autoGenTrophy_0067",
+      "defaultvalue": 0,
+      "displayName": "三猿",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/c8f792bcdd03a9e3d841dea033d96ef5b73169f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/97dfa363763c397aa1e4cc956def39736f20bb90.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "_autoGenTrophy_0068",
+      "defaultvalue": 0,
+      "displayName": "石川の弟子たる者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/029adf8cea6270bb6e3999a70b943ef2abc90d6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/f5d73f6e11c7863c96d9df51190a0262c8ff0076.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "_autoGenTrophy_0069",
+      "defaultvalue": 0,
+      "displayName": "千代の歌",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/ef6885c3d506db8e8a55f3af429bce9e87ef69c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/1da8a6ba919a0104af362f5dce06fdb3f2154fc9.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "_autoGenTrophy_0070",
+      "defaultvalue": 0,
+      "displayName": "一刀両断",
+      "hidden": 0,
+      "description": "海賊の隠れ家の刀競べをすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a16734b3ff0fd153c12db76f6efb11034041b4fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/0606daf0b92b03b3842c7f971d4558b79b2ed61d.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "_autoGenTrophy_0071",
+      "defaultvalue": 0,
+      "displayName": "幸福というもの",
+      "hidden": 0,
+      "description": "壱岐の秘湯、和歌、神社、稽古台をすべて完了する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/3cea5755ae10955da619facfc5ecf97fd3e1e959.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/4607ca881d6f747bb3c446d950be8dca5ecdccec.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "_autoGenTrophy_0072",
+      "defaultvalue": 0,
+      "displayName": "血塗れの手",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/355c27541a6f2aa2199615b7f8c7773e7bd1f73e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/a6887ed85a4d2a8b75da621797f5e512bd63e9d4.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "_autoGenTrophy_0073",
+      "defaultvalue": 0,
+      "displayName": "永久の誉れ",
+      "hidden": 0,
+      "description": "武具を役目に縛る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5d1efbe90fbd88386a2f859568737b4a280c8925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cbcea8c2cacbbeea0fabb848d95a2d338eceb47f.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "_autoGenTrophy_0074",
+      "defaultvalue": 0,
+      "displayName": "神々の僕",
+      "hidden": 0,
+      "description": "冥人奇譚の群雄モードで勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5d1efbe90fbd88386a2f859568737b4a280c8925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cbcea8c2cacbbeea0fabb848d95a2d338eceb47f.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "_autoGenTrophy_0075",
+      "defaultvalue": 0,
+      "displayName": "呪いよ さらば",
+      "hidden": 0,
+      "description": "呪われた武具を浄化する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5d1efbe90fbd88386a2f859568737b4a280c8925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cbcea8c2cacbbeea0fabb848d95a2d338eceb47f.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "_autoGenTrophy_0076",
+      "defaultvalue": 0,
+      "displayName": "痛みなくして勝利なし",
+      "hidden": 0,
+      "description": "一試合で五体の御霊守を召喚する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/5d1efbe90fbd88386a2f859568737b4a280c8925.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2215430/cbcea8c2cacbbeea0fabb848d95a2d338eceb47f.jpg",
+      "percent": "2.0"
+    }
+  ]
+}

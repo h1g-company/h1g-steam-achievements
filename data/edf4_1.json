@@ -1,0 +1,518 @@
+{
+  "appid": 410320,
+  "wiki": "edf4_1",
+  "updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "schema_updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "achievements": [
+    {
+      "name": "RangerNromalClear",
+      "defaultvalue": 0,
+      "displayName": "Normal全ステージクリア（レンジャー）",
+      "hidden": 0,
+      "description": "レンジャーで難易度Normalの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/b8e9d8d43be6d2e0f8a124eae3f1d15b8a13b56c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "RangerHardClear",
+      "defaultvalue": 0,
+      "displayName": "Hard全ステージクリア（レンジャー）",
+      "hidden": 0,
+      "description": "レンジャーで難易度Hardの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/064f510df73b3bfb5846aada660b128547a51033.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "RangerHardestClear",
+      "defaultvalue": 0,
+      "displayName": "Hardest全ステージクリア（レンジャー）",
+      "hidden": 0,
+      "description": "レンジャーで難易度Hardestの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/70f9e31b26e9c448fb17841db96b064a4ce4d04d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "RangerInfernoClear",
+      "defaultvalue": 0,
+      "displayName": "Inferno全ステージクリア（レンジャー）",
+      "hidden": 0,
+      "description": "レンジャーで難易度Infernoの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/9f580da03ae594b2c3007195fd2a96ea8cf64958.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "WingDiverNormalClear",
+      "defaultvalue": 0,
+      "displayName": "Normal全ステージクリア（ウイングダイバー）",
+      "hidden": 0,
+      "description": "ウイングダイバーで難易度Normalの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/ebb2b23e9c71d143875bd0ae6f02c07edc698844.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "WingDiverHardClear",
+      "defaultvalue": 0,
+      "displayName": "Hard全ステージクリア（ウイングダイバー）",
+      "hidden": 0,
+      "description": "ウイングダイバーで難易度Hardの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/92ab2f6315bf808cc5d7e1ee8233789d604e45f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "WingDiverHardestClear",
+      "defaultvalue": 0,
+      "displayName": "Hardest全ステージクリア（ウイングダイバー）",
+      "hidden": 0,
+      "description": "ウイングダイバーで難易度Hardestの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/292f6a54134aa69c6d20fe35295e06791eccd550.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "WingDiverInfernoClear",
+      "defaultvalue": 0,
+      "displayName": "Inferno全ステージクリア（ウイングダイバー）",
+      "hidden": 0,
+      "description": "ウイングダイバーで難易度Infernoの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/f63ada8cfad5f229e593137744b3c712400e94c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "AirRaiderNormalClear",
+      "defaultvalue": 0,
+      "displayName": "Normal全ステージクリア（エアレイダー）",
+      "hidden": 0,
+      "description": "エアレイダーで難易度Normalの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/34ed9ea39663f2483caf5518697e97fe2d1c93b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "AirRaiderHardClear",
+      "defaultvalue": 0,
+      "displayName": "Hard全ステージクリア（エアレイダー）",
+      "hidden": 0,
+      "description": "エアレイダーで難易度Hardの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/12fa2b252178268dc34322320394c4d610317b04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "AirRaiderHardestClear",
+      "defaultvalue": 0,
+      "displayName": "Hardest全ステージクリア（エアレイダー）",
+      "hidden": 0,
+      "description": "エアレイダーで難易度Hardestの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/f2cac30aba3b92bdd6018e10e497b078a197d812.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "AirRaiderInfernoClear",
+      "defaultvalue": 0,
+      "displayName": "Inferno全ステージクリア（エアレイダー）",
+      "hidden": 0,
+      "description": "エアレイダーで難易度Infernoの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/114642496963982d5abc3535f258fa6bd695107b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "FencerNormalClear",
+      "defaultvalue": 0,
+      "displayName": "Normal全ステージクリア（フェンサー）",
+      "hidden": 0,
+      "description": "フェンサーで難易度Normalの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/1622afc261441439ab302897a6d2bc81198350d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "FencerHardClear",
+      "defaultvalue": 0,
+      "displayName": "Hard全ステージクリア（フェンサー）",
+      "hidden": 0,
+      "description": "フェンサーで難易度Hardの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/6f5144f0686aecf43b348238123814604b8e8286.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "FencerHardestClear",
+      "defaultvalue": 0,
+      "displayName": "Hardest全ステージクリア（フェンサー）",
+      "hidden": 0,
+      "description": "フェンサーで難易度Hardestの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/7a913478e27d34a5b1d49f2e98e29371c1c02c3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "FencerInfernoClear",
+      "defaultvalue": 0,
+      "displayName": "Inferno全ステージクリア（フェンサー）",
+      "hidden": 0,
+      "description": "フェンサーで難易度Infernoの全ステージをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/9f2829e723677e175c6c4bfa164f76254dd50a8e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "GetWeapon10",
+      "defaultvalue": 0,
+      "displayName": "武器入手10％",
+      "hidden": 0,
+      "description": "武器の入手率が10％",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/8f8f0ab104d3e9251e68aa0ca67eed1bde278ade.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "GetWeapon50",
+      "defaultvalue": 0,
+      "displayName": "武器入手50％",
+      "hidden": 0,
+      "description": "武器の入手率が50％",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/354a34607930f6de734b22be66925920dc9e9158.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "GetWeapon100",
+      "defaultvalue": 0,
+      "displayName": "武器入手100％",
+      "hidden": 0,
+      "description": "武器の入手率が100％",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/c8da4b12e9a4dc57b099d576d5241de6329b07de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "AntHunter",
+      "defaultvalue": 0,
+      "displayName": "アント・ハンター",
+      "hidden": 0,
+      "description": "蟻系巨大生物を合計２００００体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/5715182bcdfa1c58c360c979c8911624924789ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "SpiderHunter",
+      "defaultvalue": 0,
+      "displayName": "スパイダー・ハンター",
+      "hidden": 0,
+      "description": "蜘蛛系巨大生物を１２０００体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/bce9ff28a361ecbfe5dd2c9c164bfe43e34893c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "FlyingDroneHunter",
+      "defaultvalue": 0,
+      "displayName": "飛行ドローン・ハンター",
+      "hidden": 0,
+      "description": "飛行ドローンを５０００機撃墜する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/5ea8d13f8c4ef512dfa4459c46adbea9d8ce46bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "CarrierHunter",
+      "defaultvalue": 0,
+      "displayName": "キャリアー・ハンター",
+      "hidden": 0,
+      "description": "キャリアーを５００機撃墜する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/1cee83b01162fe1c0e19cbd4956aea5fd7e09ac6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "HectorHunter",
+      "defaultvalue": 0,
+      "displayName": "ヘクトル・ハンター",
+      "hidden": 0,
+      "description": "ヘクトルを９００機破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/15ffd4a68800695717d0f9562549c860583b9831.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "FortressHunter",
+      "defaultvalue": 0,
+      "displayName": "フォートレス・ハンター",
+      "hidden": 0,
+      "description": "四足歩行要塞を１２機破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/b5bbbb340e4b35d8ed3ceef4e39df0a7210eb7fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "QueenHunter",
+      "defaultvalue": 0,
+      "displayName": "クイーン・ハンター",
+      "hidden": 0,
+      "description": "クイーンを２４体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/5ef2b14ca88367f9791065f79918e694f23829c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "KingHunter",
+      "defaultvalue": 0,
+      "displayName": "キング・ハンター",
+      "hidden": 0,
+      "description": "大蜘蛛を４０体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/60da177e48f0347e78bd9e6c0adfa2f0098b887c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "RedColorHunter",
+      "defaultvalue": 0,
+      "displayName": "レッドカラー・ハンター",
+      "hidden": 0,
+      "description": "レッドカラーを１５０機撃墜する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/80cd9f9b905587be2418cdef464c23c1b3158381.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "MotherShipHunnter",
+      "defaultvalue": 0,
+      "displayName": "マザーシップ・ハンター",
+      "hidden": 0,
+      "description": "マザーシップを６機撃墜する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/b7e7937e4e6d85a7356862b8540e3e123bedd217.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "NephilaHunter",
+      "defaultvalue": 0,
+      "displayName": "レタリウス・ハンター",
+      "hidden": 0,
+      "description": "レタリウスを３６０体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/451bcd18a1bde6ed09fc179b5f429bab442e312b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "TunnelHunter",
+      "defaultvalue": 0,
+      "displayName": "トンネル・ハンター",
+      "hidden": 0,
+      "description": "地下トンネルの出口を２００破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/4d4fbd1546b766bc7608ba90bd06e0fd87a278a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "SheldHunter",
+      "defaultvalue": 0,
+      "displayName": "シールド・ハンター",
+      "hidden": 0,
+      "description": "シールドベアラーを１２０体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/9871d13075bf937eacc9e089ac6efed3c04b9aaf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "BeeHunter",
+      "defaultvalue": 0,
+      "displayName": "ビー・ハンター",
+      "hidden": 0,
+      "description": "飛行型巨大生物を４０００体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/8a0e6ecde142dfc56039de104df636b94447254e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "DeathHunter",
+      "defaultvalue": 0,
+      "displayName": "デス・ハンター",
+      "hidden": 0,
+      "description": "デスクイーンを２４体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/b9e4326c967d55c5b24181f4d4d8b947044e2714.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "NestHunter",
+      "defaultvalue": 0,
+      "displayName": "ネスト・ハンター",
+      "hidden": 0,
+      "description": "飛行型巨大生物の巣を６破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/5c4b2c94363346bb8a20557248da53b2f7fb4491.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "VehicleHunter",
+      "defaultvalue": 0,
+      "displayName": "ビークル・ハンター",
+      "hidden": 0,
+      "description": "飛行型ビークルを２０００機撃墜する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/b0bbfadd20bd6b1b16d80f730c633de08c1b96a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "JumpShipHunter",
+      "defaultvalue": 0,
+      "displayName": "ジャンプシップ・ハンター",
+      "hidden": 0,
+      "description": "大型輸送船を２００機撃墜する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e53a4c8202cf3c3ffcc223bfbcbb7f556a95416b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "DeiroiHunter",
+      "defaultvalue": 0,
+      "displayName": "ディロイ・ハンター",
+      "hidden": 0,
+      "description": "ディロイを２００機倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/c431937e4b711048f5deb38034b1e6084d369bbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "DragonHunter",
+      "defaultvalue": 0,
+      "displayName": "ドラゴン・ハンター",
+      "hidden": 0,
+      "description": "ドラゴンを２４００体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/0d050402d1253199173d58966c57871e81eae03a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "GreatHunter",
+      "defaultvalue": 0,
+      "displayName": "グレート・ハンター",
+      "hidden": 0,
+      "description": "グレーター・ワイルド・ドラゴンを２０体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/113f941957f6e45bb053ca3b612f3d616e8a048c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "AlgoHunter",
+      "defaultvalue": 0,
+      "displayName": "アルゴ・ハンター",
+      "hidden": 0,
+      "description": "アルゴを２０隻撃破する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/495a7f20ffaded869069e4de0e114c805d6aeb8e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ErginusHunter",
+      "defaultvalue": 0,
+      "displayName": "エルギヌス・ハンター",
+      "hidden": 0,
+      "description": "エルギヌスを３０体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/f57b7216e237797a4c88eaee73cccbdaed948976.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "BrainHunter",
+      "defaultvalue": 0,
+      "displayName": "ブレイン・ハンター",
+      "hidden": 0,
+      "description": "ブレインを６機撃墜する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/9ad29034e39e50840359bbe678e336e0d99872e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "MasterRanger",
+      "defaultvalue": 0,
+      "displayName": "マスターレンジャー",
+      "hidden": 0,
+      "description": "レンジャーの体力が１０００に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/8fad4e47ecbdb37aa009c9fba16462bf5c2ea8a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "MasterWingDiver",
+      "defaultvalue": 0,
+      "displayName": "マスターダイバー",
+      "hidden": 0,
+      "description": "ウイングダイバーの体力が５５０に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e236ca567dfd59c8444d0f73ff68c1e2af68b376.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "MasterAirRaider",
+      "defaultvalue": 0,
+      "displayName": "マスターエアレイダー",
+      "hidden": 0,
+      "description": "エアレイダーの体力が１０００に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/61f2c447c9b0e574d021664d240c1764b62f895d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "MasterFencer",
+      "defaultvalue": 0,
+      "displayName": "マスターフェンサー",
+      "hidden": 0,
+      "description": "フェンサーの体力が１２５０に到達",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/f8310a1ce8f7bf9a03ca9b6d9b113a3546d108a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "Rescue",
+      "defaultvalue": 0,
+      "displayName": "レスキュー",
+      "hidden": 0,
+      "description": "協力プレイ時に、他プレイヤーを５人救助した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/28932594f6b7c60e10224fbdfb6aeff2354c4170.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "46.9"
+    },
+    {
+      "name": "SuperRescue",
+      "defaultvalue": 0,
+      "displayName": "スーパーレスキュー",
+      "hidden": 0,
+      "description": "協力プレイ時に、他プレイヤーを５０人救助した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/ecab8faeb5a551ec781e43d3cd7dd834683a5598.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "Medic",
+      "defaultvalue": 0,
+      "displayName": "メディック",
+      "hidden": 0,
+      "description": "協力プレイ時に、他プレイヤーを回復した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/8336ea4b084fe21f2df2f5a82e9c6e810ee78829.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "Elevation200",
+      "defaultvalue": 0,
+      "displayName": "高度２００メートル",
+      "hidden": 0,
+      "description": "高度２００メートルに到達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/94d4e1f9db29826f89a688222ecf69d4973953f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/410320/e432a97289d01359b23554782186b2a9561c6177.jpg",
+      "percent": "50.5"
+    }
+  ]
+}

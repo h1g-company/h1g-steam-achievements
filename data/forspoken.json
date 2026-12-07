@@ -1,0 +1,509 @@
+{
+  "appid": 1680880,
+  "wiki": "forspoken",
+  "updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "schema_updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "achievements": [
+    {
+      "name": "CHAPTER_01_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "出逢い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/3eba55ebb21b45fcba2e4a96a5f6badec8c3b3a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "92.2"
+    },
+    {
+      "name": "CHAPTER_02_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "立ち往生",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/dea2e82723e2060cf40d2d25b7d1fd0ba8395ffd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b2c4907302ef49459272ac8ac98d25529a0f18bf.jpg",
+      "percent": "79.7"
+    },
+    {
+      "name": "CHAPTER_03_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "侵入者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/d4c0c5a40758f977dc85992eafcff8d3376ad01c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "CHAPTER_04_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "やるべき事",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/abd2e6ac679f5b4581de6575a6870d644710a578.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "CHAPTER_05_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "この力のすべてで",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/0c1c5ab8f871204f06abc824bc5fd4b213dd524a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b2c4907302ef49459272ac8ac98d25529a0f18bf.jpg",
+      "percent": "45.5"
+    },
+    {
+      "name": "CHAPTER_06_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "やればやるで…",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/89a67927b599b64a39f523a9652fee2510b4fd70.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "CHAPTER_07_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "色は青",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/19a1334a7d8c6ce8b1875c3cbd4c86e1cdf4ff3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b2c4907302ef49459272ac8ac98d25529a0f18bf.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "CHAPTER_08_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "露見する真実",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/213da3ca717d34f83a55316477c3c799063d39a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "33.6"
+    },
+    {
+      "name": "CHAPTER_09_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "限界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/39bc18341cd8f2ae9997e95f4d74946394060033.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "32.1"
+    },
+    {
+      "name": "CHAPTER_10_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "わからずや",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/ca124782148fba2bb4a13ebab9f725fba38801fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b2c4907302ef49459272ac8ac98d25529a0f18bf.jpg",
+      "percent": "31.6"
+    },
+    {
+      "name": "CHAPTER_11_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "幻惑",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/456218c11c1fca16b731193ae05003f2e4dfe3bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b2c4907302ef49459272ac8ac98d25529a0f18bf.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "CHAPTER_12_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "覚醒",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/0e4903f830a4ccb111addb0093a16449c591217f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "26.5"
+    },
+    {
+      "name": "SUBQUEST_CIPAL",
+      "defaultvalue": 0,
+      "displayName": "復興",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/f70d97eacf806ad80aea00e01eef6387be3383d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "SUBQUEST_CINTA",
+      "defaultvalue": 0,
+      "displayName": "約束",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/0ef49cb53ee638981b4a25d597793dcff3f0a07b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "SUBCON_DANCE",
+      "defaultvalue": 0,
+      "displayName": "ストリートダンサー",
+      "hidden": 0,
+      "description": "華麗なダンスを披露して ピーロから褒められた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/f7076f2f822a2250f121143dba6b89af334ee166.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "SUBCON_PRAY",
+      "defaultvalue": 0,
+      "displayName": "鎮魂",
+      "hidden": 0,
+      "description": "全ての死者へ祈りを捧げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/4849c79e1970b0d2407e424cb02f0a83d25fa5f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "SUBCON_TRADE",
+      "defaultvalue": 0,
+      "displayName": "貰う物は夏も小袖",
+      "hidden": 0,
+      "description": "ポペット人形を全てのアイテムと交換した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/47391ec941b560dfd793b2134324b62e477a6a29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "CAMP",
+      "defaultvalue": 0,
+      "displayName": "ソロ（？）キャンプ",
+      "hidden": 0,
+      "description": "キャンプを行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/46137ee3e9200edd677fdb298e51cb3e0adb0b60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "32.9"
+    },
+    {
+      "name": "MONUMENT_FIRST",
+      "defaultvalue": 0,
+      "displayName": "聖地巡拝・守",
+      "hidden": 0,
+      "description": "はじめてタンタの碑に訪れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/d2169009d14ccfa94afd7c91ce061e368dd40953.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "67.9"
+    },
+    {
+      "name": "MONUMENT_TWENTY",
+      "defaultvalue": 0,
+      "displayName": "聖地巡拝・破",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/1e2cd5f513b8c11044f90e6c5cfa89a8d145b1f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "MONUMENT_ALL",
+      "defaultvalue": 0,
+      "displayName": "聖地巡拝・離",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/6c5c37e6e8a0e071d18c8d4531ab8f4c0b4e5d91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "LOCATION_TEN",
+      "defaultvalue": 0,
+      "displayName": "フレイの冒険記 一節",
+      "hidden": 0,
+      "description": "10か所の探索ポイントに訪れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/686071e97025a1c3ffca8e6c5b60f52634f46c9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "LOCATION_FIFTY",
+      "defaultvalue": 0,
+      "displayName": "フレイの冒険記 二節",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/9964278c0ab62f6836b8bd6d4a2d513dc36084de.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b2c4907302ef49459272ac8ac98d25529a0f18bf.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "LOCATION_HUNDRED",
+      "defaultvalue": 0,
+      "displayName": "フレイの冒険記 三節",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/c70ca54fe65c3c89b98df403119f66682db098bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "SKILLTREE_FIRST",
+      "defaultvalue": 0,
+      "displayName": "魔力解放",
+      "hidden": 0,
+      "description": "はじめてマナを消費して魔法を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2b9318cd2cbbe0f0ee0b705749e900c6f4fc7f05.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "87.3"
+    },
+    {
+      "name": "SKILLTREE_ALL",
+      "defaultvalue": 0,
+      "displayName": "魔力全解放",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/08f09bd0e30b1f9f8e2340622e49d4117776fba8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "SPRING_FIRST",
+      "defaultvalue": 0,
+      "displayName": "祝福の恩恵",
+      "hidden": 0,
+      "description": "はじめて祝福の泉で魔法を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/0b8161f510dedc76c4d801a3a7039b946399a7e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "72.7"
+    },
+    {
+      "name": "SPRING_ALL",
+      "defaultvalue": 0,
+      "displayName": "大いなる祝福の恩恵",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/ebd245c0ab2ad5862d27d90db7ca85fe82e7b0a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "MAGIC_ALL",
+      "defaultvalue": 0,
+      "displayName": "内なる魔力と大いなる恩恵の極致",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/989b155f9043823853c0721866c12b95773099b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "CRAFT_FIRST",
+      "defaultvalue": 0,
+      "displayName": "DIY初心者",
+      "hidden": 0,
+      "description": "はじめて精製を行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/0a16ad34175aceed3bbebeab4d9996c9d95c5bd1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "72.3"
+    },
+    {
+      "name": "CRAFT_ALL",
+      "defaultvalue": 0,
+      "displayName": "匠",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/504f078ec46faad34c80982cdfd8c440533a08a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "EQUIPMENT_ALL",
+      "defaultvalue": 0,
+      "displayName": "装備コレクター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/8c1a8b43277dad6336c8524fbda5bf01a9b915b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "FAIRYSTEP",
+      "defaultvalue": 0,
+      "displayName": "ホップ・ステップ・ジャンプ",
+      "hidden": 0,
+      "description": "舞踊を連続5回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b091d6d4024f82bda35b2695253156d2049ebc51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "PARKOUR_TIME",
+      "defaultvalue": 0,
+      "displayName": "ブレイクハート・ラン",
+      "hidden": 0,
+      "description": "魔法パルクール状態を20秒維持した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/9726595735358ed18468ed12efca6b70619fdefc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "62.3"
+    },
+    {
+      "name": "PARKOUR_DISTANCE",
+      "defaultvalue": 0,
+      "displayName": "ランナーズハイ",
+      "hidden": 0,
+      "description": "魔法パルクールで累計100km移動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/e01dba94596d035ba9a10b6ef307c320b8680920.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "STAYING_AIR",
+      "defaultvalue": 0,
+      "displayName": "空飛べたじゃん！！！",
+      "hidden": 0,
+      "description": "浮遊を使用して10秒以上浮き続けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b65365947f11a1748c18544164e9e33c48405db2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "LEAPFROG",
+      "defaultvalue": 0,
+      "displayName": "馬飛び",
+      "hidden": 0,
+      "description": "敵を累計10回とび越えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/96e27de1120a8eb68e595265975c8d092a76b80c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "58.5"
+    },
+    {
+      "name": "JUSTCOUNTER",
+      "defaultvalue": 0,
+      "displayName": "やられたらやり返す",
+      "hidden": 0,
+      "description": "ジャストカウンターを累計10回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/8783a0e57cad8c4e70b4803a23df84fac5ef12f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "CUFF_ATTACK",
+      "defaultvalue": 0,
+      "displayName": "闘争の一撃",
+      "hidden": 0,
+      "description": "フィニッシュブローを累計30回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/5912a687b22c10fa86791cb80abd39e705e1b1ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "48.0"
+    },
+    {
+      "name": "MAGIC_BREAK",
+      "defaultvalue": 0,
+      "displayName": "破壊の衝撃",
+      "hidden": 0,
+      "description": "チャージ魔法で敵を同時に3体以上倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/925acecdd573a8523ed808cfc63940228fe3c494.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "63.3"
+    },
+    {
+      "name": "MAGIC_FLOWER",
+      "defaultvalue": 0,
+      "displayName": "あとは任せたよ",
+      "hidden": 0,
+      "description": "一度の戦闘で咲き誇る射手を3回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/75a339cba4ff40e1c8a4a7cf90cc524c17280476.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "56.2"
+    },
+    {
+      "name": "MAGIC_IVY",
+      "defaultvalue": 0,
+      "displayName": "刀攻火種",
+      "hidden": 0,
+      "description": "草拘束状態の敵をサイラの魔法で倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/be0bea8723b01771dedb0d2f334d53233550a4cf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "MAGIC_ELECTRIC_SHOCK",
+      "defaultvalue": 0,
+      "displayName": "痺れを切らさないように",
+      "hidden": 0,
+      "description": "敵を同時に3体感電状態にさせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/397460aecde7e38f9b00d5a616e8f5d9bcbb5bf7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "MAGIC_TANTA",
+      "defaultvalue": 0,
+      "displayName": "四元素",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/44c6f20698bfe6088b2d1b5905b5aa665bb2545a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "25.3"
+    },
+    {
+      "name": "CHALLENGE_FIRST",
+      "defaultvalue": 0,
+      "displayName": "哀史の追体験 第一幕",
+      "hidden": 0,
+      "description": "「記憶の碑」をはじめてクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2688f8d6d8d8581a4f490e97a2f157f0d1a5531d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "CHALLENGE_TEN",
+      "defaultvalue": 0,
+      "displayName": "哀史の追体験 第二幕",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/7fd8b82dc5ff1e04ff108aabcac0d66094066232.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "CHALLENGE_ALL",
+      "defaultvalue": 0,
+      "displayName": "哀史の追体験 第三幕",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/f01f37fac4c16e4149acaebb4f11140554c010af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "TANTACAT_ALL",
+      "defaultvalue": 0,
+      "displayName": "猫の手も借りたい",
+      "hidden": 0,
+      "description": "全てのタンタの使い魔に懐かれた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/985052ffd924bc057876e90c2acedde8074b70d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "PHOTOSPOT_ALL",
+      "defaultvalue": 0,
+      "displayName": "アーシア観光ツアー",
+      "hidden": 0,
+      "description": "全ての撮影ポイントを子供たちに見せた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/05579e6c011d0f18154d9221d5db17268f49d0d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "MAGICBOOST_ALL",
+      "defaultvalue": 0,
+      "displayName": "限界の先へ",
+      "hidden": 0,
+      "description": "全ての魔法を強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b56124bbc93aa482380d8aac735f53e078791a8e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ABOMINATIONS",
+      "defaultvalue": 0,
+      "displayName": "生命の頂点",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/501ee5b77648a52c3ec29e395929d39b0f71f5a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/b2c4907302ef49459272ac8ac98d25529a0f18bf.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ARCHIVE",
+      "defaultvalue": 0,
+      "displayName": "アーシアの公文書",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/1115263b836f57e7f1105f1363328712780643d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "STEALTH",
+      "defaultvalue": 0,
+      "displayName": "1と0の狭間",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/5b1a03d4e2a94eea59fc9893fae04ff9dd79b42d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1680880/2a511730603354e44305243c5bd7ca6936f0b53b.jpg",
+      "percent": "2.8"
+    }
+  ]
+}

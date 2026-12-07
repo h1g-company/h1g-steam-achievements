@@ -1,0 +1,468 @@
+{
+  "appid": 1372110,
+  "wiki": "jojoasbr",
+  "updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "schema_updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_ID_00",
+      "defaultvalue": 0,
+      "displayName": "ジョジョの奇妙な冒険",
+      "hidden": 0,
+      "description": "全ての実績を解除した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/4309976249ee002c27efb6cbfe374012ebc29896.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/46fdc10923e4713283993b67b7a468a7a2a96e8a.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_01",
+      "defaultvalue": 0,
+      "displayName": "数奇な運命",
+      "hidden": 0,
+      "description": "オールスターバトルモードを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/950f868a321762ab5fee889c0572393605383283.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/e45b6326f5edfe91da711a807c892677a96553bf.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_02",
+      "defaultvalue": 0,
+      "displayName": "人間賛歌",
+      "hidden": 0,
+      "description": "オールスターバトルモード第１部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/6f78d2204347413470006f49ba62bca66b5bda4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/e91a6b2f577a52671ee8733b733c116495a52117.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_03",
+      "defaultvalue": 0,
+      "displayName": "ファントムブラッド",
+      "hidden": 0,
+      "description": "オールスターバトルモード第１部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/1fccfd7c66c7955adfaac913e8cb55351f51d9f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/9a0cfa896ef511dc31eb37a29b47a79a3621f335.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_04",
+      "defaultvalue": 0,
+      "displayName": "勇者こそ友であり尊敬する者！！",
+      "hidden": 0,
+      "description": "オールスターバトルモード第２部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/c56d9a0ab5e155fa91efac2ea14a7cb694b142e6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/4945ac66796e53702e98259e6ba91ca8edab1a61.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_05",
+      "defaultvalue": 0,
+      "displayName": "戦闘潮流",
+      "hidden": 0,
+      "description": "オールスターバトルモード第２部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/a5c2cc39702617cc13e17562a6dfd6120935d614.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/8de43df0904bb74ca0440b480ee341f437ca8d32.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_06",
+      "defaultvalue": 0,
+      "displayName": "にくめないヤツ",
+      "hidden": 0,
+      "description": "オールスターバトルモード第３部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/cfa34d1332ca2052bdf5c278b5cc03b16daff103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/46c3fd265b0c2a52a572bbf4209ef58359c2350e.jpg",
+      "percent": "26.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_07",
+      "defaultvalue": 0,
+      "displayName": "こいつはかなわんぜ",
+      "hidden": 0,
+      "description": "オールスターバトルモード第３部のパネルを５枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/96f643fe6b7a875b973bde8aa541537211d18341.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/5e970b8d5bae4a319c7372c2597f69329985177c.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_08",
+      "defaultvalue": 0,
+      "displayName": "スターダストクルセイダース",
+      "hidden": 0,
+      "description": "オールスターバトルモード第３部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/760735c41970081b08aeb2cce31e664097c8d6f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/0e515700baa2ce03e8721d26c4d1f9da419717a3.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_09",
+      "defaultvalue": 0,
+      "displayName": "スゴイ体験させてもらったよ",
+      "hidden": 0,
+      "description": "オールスターバトルモード第４部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/bc09776d63062659d41b0614f69fe8b787923882.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/d3c8aa343cd85f93133d8693613d3be056e99f7d.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_10",
+      "defaultvalue": 0,
+      "displayName": "ダイヤモンドは砕けない",
+      "hidden": 0,
+      "description": "オールスターバトルモード第４部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/ceb31feb944e7b90b85b9e31c62ff2be665f4e51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/cd05ba85b5c863968230ca2ac1c1e0afe187ef07.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_11",
+      "defaultvalue": 0,
+      "displayName": "「力」をつけるんだ！",
+      "hidden": 0,
+      "description": "オールスターバトルモード第５部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/b77b3b3f88596821d0190fd8d49820e068fc76e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/5852b929670e3ec71ba8a5105dddb6a4b2da6641.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_12",
+      "defaultvalue": 0,
+      "displayName": "黄金の風",
+      "hidden": 0,
+      "description": "オールスターバトルモード第５部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/b6e6392a423bcd6c699624bec85f6f4b7ce09c0e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/d5cf86bdacde4050cc2f8c4191eae5367b549268.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_13",
+      "defaultvalue": 0,
+      "displayName": "ぼくの名前はエンポリオです",
+      "hidden": 0,
+      "description": "オールスターバトルモード第６部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/b30133d31639da689e855b3f9324d5db16021722.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/87628c374b608c67a5a4140998036f41af1915c9.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_14",
+      "defaultvalue": 0,
+      "displayName": "ストーンオーシャン",
+      "hidden": 0,
+      "description": "オールスターバトルモード第６部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/d374f114d72c632fa8613309a9e7781117f5408d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/aadbebb9334be89286139e2fce043a6932334d6a.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_15",
+      "defaultvalue": 0,
+      "displayName": "『男の世界』か……………",
+      "hidden": 0,
+      "description": "オールスターバトルモード第７部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/2406b8b7e938a09f061b198e74907502f90f27a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/b8c298c3ab7dc7fda02232c2fd764ac57341c115.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_16",
+      "defaultvalue": 0,
+      "displayName": "スティール・ボール・ラン",
+      "hidden": 0,
+      "description": "オールスターバトルモード第７部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/4f7d91e1605a769332c8529858f5fa311c4e61ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/d0e5f4665bc15407239fa3178c08f41a597d8964.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_17",
+      "defaultvalue": 0,
+      "displayName": "これは「呪い」を解く物語",
+      "hidden": 0,
+      "description": "オールスターバトルモード第８部のパネルを１枚クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/46fa9fa7e4a8503b25d52af02103f404dc1fb6fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/c33ac2ba9bcb3140a2a881ce6b4a9326ba0d7dfb.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_18",
+      "defaultvalue": 0,
+      "displayName": "ジョジョリオン",
+      "hidden": 0,
+      "description": "オールスターバトルモード第８部のパネルを全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/b45a9ff8b9560dab016669a1a1e40e7355b14753.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/7ffa66c74bd90b44ec8f2ae9165aa837d12f8981.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_19",
+      "defaultvalue": 0,
+      "displayName": "みっちりと鍛えてやっからよーーーーッ",
+      "hidden": 0,
+      "description": "バーサスモードのシングルバトルで対戦した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/7f1f05e041a42cc642e9d48cbb8cde5b011f9f64.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/0e15192e9486e256d463423014d3dabc92d42a2b.jpg",
+      "percent": "45.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_20",
+      "defaultvalue": 0,
+      "displayName": "お茶でも飲んで…話でもしようや………",
+      "hidden": 0,
+      "description": "ギャラリーのアイテムを１００個購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/ad85cbaf3855757e4d8a41c8f69136bf4e35ef9e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/4556bba0d1f8cc54b3c34362200d94925cb84ece.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_21",
+      "defaultvalue": 0,
+      "displayName": "讃辞の言葉を聞きたいと思うものです",
+      "hidden": 0,
+      "description": "ギャラリーのアイテムを５００個購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/50c5a958c7698254bec8a57861f0b4c14759921b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/55b2f8b296cfd0838dda6dcefd6a6d66bc90629c.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_22",
+      "defaultvalue": 0,
+      "displayName": "ふるえるぞハート！",
+      "hidden": 0,
+      "description": "ＨＨＡをヒットさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/87207d7fb336fbdce5dbbe7f88e58078f1d5e6a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/841603234fe94323260ec0469af32eb52e553571.jpg",
+      "percent": "89.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_23",
+      "defaultvalue": 0,
+      "displayName": "グレートだぜ……",
+      "hidden": 0,
+      "description": "ＧＨＡをヒットさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/46873f7b59f2831a24d57f554f6c9de2855b1f76.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/5c7ea6664ab3e8decd643ea0f8f5d2416229c956.jpg",
+      "percent": "83.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_24",
+      "defaultvalue": 0,
+      "displayName": "ディ・モールト良いぞッ！",
+      "hidden": 0,
+      "description": "イージービートをＨＨＡまでヒットさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/be76cfce8d7b96b92193daa29a56a19268c6bac6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/cf9ed03029b07dde13750537fb0934d2f43225d9.jpg",
+      "percent": "84.3"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_25",
+      "defaultvalue": 0,
+      "displayName": "君は本当に頼もしいヤツだ",
+      "hidden": 0,
+      "description": "アシストをヒットさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/0b825df509b7a6a4254e16d3ad23593889f2aa73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/011da79504ae5bb5ac3fcb312bf15d8eb7a55cab.jpg",
+      "percent": "88.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_26",
+      "defaultvalue": 0,
+      "displayName": "覚悟はして来てんだろ？",
+      "hidden": 0,
+      "description": "カメラ演出のある挑発を決めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/8911da32e4c1b6dc165c2f7c103d57f3035b491d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/83f694e9eff861f52a7e45d5f6afe173326ee491.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_27",
+      "defaultvalue": 0,
+      "displayName": "ズアッ",
+      "hidden": 0,
+      "description": "スタイリッシュムーブを決めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/4794b6d5f3a5d44c1e24743eb72bae2783aac4a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/c57cb82e1179bd8fa0c3fbb8e054534437b16b4e.jpg",
+      "percent": "67.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_28",
+      "defaultvalue": 0,
+      "displayName": "いい「眼光」になったッ！！",
+      "hidden": 0,
+      "description": "プッツンキャンセルを決めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/9be8347827b8567bdfb5ccf2e216b7d2c8bcd246.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/2d050365d91e4e051911f13ad2289adb75f57d49.jpg",
+      "percent": "78.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_29",
+      "defaultvalue": 0,
+      "displayName": "突きの速さ比べか…",
+      "hidden": 0,
+      "description": "ラッシュモードが発生した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/5499899e5e7e03c99a9ed61ac26cfbf167ec987e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/850cf659da068d45bee9cda62966b76d9bbe2f41.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_30",
+      "defaultvalue": 0,
+      "displayName": "見てしまったね………",
+      "hidden": 0,
+      "description": "はじめてシークレットミッションの条件を満たした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/1c8d52a75c824d008ad6b289708ba18ac285d886.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/3ee647f4e438defee1042b63b9ec243f51b299ed.jpg",
+      "percent": "58.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_31",
+      "defaultvalue": 0,
+      "displayName": "きさま！　見ているなッ！",
+      "hidden": 0,
+      "description": "シークレットミッションの条件を３０個満たした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/449ff7ee9ef9f15c6d0046b15b89fecc7f8b594a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/bf2cc971443158d519fb79be3b24f5c33f4f283c.jpg",
+      "percent": "19.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_32",
+      "defaultvalue": 0,
+      "displayName": "きさまこのゲームやり込んでいるなッ！",
+      "hidden": 0,
+      "description": "シークレットミッションの条件を５０個満たした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/73a37e93b1685fbd659132c9eb43c259322dd2be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/b9d9283f077da54b49f4eca141009e2f247fc18b.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_33",
+      "defaultvalue": 0,
+      "displayName": "存在するのは冒険者だけだッ！",
+      "hidden": 0,
+      "description": "ステージギミックをはじめて発動させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/3905188f7c6bb483c6541ce213e0222b3da7b295.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/888f9452c5ddf76f76f1591919c0086434701e2a.jpg",
+      "percent": "89.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_34",
+      "defaultvalue": 0,
+      "displayName": "あぶなァーーい！　上から襲って来るッ！",
+      "hidden": 0,
+      "description": "全てのステージギミックを発動させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/52c609a59d58efe9f1179a2866683f6e0b074779.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/ce099cc04de4d779855697333be56da5d28de035.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_35",
+      "defaultvalue": 0,
+      "displayName": "てめーに『大凶』を分けてやれれば…",
+      "hidden": 0,
+      "description": "ステージギミックがはじめて命中した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/402befdd0efd132f5c7f8aff727c7591987ebf58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/a0f7488a2948e556013d8c18553c109cf36c11ff.jpg",
+      "percent": "81.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_36",
+      "defaultvalue": 0,
+      "displayName": "タコス",
+      "hidden": 0,
+      "description": "全てのステージギミックが命中した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/f30bc3eb2765c8feb317b749c2301744b77eeddf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/ae16d4a735472ca79b8a8f64b13dfd9205bb8df5.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_37",
+      "defaultvalue": 0,
+      "displayName": "ヤッダーバァアァァァァアアアアア",
+      "hidden": 0,
+      "description": "はじめてシチュエーションフィニッシュを決めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/4089b3107dd6c9e313fbcc237a406279ef5298a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/55e1de63abb4c503a244658d5ea5af366cd4089a.jpg",
+      "percent": "56.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_38",
+      "defaultvalue": 0,
+      "displayName": "オレのそばに近寄るなああーーーーーーッ",
+      "hidden": 0,
+      "description": "全てのシチュエーションフィニッシュを決めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/534184b5ca993d73144c723cd3e7a3301a597fba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/8f62edfc06238474c6f079032ca876ef51812d71.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_39",
+      "defaultvalue": 0,
+      "displayName": "うっ…うれしい！",
+      "hidden": 0,
+      "description": "チャレンジバトルを１回クリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/1b89886088ce6b4f9d4822cb241c670bb3319966.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/10bca9371e222ab2bc72ed4f7df950b80ca54a9f.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_40",
+      "defaultvalue": 0,
+      "displayName": "終わりのないのが終わり",
+      "hidden": 0,
+      "description": "エンドレスバトルで１０連勝した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/9146f5367115e4961b8b6598e323ed25053a0059.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/2a0ce8ed7d56b378237ad432282445804c1cadf3.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_41",
+      "defaultvalue": 0,
+      "displayName": "頂点に立つ者は常にひとり！",
+      "hidden": 0,
+      "description": "トーナメントで初めて優勝した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/2926aae0907896632343acdc38bde6d1ead46378.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/86ec9021335f4d4ba15d92dea2cd2e337d891c20.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_42",
+      "defaultvalue": 0,
+      "displayName": "オレは５０億分の１のラッキー・ガイだッ！",
+      "hidden": 0,
+      "description": "トーナメントの全ての難易度で優勝した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/bf7a14fb622aa2061e18987549f30ad534ceef95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/939f90c644bf64b5b70e38989be88d35e2e41d0a.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_43",
+      "defaultvalue": 0,
+      "displayName": "これが…「世界（ザ・ワールド）」だ",
+      "hidden": 0,
+      "description": "オンラインで初めて対戦した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/33d0b161507d8550e34c8d8531250de88f3b49f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/02bf875f339115f774e101cb1d818be94b655bc9.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_44",
+      "defaultvalue": 0,
+      "displayName": "やらなきゃやられるッ！",
+      "hidden": 0,
+      "description": "ランクマッチでランクが上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/ee93a5d1ce3b78aaf3aae81aa7f9f35e38b2fca8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/d2d0a42f13f66bf731e672a6a47d2b9d2d560320.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "ACHIEVEMENT_ID_45",
+      "defaultvalue": 0,
+      "displayName": "おれは人間をやめるぞ！",
+      "hidden": 0,
+      "description": "オンラインで１００回対戦した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/fae8d59645e24aa336666fc919eaddd32bd0c31b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1372110/9698b0d0a1b14f10ae77476c0e7e432a2dcfcf7a.jpg",
+      "percent": "3.3"
+    }
+  ]
+}

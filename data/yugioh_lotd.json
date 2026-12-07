@@ -1,7 +1,7 @@
 {
   "appid": 1150640,
   "wiki": "yugioh_lotd",
-  "updated_at": "2026-12-06T00:33:35.073349+00:00",
+  "updated_at": "2026-12-07T00:38:56.257333+00:00",
   "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
   "achievements": [
     {
@@ -12,7 +12,7 @@
       "description": "遊戯王デュエルモンスターズのストーリーモードをクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/ab0a8772a2c0d782bc0377959bb882394b1f3579.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/1e7d6949469176468282cb822f564e578852dabb.jpg",
-      "percent": "44.2"
+      "percent": "44.3"
     },
     {
       "name": "ID_GET_YOUR_GAME_ON",
@@ -22,7 +22,7 @@
       "description": "遊戯王デュエルモンスターズＧＸのストーリーモードをクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/53c2828d3b6ed28ee194f0e0915f72e4ce8ad413.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/f042294df2dc76b14d2c32891ab4677d8e852799.jpg",
-      "percent": "28.8"
+      "percent": "28.9"
     },
     {
       "name": "ID_LETS_REV_IT_UP",
@@ -62,7 +62,7 @@
       "description": "融合召喚を行う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/b50c586103742807b4e5e654faed75cbb5c383ac.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/d2144f90b2db2b71ec4c4b7eb7ef3337e18ff39e.jpg",
-      "percent": "75.8"
+      "percent": "75.9"
     },
     {
       "name": "ID_OVERLAY_NETWORK",
@@ -72,7 +72,7 @@
       "description": "エクシーズ召喚を行う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/7d87f3bd343ffc335d540c4b5f1266e3dbef8d97.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/672aab756da591d27557ffc4d6f2a6d7edea48c7.jpg",
-      "percent": "51.7"
+      "percent": "51.8"
     },
     {
       "name": "ID_TUNING",
@@ -82,7 +82,7 @@
       "description": "シンクロ召喚を行う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/40c3334f72b04381ce91aec02d4b21ed9ffff2de.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/37fce5985478f87c8d50da9295a1e33a90348c9b.jpg",
-      "percent": "46.2"
+      "percent": "46.3"
     },
     {
       "name": "ID_PENDULUM_SWING",
@@ -132,7 +132,7 @@
       "description": "キャラをすべてアンロックする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/ca2991658a4a5e070b1c551ee097647c9443c004.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/0e8d4dcedb8cbce973a981d94e14c07020093010.jpg",
-      "percent": "6.7"
+      "percent": "6.8"
     },
     {
       "name": "ID_DUEL_MASTER",
@@ -152,7 +152,7 @@
       "description": "攻撃モンスターで２０万の戦闘ダメージを与える",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/d67e4d654e9e8b9cfad12d33a766621165c1f5a9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/62238024f76e73ad750ac96884dc9f8c845c33bc.jpg",
-      "percent": "57.3"
+      "percent": "57.4"
     },
     {
       "name": "ID_FINAL_FLAME",
@@ -162,7 +162,7 @@
       "description": "１００万ポイントの効果ダメージを与える",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/7063c649da6c1dc151c937bef96a55d029cf576d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/e0df3123ba8f4907799f2de8ae2227f6a9174e68.jpg",
-      "percent": "19.8"
+      "percent": "19.9"
     },
     {
       "name": "ID_STAUNCH_DEFENDER",
@@ -172,7 +172,7 @@
       "description": "守備モンスターで５０万ポイントの戦闘ダメージを与える",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/161f18e4ca15d5e5b640974140cb9ad376a5f17f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/b5da1cdd475629ae11374c9b46864648d348c7a6.jpg",
-      "percent": "12.4"
+      "percent": "12.5"
     },
     {
       "name": "ID_CHAIN_STRIKE",
@@ -182,7 +182,7 @@
       "description": "１００回チェーンする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/ee726773263fd2c8c14eba0263767781a3b8633f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/f68404bafb434d40e9df2c3329832e4df9ca2cdd.jpg",
-      "percent": "22.5"
+      "percent": "22.6"
     },
     {
       "name": "ID_LIBRARIAN",
@@ -192,7 +192,7 @@
       "description": "初めてのデッキを作成する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/fcf265fd6211b8c18225ec9e3699e25ab02504e0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/0380bea03eec77f964df6ea3d74263cfd1aa833f.jpg",
-      "percent": "69.2"
+      "percent": "69.3"
     },
     {
       "name": "ID_HISTORIAN",
@@ -202,7 +202,7 @@
       "description": "デッキを５つ作成する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/22f3dbf313d3d7066ef55a91f0717f326365a471.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/36eadf2a0ec5535985ced4913d6ca76e0b076bf5.jpg",
-      "percent": "33.0"
+      "percent": "33.1"
     },
     {
       "name": "ID_OBLITERATE",
@@ -212,7 +212,7 @@
       "description": "手札にエクゾディアカードすべてを揃えてデュエルに勝利する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/79000c12969c3eb224d35272492740840dad8982.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/42779c800be8616c811937fe603186396993cdb0.jpg",
-      "percent": "57.4"
+      "percent": "57.5"
     },
     {
       "name": "ID_SWING_INTO_ACTION",
@@ -222,7 +222,7 @@
       "description": "遊戯王ＡＲＣ－Ｖのストーリーモードをクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/878d2aab0c2bb356eb1674d0e339fce7c66edc9c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/fac032622658f33e1b40fbdda404bc509669de8c.jpg",
-      "percent": "13.0"
+      "percent": "13.1"
     },
     {
       "name": "ID_INTO_THE_VRAINS",
@@ -242,7 +242,7 @@
       "description": "リンク召喚を行う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/9aa9b84414b64f3c7a12af044b549a452823874f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1150640/363ef2fab687ed61123e15c584da786b15dab277.jpg",
-      "percent": "33.3"
+      "percent": "33.4"
     }
   ]
 }

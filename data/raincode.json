@@ -1,7 +1,7 @@
 {
   "appid": 2903950,
   "wiki": "raincode",
-  "updated_at": "2026-12-06T00:33:35.073349+00:00",
+  "updated_at": "2026-12-07T00:38:56.257333+00:00",
   "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
   "achievements": [
     {
@@ -41,7 +41,7 @@
       "description": "死に神ちゃん危機一髪をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/f13ae2a060472188ee60cdccaecdabf776bc6401.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/35baafcd23c764b43fba1bc7a2a5338e4bf20e28.jpg",
-      "percent": "81.3"
+      "percent": "81.4"
     },
     {
       "name": "AID_MTB_CLEAR",
@@ -51,7 +51,7 @@
       "description": "大進撃　死に神ちゃんをクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/2ef144ba0a5ec3d7709f943e1fae5e472b01c533.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/18672b98940e5284ba9f646b347d603afcfe4a38.jpg",
-      "percent": "79.4"
+      "percent": "79.5"
     },
     {
       "name": "AID_FINALE_CLEAR",
@@ -98,7 +98,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/a3e7ebfaa1901af03aaae6c871f6705576c6570a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/cc1110f042b54fb16b24e94ac5786d246ff0e6bc.jpg",
-      "percent": "48.5"
+      "percent": "48.6"
     },
     {
       "name": "AID_EVENT_FIND_DESUHIKO",
@@ -134,7 +134,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/1691bb52557f4f83ecb8330da90df7555f7dd9fb.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/70fd8fb0b4ad1fededf3e22b3d6065d3872643b7.jpg",
-      "percent": "45.8"
+      "percent": "45.9"
     },
     {
       "name": "AID_EVENT_BOMB_CLEAR",
@@ -179,7 +179,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/32aa8a1c6654b78019fb8242b05fc001bdffeae0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/1bfe3a02711770c350ced9b16124a744c1daca57.jpg",
-      "percent": "42.4"
+      "percent": "42.5"
     },
     {
       "name": "AID_EVENT_CH5_CLEAR",
@@ -216,7 +216,7 @@
       "description": "推理デスマッチで矛盾した発言を斬るのに成功する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/8618184d02498ec9e2ddb6b062f57b81794dbfab.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/03ff4a9bc5b5a3714bd5cd43e90cb6363c16ce5b.jpg",
-      "percent": "82.9"
+      "percent": "83.0"
     },
     {
       "name": "AID_BATTLE_GAYA",
@@ -226,7 +226,7 @@
       "description": "推理デスマッチで雑音を200個斬って破壊する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/197fec1c26181ac9eb7be28b58be5d743687be00.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/18706cce5a6408c6f4ab8a73ed2368818e4f13c1.jpg",
-      "percent": "43.7"
+      "percent": "43.8"
     },
     {
       "name": "AID_BATTLE_HAJIKI",
@@ -236,7 +236,7 @@
       "description": "推理デスマッチではじきを成功させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/2fcf10f61f164f59f9343c99064b3a6f3fcb6df3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/55d01e6e8cfe77686bdb7c0ba10c60069450b7a7.jpg",
-      "percent": "49.7"
+      "percent": "49.8"
     },
     {
       "name": "AID_BATTLE_ASSIST",
@@ -246,7 +246,7 @@
       "description": "推理デスマッチでアシストを使用する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/aa7ab92ed0326c6452a7439d6e357ae1e2eb830d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/35697e0f2bfadcc72a684d341a049c4ce80afcaa.jpg",
-      "percent": "65.3"
+      "percent": "65.4"
     },
     {
       "name": "AID_BATTLE_3WAY",
@@ -266,7 +266,7 @@
       "description": "推理デスマッチでジャスト解避を１００回成功させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/f6eb70c1eb61c14f25d3b8b8ef0ac79fa51f5244.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2903950/c2f9d6c5629f3d3bf42fed8cd087a04715427376.jpg",
-      "percent": "46.5"
+      "percent": "46.6"
     },
     {
       "name": "AID_ALL_SS_CLEAR",

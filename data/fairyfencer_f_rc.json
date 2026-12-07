@@ -1,0 +1,451 @@
+{
+  "appid": 2228390,
+  "wiki": "fairyfencer_f_rc",
+  "updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "schema_updated_at": "2026-12-07T00:38:56.257333+00:00",
+  "achievements": [
+    {
+      "name": "AllTrophy",
+      "defaultvalue": 0,
+      "displayName": "Refrain Chord コンプリート",
+      "hidden": 0,
+      "description": "全ての実績を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/3adbbf5a2e9a78732e6754c53aa660e95de8a1cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/f2a65fc1eaf2e306d3270b5fc8b57f8f3352fcf1.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "Chapter01",
+      "defaultvalue": 0,
+      "displayName": "１章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/7dd8b6405f00027da658ef2bcca9cd80ff71060e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/1de3b61bdba356910fc8f7b1b74c1833b168b385.jpg",
+      "percent": "66.7"
+    },
+    {
+      "name": "Chapter02",
+      "defaultvalue": 0,
+      "displayName": "２章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/386ccd1b677949b539ae7041399edf74b62dfddd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/217ac48eceadfd932c452eb008d65e4bb23da197.jpg",
+      "percent": "48.6"
+    },
+    {
+      "name": "Chapter03",
+      "defaultvalue": 0,
+      "displayName": "３章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/a1e11d296c8a9f936b0d64a7844ba74b50d4741c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/dba88eabad28f6fb06797a8dcb33fada2109bf71.jpg",
+      "percent": "45.2"
+    },
+    {
+      "name": "Chapter04",
+      "defaultvalue": 0,
+      "displayName": "４章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/5b7c0fb0d23aae6a573a394e2a9dca68af983d5b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/4f74cfdd9c612a0efd3ac8d64616439df1677d89.jpg",
+      "percent": "35.5"
+    },
+    {
+      "name": "Chapter05",
+      "defaultvalue": 0,
+      "displayName": "５章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/be563379dc7b12ed56f715aab849982e2021b129.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/18e7828202ebd843a5480a8798b858876d36927b.jpg",
+      "percent": "30.8"
+    },
+    {
+      "name": "Chapter06",
+      "defaultvalue": 0,
+      "displayName": "６章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/8c31557db9ef88182e83bdea2ebdbd8b00285d15.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/369c937f3b8fb3b2d10801ee22148295231e4328.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "Chapter07",
+      "defaultvalue": 0,
+      "displayName": "７章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/fe893226da949023b6c124aed8291ef9cbfc7462.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/8a9560bc759ae4de706d280ba4192648854af16e.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "Chapter08",
+      "defaultvalue": 0,
+      "displayName": "８章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/a0183d6a827ab5d4d431a4b1f36e335571796755.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/910036d835b9e3909eec2ce6b403eb473324b99f.jpg",
+      "percent": "21.0"
+    },
+    {
+      "name": "Chapter09",
+      "defaultvalue": 0,
+      "displayName": "９章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/139e1b52daa6fabc19ed20f02d01abc8ecd00cd6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/3106f11295ae8131e2b2ac0662999c5447fdfc96.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "Chapter10",
+      "defaultvalue": 0,
+      "displayName": "１０章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/fb8fb0cb15ea8159c381134e2c64c78dcc4d78b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/23f2aabf24a0de59f0907bda2e8b52e781516de7.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "Chapter11",
+      "defaultvalue": 0,
+      "displayName": "１１章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/bf0484027cf8109fa8300947fe8c4b146c750bfe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/3e3421ae3dc658554746b17a8334f8665e86bf4b.jpg",
+      "percent": "16.6"
+    },
+    {
+      "name": "Chapter12",
+      "defaultvalue": 0,
+      "displayName": "１２章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/47cc6f5568cf7123c6f7ca7ca0e738a44a6a3f27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/8d81cecafd8243dbcfcd22ef0b629f3ae957852d.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "Chapter13",
+      "defaultvalue": 0,
+      "displayName": "１３章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/e5df0e560291bc8614d15f600d2056bb2c4d3ee6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/857a1648f52335ec6a8d724fad0e5efe6ec1bd0b.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "Chapter14",
+      "defaultvalue": 0,
+      "displayName": "１４章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/bab2bade5eb89d951dd482eb47fbb84e49f0452c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/4087074dc4ed203d1878aff2dbe62270baf75c63.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "Chapter15",
+      "defaultvalue": 0,
+      "displayName": "１５章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/f3ec0f8a85fd4080aa6e2aa34e4c32fb05fb1136.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/adef7551a532fc07f97a4137c22ff452c044a55e.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "Chapter16",
+      "defaultvalue": 0,
+      "displayName": "１６章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/107d175791718bd24446d7c85956e813069a5bc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/d8d422d747511f8a5046d1069cbcad397bcfde42.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "Chapter17",
+      "defaultvalue": 0,
+      "displayName": "１７章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/969b52dfb220b2d7533b8c4211ee03a87e95b24d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/70990d5d2d5a10c8e00247d11700091637b4a29d.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "Chapter18",
+      "defaultvalue": 0,
+      "displayName": "１８章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/6f8c302ae2ee44b3f2fece662ba4e1e19d8b7e1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/5e17ee811422edb5b3281f8c5d4e554ddf4262fe.jpg",
+      "percent": "13.0"
+    },
+    {
+      "name": "Chapter19",
+      "defaultvalue": 0,
+      "displayName": "１９章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/b6bb8a5a1ba7e9e095af3dcb452e9ca209e1a971.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/bb68eae7e93da7a2b84751171a0c5b6578450e45.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "Chapter20",
+      "defaultvalue": 0,
+      "displayName": "２０章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/4c728420687e992a6cd22e25aaa166dcab772910.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/449abbaf7a8cadbedb79a4a60c7805c690c42711.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "Chapter21",
+      "defaultvalue": 0,
+      "displayName": "２１章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/3c4ea83fc227c618c8ad95e8d375f968eb2922c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/0f15547bb4b837ec2d6082e8622bd291dab349cd.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "Chapter22",
+      "defaultvalue": 0,
+      "displayName": "２２章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/3d830488256e0909179d194769b8b3c1287c4cbc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/4de08a0a9d5757166c1a38278afba7f352f95bcb.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "Chapter23",
+      "defaultvalue": 0,
+      "displayName": "２３章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/96c50c096b2ca6c1a5c96097f6439f79500f9fcc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/90665db8a9b28735a785550022013dfd18a64179.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "Chapter24",
+      "defaultvalue": 0,
+      "displayName": "２４章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/bf646be383a32cb220576fba359f5c615b38541a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/4d774c5532e7a53eb448ad92b3546bfce6e56c2e.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "Chapter25",
+      "defaultvalue": 0,
+      "displayName": "２５章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/a1fecb1d4a09379240864ab758799e93d477e1f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/d7df65699f431c191cf5030c7a5a613bad85a2f6.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "FailySkillAllLearn",
+      "defaultvalue": 0,
+      "displayName": "頼れる相棒",
+      "hidden": 0,
+      "description": "いずれかのパートナー妖聖の全スキル・アビリティを習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/0a449ab9ba7bf985b108d681d1078d3419527c95.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/9b4720aef56df64a2468e53d2f557f4ecc19619e.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "SecretBossKill",
+      "defaultvalue": 0,
+      "displayName": "発掘の果て",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/92bcd1acf121438af4f81d287779e1c8e2b90273.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/79100f51891a7425d420ae286e2cb3fa171009f4.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "SubFailySkillAllLearn",
+      "defaultvalue": 0,
+      "displayName": "フューリーマイスター",
+      "hidden": 0,
+      "description": "いずれかのサブ妖聖の全スキル・アビリティを習得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/f52f990a44f9b74a3bf5a819c81938d4063a32b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/38a8dc5a23bf928503cd8e3bcd207d66bb8a832b.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "DiffHardBattleClear",
+      "defaultvalue": 0,
+      "displayName": "強敵討伐",
+      "hidden": 0,
+      "description": "難易度HARDのバトルをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/fa74479b63ac86474af8a260510f41b7674debf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/496ff3a03f3ec8e9e5b3988d56d40e9ca74ce1cc.jpg",
+      "percent": "20.1"
+    },
+    {
+      "name": "MissionClear5",
+      "defaultvalue": 0,
+      "displayName": "はじめの一歩",
+      "hidden": 0,
+      "description": "ミッションを５種以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/ee072136005cfc88d817491943c7de56458acc72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/b3249a1d488865002d343a3c3dc6bea4ff0e66c9.jpg",
+      "percent": "27.0"
+    },
+    {
+      "name": "MissionClear30",
+      "defaultvalue": 0,
+      "displayName": "熟練者",
+      "hidden": 0,
+      "description": "ミッションを３０種以上クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/fd0626805687cf77aeee88f7b70f1bd61b8e72fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/b03bf628e2d5dd9559b2cce0957610ef1188460a.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "SubQuestClear3",
+      "defaultvalue": 0,
+      "displayName": "仲間との絆",
+      "hidden": 0,
+      "description": "バトルが発生するサブクエストを、３種類以上クリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/91b7ca479ac469b7e0a4c877e358bc8aa8c85a9b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/61b020d54bb80fc0914224018db684222a0032b2.jpg",
+      "percent": "30.9"
+    },
+    {
+      "name": "SubQuestClearAll",
+      "defaultvalue": 0,
+      "displayName": "最高のパーティ",
+      "hidden": 0,
+      "description": "キャラクターエピソードで、バトルが発生するサブクエストを全てクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/ea8f84b98a3718615462fb1143dcfe3260c69ad5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/0555be61357c0260f7195f3fbf93fc55ba165aa2.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "SubFailyGet15",
+      "defaultvalue": 0,
+      "displayName": "フューリーがいっぱい",
+      "hidden": 0,
+      "description": "サブ妖聖を１５体以上、仲間にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/bf3f9e7849a5b1785b06395033b6eca01da14081.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/a167deb16f8f57d8a6d7108bb5719129736a1ea9.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "Achievement50",
+      "defaultvalue": 0,
+      "displayName": "まだ見ぬお宝はいずこ",
+      "hidden": 0,
+      "description": "ロケートインフルエンスの達成度が５０％以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/7153104a15853fff1d27c5262995cd545058e53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/bb6e94a2a0fc4a5de7dd28fea0f793e50333d006.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "Achievement90",
+      "defaultvalue": 0,
+      "displayName": "世界中のお宝がここに",
+      "hidden": 0,
+      "description": "ロケートインフルエンスの達成度が９０％以上になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/01355fad53b98f331cad44bf716722abccc6c2f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/725dfe485c3d1d039e42a0d0ef1c1d46553d3f32.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "ItemGet200",
+      "defaultvalue": 0,
+      "displayName": "収集家",
+      "hidden": 0,
+      "description": "アイテムを２００種類以上入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/808a53a094e47ee4007c418031c91cc8ad26cce3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/252255fb420c85cdefa13474fc17e060d21c2d0d.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "TransSpSkillEnemyKill",
+      "defaultvalue": 0,
+      "displayName": "リミットアタック！",
+      "hidden": 0,
+      "description": "フューリーフォームの必殺技を使用して敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/71ecfdf8f527e53c8bacba4be3128a7c8ad53454.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/17706889a73959f58cd8baa9b9e3d622c6f910a5.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "AvalancheEnemyKill2",
+      "defaultvalue": 0,
+      "displayName": "俺たちの力を合わせれば",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/208d7a75ac948236df57f75727ddec4e8c7c5ecf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/8e54c4c880e34777506136090e33fa4faba7809e.jpg",
+      "percent": "45.6"
+    },
+    {
+      "name": "TrapSkillEnemySkill",
+      "defaultvalue": 0,
+      "displayName": "まんまとかかったな！",
+      "hidden": 0,
+      "description": "トラップスキルで敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/d8f14f44d5401c641698883d769a035120f2b594.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/d70c1ad721d3a1fa6be4c4c429e5163fa0f16db8.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "SoulGiftEnemyKill",
+      "defaultvalue": 0,
+      "displayName": "強力サポート",
+      "hidden": 0,
+      "description": "味方４人以上から、ソウルギフト効果を受けて敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/ac216262293070aa708106a986ee8081f2fc6d17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/467afcfc490004f7be0cca76bccf521f7a67442c.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "NotItemUseClear",
+      "defaultvalue": 0,
+      "displayName": "小細工は必要ない",
+      "hidden": 0,
+      "description": "アイテムを一切使用せずにバトルをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/47cda10963f5e69e8d1e85d35fa16d25d6b47b84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/9e4bf771582bb9143fd24cafa07688964cf48875.jpg",
+      "percent": "76.7"
+    },
+    {
+      "name": "SongSkillUse5",
+      "defaultvalue": 0,
+      "displayName": "歌の力をご覧に入れましょう",
+      "hidden": 0,
+      "description": "バトルをクリアするまでに、「強奏」か「拡鳴」のどちらかを最大まで使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/d2e3f113f8af30ccc301b4ea759c9f718e2cdbb2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/a8bc7fdc0014999d2e16217570efb6fa9f832c24.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "Damage3000",
+      "defaultvalue": 0,
+      "displayName": "超高火力",
+      "hidden": 0,
+      "description": "１体の敵に対して、３０００以上のダメージを一度に与えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/64ed2578a3e4c76372cfd34a58be524369a3a95f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/d264a2a8bad49465650d1f19f9cadbd7aad653d6.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "NoDamageClear",
+      "defaultvalue": 0,
+      "displayName": "完璧な戦術",
+      "hidden": 0,
+      "description": "敵から一度もダメージを受けずに、バトルをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/d29227fcec24126c1d4b5675a9a4d6416ae670d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/ea789a14b207d655d9f16415d7eb0b2c216a43b4.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "EnemyEquipBreak",
+      "defaultvalue": 0,
+      "displayName": "武装破砕",
+      "hidden": 0,
+      "description": "ブレイクを発生させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/745e00a51b3876e7191fe9088c62c09853f9fbce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2228390/1c0f2839e2bbcdf68841ff4c3eddbda5c6a6efba.jpg",
+      "percent": "32.0"
+    }
+  ]
+}
