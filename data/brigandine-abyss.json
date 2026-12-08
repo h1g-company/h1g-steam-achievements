@@ -1,8 +1,8 @@
 {
   "appid": 3211430,
   "wiki": "brigandine-abyss",
-  "updated_at": "2026-12-07T00:38:56.257333+00:00",
-  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "updated_at": "2026-12-08T06:16:14.417531+00:00",
+  "schema_updated_at": "2026-12-08T06:16:14.417531+00:00",
   "achievements": [
     {
       "name": "Achievement_39",
@@ -22,7 +22,7 @@
       "description": "ストーリーモードでグラン・ドラグニカをクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/eaf4a9321f86e403a25da08898495e46002182f3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/49d70d276a5bc5a4e9654ef89cbee2b00ef42c77.jpg",
-      "percent": "10.3"
+      "percent": "10.4"
     },
     {
       "name": "Achievement_02",
@@ -82,7 +82,7 @@
       "description": "ミッションモードで3か国をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/593e9b2f1a48c3d6e8492a7ddfe6ea15d9695fa4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/a2c1ec2552d0d05d97893432cd8cd928244e3f56.jpg",
-      "percent": "2.1"
+      "percent": "2.2"
     },
     {
       "name": "Achievement_08",
@@ -102,7 +102,7 @@
       "description": "ミッションモードで15か国をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/1a73c8cb020093c8f7108b71d7871d0784b34f25.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/459f11250a55f862f78d7dc1e219327e17fecadf.jpg",
-      "percent": "0.6"
+      "percent": "0.7"
     },
     {
       "name": "Achievement_10",
@@ -172,7 +172,7 @@
       "description": "初めて支援を行う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/1468d31ebf1839cf2b1dd18305770f7a0eafb29b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/1172e88e89835bfe02034783f60d647fe0291f56.jpg",
-      "percent": "82.6"
+      "percent": "82.5"
     },
     {
       "name": "Achievement_17",
@@ -202,7 +202,7 @@
       "description": "初めて探索でリーダーが仕官する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/70638e4fad38231963c669a77adffe2d396093ea.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/da9d2d2c26db74eb35ca8e463ae43aec4d87a768.jpg",
-      "percent": "51.0"
+      "percent": "50.9"
     },
     {
       "name": "Achievement_20",
@@ -212,7 +212,7 @@
       "description": "ギャラリーの国事典を完成させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/4474008ffad22bc8c5e9ad8c0ef7c2faef47cbcf.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/84029fc51afa524875d2a3a41c551aa5a034b85c.jpg",
-      "percent": "1.0"
+      "percent": "1.1"
     },
     {
       "name": "Achievement_21",
@@ -252,7 +252,7 @@
       "description": "ギャラリーの傭兵/モンスター事典を完成させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/83cc982fbae7b770704ae89b2565060f3953d34c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/7995f0e55cba8fac18c17f6f5f823a985e9f66b6.jpg",
-      "percent": "3.6"
+      "percent": "3.7"
     },
     {
       "name": "Achievement_25",
@@ -272,7 +272,7 @@
       "description": "すべての拠点を配下に置く",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/67d341af8050f4f7c807a1fef1fb2235df914d5e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/e092a537053ca5c3aa5bd99d596353e6c2bd2755.jpg",
-      "percent": "6.6"
+      "percent": "6.7"
     },
     {
       "name": "Achievement_27",
@@ -311,7 +311,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/694f1e9e27c524ce281c3a435e3e5a89225c08f1.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ae71b780db0d44fa685ebad36e9123660ff512a0.jpg",
-      "percent": "67.0"
+      "percent": "67.1"
     },
     {
       "name": "Achievement_31",
@@ -321,7 +321,7 @@
       "description": "1度のプレイで10拠点以上を配下に置く",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/9845f7c63cf57852b7ea0fad5d006a39577d2408.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/17281dc75c9760a042d37e58e57b70f6c345d1db.jpg",
-      "percent": "41.7"
+      "percent": "41.6"
     },
     {
       "name": "Achievement_32",
@@ -331,7 +331,7 @@
       "description": "100回探索を行う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/cc1a75f583c2c404d69e7191a1e00d46ed86ac4b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/9a7e79a536c61c0ed200506981c4f96e825f7b84.jpg",
-      "percent": "46.2"
+      "percent": "46.1"
     },
     {
       "name": "Achievement_33",
@@ -341,7 +341,7 @@
       "description": "所持金を1000000メルにする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ae1194741419e8bd4cedd56bb2eae1140a958ee8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/7b674a730e3047487209a79ebef34648c45e5bc3.jpg",
-      "percent": "35.8"
+      "percent": "35.9"
     },
     {
       "name": "Achievement_34",
@@ -350,7 +350,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/2a411055837770af02c97200124a4d513bf8feae.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/2541b210f93fd566a679b5bd5070db09a9a301b4.jpg",
-      "percent": "13.4"
+      "percent": "13.6"
     },
     {
       "name": "Achievement_35",
@@ -379,7 +379,7 @@
       "description": "自軍ユニットが戦闘不能にならずにバトルに勝利する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/ee16fa0e751ab083acc62e39e5b2e555770baa97.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3211430/748fff8f31283b11f0351f8e4649f4bc1ad00445.jpg",
-      "percent": "87.4"
+      "percent": "87.3"
     },
     {
       "name": "Achievement_38",

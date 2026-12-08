@@ -1,8 +1,8 @@
 {
   "appid": 1323470,
   "wiki": "getsufumaden",
-  "updated_at": "2026-12-07T00:38:56.257333+00:00",
-  "schema_updated_at": "2026-11-30T13:32:55.582079+00:00",
+  "updated_at": "2026-12-08T06:16:14.417531+00:00",
+  "schema_updated_at": "2026-12-08T06:16:14.417531+00:00",
   "achievements": [
     {
       "name": "CLEAR_DIFFICULTY_NORMAL",
@@ -109,7 +109,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/d2acfd385acb5985f5d5ab5ec9daef9156082242.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/05d3b85077a25996c108000d4ffae53dacf81a00.jpg",
-      "percent": "25.9"
+      "percent": "25.8"
     },
     {
       "name": "CLEAR_BOSS_3",
@@ -146,7 +146,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/1e52c7f312027a75ff5417b0e652ddd8bb21b4ef.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/94f9ac7b423b67ad705a08a343fc7d5021de8ef0.jpg",
-      "percent": "26.9"
+      "percent": "26.8"
     },
     {
       "name": "CLEAR_BOSS_9",
@@ -164,7 +164,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/b68f840370f6d289590954ccfc6258011bc94b60.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/6165cfb1df42cd65091cf5d747dccb767db4f8dd.jpg",
-      "percent": "23.6"
+      "percent": "23.5"
     },
     {
       "name": "CLEAR_BOSS_11",
@@ -173,7 +173,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/ce9d12108f2a111a1d5e58dd657ca86b312e3df6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/803459a152e26a68b2faa81e562226d6235eefff.jpg",
-      "percent": "20.4"
+      "percent": "20.3"
     },
     {
       "name": "GET_WEAPON_SWORD",
@@ -243,7 +243,7 @@
       "description": "武具鋳造で「手甲」を5種以上解放した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/558aeca3916e81f331dd6aec9d6cf802446f3087.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/a705a4965e9629d7274f09fe42310e922f767d79.jpg",
-      "percent": "12.9"
+      "percent": "12.8"
     },
     {
       "name": "GET_WEAPON_BW_SWORD",
@@ -341,7 +341,7 @@
       "description": "これまで発動させた閃撃の累計数が500回以上に到達した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/66a901229581841bcb549e703b6b5b9811bb562c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/a1464d76fcdaa820239bcd13e8e0e21e38ef094f.jpg",
-      "percent": "14.9"
+      "percent": "14.8"
     },
     {
       "name": "SECRET_10",
@@ -360,7 +360,7 @@
       "description": "「宝物殿」から「本棚」にアクセスした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/62c3181bf4e9511b567b857a81ae55da3489777a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/a0d52e9071da9b1c86ef29c4be936d14e28581f3.jpg",
-      "percent": "46.4"
+      "percent": "46.3"
     },
     {
       "name": "DEADLY_1",
@@ -410,7 +410,7 @@
       "description": "1ゲーム中に鬼人化最終段を10回以上発動させた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/751295c6bf5d9bf9893bd49b43ba56cb3b47e3c3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/1deb8e9181ae72cef81e7f83ba9688988fd1f625.jpg",
-      "percent": "20.0"
+      "percent": "19.9"
     },
     {
       "name": "GO_STAGE_0",
@@ -480,7 +480,7 @@
       "description": "初めて「夢幻の遊郭」に到達した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/aa92f5fd3187d7a42744186ebf3727c5c85f4a5d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/b55b4d865058f5f13ae2e010c4aaf096bc723967.jpg",
-      "percent": "29.1"
+      "percent": "29.0"
     },
     {
       "name": "GO_STAGE_7",
@@ -490,7 +490,7 @@
       "description": "初めて「無窮の雪原」に到達した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/e119857db08b84cecec50f2736e6f870ad4b5d78.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1323470/5d6d5baf61b30352e4351b64c9898712a6b42e29.jpg",
-      "percent": "23.8"
+      "percent": "23.7"
     },
     {
       "name": "GO_STAGE_11B",

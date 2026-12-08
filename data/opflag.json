@@ -1,0 +1,554 @@
+{
+  "appid": 814000,
+  "wiki": "opflag",
+  "updated_at": "2026-12-08T06:16:14.417531+00:00",
+  "schema_updated_at": "2026-12-08T06:16:14.417531+00:00",
+  "achievements": [
+    {
+      "name": "Trophy_000",
+      "defaultvalue": 0,
+      "displayName": "海賊王に　おれはなる！！！！",
+      "hidden": 0,
+      "description": "すべての冒険を達成した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/ad6ef4768ce7e39a8d309cc634e216d06f7f8c4b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/1d43cc13008785ca5ea1fd2dd6b7b7491124aba7.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "Trophy_001",
+      "defaultvalue": 0,
+      "displayName": "お前がどこの誰だろうと！！！　おれはお前を越えて行く！！！！",
+      "hidden": 0,
+      "description": "全員のレベルが70を超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/2fc6e4d28f01218d1a1c80ea3bdd4d4ef7ec9126.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/423d81e0a0dce853a2a6a9901512b8dae09618fe.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "Trophy_002",
+      "defaultvalue": 0,
+      "displayName": "おれは「海賊王」になる男だから　そいつら全員倒さなきゃならねェ！！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/1318d82d8ccb83413a08a0b7f074d8be5e5d03f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/c58054f3655791c26d2e9b7c474fc88b791d38bb.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "Trophy_003",
+      "defaultvalue": 0,
+      "displayName": "今まで大切にしてくれてどうもありがとう　ぼくは本当に幸せだった",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/0b415f72cf3d7230802df93700d27da1976db5b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/43d14ae139dd2bba34690aef5695c09b554e9516.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "Trophy_004",
+      "defaultvalue": 0,
+      "displayName": "冒険にいくぞ野郎共～～！！！",
+      "hidden": 0,
+      "description": "サブストーリーを全てクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/5b3cc3b4d84079d3aea64623b215ce48ddcdca0d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/e4d6ed4bdd3380cc074703123b01003a6de5b82e.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "Trophy_005",
+      "defaultvalue": 0,
+      "displayName": "海をさすらう賞金かせぎ",
+      "hidden": 0,
+      "description": "賞金首を全員捕らえた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/c45c7747ccedaabc2f379be57e10da2378dc6301.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/e918b2c988b106c0976d02f11b9fb693db710bd4.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "Trophy_006",
+      "defaultvalue": 0,
+      "displayName": "…おれには強くなんかなくたって　一緒にいて欲しい仲間がいるから…………！！",
+      "hidden": 0,
+      "description": "メモリーリンクを全てクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/d347ac4d78b758efa53c60dd0078d7288c67c5d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/60acf7d1e681a2ac0c9e72ecb9bd7434ce4a4fbf.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "Trophy_007",
+      "defaultvalue": 0,
+      "displayName": "料理に関しちゃ全て一流だ！！",
+      "hidden": 0,
+      "description": "全ての料理を作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/8d5f72ce973bcbd4007582d317b130e6473f1dd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/bedf4b3e7d93dd114e180703a4243c8ce1172bfb.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "Trophy_008",
+      "defaultvalue": 0,
+      "displayName": "お前　このウソップ様に　不可能な事があるとでも？",
+      "hidden": 0,
+      "description": "全てのからくり玉を作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/1c51168accf65ce8c172677e426998a74ce69388.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/7187ed33f98739e7f1f3d2ec1011ff3063b77bea.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "Trophy_009",
+      "defaultvalue": 0,
+      "displayName": "好きなものはお金とみかん！！",
+      "hidden": 0,
+      "description": "全ての鍵がかかった宝箱を開けた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/2f88c5113046ee4c7b12f698bd9c800a2a3bf5d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/056a9e23aca9ef433561c2337b88ff9d96267f3c.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "Trophy_010",
+      "defaultvalue": 0,
+      "displayName": "お前の正義に従えばそれでいい　どうなろうと責任はおれが取ってやる",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/250de1298f4f2132f36c78ba7bd6d2b237f098d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/709fac9883fd3e99e00af81abaae103058d8528d.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "Trophy_011",
+      "defaultvalue": 0,
+      "displayName": "このケンカ！！　おれ達の　勝ちだァ！！！！",
+      "hidden": 0,
+      "description": "バトルに300回勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/3dddd2fb58143b36a32cfe81b06a8549bbc0c7f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/15d7e7f4dfebed429c47da2cc9ba1db0df7f97a6.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "Trophy_012",
+      "defaultvalue": 0,
+      "displayName": "第一章クリア",
+      "hidden": 0,
+      "description": "第一章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/378a5fbea9b3ce42192b78bd764e0c6152f784da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/2047902a313929ab9e728bc4c96041406655bec1.jpg",
+      "percent": "51.9"
+    },
+    {
+      "name": "Trophy_013",
+      "defaultvalue": 0,
+      "displayName": "第二章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/d7120ce8f80ca6d7b0cacfb0533a277f89f67433.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/035ac23ee79a39048a494b8e1377d8d28357caee.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "Trophy_014",
+      "defaultvalue": 0,
+      "displayName": "第三章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/8ab035daef16c381c9cb73cbe50d1775db2463a2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/32ac4344bfefab06bf5fcb933244060ebef525b5.jpg",
+      "percent": "20.6"
+    },
+    {
+      "name": "Trophy_015",
+      "defaultvalue": 0,
+      "displayName": "第四章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/3c5b6a3c3b4ee04e3125d1cae2d07d2db64a4674.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/88f84a43ee702c7035e58625258f73f54eb850f8.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "Trophy_016",
+      "defaultvalue": 0,
+      "displayName": "第五章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f2f8cd545804768a733a384d741a20775de88a9d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/99a0fd787897e126ce01cde879457cd928f3d53b.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "Trophy_017",
+      "defaultvalue": 0,
+      "displayName": "第六章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/ac41d5f76d9c1b977f2885171095335869260386.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/5c937686cdb6d061444beb5c1e05d66f8cf70427.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "Trophy_018",
+      "defaultvalue": 0,
+      "displayName": "第七章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/acbe3c01ca28da4ea60f9a71ffc735ddde2eefde.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/4cc2933ddeeed2b40055af887b16335c3558f6c8.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "Trophy_019",
+      "defaultvalue": 0,
+      "displayName": "第八章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/caa46db68cca71c195e8cb790a3db5c078c6eeed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f1d458d8baee158361bf6587da21bf4c3460eeb2.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "Trophy_020",
+      "defaultvalue": 0,
+      "displayName": "なお皮剥でさえ　愛情を欠いては……　どんな料理もマズくなる",
+      "hidden": 0,
+      "description": "料理を10個作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f6e5dca0610187a17956bc2dec0a5edc2a50d09e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/52b6ee021de9e39179f90d0a43c3989323578b39.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "Trophy_021",
+      "defaultvalue": 0,
+      "displayName": "昔は　もっとウソをブチかましたもんなのに……今やそれができちまう！！！",
+      "hidden": 0,
+      "description": "からくり玉を10個作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/bbb0c94bf9982d94e3bfad281f81468f86a543d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/6ac346458ed07432d6e403b86e7bc435a4f3a220.jpg",
+      "percent": "25.8"
+    },
+    {
+      "name": "Trophy_022",
+      "defaultvalue": 0,
+      "displayName": "私の夢には―――敵が多すぎる",
+      "hidden": 0,
+      "description": "アクセサリーを30回合成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/96a8449a8d310a4cc0039924458db52f267dc4a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/6fabd5c4f605b53d8e6e22103c5ebb9d8dd32b18.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "Trophy_023",
+      "defaultvalue": 0,
+      "displayName": "勝利の“切り札”！！！",
+      "hidden": 0,
+      "description": "アクセサリーを5回合成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/38421419aeca9a7b94f23bd63661363c591225bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/505efaed0756debde34047da881060c664ceff71.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "Trophy_024",
+      "defaultvalue": 0,
+      "displayName": "私には仲間がいるから",
+      "hidden": 0,
+      "description": "4つの効果を持つアクセサリーを作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/afbad444da34d23e47169c37f1a2057b16f3cfad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/4cdb9823fdc49d70f1d2434a672c91998de57d15.jpg",
+      "percent": "9.5"
+    },
+    {
+      "name": "Trophy_025",
+      "defaultvalue": 0,
+      "displayName": "冒険のにおいがするっ！！！",
+      "hidden": 0,
+      "description": "サブストーリーを10個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f88121ecc1c2d10e5952d13f8ed729fd5628b738.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/c346ffbf051207621fcad46d6846f376cc162a00.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "Trophy_026",
+      "defaultvalue": 0,
+      "displayName": "おれはそもそも賞金稼ぎだと名乗った覚えはねェ",
+      "hidden": 0,
+      "description": "賞金首を10人捕らえた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/4b47a8b1e7faacb0f96d361139f3f3d8e045ffb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/e2f02e1d04137ddc82cfc235c7021c26497d8e27.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "Trophy_027",
+      "defaultvalue": 0,
+      "displayName": "――このブリキの継ぎ接ぎもよ……　戦いと冒険の思い出じゃねェか……",
+      "hidden": 0,
+      "description": "メモリーリンクを5個クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/ab4f40e7409def410d3959bf62a6eada4e233253.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/5563e50f2ab839fab2baabb9b960c1eaf52e0432.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "Trophy_028",
+      "defaultvalue": 0,
+      "displayName": "やったー宴だァ～～～！！！",
+      "hidden": 0,
+      "description": "宴を30回行った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/903ad56fb5adb12a0e479642b6c98ecd5138f991.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/1de975f035bebe14f89a6a1c6d343e54921fc9e8.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "Trophy_029",
+      "defaultvalue": 0,
+      "displayName": "とうとう来たんだ　ここまで！！！",
+      "hidden": 0,
+      "description": "ヤーヤキューブを99個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/b62376908bc2d62899e7997f4babe0a3b290a5b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/749e7638cf576828bf655e3d2c6d442d88923deb.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "Trophy_030",
+      "defaultvalue": 0,
+      "displayName": "つまらねェ冒険なら　おれはしねェ！！！！",
+      "hidden": 0,
+      "description": "ルフィのキューブのかけらを50個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/c307f5279823644020af086f21b725cf979ce287.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/4bbd7a366ce37ccb7a7547928d01c1430e071739.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "Trophy_031",
+      "defaultvalue": 0,
+      "displayName": "忘れるな………！！　おれはいずれ　世界一の“大剣豪”になる男だ！！！",
+      "hidden": 0,
+      "description": "ゾロのキューブのかけらを50個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/35060c6d9f34fc2cffb2eb56383e2fbed08ff31a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/9c58f094235bba39ff0ba7baf74997932bc00f94.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "Trophy_032",
+      "defaultvalue": 0,
+      "displayName": "相手が風と海なら航海してみせる！！　この船の“航海士”は誰！！？",
+      "hidden": 0,
+      "description": "ナミのキューブのかけらを30個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/a8a770e015f400791b186c9fdfe181a379be96ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/a619387969ea1ae11e419f9f616d47d4b8c0c7ec.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "Trophy_033",
+      "defaultvalue": 0,
+      "displayName": "――沈めた戦艦は数知れず……人は…おれをこう呼ぶよ　“破壊の王”",
+      "hidden": 0,
+      "description": "ウソップのキューブのかけらを40個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/391e719eabc047b4be09eaf90fb47b57922b6d1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/39047ad0498d1ff8c52e79a2389571c4fc1d2fe7.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "Trophy_034",
+      "defaultvalue": 0,
+      "displayName": "“女のウソ”は　許すのが　男だ",
+      "hidden": 0,
+      "description": "サンジのキューブのかけらを40個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/b028b013e191b9295131283efec15d5856320f5d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/36af37c21b7efc0485baea3487ee1db5643bf1bc.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "Trophy_035",
+      "defaultvalue": 0,
+      "displayName": "お前の力になれるなら　おれは本物の怪物にだってなりたい……！！！",
+      "hidden": 0,
+      "description": "チョッパーのキューブのかけらを30個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/735fc74a312073a191780ec0bb5bb44f4f849335.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/e9b068823c6e4dc37c09b45fb39f890297cd0d4c.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "Trophy_036",
+      "defaultvalue": 0,
+      "displayName": "誰かの為に強くなりたいなんて　考えたこともなかった……！！！",
+      "hidden": 0,
+      "description": "ロビンのキューブのかけらを30個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/be4746de33bfe8d28eaf3383c42295b63b48187f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/7e253c7999f689c3ef916151d866adf9eeb783ad.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "Trophy_037",
+      "defaultvalue": 0,
+      "displayName": "なんのその　男は裸百貫の　波に向かって立つ獅子であれ",
+      "hidden": 0,
+      "description": "フランキーのキューブのかけらを20個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/2f50fbba32eed892951153892d02a1c986eaf4f9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/94982d5dc440f4c413a9b9a962b7d5b6cfc4b44e.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "Trophy_038",
+      "defaultvalue": 0,
+      "displayName": "男が一度…！！！　必ず帰ると言ったのだから！！！",
+      "hidden": 0,
+      "description": "ブルックのキューブのかけらを6個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f5ccb7b2fe4aa6fb0f68431bb38ea382a6885098.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f0e398370e623a5f3033a7ab0c1b897af8be8cc4.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "Trophy_039",
+      "defaultvalue": 0,
+      "displayName": "宝樹“アダム”",
+      "hidden": 0,
+      "description": "累計で20,000,000ベリー獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/7e9df79bf7e2756883448e2333ebb4a9f8b30351.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/fb38c59e6952b4cfdbe8276d6ff2bd536b56b3c8.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "Trophy_040",
+      "defaultvalue": 0,
+      "displayName": "今…　戦う力をおれにくれ！！！！",
+      "hidden": 0,
+      "description": "キズナアーツを20回発動させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/614d791a1e129e24dde6777aa3d2f9080525e74f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/1bf5065b27720b612530f550b378609a4a5fe11c.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "Trophy_041",
+      "defaultvalue": 0,
+      "displayName": "これが海賊王の見た景色っ！！！",
+      "hidden": 0,
+      "description": "1度の攻撃で敵に与えたダメージが10000を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/ddce119662bdc36c6160f291b42104106765a2f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/3689f81f9c313a8d8e4b153cc09dbd47bcae3e00.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "Trophy_042",
+      "defaultvalue": 0,
+      "displayName": "この海で一番自由な奴が　海賊王だ！！！",
+      "hidden": 0,
+      "description": "ゴムゴムのロケットで100回移動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/6eaff3671b0855b7487f79763c7e5d7fb51d7cf8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/8db2b17e40f616c4fd0bcc0fa5f851e5da048783.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "Trophy_043",
+      "defaultvalue": 0,
+      "displayName": "おれはまだまだ強くなれる",
+      "hidden": 0,
+      "description": "ゾロの扉斬りで扉を20個斬った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/284dc2a9565720a3ae4b0e0f37d7c50026928b3c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/a0fc0789160154bf11d540d8043f88d62998beea.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "Trophy_044",
+      "defaultvalue": 0,
+      "displayName": "おれは“狙撃手”　援護が花道！！　人知れず敵を撃ち抜き　仲間を守る！！！",
+      "hidden": 0,
+      "description": "ウソップの射撃を100回使用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/7251a046675f0dc857b268abcf8fb50c502c2ffd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/079c80e1e8d48766f0f95cc84df9946d35f1f5d0.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "Trophy_045",
+      "defaultvalue": 0,
+      "displayName": "歴史は常にくり返すけど　人は過去には戻れない……",
+      "hidden": 0,
+      "description": "ロビンが“考古学者の目利き”でアイテムを20個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/db6c5e56fcd9e6fa2f6c627689a170b2a0fa238c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/24b2565c81f33565f28c57e8c37f0cd9a02f4206.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "Trophy_046",
+      "defaultvalue": 0,
+      "displayName": "たとえ船長命令でも　おれは　止まる気はねェんで！！！",
+      "hidden": 0,
+      "description": "サンジが“料理人の鼻”でアイテムを25個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/dbe0783d1471352ffd1132ebf29af86341c86cf1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/4fa0b14d0156816657adfa19bfc267279a226b69.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "Trophy_047",
+      "defaultvalue": 0,
+      "displayName": "私の予報は外れない！！",
+      "hidden": 0,
+      "description": "ナミが“お宝センサー”でアイテムを25個集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/e42d0b17e936317681107fa73f4d33717f36f2f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/6f977264c5b9cdf8bfbf0444f18958e99af0eff6.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "Trophy_048",
+      "defaultvalue": 0,
+      "displayName": "船や兵器の事は　何でもおれを頼れ！！！",
+      "hidden": 0,
+      "description": "フランキースカイウォークで橋を10回作った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f3cae92a92691652b207041092d8dcfba9d3727a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/0809e629b68592a35948810247a612f46fa10068.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "Trophy_049",
+      "defaultvalue": 0,
+      "displayName": "悪名だろうが何だろうが　おれの名を世界中に轟かせてやる！！！",
+      "hidden": 0,
+      "description": "バトルに50回勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/14d66cfd6bed8de3778ed3a62836cd07ea629826.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/116a79878f82f2c277419f0c12d67b27f5513eed.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "Trophy_050",
+      "defaultvalue": 0,
+      "displayName": "勝てねェ敵からは逃げてよし！！　精一杯やればよし！！",
+      "hidden": 0,
+      "description": "バトルから3回逃げた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/7faac998975e2e0b3742261716c27bee93b2a8a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/fa565d48aa4436de2f12ce0c7f087dfc8471c30b.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "Trophy_051",
+      "defaultvalue": 0,
+      "displayName": "再終章クリア【A】",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/6f58b997052e71dc983f09359ebf52e4b9ba146c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/cdbd312f37f53707b79312b5684fb14f2ac8cf00.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "Trophy_052",
+      "defaultvalue": 0,
+      "displayName": "再終章クリア【L】",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/a7e99e714ccf4977732678f21b9ed8386179645b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/7d0f8b4a8fa9c4524c398bcfe5417494444cb76c.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "Trophy_053",
+      "defaultvalue": 0,
+      "displayName": "第十一章クリア",
+      "hidden": 0,
+      "description": "第十一章をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/785dd41f5d0066af0a8ed96d339a3edbedf1d28e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/3f952ab07520bf9e2315985f69f43f03e13cc161.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "Trophy_054",
+      "defaultvalue": 0,
+      "displayName": "第十二章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/b6ba9ff9f933964048a9218f2dfc9ac028e5817b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/b11e85a2159266d7c0d14be285e07b57e30365c2.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "Trophy_055",
+      "defaultvalue": 0,
+      "displayName": "第十三章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/f28c0ee3d99e2cb194b805a75d9c473f9e202e08.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/814000/be91f4144296cd795542fed888a2480e8cec430e.jpg",
+      "percent": "2.1"
+    }
+  ]
+}
