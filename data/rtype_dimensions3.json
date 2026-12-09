@@ -1,7 +1,7 @@
 {
   "appid": 4165620,
   "wiki": "rtype_dimensions3",
-  "updated_at": "2026-12-08T06:16:14.417531+00:00",
+  "updated_at": "2026-12-09T03:56:36.564108+00:00",
   "schema_updated_at": "2026-12-08T06:16:14.417531+00:00",
   "achievements": [
     {
@@ -12,7 +12,7 @@
       "description": "Complete Stage 1",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/2a6fe9ad18b7ec536857704223bcf80e7b8e8414.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/e53929e97e8ddd2b0bfb77442ce893d36f4d0a25.jpg",
-      "percent": "32.1"
+      "percent": "32.0"
     },
     {
       "name": "beat_level_2",
@@ -22,7 +22,7 @@
       "description": "Complete Stage 2",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/b7dbf38198da0f890c2629c12a8b0409be3b2768.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/0734f7cdff0c03e583aaef7376bc6fbff396de24.jpg",
-      "percent": "20.3"
+      "percent": "20.2"
     },
     {
       "name": "beat_level_3",
@@ -72,7 +72,7 @@
       "description": "Complete Stage 1 without dying",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/87307d29644f3733e5cb024b46452becda474519.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/f3a1ec541ebc551c7d30b154d2e74761c3fab24c.jpg",
-      "percent": "12.3"
+      "percent": "12.2"
     },
     {
       "name": "beat_level_2_deathless",
@@ -92,7 +92,7 @@
       "description": "Complete Stage 3 without dying",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/587ed8b00fcda9cfefcfe040b7738c60c30349ed.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9f7a75e2e375955aa155f6eefc3cfb430d115181.jpg",
-      "percent": "4.7"
+      "percent": "4.6"
     },
     {
       "name": "beat_level_4_deathless",
@@ -152,7 +152,7 @@
       "description": "Destroy 5 enemies with one Wave Shot",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/255d83e814f502b4427af1e7d8a4eb02377c2f08.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/f94268148308f56e90957260fbe391f039984c93.jpg",
-      "percent": "39.3"
+      "percent": "39.5"
     },
     {
       "name": "defeat_boss_hypermode_chargedshot",
@@ -202,7 +202,7 @@
       "description": "Destroy 100 enemies in a single Stage without dying.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/9b0f606bf694352c8d600a71dec782509e201fe0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/002fea6a82cb72dc524158d53bee4fbeab4de3ab.jpg",
-      "percent": "52.7"
+      "percent": "52.6"
     },
     {
       "name": "score_250k",
@@ -222,7 +222,7 @@
       "description": "Score 500k",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/4418725938f1378f224696ec7139125b2c14872e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/ad8e8e13301b04feb047040f9c3f9cb4534c1bb0.jpg",
-      "percent": "2.2"
+      "percent": "2.3"
     },
     {
       "name": "score_1M",
@@ -252,7 +252,7 @@
       "description": "Destroy 45 Trash Parts in Level 1",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/c78ae25b41ddb56a8c4db68ec5207b90c306f77d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/85d9a1ee1bb45a1ab7613053bf4bddc18c4f31b7.jpg",
-      "percent": "77.1"
+      "percent": "77.0"
     },
     {
       "name": "large_green_alien",
@@ -262,7 +262,7 @@
       "description": "Destroy the Large Green Alien of Level 2",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/780d37bc45b4616aae1d6785dd4819badd658ba6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4165620/4e61780665c4232128ca5f32090210c367ce934b.jpg",
-      "percent": "22.8"
+      "percent": "22.7"
     },
     {
       "name": "alien_turrets",
