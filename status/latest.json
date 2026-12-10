@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T03:56:36.564108+00:00",
-  "total_registered": 732,
+  "updated_at": "2026-12-10T07:55:14.316275+00:00",
+  "total_registered": 736,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -1039,8 +1039,8 @@
     },
     {
       "wiki": "shingeki3",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 43
     },
     {
       "wiki": "smusou_origins",
@@ -2969,8 +2969,8 @@
     },
     {
       "wiki": "layton-jouki",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 43
     },
     {
       "wiki": "rain-city",
@@ -3661,6 +3661,26 @@
       "wiki": "quarry",
       "status": "ok",
       "count": 40
+    },
+    {
+      "wiki": "txana_explus",
+      "status": "ok",
+      "count": 55
+    },
+    {
+      "wiki": "edfir",
+      "status": "ok",
+      "count": 44
+    },
+    {
+      "wiki": "just-king",
+      "status": "ok",
+      "count": 97
+    },
+    {
+      "wiki": "kainokiseki",
+      "status": "ok",
+      "count": 53
     }
   ]
 }

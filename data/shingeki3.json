@@ -1,0 +1,423 @@
+{
+  "appid": 2916700,
+  "wiki": "shingeki3",
+  "updated_at": "2026-12-10T07:55:14.316275+00:00",
+  "schema_updated_at": "2026-12-10T07:55:14.316275+00:00",
+  "achievements": [
+    {
+      "name": "AllTrophiesEarned",
+      "defaultvalue": 0,
+      "displayName": "これが　自由だ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/01b37ffef66c57d1dd2fba8f2f5f291889fc280b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "PrologueCleared",
+      "defaultvalue": 0,
+      "displayName": "その日、人類は思い出した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/d5e48318e971262406a192ee7ab9c0479769e2f5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "75.1"
+    },
+    {
+      "name": "Chapter1Cleared",
+      "defaultvalue": 0,
+      "displayName": "この世界は残酷だ　そして、とても美しい",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/1f4e08327289215e208e38a7d01b5422ed79557f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "61.1"
+    },
+    {
+      "name": "Chapter2Cleared",
+      "defaultvalue": 0,
+      "displayName": "君はいい分隊長になると思うな！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/b0ab0998d9fc6d9e5b2f6f78c3748f96f9aab1d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "Chapter3Cleared",
+      "defaultvalue": 0,
+      "displayName": "私が賭けたのは、ここからだから……！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/3eee76bdfe6de6b60e1446f76ff588a09057b91c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "Chapter4Cleared",
+      "defaultvalue": 0,
+      "displayName": "お前……胸張って生きろよ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/ac54c186d7b84a5cad251401ca620cf85d1c21d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "Chapter5Cleared",
+      "defaultvalue": 0,
+      "displayName": "勝負は今！！　ここで決める！！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/6f6254760195c7cddeafbac448e0e2b92180ffe0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "Chapter6Cleared",
+      "defaultvalue": 0,
+      "displayName": "みんな……何かの奴隷だった……",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/a5ed8710b9d70ac4e534934ddcd7f4a0f43fbb36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "Chapter7Cleared",
+      "defaultvalue": 0,
+      "displayName": "我々はここで死に、次の生者に意味を託す！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/ffdf5e23f7e4c53b208f0e5a7c8878dd39530d56.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "Chapter8Cleared",
+      "defaultvalue": 0,
+      "displayName": "向こうにいる敵 、全部殺せば……オレ達 、自由になれるのか？",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/b39eca16d899870303d8e10e2256ae3d251f023f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "Chapter9Cleared",
+      "defaultvalue": 0,
+      "displayName": "待っていたんだろ、ずっと　二千年前から、誰かを",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/e2c78f5a642ef1dbe188ef5be34fc34d3a9353bb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "Chapter10Cleared",
+      "defaultvalue": 0,
+      "displayName": "これが結末らしい　お前らが捧げた、心臓の……",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/462a48e20a06f3246495a1ca0a2e985e8c37d4c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "FirstFeverState",
+      "defaultvalue": 0,
+      "displayName": "決戦の狼煙",
+      "hidden": 0,
+      "description": "壁外特務中に決戦状態に突入した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/9bc02f3d1de5f7a29b8acc97cc5b806148b61651.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "31.3"
+    },
+    {
+      "name": "FirstVeteranArtifact",
+      "defaultvalue": 0,
+      "displayName": "お前の残した意志が　俺に“力”を与える ",
+      "hidden": 0,
+      "description": "歴戦兵の遺品を獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/b5d0e8dbf3a689276e6ffef827080554c39adec9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "AllExteriorCampUnlocked",
+      "defaultvalue": 0,
+      "displayName": "きっと外の世界はこの壁の中の何倍も広いんだ！",
+      "hidden": 0,
+      "description": "すべての壁外拠点を開放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/513d3d7730968eb5fa6dd836b12e98029e61a4d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "EmergencyQuestCleared",
+      "defaultvalue": 0,
+      "displayName": "戦い続ける限りはまだ負けてない",
+      "hidden": 0,
+      "description": "緊急煙弾で助けを求める兵士を３０回救援した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/00ad8108cfbf64c180bf1a90f2e63db64ff080b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "MaterialsReturnedTotal",
+      "defaultvalue": 0,
+      "displayName": "何も捨てることができない人には、何も変えることはできないだろう",
+      "hidden": 0,
+      "description": "壁外から１０００個の物資を持ち帰った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8356dc39526842bfcb09c08b170eac0e83561430.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "16.2"
+    },
+    {
+      "name": "AllMemoCollected",
+      "defaultvalue": 0,
+      "displayName": "わからないことがあったら　わかればいい",
+      "hidden": 0,
+      "description": "壁外に残されたすべての手記を集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/682b55f29e463ef935450d739738057e42ae20df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "AllBossDefeated",
+      "defaultvalue": 0,
+      "displayName": "戦わなければ勝てない",
+      "hidden": 0,
+      "description": "すべての重要討伐対象を討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/c174eb32bb5076238dfe964868daf5903effe528.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "AllSearchItemsDelivered",
+      "defaultvalue": 0,
+      "displayName": "女神様もそんなに悪い気分じゃないね",
+      "hidden": 0,
+      "description": "すべての捜索依頼品を納品した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/1487bef0a0d3445916ed9d65876431a839a3c228.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "MaxBondWithAlly",
+      "defaultvalue": 0,
+      "displayName": "あなたといればどんな世界でも、怖くないや！！",
+      "hidden": 0,
+      "description": "いずれかの仲間との関係性を最大まで進展させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/45164b525cc6b739dd7c7bfcbcdb08a2f9700f58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "MaxRoomConversation",
+      "defaultvalue": 0,
+      "displayName": "あぁ……やっぱり　聞きたそうな顔してると思った……",
+      "hidden": 0,
+      "description": "自室での会話が最高に盛り上がった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/3d21742d50962bcc9cb69fbaa0e9ab8ef539514b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "FirstSubQuestCleared",
+      "defaultvalue": 0,
+      "displayName": "兵士としての責任",
+      "hidden": 0,
+      "description": "依頼を解決した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/c535f24e4153144df035b8e1d0107a08f07e2d96.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "FirstCharacterQuestCleared",
+      "defaultvalue": 0,
+      "displayName": "心の壁を越えて",
+      "hidden": 0,
+      "description": "相談を解決した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/1384cc658690990e4d88a0bc6312e11010eb1b8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "AllMenuCompleted",
+      "defaultvalue": 0,
+      "displayName": "ぐあぁぁうまぁいいい",
+      "hidden": 0,
+      "description": "食堂ですべてのメニューを食べた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/30cf92b203c70ad0cfa039094945d4ca96b15d48.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "RecruitedSoldiersCount",
+      "defaultvalue": 0,
+      "displayName": "これが本物の敬礼だ！",
+      "hidden": 0,
+      "description": "特務班に自ら勧誘した兵士を３０人登用した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/c89f5d0095291f87b5a4d5de8c8d0f46c547ce0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "SquadRoleMaxLevel",
+      "defaultvalue": 0,
+      "displayName": "分隊長のためなら",
+      "hidden": 0,
+      "description": "特務班のいずれかの担当のレベルが最大に達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/d2cc654f8e96b33dc47dfe44da2141b450d748b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "AllSquadPlansDone",
+      "defaultvalue": 0,
+      "displayName": "強化計画完遂",
+      "hidden": 0,
+      "description": "すべての特務班強化計画を実行した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/33cad646d895f7ac60293a9aa1c52b211223ee0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "FirstGearPartMade",
+      "defaultvalue": 0,
+      "displayName": "技巧の実践",
+      "hidden": 0,
+      "description": "兵装パーツを作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/59a68fe2f56171015ac14349bc95eb7c61692cbd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "52.6"
+    },
+    {
+      "name": "GearPartsMadeCount",
+      "defaultvalue": 0,
+      "displayName": "技巧の円熟",
+      "hidden": 0,
+      "description": "兵装パーツを８０種類作成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/fb9f67232ac6b889227b5dbd9c66a0361845edbb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "GearPartMaxLevel",
+      "defaultvalue": 0,
+      "displayName": "極まる技術力",
+      "hidden": 0,
+      "description": "兵装パーツをＬｖ．５０まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/56a62fc0b8df87dfd3f96cb6ca8ac5a247ff6271.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "FundsExceededCount",
+      "defaultvalue": 0,
+      "displayName": "リーブス商会超え",
+      "hidden": 0,
+      "description": "獲得した資金が３０００００を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/2e5056e28ce72b1b68ca1fdb6b9c7e2e5822b794.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "21.4"
+    },
+    {
+      "name": "AllLifeNodesUnlocked",
+      "defaultvalue": 0,
+      "displayName": "だって世界は　こんなにも――残酷じゃないか",
+      "hidden": 0,
+      "description": "すべての生き様を極めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/31faa02d1c3f132132b7795001a92b81290248b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "AllCombatArtsLearned",
+      "defaultvalue": 0,
+      "displayName": "巨人を一匹残らず駆逐するんだろ？　お前なら、やれる",
+      "hidden": 0,
+      "description": "すべてのコンバットアーツを獲得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/c02377b6b54ea9b8ecf657fb8e73a74565b1373a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "AllyRescueCount",
+      "defaultvalue": 0,
+      "displayName": "最悪なことにならなくて本当によかった……",
+      "hidden": 0,
+      "description": "兵士を５０回以上救援した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/efe05fd02806c172a1f5673a70181e7820d789b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "CombatArtsUsedCount",
+      "defaultvalue": 0,
+      "displayName": "私は……強い……すごく強い！",
+      "hidden": 0,
+      "description": "コンバットアーツを３００回以上発動した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/9536376f26527f7119d94e880c76684a1d7c97bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "SurpriseAttackCount",
+      "defaultvalue": 0,
+      "displayName": "今、何をすべきか……",
+      "hidden": 0,
+      "description": "奇襲攻撃で巨人を１０体討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/1faa1ab6d4662577e485f01e7c05444bed0dcb50.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "Titan100Defeated",
+      "defaultvalue": 0,
+      "displayName": "駆逐してやる……一匹、残らず……",
+      "hidden": 0,
+      "description": "巨人を１００体討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/6d64d4f56b64550ac71520a402dc5345c9244af1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "46.3"
+    },
+    {
+      "name": "Titan1000Defeated",
+      "defaultvalue": 0,
+      "displayName": "約束しよう　俺は必ず！！　巨人を絶滅させる！！",
+      "hidden": 0,
+      "description": "巨人を１０００体討伐した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/2ee49655fcd0cc94061be0f5284627b31c7bd5ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "AttackEvadedCount",
+      "defaultvalue": 0,
+      "displayName": "悪ぃけど俺……天才だから",
+      "hidden": 0,
+      "description": "敵の攻撃を１００回、回避した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/450eeb768903a0185184f9cb9b50681c11de89b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "18.6"
+    },
+    {
+      "name": "FinalExamFirstPlace",
+      "defaultvalue": 0,
+      "displayName": "問題無い……修練に励め",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/4d8e5bcc9321590e59932b51c0b60d906906bd14.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "70.5"
+    },
+    {
+      "name": "FirstPathClear",
+      "defaultvalue": 0,
+      "displayName": "あなたに生み出された命があるから　私がいる",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/f82785e2ae576cc484cfe2a72508f1abdff367b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "PlayerDied",
+      "defaultvalue": 0,
+      "displayName": "心臓を捧げよ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/ac1ba6ee0af81f0f972bbbb0b13ea41f7d55b639.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2916700/8c1f05521e1bf45c6028b5dde362fb26aad5fe57.jpg",
+      "percent": "39.4"
+    }
+  ]
+}
