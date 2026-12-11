@@ -1,7 +1,7 @@
 {
   "appid": 3907240,
   "wiki": "girlsfrontline",
-  "updated_at": "2026-12-10T07:55:14.316275+00:00",
+  "updated_at": "2026-12-11T09:26:33.270290+00:00",
   "schema_updated_at": "2026-12-08T06:16:14.417531+00:00",
   "achievements": [
     {
@@ -72,7 +72,7 @@
       "description": "任意のステージで100回勝利する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/99cd3ec048cb9909ac6089deac23b0e6b98bb3d0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e94f0ba6d8ada48e6a027e074fa0a09020970eed.jpg",
-      "percent": "61.5"
+      "percent": "61.6"
     },
     {
       "name": "mission_lose_1",
@@ -92,7 +92,7 @@
       "description": "後方支援を初めて完了する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/0797f445fd9f9b1a73a0ef2b1d80625ba26f5bf2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ed40b9a1b20df2af43a55cff9764fde5b42cb88a.jpg",
-      "percent": "74.3"
+      "percent": "74.2"
     },
     {
       "name": "operation_100",
@@ -252,7 +252,7 @@
       "description": "メイン任務第4章をクリア",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/1c5eb0f52246ff0c6fc0c97798e13d114664725c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/ec3fbca68ad40bb6f72aa94f3811d39a564fe5de.jpg",
-      "percent": "48.8"
+      "percent": "48.9"
     },
     {
       "name": "c_mission_5",
@@ -292,7 +292,7 @@
       "description": "メイン任務第7章をクリア",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/e6c67aeb0b845dab3d4f9303f0a2034b35a6707a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/458bb04b292bf21a0209fb86c26683c735a98024.jpg",
-      "percent": "39.5"
+      "percent": "39.6"
     },
     {
       "name": "c_mission_7.5",
@@ -332,7 +332,7 @@
       "description": "メイン任務第9章をクリア",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/a9838c6c261bf4db1cef109cea8d68e301bbe8fa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3907240/0fa1671297c13dd87341f57510571b333b3ca31b.jpg",
-      "percent": "32.0"
+      "percent": "32.1"
     },
     {
       "name": "c_mission_10",
