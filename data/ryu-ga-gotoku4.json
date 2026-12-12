@@ -1,0 +1,469 @@
+{
+  "appid": 1105500,
+  "wiki": "ryu-ga-gotoku4",
+  "updated_at": "2026-12-12T09:55:22.799810+00:00",
+  "schema_updated_at": "2026-12-12T09:55:22.799810+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_0",
+      "defaultvalue": 0,
+      "displayName": "YAKUZA 4",
+      "hidden": 0,
+      "description": "ゲームで他の実績をすべて獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/0817f17632c6426e0162fe71010218990b82b06d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/c968a392f448e2f3b2a027e81b1c344267a35fdd.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "ストーリー第一部クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/47c2f813046178685f9208cf5cb17282c8201cf7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/7cceb67adef543be33bd96b982553d170cc74327.jpg",
+      "percent": "69.1"
+    },
+    {
+      "name": "ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "ストーリー第二部クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/335a1114e887c2dd22d5abc0cf74c4730d7b4bb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/bd32989a4e2756acae6eb8a1ad65a2abbfead3d4.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "ストーリー第三部クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/d14d3f2b58eec0041dcf45d9999b790534704165.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/626b7fc11eb4c569453e29381c414df8c44c3246.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "ストーリー第四部クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/54e967aa69e04b4019a8825ec7e0af7411da0375.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/15d8556d52e5cd5f6e1d4421c3e9749a27ce7e55.jpg",
+      "percent": "61.2"
+    },
+    {
+      "name": "ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "感謝-スタッフ一同-",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/2b4bf803ce5b2e59126305e828b90a05d44089fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/9692deaac096f030178e22f7d5188fb7f37a97d7.jpg",
+      "percent": "57.6"
+    },
+    {
+      "name": "ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "伝説を継ぐもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/2b4bf803ce5b2e59126305e828b90a05d44089fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/9692deaac096f030178e22f7d5188fb7f37a97d7.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "究極を継ぐもの",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/702fb47b17c7bdf0defdceea670aa1c430af2b0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/636d03cb8a8aac21c8ab5dbaf62f24be958013d5.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "最強を継ぐもの",
+      "hidden": 0,
+      "description": "全プレイヤーキャラクターをＭＡＸＬｖ．２０にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/702fb47b17c7bdf0defdceea670aa1c430af2b0a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/636d03cb8a8aac21c8ab5dbaf62f24be958013d5.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "不屈の男",
+      "hidden": 0,
+      "description": "ＮＯＲＭＡＬモードで一時的にＥＡＳＹにするモードを選択せずにクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/de0e7e9ee3fbd679dcd402e337fac2de00215e40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/34683c4489600c06f7f8188d0063d25be9c24b23.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "サブストーリー４",
+      "hidden": 0,
+      "description": "４個のサブストーリーを「完」または「終」",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/43c0777b365a84aef53da2b3f302ac000ba54f85.jpg",
+      "percent": "51.4"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "サブストーリー２０",
+      "hidden": 0,
+      "description": "２０個のサブストーリーを「完」または「終」",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "サブストーリー４０",
+      "hidden": 0,
+      "description": "４０個のサブストーリーを「完」または「終」",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/43c0777b365a84aef53da2b3f302ac000ba54f85.jpg",
+      "percent": "20.8"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "亜門撃破",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/2b4bf803ce5b2e59126305e828b90a05d44089fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/9692deaac096f030178e22f7d5188fb7f37a97d7.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "神室の食通",
+      "hidden": 0,
+      "description": "全ての飲食店で１回以上注文をした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "キーマスターへの道",
+      "hidden": 0,
+      "description": "コインロッカーの５箇所をオープンさせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "51.5"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "贈るよろこび",
+      "hidden": 0,
+      "description": "贈り物をキャバ嬢が身につけてくれた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/47c2f813046178685f9208cf5cb17282c8201cf7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/7cceb67adef543be33bd96b982553d170cc74327.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "レッツアフター！",
+      "hidden": 0,
+      "description": "キャバ嬢からアフターに誘われた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/54e967aa69e04b4019a8825ec7e0af7411da0375.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/15d8556d52e5cd5f6e1d4421c3e9749a27ce7e55.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "Ｍｒ．ドレスアップ",
+      "hidden": 0,
+      "description": "「Ｎｏ．１キャバ嬢をつくろう」で衣装を全カテゴリ１つずつ以上集めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/47c2f813046178685f9208cf5cb17282c8201cf7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/7cceb67adef543be33bd96b982553d170cc74327.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "名刺ハンター",
+      "hidden": 0,
+      "description": "キャバつく嬢含めてキャバ嬢からフリーですべての名刺を手に入れた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/d14d3f2b58eec0041dcf45d9999b790534704165.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/626b7fc11eb4c569453e29381c414df8c44c3246.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "エンブレムコレクター",
+      "hidden": 0,
+      "description": "チームエンカウントで残党からエンブレムを１０個集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/54e967aa69e04b4019a8825ec7e0af7411da0375.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/15d8556d52e5cd5f6e1d4421c3e9749a27ce7e55.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "闘技場の千両役者",
+      "hidden": 0,
+      "description": "称号「闘技場の千両役者」を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/335a1114e887c2dd22d5abc0cf74c4730d7b4bb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/dfc5f01050bcf15efd443ed4c1c12a2ecadfa593.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "駆け出し師匠誕生",
+      "hidden": 0,
+      "description": "「格闘家をつくろう！」で１人を新人トーナメントで優勝させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/335a1114e887c2dd22d5abc0cf74c4730d7b4bb9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/bd32989a4e2756acae6eb8a1ad65a2abbfead3d4.jpg",
+      "percent": "19.1"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "全武器カテゴリ制覇",
+      "hidden": 0,
+      "description": "武器の全カテゴリを１種ずつ以上作成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "天啓の求道者",
+      "hidden": 0,
+      "description": "「天啓」を３種覚えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/c824da34276f70b358f6e9aa24fe3f15e49e092e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "ＶＩＰ会員様",
+      "hidden": 0,
+      "description": "マッサージでＶＩＰ会員になった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "湯けむり卓球奉行",
+      "hidden": 0,
+      "description": "スマッシュを１試合で３回決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "人間ジュークボックス",
+      "hidden": 0,
+      "description": "カラオケで全曲プレイした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "ハットトリック",
+      "hidden": 0,
+      "description": "ダーツでハットトリックを決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "キャロムファースト",
+      "hidden": 0,
+      "description": "ビリヤード「四つ球」で初得点を決める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/43c0777b365a84aef53da2b3f302ac000ba54f85.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "ボイルドターキー",
+      "hidden": 0,
+      "description": "ボウリングでターキーを決めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "駆け出し博徒",
+      "hidden": 0,
+      "description": "全博打系ゲームを１回ずつプレイ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "ルーキーギャンブラー",
+      "hidden": 0,
+      "description": "全カジノ系ゲームを１回ずつプレイ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "ようこそセガへ",
+      "hidden": 0,
+      "description": "クラブセガ内全ミニゲームを１回ずつプレイ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "成ったで候",
+      "hidden": 0,
+      "description": "将棋で「成った」",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/43c0777b365a84aef53da2b3f302ac000ba54f85.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "セブンペア",
+      "hidden": 0,
+      "description": "麻雀で柄が異なる牌を２枚ずつ揃えて上がった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "Ｍｒ．一石二鳥",
+      "hidden": 0,
+      "description": "バッティングセンターで２枚抜き達成",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "13.6"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "Ｍｒ．アウトドア",
+      "hidden": 0,
+      "description": "ゴルフと釣りを各５回ずつプレイ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "歩く銀行",
+      "hidden": 0,
+      "description": "所持金が１０００万円を超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "神室の鉄人",
+      "hidden": 0,
+      "description": "通常移動が１００Ｋｍを超えた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "神室暴走王",
+      "hidden": 0,
+      "description": "１００人の通行人を転ばせた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "秋山賞",
+      "hidden": 0,
+      "description": "秋山で累計１００万円稼いだ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/b19a256a6ac996f7190092c95cad3392682b13ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/71056ec513165703f7a2e42f1da26744edd9b8eb.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "冴島賞",
+      "hidden": 0,
+      "description": "冴島で拳銃を累計５丁購入",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/e1248db24de86a011af8b83db872eb09fd4b099b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/5ad28f8dc021d704a3e2ab33334f17832a2dd55a.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "谷村賞",
+      "hidden": 0,
+      "description": "谷村でカジノの点数を累計１００００点獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/530cf885d99b3e0eb18fd574dafaa83ee5b1c3e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/4c5a5f49b6e9e5ea4c3dbf03929efcf51b1d8793.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "桐生賞",
+      "hidden": 0,
+      "description": "桐生で拾う武器１００個を破壊",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/a6cde6a003ec8746a6ff5101f4a3462102e6ab04.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/0c8809b4c5d18e4085a32a58d369ebd1ba7b2f31.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "神室のエコマスター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/c824da34276f70b358f6e9aa24fe3f15e49e092e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "Ｍｒ．タイガーロール",
+      "hidden": 0,
+      "description": "ポーズメニューの「覚書」を全て収集した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/ce8b654df9ee204e0c5fdf77e9eb6f91812925c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1105500/611bd2ca2bcb6a8c54b431f4f00aafdaa4e5479f.jpg",
+      "percent": "6.3"
+    }
+  ]
+}
