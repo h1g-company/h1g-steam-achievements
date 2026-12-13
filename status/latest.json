@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T09:55:22.799810+00:00",
-  "total_registered": 740,
+  "updated_at": "2026-12-13T07:44:43.635482+00:00",
+  "total_registered": 754,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -3701,6 +3701,76 @@
       "wiki": "ryu-ga-gotoku4",
       "status": "ok",
       "count": 47
+    },
+    {
+      "wiki": "biohazard_re4",
+      "status": "ok",
+      "count": 46
+    },
+    {
+      "wiki": "blue_reflection",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "borderlands2",
+      "status": "ok",
+      "count": 75
+    },
+    {
+      "wiki": "uma_musu",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "wiki": "shuffle_ps2",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "wiki": "mahjongsoul",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "actofgod",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "kaijuprincess",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "sunsethills",
+      "status": "ok",
+      "count": 27
+    },
+    {
+      "wiki": "liminal",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "dokimon-frontier",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "yumezame",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "yuppie_psycho",
+      "status": "ok",
+      "count": 48
+    },
+    {
+      "wiki": "yonder",
+      "status": "ok",
+      "count": 38
     }
   ]
 }

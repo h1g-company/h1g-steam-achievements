@@ -1,0 +1,455 @@
+{
+  "appid": 2050650,
+  "wiki": "biohazard_re4",
+  "updated_at": "2026-12-13T07:44:43.635482+00:00",
+  "schema_updated_at": "2026-12-13T07:44:43.635482+00:00",
+  "achievements": [
+    {
+      "name": "1",
+      "defaultvalue": 0,
+      "displayName": "ナイフ捌きの基本",
+      "hidden": 0,
+      "description": "ナイフでパリィする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/57ed9194d804ddd7c5dd753c046870a9a0f58fb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/67a069adeb240cc284cd2151a8bab067afa2f3ce.jpg",
+      "percent": "86.1"
+    },
+    {
+      "name": "2",
+      "defaultvalue": 0,
+      "displayName": "こだわりの一品",
+      "hidden": 0,
+      "description": "武器を改造する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/a0247551f9d53b3a9aa66f5ee41661177c6ccef9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/4df28bc86b11dcde5da964ac22837013ae32f577.jpg",
+      "percent": "81.0"
+    },
+    {
+      "name": "3",
+      "defaultvalue": 0,
+      "displayName": "究極の絶品",
+      "hidden": 0,
+      "description": "武器を限定仕様改造する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/84539c24d82f190d8a7145fb7af223d1201571d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/5c5402af5b4b9508027a23cc183443b64ea95b87.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "4",
+      "defaultvalue": 0,
+      "displayName": "依頼達成",
+      "hidden": 0,
+      "description": "武器商人による依頼を1つクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/1c8fc9f7efd2f055909f8df463c3e5356978419d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/00cb4c82d5f8434d0897c9547987890600e07ee2.jpg",
+      "percent": "78.4"
+    },
+    {
+      "name": "5",
+      "defaultvalue": 0,
+      "displayName": "アシュリーに触れるな！",
+      "hidden": 0,
+      "description": "敵に抱えられたアシュリーを救出する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/33ce364d576c87e43f816848e577b794159efff5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/97d0cdafa9a1eaf686ae2b0ce3572b22d4038e2a.jpg",
+      "percent": "71.8"
+    },
+    {
+      "name": "6",
+      "defaultvalue": 0,
+      "displayName": "反乱の第一歩",
+      "hidden": 0,
+      "description": "貴族人形を破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/dc0343d892ab6efddd0bfa37a5f9eb55e9b8e015.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/33e542b6f5f7d8d339f6c01f9d1451fcb401e85b.jpg",
+      "percent": "67.1"
+    },
+    {
+      "name": "7",
+      "defaultvalue": 0,
+      "displayName": "湖のヌシ討伐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/af8cd4754665d93581c214709288dee50383adee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/ed11710da2164e8cc36fef07cc9ee1f5d76485c6.jpg",
+      "percent": "76.3"
+    },
+    {
+      "name": "8",
+      "defaultvalue": 0,
+      "displayName": "業火に焼かれて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/af1379dad0e6400366e3fb477e734c22622eeff4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/621ce042b455448574962e36ccc00fbe01d564b1.jpg",
+      "percent": "70.8"
+    },
+    {
+      "name": "9",
+      "defaultvalue": 0,
+      "displayName": "返り討ち",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/07cf575e8a3a7af518c13c1e5d5f4549335356bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/1a195eb790393fd6a54bd9f2d1d01e8c31dc6b64.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "10",
+      "defaultvalue": 0,
+      "displayName": "名家の断絶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/09a2da5eafd99bd5ccaf8f607c3c4a1ca8b51879.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/4f0337b70addaa497932893dfece919d44973399.jpg",
+      "percent": "63.3"
+    },
+    {
+      "name": "11",
+      "defaultvalue": 0,
+      "displayName": "師よ安らかに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/6ee35145f69b77da3573351f23eeed5dd0dfaf99.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/34361b84692bd9579ea603e6c1315a1975f3535e.jpg",
+      "percent": "60.9"
+    },
+    {
+      "name": "12",
+      "defaultvalue": 0,
+      "displayName": "悪夢の終わり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/100bcde134514ce3a46a1c8f813f0cd665e930c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/76f67106f522273ff371462cb5da97747b003137.jpg",
+      "percent": "60.1"
+    },
+    {
+      "name": "13",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "閃光手榴弾で敵をまとめて3体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/9f0afa8057595b34574919f47356059f3991a030.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/b79ae7178e4dfd0c9405c574f8f3994f074cdd7d.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "14",
+      "defaultvalue": 0,
+      "displayName": "サイレント・キリング",
+      "hidden": 0,
+      "description": "ガラドールをナイフだけで倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/faea518f74484490058ac91793503e1b62ae349c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/09679d549bac097acf3e72c88928920606448b66.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "15",
+      "defaultvalue": 0,
+      "displayName": "一石二虫",
+      "hidden": 0,
+      "description": "リヘナラドール体内の寄生体を1発の弾丸で2匹同時に倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/f47551e71ccd2e81246f24928df25536688e0799.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/151ad0786db8f25e1c684801dcf0e6935c620303.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "16",
+      "defaultvalue": 0,
+      "displayName": "ナイスシュート！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/b0a72be2c265bd33aca5655ac586c206ccd680ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/4f7fa87c538c5295236a33b911928af0aa541b60.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "17",
+      "defaultvalue": 0,
+      "displayName": "有効活用",
+      "hidden": 0,
+      "description": "設置された大砲で邪教徒を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/3f2e31ef9e8aa870f6a9422901224934065a7ca2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/8e0ccd739b03fdd5fdc6ffe718b1ffb8d37a7b83.jpg",
+      "percent": "61.5"
+    },
+    {
+      "name": "18",
+      "defaultvalue": 0,
+      "displayName": "絶叫マシンは得意",
+      "hidden": 0,
+      "description": "地下坑道の2つのトロッコをダメージを受けずにクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/661dc0439201e9640fae61303d2effb99ac0a1d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/c0d39ac30d83daef8ba3ece79ab022a53706c007.jpg",
+      "percent": "19.9"
+    },
+    {
+      "name": "19",
+      "defaultvalue": 0,
+      "displayName": "定員厳守",
+      "hidden": 0,
+      "description": "時計塔のリフトを一度も停止させることなく上層まで到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/534f2013b2842cd5a34580beb3195fd5484334d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/63eb92a8a04a42a2a738590d9ae6b649d3d6efc8.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "20",
+      "defaultvalue": 0,
+      "displayName": "ノンストップ脱出",
+      "hidden": 0,
+      "description": "水上バイクをダメージを受けずにクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/dc1e8e52533ddf0c7b91c5982956c0fb2e97e881.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/0546a46672347404fc456c729753bda9afafc860.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "21",
+      "defaultvalue": 0,
+      "displayName": "凄腕鑑定士",
+      "hidden": 0,
+      "description": "1つのトレジャーを100000 ptas. 以上で売却する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/f104d8b98dcc0a6a0b60a1a05cece4780ec7c6d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/2c5115fc973d648ae6f76ea056b13f9fefa0465e.jpg",
+      "percent": "34.3"
+    },
+    {
+      "name": "22",
+      "defaultvalue": 0,
+      "displayName": "山賊",
+      "hidden": 0,
+      "description": "村の宝の地図に記されたトレジャーを1周のプレイで全て入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/4ffbd30a2bb86811d3abbe2247e2dd39f05f6c02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/897e475dc990d9de85e63c332a343c2ac0550811.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "23",
+      "defaultvalue": 0,
+      "displayName": "盗賊",
+      "hidden": 0,
+      "description": "古城の宝の地図に記されたトレジャーを1周のプレイで全て入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/a46bfc925b9ed3ca05158d0c12b7a7a01c12d2ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/74dc5c4a1a30b3e7ab61b7474aed493f6a9f6ae2.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "24",
+      "defaultvalue": 0,
+      "displayName": "海賊",
+      "hidden": 0,
+      "description": "孤島の宝の地図に記されたトレジャーを1周のプレイで全て入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/0c867fcf5ea1cd36baab3e9f84d39520cbb63751.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/b8b04451a2f425dc124295648cd5ab129ce5e734.jpg",
+      "percent": "16.9"
+    },
+    {
+      "name": "25",
+      "defaultvalue": 0,
+      "displayName": "ガンマニア",
+      "hidden": 0,
+      "description": "全ての武器を入手する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/88af5ad7ab4399be0624a38f23eb8152beaa7fe3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/a610a26e37f4e05a12ca266ceb253c8853b3df90.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "26",
+      "defaultvalue": 0,
+      "displayName": "何でも屋",
+      "hidden": 0,
+      "description": "全ての武器商人による依頼をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/a4861ec423e8f6d28a67d4efac89a151bb3b0cf1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/e080280b101315c080b0679d1026c60a27605ceb.jpg",
+      "percent": "15.7"
+    },
+    {
+      "name": "27",
+      "defaultvalue": 0,
+      "displayName": "革命",
+      "hidden": 0,
+      "description": "全ての貴族人形を破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/8e301a56f7baaa22ad190e8e64f878e7ef11007b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/f9e744aae383421a45869c320d3a76a8bbf02721.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "28",
+      "defaultvalue": 0,
+      "displayName": "期待のエージェント",
+      "hidden": 0,
+      "description": "ゲームモード「STANDARD」以上をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/8b15f89a9004ded0670378d4f8cbc873a17fa08f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/65dafcb1012422f4a789a4f7b971085a73e1831f.jpg",
+      "percent": "51.5"
+    },
+    {
+      "name": "29",
+      "defaultvalue": 0,
+      "displayName": "任務完了 S",
+      "hidden": 0,
+      "description": "ゲームモード「STANDARD」をクリアランクS+でクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/a344e7bb2ed764ac7b3941d12314bd3ce59ed4eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/7bc4b461f271ea76abdd9202df173d95cf14d2c1.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "30",
+      "defaultvalue": 0,
+      "displayName": "熟練のエージェント",
+      "hidden": 0,
+      "description": "ゲームモード「HARDCORE」以上をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/6ae33bd366d1f40365e00589719fd7cbf9f45b4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/510f85293d1c9b76ba582aa743f0fd582583ac83.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "31",
+      "defaultvalue": 0,
+      "displayName": "S級捜査官",
+      "hidden": 0,
+      "description": "ゲームモード「HARDCORE」をクリアランクS+でクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/f9485e940987a26d9128b1811b83dd1c576119e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/58ce8151ee6de92ce824bc1301620f48a9b9162d.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "32",
+      "defaultvalue": 0,
+      "displayName": "凄腕のエージェント",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/d4d240507a00fd9796da900b6a151105afd5cbe6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/2ca60e702c129dc72a78df8a85607946575ce097.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "33",
+      "defaultvalue": 0,
+      "displayName": "スプリンター",
+      "hidden": 0,
+      "description": "プレイ時間を8時間以内でクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/ea226e9fc667a574d56dd7eb58aaee72ce49a7c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/715fcbe8b71b2893dafdd0dfa50695404125f134.jpg",
+      "percent": "15.9"
+    },
+    {
+      "name": "34",
+      "defaultvalue": 0,
+      "displayName": "エコノミスト",
+      "hidden": 0,
+      "description": "回復アイテムを一度も使わずにクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/cef591886858467b6bd26cb4b06f6bc194932949.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/d5fcfe31ab29d91c4cef4437b8c6c937b2235163.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "35",
+      "defaultvalue": 0,
+      "displayName": "ミニマリスト",
+      "hidden": 0,
+      "description": "ナイフ、ハンドガンしか使わずにクリアする（特定の武器必須の戦闘を除く）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/f5448c1c058b31f9126a871aaa3c5bc26c198e24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/9a54b5fda64d41f204eb55cbe3613b10734e3b71.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "36",
+      "defaultvalue": 0,
+      "displayName": "人見知り",
+      "hidden": 0,
+      "description": "武器商人に一度も話しかけずにクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/18e699b3e1225df5dddc552c17af93540b7e39eb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/f39ec5836f35bed6837a331a2ba1366e4506df30.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "37",
+      "defaultvalue": 0,
+      "displayName": "まずは腕試し",
+      "hidden": 0,
+      "description": "射的場で1つのゲームをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/63a90511999463da04fdba6abc6f807c98e96987.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/5a0a1ec86e62871236642695245323aadaee84e1.jpg",
+      "percent": "70.5"
+    },
+    {
+      "name": "38",
+      "defaultvalue": 0,
+      "displayName": "もう腕試しは必要ない",
+      "hidden": 0,
+      "description": "射的場の全てのゲームでランクSをとる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/e521d60ef2e2d9fb9d0c0d7980508a62136063c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/99d7baf084127c97033686f4f12af342b870b1ef.jpg",
+      "percent": "10.6"
+    },
+    {
+      "name": "39",
+      "defaultvalue": 0,
+      "displayName": "貫通の奥義",
+      "hidden": 0,
+      "description": "1発の弾丸で射的のマトを5枚貫通させて壊す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/5c6697de8ed488f7ed12796c53633a9c1a946b37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/70bc91916cb338746c9ae4e65431bec2e43a3f8c.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "40",
+      "defaultvalue": 0,
+      "displayName": "巨人退治",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/cf5c726e43f9f94a7f8ab7bfb860f409af751592.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/4dfca94f2e53fe4d16af133db09f83ab70ecc97d.jpg",
+      "percent": "28.8"
+    },
+    {
+      "name": "41",
+      "defaultvalue": 0,
+      "displayName": "腐れ縁の終着点",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/a288e9bc7de5b36859f991c72ef259aba7d5e11a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/16e77a90854933e286b3369471b3bbc15f3b7855.jpg",
+      "percent": "27.4"
+    },
+    {
+      "name": "42",
+      "defaultvalue": 0,
+      "displayName": "お説教はもうたくさん",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/860029e39d4b845bba9c8a3e2a7fc7fa0d3f9e12.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/740c25298a5f72cd0a9802b2207d6abe6e5ef898.jpg",
+      "percent": "26.6"
+    },
+    {
+      "name": "43",
+      "defaultvalue": 0,
+      "displayName": "有能な工作員",
+      "hidden": 0,
+      "description": "SEPARATE WAYSのゲームモード「STANDARD」以上をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/1b673d48d2b0d6a85e25a189a8deb4d71f121ce5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/a0292d736479181d419e6e37faa538e19aa8950c.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "44",
+      "defaultvalue": 0,
+      "displayName": "エージェントの証明",
+      "hidden": 0,
+      "description": "SEPARATE WAYSのゲームモード「HARDCORE」以上をクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/651382b73aee5fc55724ca77adc982bc69dc3d5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/8332b6875a135a2a17e85e14c959d1f29f5064f6.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "45",
+      "defaultvalue": 0,
+      "displayName": "パーフェクトミッション",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/03c91bc63ad9ebb36487ea404a8216f79479329e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/d0a791130ee802d77acd1103a4178293cfc2d313.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "46",
+      "defaultvalue": 0,
+      "displayName": "Ada the \"S\"py",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/ca30913e296491712fae00413b9100766ce971a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2050650/9c86fe6cd550a9044e757a5f3e1a52e6e8c80df8.jpg",
+      "percent": "5.2"
+    }
+  ]
+}
