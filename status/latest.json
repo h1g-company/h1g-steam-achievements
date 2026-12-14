@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T07:44:43.635482+00:00",
-  "total_registered": 754,
+  "updated_at": "2026-12-14T08:17:07.564192+00:00",
+  "total_registered": 769,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -3771,6 +3771,81 @@
       "wiki": "yonder",
       "status": "ok",
       "count": 38
+    },
+    {
+      "wiki": "kusuriya_io",
+      "status": "error",
+      "error": "RuntimeError"
+    },
+    {
+      "wiki": "nierreplicantv1p2",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "yomawari",
+      "status": "ok",
+      "count": 27
+    },
+    {
+      "wiki": "n1_galleria",
+      "status": "ok",
+      "count": 47
+    },
+    {
+      "wiki": "v_elysium",
+      "status": "ok",
+      "count": 49
+    },
+    {
+      "wiki": "uta_zan2",
+      "status": "ok",
+      "count": 36
+    },
+    {
+      "wiki": "toukiden2",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "wiki": "assassins-creed",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "opm3",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "wiki": "lostplanet",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "lostplanet2",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "rockmanx3",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "rockmanx5",
+      "status": "ok",
+      "count": 52
+    },
+    {
+      "wiki": "left4dead2",
+      "status": "ok",
+      "count": 101
+    },
+    {
+      "wiki": "lostplanet-col",
+      "status": "error",
+      "error": "ValueError"
     }
   ]
 }

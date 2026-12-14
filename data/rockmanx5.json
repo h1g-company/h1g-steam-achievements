@@ -1,0 +1,518 @@
+{
+  "appid": 743900,
+  "wiki": "rockmanx5",
+  "updated_at": "2026-12-14T08:17:07.564192+00:00",
+  "schema_updated_at": "2026-12-14T08:17:07.564192+00:00",
+  "achievements": [
+    {
+      "name": "AC01",
+      "defaultvalue": 0,
+      "displayName": "また観てみるか",
+      "hidden": 0,
+      "description": "ギャラリーモードで4つのタイトル合計20枚以上の絵を閲覧したあと壁紙を隠されたものに変更した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/19b5fa3827c2e17a6d43554040df04d3339c644a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/009f846140ae2023667bb069536809e247cfe280.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "AC02",
+      "defaultvalue": 0,
+      "displayName": "もう一度耳を傾けよう",
+      "hidden": 0,
+      "description": "ミュージックプレイヤーで曲を10曲以上一定時間聴いたあと隠された曲を聴いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b0bbf924c4c29bece1763e139de516ae750e9918.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/9dff799326c9abd2370cd3989dc09e3939d2a402.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "AC03",
+      "defaultvalue": 0,
+      "displayName": "RE:RE;FUTURE",
+      "hidden": 0,
+      "description": "スタッフロールの謎を解き未来へと帰還した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/968e9ecab04f3468496060f7951748970f85701c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/2208d9ad8a87f82b61f95467daaacdafc52d0c4a.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "AC04",
+      "defaultvalue": 0,
+      "displayName": "好奇心は眠らない",
+      "hidden": 0,
+      "description": "いずれかのロックマンX、MEGAMANX両方のオープニングステージをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/85fc0017515e177a028863e8b33be1cc8750aba4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/1e0130c5ae1d4d3a19aa899e447f1fe8ed6ca060.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "AC05",
+      "defaultvalue": 0,
+      "displayName": "後半制覇",
+      "hidden": 0,
+      "description": "ロックマンX5、X6、X7、X8すべてをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/091853a9ece4c24cf081cf48d45232a4685b719a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/de817f112a611e4a20d2578ad43e5e33a9fa738b.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "AC06",
+      "defaultvalue": 0,
+      "displayName": "一難去ってまた一難",
+      "hidden": 0,
+      "description": "ロックマンX5でエニグマを発射し、コロニー爆破を成功させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/00317f36e132c70b0d84462fe0078eec273d362a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/72fe3c966846e69771bcfdc30c3864ee70a612d0.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "AC07",
+      "defaultvalue": 0,
+      "displayName": "迅速処理",
+      "hidden": 0,
+      "description": "ロックマンX5でスパイラル・ペガシオンステージの時限爆弾を1つも爆発させずに7つ連続でミスをせずに処理した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/c272b029c9a1a91e9f2f898ce6cfb5fa0e0f8c1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/83f76ff68760582829043864fed6081fb4acec73.jpg",
+      "percent": "11.1"
+    },
+    {
+      "name": "AC08",
+      "defaultvalue": 0,
+      "displayName": "戦略家",
+      "hidden": 0,
+      "description": "ロックマンX5でアーマーにセットできるパーツを8つ所持した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/0d4302d28a7dcfc9ac92f84383d58e0a10e70ade.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/ecf111fbfb46833ee06462d11c1a7b67e620a8f0.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "AC09",
+      "defaultvalue": 0,
+      "displayName": "ファルコンアーマー",
+      "hidden": 0,
+      "description": "ロックマンX5でファルコンアーマーを装備し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/e4134c25eef9645fc70bbbc1dc39931be96c370a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/01214a3d5f67ecc297771673edf8afc4de5da2d9.jpg",
+      "percent": "26.7"
+    },
+    {
+      "name": "AC10",
+      "defaultvalue": 0,
+      "displayName": "ガイアアーマー",
+      "hidden": 0,
+      "description": "ロックマンX5でガイアアーマーを装備し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/43cea094480a3ec09411addaa18b7a9c8fef7c45.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/0548b4ecb4024a02648dcdf6d36e1b2c7d1cfba3.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "AC11",
+      "defaultvalue": 0,
+      "displayName": "アクロバットスルー",
+      "hidden": 0,
+      "description": "ロックマンX5で零空間ステージ1をダークホールドを使用せずに通過した（かけだしハンターモード不可）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/6c563574202f721e7e3ab36a5933203e8b552c51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/8077643c83ec7a5f4e06643c9e74a789c6404901.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "AC12",
+      "defaultvalue": 0,
+      "displayName": "トゲもへっちゃら",
+      "hidden": 0,
+      "description": "ロックマンX5でランダバンダ-Wをガイアアーマー装着状態で倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b03d84b68b7e0d451685ff30096fd1d577d118b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/a83c961feb7cdd41d678748419613f2717db4349.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "AC13",
+      "defaultvalue": 0,
+      "displayName": "最強アーマー",
+      "hidden": 0,
+      "description": "ロックマンX5でライト博士のカプセルからアルティメットアーマーを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/1a5bfb9b5add73131d70fa5fe3bcac51a2e0d3d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/2f2da5cec8b677c6d1278ce771f036daa0709aa9.jpg",
+      "percent": "17.9"
+    },
+    {
+      "name": "AC14",
+      "defaultvalue": 0,
+      "displayName": "やはり野望阻止",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/25e922d7d7d8aa9c68aa4feac64af1a3cad70bac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b3268abbd139ac5a4400b6a8ffbe793cfd441683.jpg",
+      "percent": "25.5"
+    },
+    {
+      "name": "AC15",
+      "defaultvalue": 0,
+      "displayName": "それぞれの未来",
+      "hidden": 0,
+      "description": "ロックマンX5ですべてのエンディングを見た",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/bf8396fff4fc89d30242792e8849c281646d18e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/7b9abe45faacbffaf99dfe18c22b6d0b7ce7078d.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "AC16",
+      "defaultvalue": 0,
+      "displayName": "ゼロ…いっしょに戦おう！",
+      "hidden": 0,
+      "description": "ロックマンX5をクリアした（かけだしハンターモード一切不可）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/0f46546bf22bf53b7b1d85b924c32a248e2f6311.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/6d2e322df3af54684b2b0b4566bbac1ac0027eca.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "AC17",
+      "defaultvalue": 0,
+      "displayName": "…ハッ！？",
+      "hidden": 0,
+      "description": "ロックマンX6でかけだしハンターモードで穴に落ちたあと復帰した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/922e83ad14173c3725a7b020cf2affc74b5e60e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/ff692f108f176f869d9c8325efe248084e2686b0.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "AC18",
+      "defaultvalue": 0,
+      "displayName": "終らない悪夢",
+      "hidden": 0,
+      "description": "ロックマンX6で1回のクリアまでのゲーム中にステージに影響の出るナイトメア現象を全8種類体感した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b8757cb220d3358cf2ed960ba7f33de122f44193.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/7298e2d7a3595e2fc68f22cd517df6f8f3249faa.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "AC19",
+      "defaultvalue": 0,
+      "displayName": "復活のハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/33e3230765a99b6b8765623261e3e6068be88019.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/e20ea6e40850397d85e7707c5748845ce7f39971.jpg",
+      "percent": "29.3"
+    },
+    {
+      "name": "AC20",
+      "defaultvalue": 0,
+      "displayName": "ブレードアーマー",
+      "hidden": 0,
+      "description": "ロックマンX6でブレードアーマーを装備し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/75b54b2b9122687abcf63261b6709928329e1020.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/c69cb3cc4c3f086e01157ee5c6896bfa83d40510.jpg",
+      "percent": "19.3"
+    },
+    {
+      "name": "AC21",
+      "defaultvalue": 0,
+      "displayName": "シャドーアーマー",
+      "hidden": 0,
+      "description": "ロックマンX6でシャドーアーマーを装備し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/73afb32d9fbabb7e2b3376933c4959d5f1c3c2ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/880646789815a4a9261d575540dfa817b8d9092e.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "AC22",
+      "defaultvalue": 0,
+      "displayName": "アルティメットアーマー",
+      "hidden": 0,
+      "description": "ロックマンX6でアルティメットアーマーを装備し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b2c42321a6e2da998809d16e4c8cdaa9e3852225.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/edba69215b20ee785ee3a55bcab0e5c6fb728322.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "AC23",
+      "defaultvalue": 0,
+      "displayName": "ゼロブラック",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/f910b04dbbbfd92bf990e3cbc2f692a4d447f779.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/4c2fed60e0d5aaeb44d4a37e1c12ca7f85659ebd.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "AC24",
+      "defaultvalue": 0,
+      "displayName": "特A級のその先へ",
+      "hidden": 0,
+      "description": "ロックマンX6でハンターランクをGA以上にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/59cf83a449c8fd4f5f7f6b201ad3b8e71a4051af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/66000eec114aab3bfcf7d3ab7696cd6cc0f7179d.jpg",
+      "percent": "24.3"
+    },
+    {
+      "name": "AC25",
+      "defaultvalue": 0,
+      "displayName": "正攻法",
+      "hidden": 0,
+      "description": "ロックマンX6で8ボス全員を倒してから秘密研究所へと向かった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/852d0f21b554394c2cef3724d3a27ed53971a963.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/20d99e549761405955314dfbbcadd9752807b1f3.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "AC26",
+      "defaultvalue": 0,
+      "displayName": "当然野望阻止",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/19e72b110fa8f4c5354bbecfc2e8a46f4da98e28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b423c05fdf928036cac610052cd496bd6e9dcc96.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "AC27",
+      "defaultvalue": 0,
+      "displayName": "人間とレプリロイドが平和にくらせる世界を！",
+      "hidden": 0,
+      "description": "ロックマンX6をクリアした（かけだしハンターモード一切不可）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/d5028b65b78db76029c7bbff3bb67187236bdf32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/1298aa113bcebccbdd3f5cfdf6ae8bb59f4656c0.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "AC28",
+      "defaultvalue": 0,
+      "displayName": "頼れるオペレーター",
+      "hidden": 0,
+      "description": "ロックマンX7でエイリアからのすべてのヒントメッセージを聞いた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/479d3e3e439e564b8e5e08fedee704946464a0d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/4c1e0b8d30fbbb23754681772758c3cb34521bc1.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "AC29",
+      "defaultvalue": 0,
+      "displayName": "僕はコピーロボット",
+      "hidden": 0,
+      "description": "ロックマンX7でアクセルのコピー能力を使って5種類の敵に変身した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/dfd0c44abcea70d502d656926c0eef3366dbf003.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/7a97a874003a37c88d7fc92ccf32200c9a9b5d98.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "AC30",
+      "defaultvalue": 0,
+      "displayName": "アクセル全開",
+      "hidden": 0,
+      "description": "ロックマンX7でアクセルですべての武器を使用し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b2cc4aab1aa97ea677485d4d4e7acf42a65ac34d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/f672df3e519242948905b870281da0e220c68ad0.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "AC31",
+      "defaultvalue": 0,
+      "displayName": "隙はゼロ",
+      "hidden": 0,
+      "description": "ロックマンX7でゼロですべての技を使用し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/ee51fa6673a8d180bf8d9e12d025ed107359b66d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/0822a87bf5d1d964076461ba3f1f6c5b1dd0f253.jpg",
+      "percent": "3.9"
+    },
+    {
+      "name": "AC32",
+      "defaultvalue": 0,
+      "displayName": "ハイパーX",
+      "hidden": 0,
+      "description": "ロックマンX7でエックスですべての武器を使用し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/63432561a09f9e4f291eb1fc2a9462e4f2ba0bdb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/998ae9272d94ca74388298a41f5cd0bfe4d06909.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "AC33",
+      "defaultvalue": 0,
+      "displayName": "お前の出番はない",
+      "hidden": 0,
+      "description": "ロックマンX7でパートナーチェンジを一度も行わずにいずれかのステージをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/82a46aac8b17d3960ce56a9285315920559551b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/3c7917adcde5017fd35672f13a8d275c8de4c9c2.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "AC34",
+      "defaultvalue": 0,
+      "displayName": "グライドアーマー",
+      "hidden": 0,
+      "description": "ロックマンX7で4つ全てのアーマーのパーツを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/3086db461c111a6a011dab8ad41e795ae0ed2434.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/cdc814cb49626afd10695b6cb35ebd40dcd6cb51.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "AC35",
+      "defaultvalue": 0,
+      "displayName": "ハイパーレスキュー",
+      "hidden": 0,
+      "description": "ロックマンX7で傷ついたレプリロイド達を全員救出した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/63cbdfa0ceb54eb166acff56be0475a8ca33c802.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/56077766572388c539e756bffdf26d1aece859d6.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "AC36",
+      "defaultvalue": 0,
+      "displayName": "とことん野望阻止",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/15230bf8d7f47f8fdeeaac543ded03edfec62a36.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/2fa402ebac060eda04b16a6fc5f36603589969cc.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "AC37",
+      "defaultvalue": 0,
+      "displayName": "最大強化",
+      "hidden": 0,
+      "description": "ロックマンX7でいずれかのキャラクターのチップによる強化を最大にした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/f9493705254de76db16a4f5f0ca95ca8a290a8e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/0258803c22612541d28a45934974d146c41ec4f0.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "AC38",
+      "defaultvalue": 0,
+      "displayName": "イレギュラーがなくなることも無いだろう…",
+      "hidden": 0,
+      "description": "ロックマンX7をクリアした（かけだしハンターモード一切不可）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/8b9f728a7cac53bd3222fb359f81aa77ee1b73b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/d2b6bbbc45f2d7d70f3816402bee9134e6378be3.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "AC39",
+      "defaultvalue": 0,
+      "displayName": "ヒーロートリオ",
+      "hidden": 0,
+      "description": "ロックマンX8でエックス、ゼロ、アクセル全員のPOWERが100％に到達した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/763e75469d1a19930f18a5932c5f6a0b0a2b7f2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/268d4395a016934d226558c707f4ed86ccdc37ee.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "AC40",
+      "defaultvalue": 0,
+      "displayName": "イカロスアーマー",
+      "hidden": 0,
+      "description": "ロックマンX8でギガクラッシュを使用し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/0d94b1081c880df455059d85173a2fb5a22fe33a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/27d875720dfde62d49923e995cc54334d556aff2.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "AC41",
+      "defaultvalue": 0,
+      "displayName": "ヘルメスアーマー",
+      "hidden": 0,
+      "description": "ロックマンX8でエクスドライブを使用し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/337a51f00ea7ae9ecab58f23fdc4d5e15258c3a6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/8c6f09c306d9fef2c362b2c2d416a1dd6a2835fb.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "AC42",
+      "defaultvalue": 0,
+      "displayName": "ファイナルアルティメットアーマー",
+      "hidden": 0,
+      "description": "ロックマンX8でノヴァストライクを使用し敵を倒した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/89990c11fd9d8bcf18bedd2187b784577a264a61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/7ca2717080cbb800c11457013774f93c4b6d1dad.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "AC43",
+      "defaultvalue": 0,
+      "displayName": "陰と陽",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/560b3f3d01760d1be723296c01640685e7fec9ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/53c450395ce5af4286e21e67e62b33ac4f17d375.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "AC44",
+      "defaultvalue": 0,
+      "displayName": "ビューティグラフィックス",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/6b3f4c5feb0754038a8cc3f96cbd8908a4506149.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/a0b024a9461b7c0bab5b0f5223b2948aef606ea7.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "AC45",
+      "defaultvalue": 0,
+      "displayName": "試し斬り",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/3b3d707086c1c1923d05fd0152a19571e0d599fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/444befc12d2417f3c5dfc9d29c320e5c8944cfa5.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "AC46",
+      "defaultvalue": 0,
+      "displayName": "永遠のライバル",
+      "hidden": 0,
+      "description": "ロックマンX8でゲートウェイをクリアするまでに4回のVAVA.V乱入を発生させ4回目の戦闘で勝利した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/0e0ccd5f9cd7f206e55e4b7bb9e826e41243c27e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/9d2781cca32f336b406a9cc758b209eceb7eaa7e.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "AC47",
+      "defaultvalue": 0,
+      "displayName": "DRN.003",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/ff394b0dfbe46e6b2ae4ea695ff5e711a74a0051.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/16cb7ce52595aa59feb28cd937aa5751d56680e8.jpg",
+      "percent": "11.7"
+    },
+    {
+      "name": "AC48",
+      "defaultvalue": 0,
+      "displayName": "絶対に野望阻止",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/dd05ff07c7f064b4f5b48ed95682d5093c07386c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/faa6a9c43bad88e6eccc7ff6f7dd23225dba24b7.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "AC49",
+      "defaultvalue": 0,
+      "displayName": "戦わなければならないんだ…　その運命ってやつと",
+      "hidden": 0,
+      "description": "ロックマンX8を難易度NORMAL以上でクリアした（かけだしハンターモード一切不可）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/536d1022e5400ff8e4ebd16d914b19dd673935c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/2f25d00e29e909b973516a8efa380b2dcd77524c.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "AC50",
+      "defaultvalue": 0,
+      "displayName": "速攻",
+      "hidden": 0,
+      "description": "Xチャレンジのいずれかのステージを、残りタイム9分以上でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/b945224fdc49e0ef66206b116795c47b58159944.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/2412b65c694eac6e258b097ea9b412d3b39b86b5.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "AC51",
+      "defaultvalue": 0,
+      "displayName": "持久戦",
+      "hidden": 0,
+      "description": "Xチャレンジのいずれかのステージを、残りタイム3分以下でクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/e387ed4e459f3a6595f343cf3eefed27b59f5e4e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/d9fab2415a95ee29abd6a06eb9e1b46ec6106771.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "AC52",
+      "defaultvalue": 0,
+      "displayName": "ベストハンター",
+      "hidden": 0,
+      "description": "Xチャレンジのすべてのステージをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/63e6148dc4beed04ac1c8f687fe18e38ff0a321d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/743900/32a8b166f75da4ffbbc92cb2ff4949417497fadf.jpg",
+      "percent": "5.3"
+    }
+  ]
+}

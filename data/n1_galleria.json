@@ -1,0 +1,478 @@
+{
+  "appid": 1998340,
+  "wiki": "n1_galleria",
+  "updated_at": "2026-12-14T08:17:07.564192+00:00",
+  "schema_updated_at": "2026-12-14T08:17:07.564192+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "グランドフィナーレ",
+      "hidden": 0,
+      "description": "“ガレリアの地下迷宮と魔女ノ旅団”に存在する全ての実績を取得しました。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/1b8e70ca97ede8068adc55b13953bf5469f48bdf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/71374df5da620d236068951ce7463b46e079e386.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "希望の陽花冠",
+      "hidden": 0,
+      "description": "【希望（きぼう）】未来に対して望みを掛けること、こい願うこと。絶望の底に咲く一輪の花。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "異界生体標本",
+      "hidden": 0,
+      "description": "【生（せい）】生きていること。生命活動のこと。活動状態の有機体。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "79.7"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "大賢者サーレの胸像",
+      "hidden": 0,
+      "description": "【信念（しんねん）】己が正しいと信じる考え、信じ念じ抜く意思。数多の可能性の排除。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "61.9"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "大商人のコンポート皿",
+      "hidden": 0,
+      "description": "【労働（ろうどう）】生命活動とは別軸でおこないの報酬として対価を得る行為。人生の意義、やりがいの一つ。ギフト。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "72.7"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "マスケスの首壺",
+      "hidden": 0,
+      "description": "【信頼（しんらい）】実績をもとに、相手を信じ頼りにすること。一方的な評価。圧力。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "56.7"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "クランビアーナの杯",
+      "hidden": 0,
+      "description": "【貢献（こうけん）】周りの物事に対して、役立つように尽力すること。共同体への寄与はその一員としての絶対条件。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "異界人ヌゥービィの頭骨",
+      "hidden": 0,
+      "description": "【怠惰（たいだ）】怠けてだらしのないこと。究極の幸せの形の一つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "古星皇帝の装身具",
+      "hidden": 0,
+      "description": "【権力（けんりょく）】支配し、他を服従させる強制力。他者の人生に介入し搾取する力。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "ルカーニャの星天青海文瓶",
+      "hidden": 0,
+      "description": "【芸術（げいじゅつ）】心のありようを表現する唯一無二の方法。技術の過多を競うもの。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "十三世王のチェス駒",
+      "hidden": 0,
+      "description": "【友情（ゆうじょう）】互いに価値を認め、信頼のもとに成り立つ情愛。愛の形の一部。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "50.8"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "ココルの第九碑板",
+      "hidden": 0,
+      "description": "【傲慢（ごうまん）】他人を見下し、横柄になること。おもい上がること。世間を知らないこと。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "翠地鳥獣模様更紗布",
+      "hidden": 0,
+      "description": "【悪（あく）】人の道義、倫理、感情に反する行い。ただし、道義、倫理は立場や時代で変化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "53.4"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "公爵夫人のギロチンダイス",
+      "hidden": 0,
+      "description": "【残酷（ざんこく）】生き物に対して、思いやりなく苦しみを与えること。むごたらしいこと。現実であること。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "エンプレスチェアー",
+      "hidden": 0,
+      "description": "【義（ぎ）】利にとらわれず正しい行いをなすこと。道理にかなったこと。我欲の放棄。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "49.5"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "ヴェルネットの万年時計",
+      "hidden": 0,
+      "description": "【死（し）】死ぬこと。生命活動が停止していること。活動の終焉を迎えた有機体。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "ダ文明死者の書",
+      "hidden": 0,
+      "description": "【献身（けんしん）】自身の損得を顧みず、人や物事に尽くすこと。自己犠牲の精神。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "46.6"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "リラ妃のティアラ",
+      "hidden": 0,
+      "description": "【節制（せっせい）】欲望を節度をもって慎むこと。理性で抑え、制御すること。人が人たりえる条件。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "異界見聞画",
+      "hidden": 0,
+      "description": "【正義（せいぎ）】人の道義、倫理に正しい行い。ただし、道義、倫理は立場や時代で変化する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "47.5"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "モルグ島の巡礼画",
+      "hidden": 0,
+      "description": "【信心（しんじん）】自身の心を信じること。仰ぐ相手を信じる信仰とは異なるもの。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "皇帝寵姫の耳飾り",
+      "hidden": 0,
+      "description": "【嫉妬（しっと）】他人の優れた能力や、愛情の行方について恨み妬むこと。独占と向上の源泉。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "43.7"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "ジョゼ妃の宝石戸棚",
+      "hidden": 0,
+      "description": "【高潔（こうけつ）】気高く、穢れのないこと、心。汚点を許さぬ偽りの仮面。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "69.6"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "アムの銘のあるビューロー",
+      "hidden": 0,
+      "description": "【挫折（ざせつ）】目的、計画を達成することなく、挫け、折れること。精神的な敗北。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "47.0"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "深キ闇ノ淵の巻貝",
+      "hidden": 0,
+      "description": "【憤怒（ふんぬ）】憤り、大いに怒ること。人間の力、可能性の源。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "マリーアンのハープ",
+      "hidden": 0,
+      "description": "【劣情（れつじょう）】性的ないやしい欲望のこと。動物的本能に基づく動物的な感情のこと。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "45.6"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "ビナーク５世の王錫",
+      "hidden": 0,
+      "description": "【変化（へんか）】ある状態からある状態へ変わること。化けること。変化しないもの、ことは存在しない。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "マダラ大火蜥蜴の卵",
+      "hidden": 0,
+      "description": "【性交（せいこう）】性的な肉体の交わりであり男女の性器の結合。生の目的の一つ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "50.4"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "聖ミンの魔面",
+      "hidden": 0,
+      "description": "【暴力（ぼうりょく）】物理的な力、破壊力。強制的に現状を維持、変化させる強い力。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "ルスカの種もみ",
+      "hidden": 0,
+      "description": "【束縛（そくばく）】他者の精神的ないし肉体的な自由を奪おうとする行為。完全な支配を望むこと。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "幻想サーカスのチケット",
+      "hidden": 0,
+      "description": "【運（うん）】人知を超越したはたらき、巡り合わせのこと。全てにおいて最上位の力。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "38.0"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "花達の園を潤す如雨露",
+      "hidden": 0,
+      "description": "【庇護（ひご）】弱きものを危険から守ること、かばうこと。格付けが完了していること。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "マグダラ大監獄の鍵",
+      "hidden": 0,
+      "description": "【罪悪（ざいあく）】道徳的な規範に反すること。傲慢なルールに基づく断罪。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "ラム劇場の舞台台本",
+      "hidden": 0,
+      "description": "【永遠（えいえん）】果てしなく続き、時間的な制限が存在しないこと。未知の概念。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "38.1"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "ルーベルプエッラの血痕",
+      "hidden": 0,
+      "description": "【才能（さいのう）】特定の物事を人以上にこなす、素養、能力。いつどのようなタイミングで覚醒するかは不明。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "魔女の自画像の欠片",
+      "hidden": 0,
+      "description": "【創造（そうぞう）】想像で新たなものを生み出すこと。神の真似事。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "テストラントの首飾り",
+      "hidden": 0,
+      "description": "【愛（あい）】いつくしみ幸せを強く願う心。人を人であらせ、人でなくす根源。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "58.6"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "エストメダル",
+      "hidden": 0,
+      "description": "【富（とみ）】価値あるあらゆる物財、精神の安寧。価値の変化で増減する不確実なもの。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "58.8"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "ガラヤのネジ",
+      "hidden": 0,
+      "description": "【勇気（ゆうき）】他者が怖気る困難や危険に立ち向かう心。確実な勝算があるとダメな無謀の末端。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "スーヤの手鏡",
+      "hidden": 0,
+      "description": "【無垢（むく）】あらゆる欲望からかけ離れ、けがれ無く潔白なこと。存在しないもの。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "ナザルのメダリオン",
+      "hidden": 0,
+      "description": "【快楽（かいらく）】快い感覚、感情。これを得ることは人生の意義の一つ。ギフト。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "賢者ラダムリアの書",
+      "hidden": 0,
+      "description": "【叡智（えいち）】深く道理を知り、得ている人。自身と他者の境界を作るきっかけ。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "45.7"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "メルカッツァの壺",
+      "hidden": 0,
+      "description": "【赤児（あかご）】種の幼い個体。幼体。可能性を失い続ける存在。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "マルドールの衣装箪笥",
+      "hidden": 0,
+      "description": "【苦難（くなん）】苦しみ、つらく困難なこと。人生の意義の一つ。ギフト。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "75.4"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "フランツの収蔵品目録",
+      "hidden": 0,
+      "description": "【貪欲（どんよく）】欲望のままに貪ること。進化の根源。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/8e1114644ad5acbb72326739f75956ee5334ea9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/45d75d0827bcb5eb3f2cdadbe43c78c2b74dfd0c.jpg",
+      "percent": "75.6"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "古キ盟約ニヨル宣誓",
+      "hidden": 0,
+      "description": "古の盟約による召喚と真名の盟約に宣誓した赤証／不定形魂（以下「甲」）と魔女（以下「乙」）は、魔女と魂の古の盟約により、以下の契約を締結する。1.乙は甲に対し、次条2～6に定める業務を委任し、甲はこれを受託した。2.甲は乙が求める使命をその真名にかけて遂行しなければならない。3.乙は甲に対して、その対価をなんら支払う義務はないものとする。4.依頼遂行のために必要なものは、全て甲が負担するものとする。5.本件を第三者に口外してはならない。6.本契約は甲が自ら望んで本世界に干渉する限り有効となる。／上記の受諾に関らず、真名を明かした時点で本契約に同意したとみなす。また承諾しかねる場合、本書を破棄しすみやかに乙の世界への干渉をやめなければならない。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/cabc19102b7f8835881942a9794a98eec5dd4a2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/dde64174fe284656dc66db69590eacb1a0d97b18.jpg",
+      "percent": "93.5"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "蒐集完成",
+      "hidden": 0,
+      "description": "ガレリアの地下迷宮に眠る、全ての“奇品”を回収しました。これにて、蒐集完成！これはスゴイことだ！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/37547503f71ca2ca2a39a54b1fc296484509ab6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/199dbb64f5e2587658fc83e6b04513b4924a9ca5.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "ガレリアの地下迷宮と魔女ノ旅団",
+      "hidden": 0,
+      "description": "“ガレリアの地下迷宮”を完全攻略。前人未到、人跡未踏の快挙！おめでとうございます！",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/37547503f71ca2ca2a39a54b1fc296484509ab6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1998340/199dbb64f5e2587658fc83e6b04513b4924a9ca5.jpg",
+      "percent": "22.1"
+    }
+  ]
+}
