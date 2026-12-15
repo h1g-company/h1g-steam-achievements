@@ -1,0 +1,358 @@
+{
+  "appid": 292120,
+  "wiki": "ff13",
+  "updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "achievements": [
+    {
+      "name": "ACV_EVENT_00",
+      "defaultvalue": 0,
+      "displayName": "運命への闘志",
+      "hidden": 0,
+      "description": "理不尽な運命に逆らい、戦場へと歩き始めた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/fdf556b42e890dbdc319bca5182b198f7cd828d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/a3387aeca04554cea2d2c86e5b1340ba79198bc7.jpg",
+      "percent": "89.9"
+    },
+    {
+      "name": "ACV_EVENT_01",
+      "defaultvalue": 0,
+      "displayName": "脅威への覚悟",
+      "hidden": 0,
+      "description": "戦場を駆け抜け、さらなる危地に侵入した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/f61760184de590c601f6218a08cc4ce19101145b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/25d756a2dc16ea5fef73464f4d45e75514b159a2.jpg",
+      "percent": "68.8"
+    },
+    {
+      "name": "ACV_EVENT_02",
+      "defaultvalue": 0,
+      "displayName": "悲劇への憤怒",
+      "hidden": 0,
+      "description": "脅威へ立ち向かい、苛酷な運命を背負った証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/aba17dae8e991da564cf62d0f8d167a5173e300e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/19a0e2529dbbda496bbc6a2c7aac128f55a06c8d.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "ACV_EVENT_03",
+      "defaultvalue": 0,
+      "displayName": "宿命への敵意",
+      "hidden": 0,
+      "description": "包囲網を突破し、生きのびるために進む証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/f219df277dd9d161032c8b653b397c1fd1fdfe75.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/b06cff091fcd4c1cae025bf9b2c103731b5119c9.jpg",
+      "percent": "53.6"
+    },
+    {
+      "name": "ACV_EVENT_04",
+      "defaultvalue": 0,
+      "displayName": "逆襲への決断",
+      "hidden": 0,
+      "description": "己を巻き込んだ運命への、反撃を決意した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/90110b40e167522513b811fe0c6ac8259e4b175d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/4dd0362c3e4437ce1a760c4368abceef6589fc81.jpg",
+      "percent": "44.5"
+    },
+    {
+      "name": "ACV_EVENT_05",
+      "defaultvalue": 0,
+      "displayName": "過去への追慕",
+      "hidden": 0,
+      "description": "逃亡を続けながら、過去の日々に思いをはせる証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/1433f055d2edd265e6b615e12a1dc51ae375ba22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/40e7da16942276f27e7fd6758d10169bfe9f304d.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "ACV_EVENT_06",
+      "defaultvalue": 0,
+      "displayName": "死闘への激情",
+      "hidden": 0,
+      "description": "厳戒態勢の敵陣へ、決意を秘めて乗り込んだ証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/29fa0097265de072c639a00346503391e5308f7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/9e89974d9aab914e5a15354d697972ff4284babb.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "ACV_EVENT_07",
+      "defaultvalue": 0,
+      "displayName": "恩讐への葛藤",
+      "hidden": 0,
+      "description": "罪悪感を抱えながら、逃避行の終わりへ至った証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/d3c98243027d5d572ac8cc3d5c7aac8d6a6ebc69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/a8a026df656ef44d00149c5544f635d277e6a251.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "ACV_EVENT_08",
+      "defaultvalue": 0,
+      "displayName": "解放への情熱",
+      "hidden": 0,
+      "description": "世界を変えるために、巨大な敵との闘争に挑む証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/5831ffaa800cd1c684e28554690d8b2e3ca89af2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/25b87f3a8055d00eacbe744e2a8d41c822df825f.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "ACV_EVENT_09",
+      "defaultvalue": 0,
+      "displayName": "真実への意志",
+      "hidden": 0,
+      "description": "世界の命運を翻弄する、真の脅威に直面した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/f5d39b4fd9ea8bf2ac98884bcd829582924c60e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/8429a03b502f49b5e4d0497edda27f1b051b1295.jpg",
+      "percent": "30.4"
+    },
+    {
+      "name": "ACV_EVENT_10",
+      "defaultvalue": 0,
+      "displayName": "救済への希求",
+      "hidden": 0,
+      "description": "運命を変える手がかりを求めて、魔境へたどりついた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/55a310f76810ea3a5271afca82b5a916fd162b8d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/133f6a81a2320f4781ad2e1d1d17a67871c594b0.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "ACV_EVENT_11",
+      "defaultvalue": 0,
+      "displayName": "絶望への勇気",
+      "hidden": 0,
+      "description": "呪われた宿命に逆らい、核心へと回帰した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/b66b703d34f97a04039bb16ff7e7bcbb09d489c1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/bf69e9a44b193f40b3f7ff12712aa993e5210b38.jpg",
+      "percent": "20.7"
+    },
+    {
+      "name": "ACV_EVENT_12",
+      "defaultvalue": 0,
+      "displayName": "未来への希望",
+      "hidden": 0,
+      "description": "犠牲を乗り越え、未来へと歩き始める証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/4278d76c4b995ccc4fe3c3b6d23d51c04b1d45f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/04841f771bada2c1c5e3c6a4fb15c4f4b4540cfd.jpg",
+      "percent": "17.1"
+    },
+    {
+      "name": "ACV_FIELD_00",
+      "defaultvalue": 0,
+      "displayName": "魔境の踏破者",
+      "hidden": 0,
+      "description": "果てしなく広がる魔境を、ひたむきに歩き続けた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/0449abef705a598935b5769e962f0e0a041210ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/109b4e6057634593a4bfd7b71af268b2f10ce136.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "ACV_FIELD_02",
+      "defaultvalue": 0,
+      "displayName": "ギサールの勲章",
+      "hidden": 0,
+      "description": "チョコボに乗って、埋もれたお宝をゲットした証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/1b9fd8664524320b01f5938e14bbf8b2a5284fdb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/931fef350396e2070d56661752c9cdd580a7bdb9.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "ACV_FIELD_03",
+      "defaultvalue": 0,
+      "displayName": "ケルガーの賞杯",
+      "hidden": 0,
+      "description": "冥碑より示された低難易度のミッションをすべて達成した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/dd9c9039337e76f1033d13762a78423bab4f16e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/d6f5727a13df177e722fde84a8fbb9b0f0d3bf06.jpg",
+      "percent": "19.5"
+    },
+    {
+      "name": "ACV_FIELD_04",
+      "defaultvalue": 0,
+      "displayName": "ゼザの玉杯",
+      "hidden": 0,
+      "description": "冥碑より示された中難易度のミッションをすべて達成した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/c880a44dfedd7170af27b9a15e7240c1085e1868.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/87dbd1eb5072fd3771928b19921abf4c7a50b154.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACV_FIELD_05",
+      "defaultvalue": 0,
+      "displayName": "鎮魂の献杯",
+      "hidden": 0,
+      "description": "魔境をさまよう強大な亡者と７度戦い、勝利した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/7e46c0c114429d29d7fade52467c581fab31f210.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/9522741b1f1ddcb0038f5e735f5ad731e79f18c3.jpg",
+      "percent": "3.5"
+    },
+    {
+      "name": "ACV_FIELD_06",
+      "defaultvalue": 0,
+      "displayName": "草色の征伐者",
+      "hidden": 0,
+      "description": "おなじみの緑のアイツと、その親玉をこらしめた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/f5082c275fd6944593daf5d12010fbbcdf9aab31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/d6699ab03f21ab11ddaa0d3434d547c6c6006666.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "ACV_FIELD_07",
+      "defaultvalue": 0,
+      "displayName": "淘汰の勝利者",
+      "hidden": 0,
+      "description": "魔境の巨人に示された試練を勝ち抜いた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/49894b7b199aff44f71bca1e91cae22866cc4a40.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/ba829c52a4745f8ac9c69cbc27d29d7c54260afe.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "ACV_FIELD_08",
+      "defaultvalue": 0,
+      "displayName": "ドルガンの賜杯",
+      "hidden": 0,
+      "description": "冥碑より示された高難易度のミッションをすべて達成した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/c401cda1a6e52707b42be1af3b43329c5ebd5390.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/ae7a0adc7ae1950abea3bc3b78c884da3f06ab30.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ACV_FIELD_09",
+      "defaultvalue": 0,
+      "displayName": "ガラフの聖杯",
+      "hidden": 0,
+      "description": "冥碑より示されたミッションをすべて達成した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/c3ea0ab3489bfbe1a58ab01e2cebc37b93f25187.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/af83166dc28772019346d91a011883bc2b38fac3.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACV_FIELD_10",
+      "defaultvalue": 0,
+      "displayName": "すべてを超えし者",
+      "hidden": 0,
+      "description": "冥碑より示されたミッションをすべて最高の評価で達成した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/10d73a787eecb3b63fc36a4b83bd17dc3a39c433.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/47700ef6fe672a1a8ffd4f09494ad7381df9f410.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACV_BATTLE_00",
+      "defaultvalue": 0,
+      "displayName": "突撃のルビー",
+      "hidden": 0,
+      "description": "ロール「アタッカー」を極めた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/260e83375220f6712828461fd2b24d9eb9532e31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/7caa3e01ffc990b38fa223b3036fe769c0cea4bc.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACV_BATTLE_01",
+      "defaultvalue": 0,
+      "displayName": "撃滅のサファイア",
+      "hidden": 0,
+      "description": "ロール「ブラスター」を極めた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/a2fc3742c2cf63270d3f85fc5149297693fddb83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/e178ad74c9562ba2e46ca4c07976f8af64bdb6d6.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACV_BATTLE_02",
+      "defaultvalue": 0,
+      "displayName": "守護のトパーズ",
+      "hidden": 0,
+      "description": "ロール「ディフェンダー」を極めた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/31a664fd81becc8297b96b92a113b1dd075166f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/47440551afb1322947ddad94a83273c780fc161a.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ACV_BATTLE_03",
+      "defaultvalue": 0,
+      "displayName": "呪禁のジェット",
+      "hidden": 0,
+      "description": "ロール「ジャマー」を極めた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/7729f567ba55328a527eb411e033c04fc98b3963.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/426c7d856e46ab54c0a263d52407e99269eb2c21.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACV_BATTLE_04",
+      "defaultvalue": 0,
+      "displayName": "鼓舞のアメジスト",
+      "hidden": 0,
+      "description": "ロール「エンハンサー」を極めた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/7af7352df6070f3c22dadf07604a222e60804dc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/2acc321e9f2b354126c9727d3667a129d6e80326.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "ACV_BATTLE_05",
+      "defaultvalue": 0,
+      "displayName": "治癒のエメラルド",
+      "hidden": 0,
+      "description": "ロール「ヒーラー」を極めた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/53e8644ccb7af07352833251396b4b73379aa565.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/f687e8a02bc5ced2b2054dce7cb99fb37c51251b.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "ACV_BATTLE_06",
+      "defaultvalue": 0,
+      "displayName": "限界の突破者",
+      "hidden": 0,
+      "description": "敵に１０００００以上のダメージを与えた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/60a7e22f7a06fa3365ef69eb2143988ec409fc60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/a999721281a112e6e6447f436470adff274fd988.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "ACV_BATTLE_07",
+      "defaultvalue": 0,
+      "displayName": "巨獣の討伐者",
+      "hidden": 0,
+      "description": "魔境の荒野をうろつく巨獣をしとめた証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/24a9b04c1ba8640658192eabd41744b4fdbde0bc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/6fbdc7d94415511854fdeda64010916c99321ff5.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACV_BATTLE_08",
+      "defaultvalue": 0,
+      "displayName": "全能のダイヤモンド",
+      "hidden": 0,
+      "description": "あらゆる能力の頂点まで成長した証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/221b9a25aa0cd5cc7aafe6ca2371a93f36405aa6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/ff857a27ca5fbaf5b31299dee81c79f5d69ab824.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "ACV_BATTLE_09",
+      "defaultvalue": 0,
+      "displayName": "すべてを得し者",
+      "hidden": 0,
+      "description": "あらゆる武器とアクセサリを、一度は手に取ったことがある証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/dfb81cb71f523efc7d7afd802bf119826cb9262c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/0a1b9f403740bf5c8ec24692dceeff6555afa510.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACV_BATTLE_10",
+      "defaultvalue": 0,
+      "displayName": "百識の賢人",
+      "hidden": 0,
+      "description": "１００種の敵の情報を完全に知りつくした証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/0c489b027a89521774e7212a060890b6f23ff71e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/f7f8ceb12d59d4e85af034d7138d2723f4c08f04.jpg",
+      "percent": "28.4"
+    },
+    {
+      "name": "ACV_BATTLE_11",
+      "defaultvalue": 0,
+      "displayName": "運命の覇者",
+      "hidden": 0,
+      "description": "世界の命運を決する最終決戦で最高の評価を得た証です。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/2144ba7425727964f3c9fa39eabb429a4866c4b5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/292120/81f2bff4a1b10803df59a7f40e5020ab695d9b38.jpg",
+      "percent": "8.1"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T08:17:07.564192+00:00",
-  "total_registered": 769,
+  "updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "total_registered": 771,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -1210,7 +1210,7 @@
     {
       "wiki": "storyteller",
       "status": "ok",
-      "count": 25
+      "count": 28
     },
     {
       "wiki": "steam_world_dig",
@@ -2120,7 +2120,7 @@
     {
       "wiki": "palworld",
       "status": "ok",
-      "count": 75
+      "count": 84
     },
     {
       "wiki": "retrotica",
@@ -3749,8 +3749,8 @@
     },
     {
       "wiki": "liminal",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 50
     },
     {
       "wiki": "dokimon-frontier",
@@ -3846,6 +3846,16 @@
       "wiki": "lostplanet-col",
       "status": "error",
       "error": "ValueError"
+    },
+    {
+      "wiki": "kiminozo",
+      "status": "ok",
+      "count": 38
+    },
+    {
+      "wiki": "ff13",
+      "status": "ok",
+      "count": 35
     }
   ]
 }

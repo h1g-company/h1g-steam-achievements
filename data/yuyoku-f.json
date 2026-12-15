@@ -1,8 +1,8 @@
 {
   "appid": 1179060,
   "wiki": "yuyoku-f",
-  "updated_at": "2026-12-14T08:17:07.564192+00:00",
-  "schema_updated_at": "2026-12-08T06:16:14.417531+00:00",
+  "updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
   "achievements": [
     {
       "name": "YF_GET_ALL_ACHIEVEMENTS",
@@ -78,7 +78,7 @@
       "description": "Shot down over 200 non-Fraulein enemy aircraft. (Excluding Practice Mode)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/863602bc98ef835d136a1512997a44aa249986af.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/12d8b237e9966475622e13811eb8d5a3848921c2.jpg",
-      "percent": "59.4"
+      "percent": "59.3"
     },
     {
       "name": "YF_SHOOTING_DOWN_FIXED_ENEMY_500",
@@ -88,7 +88,7 @@
       "description": "Shot down over 500 non-Fraulein enemy aircraft. (Excluding Practice Mode)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/cda8d54bbd81845534f20495fd0934c661a9190e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/2505d521d18d0de149e13196adbedd9eff121db6.jpg",
-      "percent": "46.2"
+      "percent": "46.1"
     },
     {
       "name": "YF_SHOOTING_DOWN_FRAULEIN_100",
@@ -98,7 +98,7 @@
       "description": "Shot down over 100 enemy Frauleins. (Excluding Practice Mode)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/2924c60f7bf50d492517532113875b86f40da79f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/ba7c5e359a60fab80279ef062f9d58838dc744bb.jpg",
-      "percent": "46.4"
+      "percent": "46.3"
     },
     {
       "name": "YF_SHOOTING_DOWN_FRAULEIN_500",
@@ -147,7 +147,7 @@
       "description": "Cleared Chapter 2.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/197a33c8564ee11adb6b5e598cef06f3ab87a934.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/67059044f6e385f8cc3e8e328e155be2d4eed8e0.jpg",
-      "percent": "61.4"
+      "percent": "61.3"
     },
     {
       "name": "YF_CLEAR_CHAPTER_3",
@@ -176,7 +176,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/e94e15f50e6ca2bd7eb6e06e9e5cddcaabec7036.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1179060/45985c325f469a36744f6b7787acf32e09fb5193.jpg",
-      "percent": "39.5"
+      "percent": "39.4"
     },
     {
       "name": "YF_WATCH_AVENT_FLUGEL",
