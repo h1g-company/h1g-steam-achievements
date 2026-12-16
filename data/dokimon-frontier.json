@@ -1,0 +1,328 @@
+{
+  "appid": 5589330,
+  "wiki": "dokimon-frontier",
+  "updated_at": "2026-12-16T08:49:55.712365+00:00",
+  "schema_updated_at": "2026-12-16T08:49:55.712365+00:00",
+  "achievements": [
+    {
+      "name": "teachers_pet",
+      "defaultvalue": 0,
+      "displayName": "Teacher's Pet",
+      "hidden": 0,
+      "description": "Finish Lumi's practice battle.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/c3d6b1930053fa86f0d317126052cff2c7da7251.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/8130b1a0cdaf2f790b32fc6c84ee00eeb05cd009.jpg",
+      "percent": "95.3"
+    },
+    {
+      "name": "warp_speed",
+      "defaultvalue": 0,
+      "displayName": "Warp Speed",
+      "hidden": 0,
+      "description": "Take the portal down to your first run.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/9c90a5e9dec874908553b1e5d88cc8cb8fccd8c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/9b6ceb6bf03119cd701f1619923a9668b9f0d8ea.jpg",
+      "percent": "82.8"
+    },
+    {
+      "name": "captal_gains",
+      "defaultvalue": 0,
+      "displayName": "Captal Gains",
+      "hidden": 0,
+      "description": "Catch your first Dokimon.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/2d006bf68d6508f2eb30565be5a28ee77fba993f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/fb3262ef7e1ae21c3ac7d46dc490d6a5abd1d7c7.jpg",
+      "percent": "71.8"
+    },
+    {
+      "name": "guard_down",
+      "defaultvalue": 0,
+      "displayName": "Guard Down",
+      "hidden": 0,
+      "description": "Beat an area's Guardian.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/2b46af93d677e19fe6030ccb23437596a76cc793.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/c87af28b15aabdcedb50eab88b91451e7b4ffd51.jpg",
+      "percent": "61.3"
+    },
+    {
+      "name": "mission_clear",
+      "defaultvalue": 0,
+      "displayName": "Mission Clear",
+      "hidden": 0,
+      "description": "Clear Tier I of any area.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/a0fa5d10085f2a568f2d8ad4f1850604260354ca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/a0f28306bd0cdb7438625882d709ac4b5d0a5df1.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "glow_up",
+      "defaultvalue": 0,
+      "displayName": "Glow Up",
+      "hidden": 0,
+      "description": "Evolve a Dokimon.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/eaa0d9766b54ed9c38b47932a6c7d997c1aca11e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/f4c54818105be6aa9303aac7229c17470016eb01.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "xero_tolerance",
+      "defaultvalue": 0,
+      "displayName": "Xero Tolerance",
+      "hidden": 0,
+      "description": "Beat the boss of Xero's Base, the last area of World 1.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/a47b95601fdc2e30cb10bc0aef6e950f7e34ed6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/6cb2e79182551f7b0d98a311883d9bf0f81d9b0b.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "bamboozled",
+      "defaultvalue": 0,
+      "displayName": "Bamboozled",
+      "hidden": 0,
+      "description": "Beat the boss of Bamboo Woods, the last area of World 2.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/b18d1b31006e92993028ecd61a36b82f54bebf11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/1670c1b0d26fc564a0dbe599c44ecbb2b97eb12d.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "frontiers_edge",
+      "defaultvalue": 0,
+      "displayName": "Frontier's Edge",
+      "hidden": 0,
+      "description": "Beat the boss of the Wasteland, the last area of World 3.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/d7daaebfeb5d9e9547571b373cb7ffa383f42cb0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/8dd999a5ccdc823f650b3f7729910b7f2c58632b.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "tier_three",
+      "defaultvalue": 0,
+      "displayName": "Turning Up the Heat",
+      "hidden": 0,
+      "description": "Clear Tier III of any area.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/cc4588c57d2e38d67136a80c7f67cb58409c8461.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/caafafc99b993f33d33f02901227ec2d368aa00a.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "high_five",
+      "defaultvalue": 0,
+      "displayName": "High Five",
+      "hidden": 0,
+      "description": "Clear Tier V of any area.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/c168b54fb4980ad5fd56914438b05b56d1ff88cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/69664889ea89f7cfb581c70af840f22d7b8db922.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "frequent_flyer",
+      "defaultvalue": 0,
+      "displayName": "Frequent Flyer",
+      "hidden": 0,
+      "description": "Clear Tier I in all 13 areas.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/8390ef911344ac4765cff326491e5495590e0cff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/c2476d98b4866c3df90214154aaacbc4aa0fb223.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "frontier_master",
+      "defaultvalue": 0,
+      "displayName": "Frontier Master",
+      "hidden": 0,
+      "description": "Clear Tier V in all 13 areas.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/f08832b5a18019ee3b196598d9901747e8fb876a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/41116b154afb575845c6c719c40031799fa0b399.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "rush_hour",
+      "defaultvalue": 0,
+      "displayName": "Rush Hour",
+      "hidden": 0,
+      "description": "Win a Boss Rush with Mira.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/91eb4b01c17a39caf75eb4ad6527049dad7e8c5c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/84098702ac4f08a8307a5116fe454e426f5c2a20.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "mira_approves",
+      "defaultvalue": 0,
+      "displayName": "Mira Approves",
+      "hidden": 0,
+      "description": "Win a Boss Rush in each of the three worlds.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/a605859df8e624b5b5caf5fd8c5e9efbd4a6e44d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/9b2b14f569a5559d5e04602dd9ab7ddad1cce7db.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "no_end_in_sight",
+      "defaultvalue": 0,
+      "displayName": "No End in Sight",
+      "hidden": 0,
+      "description": "Reach floor 25 in Endless.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/dc19886372c278ecb0e25fb7239897fb73edc4d0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/78597d053c7aeeb3befdd3973cac4bcbed45ec4d.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "still_going",
+      "defaultvalue": 0,
+      "displayName": "Still Going",
+      "hidden": 0,
+      "description": "Reach floor 50 in Endless.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/4a9ad1082376a7a478b150fa5daa49989a9a1db0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/24235b88da77e7f0198e925165f82d56bb970319.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "rogue_wave",
+      "defaultvalue": 0,
+      "displayName": "Rogue Wave",
+      "hidden": 0,
+      "description": "Reach wave 25 in DokiRogue.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/ee4a7ab47fa5f8781d63ba5da99307e47414201d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/6eb5b7b91fd78c8f5c748182e5b0fa01bc0936db.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "on_a_roll",
+      "defaultvalue": 0,
+      "displayName": "On a Roll",
+      "hidden": 0,
+      "description": "Win 10 battles in a row in Streak.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/645ca9451880b436c15f2174815e2fa97d8a2b65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/fdbca626a021f5f9fe109ce9413abb2352f91af2.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "sora_keeps_count",
+      "defaultvalue": 0,
+      "displayName": "Sora Keeps Count",
+      "hidden": 0,
+      "description": "Win 25 battles in a row in Streak.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/ab7366f4574b2b2df914948e2e32ce934b057719.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/e7472f72193b93063e975833aff8448cca585d2b.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "collector",
+      "defaultvalue": 0,
+      "displayName": "Collector",
+      "hidden": 0,
+      "description": "Catch 25 kinds of Dokimon.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/a496d9da006041bad1f183ee4551eaa900a8df82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/eb8ed998cab9a2b4f7a93b5258787eace7733aaa.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "halfway_there",
+      "defaultvalue": 0,
+      "displayName": "Halfway There",
+      "hidden": 0,
+      "description": "Catch 50 kinds of Dokimon.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/ca05be36c78c7826f39da0c05ea9c266cf387429.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/435f9163e2dcc7666efb23aac6541c15524a1565.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "full_house",
+      "defaultvalue": 0,
+      "displayName": "Full House",
+      "hidden": 0,
+      "description": "Catch all 100 Dokimon in the base Dex.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/8dd72f65b4fd62369de4b7065f610d8c9a8b872e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/0fd870f5fd724204780b87a6e248109025a838a6.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "monster_of_legend",
+      "defaultvalue": 0,
+      "displayName": "Monster Of Legend",
+      "hidden": 0,
+      "description": "Catch or evolve one of the 3 legendary Dokimon.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/6a6ca57ee3a42be878001e1be67e74b1bb3868c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/d898e5e21a7b478302a2eb023e1b40d004ded9da.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "rookie_no_more",
+      "defaultvalue": 0,
+      "displayName": "Rookie No More",
+      "hidden": 0,
+      "description": "Reach Ranger Lv 10.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/d3a9a1fbb13140cc12e10bfb9969f75d393f1ceb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/4e834ddd860883b3dfda587b9c871ec80b105179.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "seasoned_ranger",
+      "defaultvalue": 0,
+      "displayName": "Seasoned Ranger",
+      "hidden": 0,
+      "description": "Reach Ranger Lv 30.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/8fb2b317ac910afd69de866e31f2def1e7632e72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/287fc21d6934f3d6ec26e2dd53d8fd96a33abb8e.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "route_66",
+      "defaultvalue": 0,
+      "displayName": "Route 66",
+      "hidden": 0,
+      "description": "Reach Ranger Lv 66, the top.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/3f64bdb8e69016ca46430c905f56eee12fbaa919.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/3164c4130291b245f92498e6b5c5dcbbbf5d67e7.jpg",
+      "percent": "1.0"
+    },
+    {
+      "name": "jack_of_all_trades",
+      "defaultvalue": 0,
+      "displayName": "Jack of All Trades",
+      "hidden": 0,
+      "description": "Clear a Tier as a Relic Hunter, a Beast Master and an Elementalist.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/406a75a5fbc421c9f8c69e4f7cc0ba9db8aa48a5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/718bf2a5efe05dff826e8f02fd4bdc44df061e1b.jpg",
+      "percent": "0.9"
+    },
+    {
+      "name": "dressed_to_warp",
+      "defaultvalue": 0,
+      "displayName": "Dressed to Warp",
+      "hidden": 0,
+      "description": "Buy an outfit at the mirror and wear it.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/4372ae25236e5a8234d42f04563f12a0e2f4f367.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/283492e378554d2fa726237770a8c1ee84aa94ef.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "room_for_one",
+      "defaultvalue": 0,
+      "displayName": "This One's A Keeper!",
+      "hidden": 0,
+      "description": "Put a Dokimon in the Doki Chamber.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/70fd7148b9598e3c3e03d9a2d5cec70f966de93f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/6a40dae9ecf92ffeeb59f3904f5d25155a68d214.jpg",
+      "percent": "50.4"
+    },
+    {
+      "name": "lumis_errands",
+      "defaultvalue": 0,
+      "displayName": "Lumi's Errands",
+      "hidden": 0,
+      "description": "Finish all 20 side quests.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/e0c1882510f18fda8d3c7e17068cad4ea0c0f62c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/128a1b91e56a1460fafc69773b202890ac421eae.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "eyes_on_you",
+      "defaultvalue": 0,
+      "displayName": "Eyes on You",
+      "hidden": 0,
+      "description": "Land one of the nine top-tier moves.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/c55c4f91f3442d7c95154af54f7408a1a34c83cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/5589330/dcd47944197ff0480ece13135bddc6e301c36b69.jpg",
+      "percent": "1.5"
+    }
+  ]
+}

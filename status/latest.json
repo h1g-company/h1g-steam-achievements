@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-16T08:49:55.712365+00:00",
   "total_registered": 771,
   "results": [
     {
@@ -3754,8 +3754,8 @@
     },
     {
       "wiki": "dokimon-frontier",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 32
     },
     {
       "wiki": "yumezame",
