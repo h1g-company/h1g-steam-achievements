@@ -1,7 +1,7 @@
 {
   "appid": 1276760,
   "wiki": "db_thebreakers",
-  "updated_at": "2026-12-17T00:36:42.805066+00:00",
+  "updated_at": "2026-12-17T22:28:58.256472+00:00",
   "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
   "achievements": [
     {
@@ -32,7 +32,7 @@
       "description": "コスチュームを変更する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/cd0554854f2eacdbd906f5949ce5c36d7eb698ef.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/7234e9072968781df74849d182b638d1d9362d71.jpg",
-      "percent": "62.1"
+      "percent": "62.0"
     },
     {
       "name": "ACHIEVEMENT_3",
@@ -42,7 +42,7 @@
       "description": "トレーニングでいずれかのスキルを+20まで強化する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/6c7030c445e8994451833c9f52f2d14314ebb575.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ad2cfcead4083534b20f3bc6901868f9a84a00b6.jpg",
-      "percent": "16.8"
+      "percent": "16.7"
     },
     {
       "name": "ACHIEVEMENT_4",
@@ -52,7 +52,7 @@
       "description": "いずれかのレイダーのスキルを+20まで強化する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ec5bc8525c715f54f701d31cc946511e3092cb47.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/d270ce42c9056278660a59ace00f52103ea361bc.jpg",
-      "percent": "14.3"
+      "percent": "14.2"
     },
     {
       "name": "ACHIEVEMENT_5",
@@ -82,7 +82,7 @@
       "description": "サバイバーレベル30になる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/6b0433f8bdf9189d15b53d8e19d37263186aab0e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/526c294a8dc9a7ba2af1001416529a5068a163bb.jpg",
-      "percent": "35.4"
+      "percent": "35.3"
     },
     {
       "name": "ACHIEVEMENT_8",
@@ -132,7 +132,7 @@
       "description": "1マッチ中に超タイムマシン起動キーを2つ設置完了する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/5e69187787864a3414f9a1cb5cef19b0bf669814.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/0c06c6763580441cff6d6d63d7531502898f779d.jpg",
-      "percent": "53.4"
+      "percent": "53.3"
     },
     {
       "name": "ACHIEVEMENT_13",
@@ -152,7 +152,7 @@
       "description": "超タイムマシン起動システムを破壊する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/88cc52f000f45d1f6f6b86749dfe477eae4b1a12.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/c2ed30329eb0a63a65b5ef8e16f7a49c97669ac5.jpg",
-      "percent": "33.1"
+      "percent": "33.0"
     },
     {
       "name": "ACHIEVEMENT_15",
@@ -172,7 +172,7 @@
       "description": "サバイバーで1マッチ中に5人の民間人を救出する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/4e9c3d7fb48d67afae7e49a33893044c4b4c707c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/5f7eee6471791ece5d374e1ca94538a39be77d1b.jpg",
-      "percent": "30.0"
+      "percent": "29.9"
     },
     {
       "name": "ACHIEVEMENT_17",
@@ -202,7 +202,7 @@
       "description": "レイダーでサバイバーに特殊なフィニッシュを決める",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/10089b38b4a58e726ee08f153a770cc88580be41.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/87c986501253c5029c90ea8323d0be7edd2a15d4.jpg",
-      "percent": "40.1"
+      "percent": "40.0"
     },
     {
       "name": "ACHIEVEMENT_20",
@@ -212,7 +212,7 @@
       "description": "3人以上の仲間と一緒にタイムマシンで脱出する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/3018dee18b217f56e803b94217d7dd71136189e5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/c6fcb3f826a3658ec58ad00c3c3cc4a37768e00f.jpg",
-      "percent": "35.4"
+      "percent": "35.3"
     },
     {
       "name": "ACHIEVEMENT_21",
@@ -222,7 +222,7 @@
       "description": "1マッチ中に3度レイダーに追われて逃げ延びる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/2d3e471fdceb0c335f1d0367c57eda047d41a5bc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/d65df5c9a032312f5af948bb6aba2ada7815e71c.jpg",
-      "percent": "52.6"
+      "percent": "52.5"
     },
     {
       "name": "ACHIEVEMENT_22",
@@ -242,7 +242,7 @@
       "description": "チェンジパワーを集めてレベル３に到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/30e962a87b680c954faf4aef5d913bda64050ae6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/077db2fa231997522b8af5417f409a7edcb62f6e.jpg",
-      "percent": "53.0"
+      "percent": "52.9"
     },
     {
       "name": "ACHIEVEMENT_24",
@@ -262,7 +262,7 @@
       "description": "味方にフィニッシュを決めようとしているレイダーを止める",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ee96f137a12a1323069ae9ebc7c77dc7d4fdad49.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/271ebb1d4a258b7876e1c07147158364134aabbc.jpg",
-      "percent": "36.3"
+      "percent": "36.2"
     },
     {
       "name": "ACHIEVEMENT_26",
@@ -282,7 +282,7 @@
       "description": "サバイバーでアクティブスキルを使用する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/93bdb6dbfb8361336d45bc6b323ae667855d2962.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/f614f6dfb8c6c237d1d08e45f7d53ad80b0ee2c0.jpg",
-      "percent": "75.6"
+      "percent": "75.5"
     },
     {
       "name": "ACHIEVEMENT_28",
@@ -302,7 +302,7 @@
       "description": "ドラゴンチェンジせずに超タイムマシン起動システムを破壊しようとしているレイダーに殴りかかる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/7e483b4f2277bbefac188036c77c10eecf11f34a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/361e20c07adf39b7173d1bd95b8878a56d779791.jpg",
-      "percent": "19.5"
+      "percent": "19.4"
     },
     {
       "name": "ACHIEVEMENT_30",
@@ -312,7 +312,7 @@
       "description": "1マッチ中に3人のダウンした味方を蘇生する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/8b3935e70d7d811a28862ef85461525a43bdac1f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/bbc0838b6a9d65464fab4705e7c440e032062762.jpg",
-      "percent": "39.7"
+      "percent": "39.6"
     },
     {
       "name": "ACHIEVEMENT_31",
@@ -332,7 +332,7 @@
       "description": "エモーションする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/da06c6f5f474e6ceafdecf1feba74de042aa7681.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/4b70027c855f16758af4dce249f9dd4796e06250.jpg",
-      "percent": "68.4"
+      "percent": "68.3"
     },
     {
       "name": "ACHIEVEMENT_33",
@@ -382,7 +382,7 @@
       "description": "1マッチ中に5つの赤いアイテムボックスを開ける",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/f58202a2582448b81d0189e1f7474ccf83113aac.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/b0da00ef50bea76be2a920ff90713c40a66641e4.jpg",
-      "percent": "56.7"
+      "percent": "56.6"
     },
     {
       "name": "ACHIEVEMENT_38",
@@ -392,7 +392,7 @@
       "description": "1マッチ中に6回自動販売機で買い物する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/216c34f42c77f10f35f3872c7d76bf5e646399f3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/eb8baa838afaa4b16c051ceeb8593d2dd1ae3859.jpg",
-      "percent": "14.3"
+      "percent": "14.2"
     },
     {
       "name": "ACHIEVEMENT_39",
@@ -402,7 +402,7 @@
       "description": "神龍に願いを叶えてもらう",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/5c9b22725357dcd0af033904abaa5e3f598686cf.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/793221d40178ff14f4169e609d30ee8e8da09418.jpg",
-      "percent": "31.1"
+      "percent": "31.0"
     },
     {
       "name": "ACHIEVEMENT_40",
@@ -412,7 +412,7 @@
       "description": "サバイバーが全員生存した状態で超タイムマシンを起動完了する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/8c1f590e332fdb814c3b8e0efd11be7a3233bbe8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/332109bebed86f6e84e8d9fb2ef6f4c543e622e7.jpg",
-      "percent": "43.1"
+      "percent": "43.0"
     },
     {
       "name": "ACHIEVEMENT_41",

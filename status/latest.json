@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T00:36:42.805066+00:00",
-  "total_registered": 772,
+  "updated_at": "2026-12-17T22:28:58.256472+00:00",
+  "total_registered": 775,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -3739,8 +3739,8 @@
     },
     {
       "wiki": "kaijuprincess",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 39
     },
     {
       "wiki": "sunsethills",
@@ -3861,6 +3861,21 @@
       "wiki": "phantom-kingdom",
       "status": "ok",
       "count": 20
+    },
+    {
+      "wiki": "biohazard",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "biohazard2",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "memoriesoff-sorekara",
+      "status": "ok",
+      "count": 19
     }
   ]
 }
