@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:28:58.256472+00:00",
+  "updated_at": "2026-12-18T22:26:05.151812+00:00",
   "total_registered": 775,
   "results": [
     {
@@ -3734,8 +3734,8 @@
     },
     {
       "wiki": "actofgod",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 44
     },
     {
       "wiki": "kaijuprincess",
@@ -3759,8 +3759,8 @@
     },
     {
       "wiki": "yumezame",
-      "status": "error",
-      "error": "RuntimeError"
+      "status": "ok",
+      "count": 42
     },
     {
       "wiki": "yuppie_psycho",
