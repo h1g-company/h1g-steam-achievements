@@ -1,7 +1,7 @@
 {
   "appid": 2231380,
   "wiki": "ghost-recon_bp",
-  "updated_at": "2026-12-18T22:26:05.151812+00:00",
+  "updated_at": "2026-12-19T21:41:17.723180+00:00",
   "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
   "achievements": [
     {
@@ -32,7 +32,7 @@
       "description": "第3章の終わりに到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/9793a9b896ec9f2fb90cb2a88ccf21a75f3e0137.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/22b04d47c32840cdc5325d7e83e1a4790b2218e0.jpg",
-      "percent": "11.7"
+      "percent": "11.8"
     },
     {
       "name": "GRBreakpoint_Ach_4",
@@ -82,7 +82,7 @@
       "description": "「帰還不能点」をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/935a027d5780422be72ce259328f79e1b687ba08.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/db27ed08aa14701973abf300fdc1073f08e66b25.jpg",
-      "percent": "9.9"
+      "percent": "10.0"
     },
     {
       "name": "GRBreakpoint_Ach_9",
@@ -212,7 +212,7 @@
       "description": "100,000スケル・クレジットを使用する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/ee87f4ca5d30499da3c12688358b611cc466b00c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/b361fb9477360e47e10db2771e8d0327b710afcb.jpg",
-      "percent": "18.8"
+      "percent": "18.9"
     },
     {
       "name": "GRBreakpoint_Ach_22",
@@ -242,7 +242,7 @@
       "description": "敵のドローンを50機破壊する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/ba4556ed8852f2535691ba1673b852d20892270f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/1c110f7839c53f761513d4b8536155f037dfa602.jpg",
-      "percent": "14.0"
+      "percent": "14.1"
     },
     {
       "name": "GRBreakpoint_Ach_25",
@@ -282,7 +282,7 @@
       "description": "ワールドで手がかりを20見つける",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/08224ecb49ad5158af711bcec0d1d51072ec9fb1.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/ae8d3e5a43d0ead08b9df11655793ab48e466801.jpg",
-      "percent": "20.8"
+      "percent": "20.9"
     },
     {
       "name": "GRBreakpoint_Ach_29",
@@ -312,7 +312,7 @@
       "description": "ベヒモスを倒す",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/83a49b15d568f331ea581bb3680422cec4673252.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/0f10a6e4e39482c5ec13483bec7ab722531f5ee8.jpg",
-      "percent": "24.5"
+      "percent": "24.6"
     },
     {
       "name": "GRBreakpoint_Ach_32",
@@ -372,7 +372,7 @@
       "description": "CO-OPでミッションを3つクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/af0ba5159a9c542e595b7d1fd23c04225aa5aeec.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/553e29b62121ab39130976095670cfd600a1ce5c.jpg",
-      "percent": "22.2"
+      "percent": "22.3"
     },
     {
       "name": "GRBreakpoint_Ach_38",
@@ -382,7 +382,7 @@
       "description": "CO-OPで他のプレーヤーが敵を排除した直後に、別の敵を1体排除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/7e7011fc9337a25a72f7b27157e0141c89ca3da1.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/231b44d5bde6d64957989c635ddca25e22a7ce85.jpg",
-      "percent": "28.5"
+      "percent": "28.6"
     },
     {
       "name": "GRBreakpoint_Ach_39",
@@ -442,7 +442,7 @@
       "description": "ステルス中に近接攻撃で突撃兵、ランチャー兵、スナイパー兵を排除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/056044794954919ac3f6322c5df0542e50ed6603.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/d81ceb8b7e451345010896d79aed1653794dbfb8.jpg",
-      "percent": "9.0"
+      "percent": "9.1"
     },
     {
       "name": "GRBreakpoint_Ach_45",
@@ -482,7 +482,7 @@
       "description": "200m以上離れたところにいる敵2人を、3秒以内にヘッドショットで排除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/3b31b9fa5896ce89513e7bf3719f735a7717f09f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/7b5489d35907c79b5879b9eba87ae1fa8613e111.jpg",
-      "percent": "12.5"
+      "percent": "12.6"
     },
     {
       "name": "GRBreakpoint_Ach_49",
@@ -492,7 +492,7 @@
       "description": "ベースジャンプで着地して5秒後に敵1人を排除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/6ad015f5a4b9307c5810507d69465dd303fb484c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/b16dc724a67b8abf59f1759f2248a0331a1c5501.jpg",
-      "percent": "13.5"
+      "percent": "13.6"
     },
     {
       "name": "GRBreakpoint_Ach_50",
