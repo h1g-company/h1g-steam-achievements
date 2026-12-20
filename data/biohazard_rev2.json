@@ -1,0 +1,438 @@
+{
+  "appid": 287290,
+  "wiki": "biohazard_rev2",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ACH_ALL_EP1_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "『流刑地にて』",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP1] エピソードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f69a3c288aeb0355f0e172dca579675276ef1318.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/61b5e044b8b80e2611ecd0c3b2e32103277b96d7.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "ACH_SURVIVAL_ALL_EP1_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP1] タイムリミットモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP1] タイムリミットモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/01ad7d57eec6ff1404d33fc2191a85c7e31b9e4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/68ee595b5dbdb86317734eb12dcbd83e7be1bca4.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACH_INVISIBLE_ALL_EP1_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP1] インビジブルモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP1] インビジブルモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/606ca3ee1965d248bd35443648fa7cd23b42f446.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/ba37e5a8005442f28d1478947dbb1c85719565b0.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACH_CHALLENGE_MEDAL_EP1_COMP",
+      "defaultvalue": 0,
+      "displayName": "[EP1] メダルコンプリート",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP1] 「チャレンジメダル」を全て取得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/de0aaa224e344a85f905e4d615a6a5403f1228f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/42971ddbb8d86fc8f58de31a8eb0670aa8a5be4c.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_CAMPAINF_PT_MEDIUM",
+      "defaultvalue": 0,
+      "displayName": "バウンティハンター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 累計 50000 BPを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/b3f64aa5670f1bdfdc1f9ddca235dc56b789ea59.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/46872585ae0512b252ac31c6fce26f5f1ff0c961.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "ACH_FLAME_NOT_USED",
+      "defaultvalue": 0,
+      "displayName": "火の用心",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP1] クレア編で火炎放射像を使わずに、収容施設を脱出する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f5d293086cf69bb5ff8a3aaefaf3b8f0d3d5f130.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/c983414abe9a762a8fcf970aac595a294aa4af5f.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "ACH_PROGRESSOR_KILL",
+      "defaultvalue": 0,
+      "displayName": "アフリクテッドハンター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 「アフリクテッド」を100体以上倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/4dbd9ff795fb49b29f34c8bd941d7417b5c3c18b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/d86b9af83d9b8a47f2a677cca1a34c7b70af0d7e.jpg",
+      "percent": "27.2"
+    },
+    {
+      "name": "ACH_HOMUNCULUS_KILL",
+      "defaultvalue": 0,
+      "displayName": "レヴェナントハンター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 「レヴェナント」を100体以上倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/afc60e9a910223288ed1ef67854235902767376d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/a5046c95b7a8481f5ee9135b7bc5e3ab63314137.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "ACH_KNIFE_WEAPON_KILL",
+      "defaultvalue": 0,
+      "displayName": "ナイフファイター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] ナイフ（プレイヤー操作時）で敵を100体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/acdb5dd4bb35fe290f5776aa7d830d56920074ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/4277d6b0c2d5f46bd82e10508eae1f1300120c7d.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "ACH_BLOW_ATK_KILL",
+      "defaultvalue": 0,
+      "displayName": "インファイター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 打撃（プレイヤー操作時）で敵を50体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/271b342d7c7d26bd48f2dbd4745b5973a017d432.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/061f9e681ab58660b56e34f68cfd719aab83989a.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACH_GRAP_BLOW_KILL",
+      "defaultvalue": 0,
+      "displayName": "安らかに眠れ",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 追い打ち（プレイヤー操作時）で敵を50体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/013e24b4c79a26590707ee9e4d29b978c1356bf6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/1fda3f15cd7596a7d56bd9f6e7452bebb0c22cd9.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "ACH_BACK_ATK_KILL",
+      "defaultvalue": 0,
+      "displayName": "忍びよる影",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 不意打ちで敵を20体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/e5edd1ad50a130ec2526ba46894e5179801ccde3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/3673b9037cec54a4e987bb82b7794c4dd4669af5.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "ACH_LIGHT_ATK",
+      "defaultvalue": 0,
+      "displayName": "我に光あり",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] モイラのライト（プレイヤー操作時）で敵を50回ひるませる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/9ecb88ce67b1fbb0d68017b70f54f6c4a718e480.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/64e9f41ee8b4f238df623637b4efb348acf56b64.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "ACH_BAR_WEAPON_KILL",
+      "defaultvalue": 0,
+      "displayName": "バールファイター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] モイラのバール（プレイヤー操作時）で敵を50体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/1cc328127f6b5ff8072ac859712eb3951183eac3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/cffcb93f32ad32cc7519c1f45264ad638c93e0b2.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACH_STONE_KILL",
+      "defaultvalue": 0,
+      "displayName": "ストーンファイター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] ナタリアの石（プレイヤー操作時）で敵を20体倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/8f0833609f93ca91322df4b2d2ccdeff431a05b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/8b80d0d415cc4329f11052b52aef470f1fbb0369.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACH_KNIFE_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "ナイフ一本あればいい",
+      "hidden": 0,
+      "description": "[MAIN EPISODE]  ナイフ以外の武器を使わずに、エピソード1をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/6c8dd7e79955f9fb93bd3ac961ca768862e69a10.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/29a3754ed329bd4ee47baaec74e8695fda16b9ac.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_SHOT_TWO_KILL",
+      "defaultvalue": 0,
+      "displayName": "一石二鳥",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 1発の弾丸で、2体の敵を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/62d0b3b33bb435dc235c3ff73712847eb77c13ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/0beeb1466525beb933deef835d7b74e3d6ddf2d7.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "ACH_HOMU_WEAPON_DEST",
+      "defaultvalue": 0,
+      "displayName": "武装解除",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] レヴェナントの武器付きの腕を30回破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f195250b49176453a9eab29421acb83d886852ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/da56df10be7e036b7d6e1e1f02c9572d7157a94d.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACH_PROG_JUMPATK_STOP",
+      "defaultvalue": 0,
+      "displayName": "カウンターヒット",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] ジャンプ中のアフリクテッドを30回撃ち落とす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/d8decbe74e3ebb724f2cafae9a8d8a3a67634387.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/dbc2f326186d52a9d1fd8b6ab3852506904bf36e.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_GRAP_COMBINATION",
+      "defaultvalue": 0,
+      "displayName": "ハイキックコンビネーション",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] モイラでひるませた敵にクレアが打撃して、コンビネーションを決める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/5b9aebbdae5ac0072e8f301dc43191f91afafc58.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/a81ef78efab8a3f08d8d125b9a143dbd766a855b.jpg",
+      "percent": "46.8"
+    },
+    {
+      "name": "ACH_ASSIST_HOLD_HELP",
+      "defaultvalue": 0,
+      "displayName": "レスキュー",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 掴まれているパートナーを10回救出する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f38b13622eaae939c55b8ed67e8e6d11ac7455a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/4ee91367ed597b6eed86b139b31cc8e148b193bf.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "ACH_BOTTLE_FIVE_KILL",
+      "defaultvalue": 0,
+      "displayName": "一網打尽",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 爆発ビン、火炎ビンのいずれかで、一度に5体以上の敵を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f50560384111018fb3277256da0ed4ef8e32acf8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/6d3b36b5bd0b50fb6325c7a058d123b3abaecdfd.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ACH_SYS_RAID_MISSION_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "RAIDの始まり",
+      "hidden": 0,
+      "description": "[RAID] ミッションを1つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/fc51fa7047dc2ce6f4d1765b862355db2ada5730.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/57fd22c989a4a849b7e638a838b6fc422e230d46.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACH_SYS_RAID_USE_JUDGMENT",
+      "defaultvalue": 0,
+      "displayName": "鑑定士",
+      "hidden": 0,
+      "description": "[RAID] 鑑定をする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/fd3c8a8fef190fe6995d7c9e09b09d65701e81ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/8c66993f23b1ba400141aaeea23699e4e594617e.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "ACH_SYS_RAID_DUNGEON_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "征服者",
+      "hidden": 0,
+      "description": "[RAID] ダンジョンを1つクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/1848d0c1db74e21776c73afb298bcfceab8ee2dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f0cb409b1c133bd822caa50dead0b524b6743466.jpg",
+      "percent": "14.1"
+    },
+    {
+      "name": "ACH_ALL_EP2_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "『観察』",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP2] エピソードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/a043af379bba1535e8ae35f215a064a234b7f9f6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/e00b55a435c7f6782013af61617d5ab99874b204.jpg",
+      "percent": "21.5"
+    },
+    {
+      "name": "ACH_SURVIVAL_ALL_EP2_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP2] タイムリミットモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP2] タイムリミットモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/a9331f921c0b61628ea9d8612ddbe213d689f553.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/160bd075837bfdecd7fcb892ed2b2439441d8752.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACH_INVISIBLE_ALL_EP2_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP2] インビジブルモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP2] インビジブルモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/fb1ce1b066c9706ba4c2ee8275aeb73828540fc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/1f9dd7f7a823dc79e96579e0d6b41bc47e0c1880.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_CHALLENGE_MEDAL_EP2_COMP",
+      "defaultvalue": 0,
+      "displayName": "[EP2] メダルコンプリート",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP2] 「チャレンジメダル」を全て取得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/03b2367c0a5ae047950fea06881ec99e015a8c14.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/e56f65d6f435ebfec12f449bcadd62014ce2b9d1.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACH_PEDRO_PAST_KILL",
+      "defaultvalue": 0,
+      "displayName": "ペドロ…ごめんなさい…",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP2] クレア編でペドロを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/29dced63517f84a6e150bfca39156a1bce7c1d6d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/343da41f9252593c2564b3a2bec07148d452b1a9.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "ACH_GHOST_KILL",
+      "defaultvalue": 0,
+      "displayName": "グラスプハンター",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] 「グラスプ」を20体以上倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/7ecc954fc2dc132f11b3edec8f86bced7de7548e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f2293f9978dee9bede86070153e27cf974c321b1.jpg",
+      "percent": "15.2"
+    },
+    {
+      "name": "ACH_ALL_EP3_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "『審判』",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP3] エピソードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/0951feef89eb3e205254b993008707c31b6c084c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/240df348633fc7292ced85d410188177262bdaca.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "ACH_SURVIVAL_ALL_EP3_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP3] タイムリミットモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP3] タイムリミットモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/826faa66094ea9b4bf844bb94de5d75ba705a2bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/bf04b551bf620d630948168d878800f61c2b3090.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_INVISIBLE_ALL_EP3_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP3] インビジブルモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP3] インビジブルモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/535a7f498c7617ef68004135498c437ccded32a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/518e07e30460f42256a46041c0bc420b34114f53.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACH_CHALLENGE_MEDAL_EP3_COMP",
+      "defaultvalue": 0,
+      "displayName": "[EP3] メダルコンプリート",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP3] 「チャレンジメダル」を全て取得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/3cca9c41314d201d6806542a212a992cd8e3b0ae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/0d9169cba67db65a2a0f33fa5fc7d611b84bb748.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACH_MOIRA_NEIL_KILLED",
+      "defaultvalue": 0,
+      "displayName": "恐怖を乗り越えて",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP3] クレア編でモイラがニールにトドメを刺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/5225f9c51c87dff75107b66a5fb046aeced23693.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/0ebcc9b66d3ff498d4613fccc05af345fb235d61.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "ACH_FLOOD_GATE_ITEM_GET",
+      "defaultvalue": 0,
+      "displayName": "時を越えた協力、水門の向こう",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP3] バリー編の下水道の水門の奥のアイテムを入手する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/92db3a78ce9dddea645e1ec3c8ee900c0772acc7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/3935d2dbec39a6c8d21880d6ad36f08c857b5b90.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "ACH_ALL_EP4_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "『変身』",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP4] エピソードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/3cf5b93916f948a7be3f887fbdac06a45f2fc307.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f3419cf0cb0fa426cdab36be3259906219e9059c.jpg",
+      "percent": "17.3"
+    },
+    {
+      "name": "ACH_SURVIVAL_ALL_EP4_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP4] タイムリミットモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP4] タイムリミットモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/c094a6a27959462011961330f77493b18a1ee8b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/90d513ea0998a50de62a49463e946551e10643a3.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACH_INVISIBLE_ALL_EP4_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "[EP4] インビジブルモードクリア",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP4] インビジブルモードをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/2f375a7563e189a705e0954c3ed24ad76019fdf4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/eff114d362802a714c5ae5de11470a010efde122.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACH_CHALLENGE_MEDAL_EP4_COMP",
+      "defaultvalue": 0,
+      "displayName": "[EP4] メダルコンプリート",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP4] 「チャレンジメダル」を全て取得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/b0b94dd88056103b94e9ead988c3e88ca9d67440.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/cf38828479ad149a1127a625b09fa6cfb6172846.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACH_PAST_GHOST_KILL",
+      "defaultvalue": 0,
+      "displayName": "ハイド・アンド・シーク",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP4] 難易度「NORMAL」以上で、クレア編の塔のグラスプを全て倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/a6f2bb1a59b11af69f48393c634626502a11413f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/b37f3183c0af7a401b59712eb17a6cd07e197554.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACH_FLOOD_GATE_USED",
+      "defaultvalue": 0,
+      "displayName": "時を越えた協力、2つのルート",
+      "hidden": 0,
+      "description": "[MAIN EPISODE] [EP4] バリー編の廃棄場の2つのルートを制覇する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/1bdea96d316b566c7ca0318017b30ef3eb89d0fb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/d78f4f74ad926967424d7a74b4498e8fc27c5ce7.jpg",
+      "percent": "4.6"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "appid": 4520550,
+  "wiki": "route16_t",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "R16T_ACHIEVEMENT_1_1",
+      "defaultvalue": 0,
+      "displayName": "マッド・エックス 発進",
+      "hidden": 0,
+      "description": "ゲームを起動",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/e2f3d1b74c898332bc6926104ef61b868fe45a28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/f8638e01c4b2e41fccab3c8615e097f992cff5e5.jpg",
+      "percent": "100.0"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_2",
+      "defaultvalue": 0,
+      "displayName": "快適なドライブ",
+      "hidden": 0,
+      "description": "モード EASY で16000点を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/e2f3d1b74c898332bc6926104ef61b868fe45a28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/f8638e01c4b2e41fccab3c8615e097f992cff5e5.jpg",
+      "percent": "41.8"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_3",
+      "defaultvalue": 0,
+      "displayName": "加速するスリル",
+      "hidden": 0,
+      "description": "モード NORMAL で16000点を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/e2f3d1b74c898332bc6926104ef61b868fe45a28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/f8638e01c4b2e41fccab3c8615e097f992cff5e5.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_4",
+      "defaultvalue": 0,
+      "displayName": "死線への挑戦",
+      "hidden": 0,
+      "description": "モード DIFFICULT で16000点を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/7ad53cdafa624507df67ce07964d0ef9889b1a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/a1df2c7ed3da9090aac690948cec4f4a9ce9986e.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_5",
+      "defaultvalue": 0,
+      "displayName": "スクラップ・メーカー",
+      "hidden": 0,
+      "description": "敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/e2f3d1b74c898332bc6926104ef61b868fe45a28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/f8638e01c4b2e41fccab3c8615e097f992cff5e5.jpg",
+      "percent": "44.1"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_6",
+      "defaultvalue": 0,
+      "displayName": "歴史に刻む一撃",
+      "hidden": 0,
+      "description": "コフンで敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/e737ce8513bf70ba26f01f6dcb86ea7f7c632242.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/71f9398e5f8fe410d14cda9dee97911c870e87cb.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_7",
+      "defaultvalue": 0,
+      "displayName": "難攻不落を越えて",
+      "hidden": 0,
+      "description": "ラウンド9クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/7ad53cdafa624507df67ce07964d0ef9889b1a91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/a1df2c7ed3da9090aac690948cec4f4a9ce9986e.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_8",
+      "defaultvalue": 0,
+      "displayName": "マッド・エックス マスター",
+      "hidden": 0,
+      "description": "160000点を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/e737ce8513bf70ba26f01f6dcb86ea7f7c632242.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/71f9398e5f8fe410d14cda9dee97911c870e87cb.jpg",
+      "percent": "23.2"
+    },
+    {
+      "name": "R16T_ACHIEVEMENT_1_9",
+      "defaultvalue": 0,
+      "displayName": "ルート16の常連",
+      "hidden": 0,
+      "description": "16回ログイン",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/e737ce8513bf70ba26f01f6dcb86ea7f7c632242.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4520550/71f9398e5f8fe410d14cda9dee97911c870e87cb.jpg",
+      "percent": "9.3"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "appid": 1483300,
+  "wiki": "mazm_operazanokaijin",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "AchievementItem_FarewellParty",
+      "defaultvalue": 0,
+      "displayName": "遭遇",
+      "hidden": 0,
+      "description": "歓送式で「オペラ座の怪人」を目撃する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/e9add84d43bf987f8368e96ef35b7c49b456b6f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "56.3"
+    },
+    {
+      "name": "AchievementItem_AngelOfMusic1",
+      "defaultvalue": 0,
+      "displayName": "異邦人同士",
+      "hidden": 0,
+      "description": "行き詰った時にカルロッタに助言をもらう。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/26fe4042537499cde61c1f29d61b76c9c2086ca7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "AchievementItem_RedLetter",
+      "defaultvalue": 0,
+      "displayName": "氷山の一角",
+      "hidden": 0,
+      "description": "ある人を激怒させるために、「傑作」を破壊する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/eed2c4ebb03c713da433738b3457154b1423712a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "30.7"
+    },
+    {
+      "name": "AchievementItem_ManBehindMask",
+      "defaultvalue": 0,
+      "displayName": "人生、苦痛、奈落の底",
+      "hidden": 0,
+      "description": "恐ろしい男の正体を明かす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/2c5586ceb6bc278a2a6cf1d5e23260e51b746f3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "AchievementItem_SecretEngagement",
+      "defaultvalue": 0,
+      "displayName": "婚約者の披露",
+      "hidden": 0,
+      "description": "クリスティーヌと共にメグ・ジリー、ソレリ、ジャームに会う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/2fed5c16b24c69584a875cff628561651690f827.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "AchievementItem_ConfessOnRoof",
+      "defaultvalue": 0,
+      "displayName": "ラウル！",
+      "hidden": 0,
+      "description": "命をかけて、愛する人を信じる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/7c3210da8bc4216c94792a37d0c1ccb6ec8ba58b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "AchievementItem_TwoSearchParty",
+      "defaultvalue": 0,
+      "displayName": "恐怖の象徴",
+      "hidden": 0,
+      "description": "燃える生首に関する真実を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/d128458f10b3c76c7272a3e8144772ff625bb5f0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "AchievementItem_FallDown",
+      "defaultvalue": 0,
+      "displayName": "不変",
+      "hidden": 0,
+      "description": "メグに再び命令を強いる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/7c76803411e9bfcda5ef88ae4aa6258a72d06608.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "AchievementItem_APlay",
+      "defaultvalue": 0,
+      "displayName": "不器用",
+      "hidden": 0,
+      "description": "エリックに通じない嘘をつく。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/530de190a4436ea6c2c365565f4a388dc8448896.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "13.2"
+    },
+    {
+      "name": "AchievementItem_Mask1",
+      "defaultvalue": 0,
+      "displayName": "回想",
+      "hidden": 0,
+      "description": "仮面をエリックに渡す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/6a44f94f79a6a68d5c84222d4219cdb04309f2cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "12.5"
+    },
+    {
+      "name": "AchievementItem_Mask2",
+      "defaultvalue": 0,
+      "displayName": "裁き",
+      "hidden": 0,
+      "description": "仮面をマラクに渡す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/2a25a491a86cb1cfa748cf019690939ce942aedd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "AchievementItem_GoodBye1",
+      "defaultvalue": 0,
+      "displayName": "そして君は",
+      "hidden": 0,
+      "description": "列車の切符を受け取る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/f333baed31f79549b23d58cb0a4764a874327229.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "AchievementItem_GoodBye2",
+      "defaultvalue": 0,
+      "displayName": "アブラクサス",
+      "hidden": 0,
+      "description": "列車の切符を拒絶する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/b6f479b89b1fc43c8e30fd5b0c30b07c8b13d0f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "AchievementItem_Psychology",
+      "defaultvalue": 0,
+      "displayName": "心理学研究家",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/01e427e15a6ac02da6d9afb50f3414fb9eee95f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "AchievementItem_Chandelier",
+      "defaultvalue": 0,
+      "displayName": "シャンデリア職人",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/01e427e15a6ac02da6d9afb50f3414fb9eee95f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "17.6"
+    },
+    {
+      "name": "AchievementItem_Struggle",
+      "defaultvalue": 0,
+      "displayName": "闘士",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/01e427e15a6ac02da6d9afb50f3414fb9eee95f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "AchievementItem_Streets",
+      "defaultvalue": 0,
+      "displayName": "旅人",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/860af8d771d19f49bb84a4150a35926ac2a2904a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "23.8"
+    },
+    {
+      "name": "AchievementItem_Faust",
+      "defaultvalue": 0,
+      "displayName": "『ファウスト』専門家",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/860af8d771d19f49bb84a4150a35926ac2a2904a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "14.2"
+    },
+    {
+      "name": "AchievementItem_Death",
+      "defaultvalue": 0,
+      "displayName": "死を見つめる者",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/860af8d771d19f49bb84a4150a35926ac2a2904a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "AchievementItem_Characters",
+      "defaultvalue": 0,
+      "displayName": "劇場の顔役",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/01e427e15a6ac02da6d9afb50f3414fb9eee95f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "8.2"
+    },
+    {
+      "name": "AchievementItem_Music",
+      "defaultvalue": 0,
+      "displayName": "マエストロ",
+      "hidden": 0,
+      "description": "雑学を獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/01e427e15a6ac02da6d9afb50f3414fb9eee95f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "12.7"
+    },
+    {
+      "name": "AchievementItem_AngelOfMusic2",
+      "defaultvalue": 0,
+      "displayName": "天使の助け",
+      "hidden": 0,
+      "description": "天使に会った後、歌の技術が向上している事を確認する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/c5b8311d7c006478a346648aa367bbed0afb74bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "AchievementItem_OnStrike1",
+      "defaultvalue": 0,
+      "displayName": "私の権威！",
+      "hidden": 0,
+      "description": "初めての支給日に、支配人室で権威を示そうとして屈辱を受ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/4da0887f39911da051a96d2308bba7b0bfc0ae7f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "AchievementItem_OnStrike2",
+      "defaultvalue": 0,
+      "displayName": "正義の勝利",
+      "hidden": 0,
+      "description": "真実を知ったカルロッタから、劇場の外で仕返しされる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/5ae1f394f24dc19b19ae19faa37b9727075e66ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/8c0944e6a1c4ebdb977b0b9e4341b1147d48ceb1.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "AchievementItem_CatAds",
+      "defaultvalue": 0,
+      "displayName": "ニャンセプション",
+      "hidden": 0,
+      "description": "猫の考えていることを理解する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/e1e77e222bcdcc01ea50f1b7b4073b5fbc814491.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1483300/ac8eb55fbfda4418b3af04fc4a5156da4f873c6e.jpg",
+      "percent": "85.5"
+    }
+  ]
+}

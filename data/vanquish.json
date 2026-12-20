@@ -1,0 +1,508 @@
+{
+  "appid": 460810,
+  "wiki": "vanquish",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "ある日のDARPA",
+      "hidden": 0,
+      "description": "チュートリアルを全てクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/84bdc9fd04bccafbf8530cb506380fce6bcbf422.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "67.6"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "スペースノルマンディ",
+      "hidden": 0,
+      "description": "Act.1をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/17adc69e0d1f2a185153a885eced51dae0f8da27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "47.6"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "グランドヒル攻略",
+      "hidden": 0,
+      "description": "Act.2をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/e10c6b7ff37a00f49197d606d821ab8b42f19103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "テーバイ王「クレイオン」",
+      "hidden": 0,
+      "description": "Act.3をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/34c6746924462c8985bb6be4be409136039c1b83.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "俺のやり方",
+      "hidden": 0,
+      "description": "Act.4をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/bcfd4496c6f3771a250670f4d50e4fe7300da0b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "27.1"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "ミッションコンプリート",
+      "hidden": 0,
+      "description": "Act.5をクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/c0502065041ea54706f8cf3774d6c60f6f47f15c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "26.0"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "生還者",
+      "hidden": 0,
+      "description": "全Actをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/5ee1cb8d2675a3ff6e8e4ee9ae63e7dccf067fa3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "スペースノルマンディ（HARD）",
+      "hidden": 0,
+      "description": "Act.1をクリア（難易度HARD以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/b1a000e5cdf8a8cb95736b2bd01a58d47754ba13.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "8.6"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "グランドヒル攻略（HARD）",
+      "hidden": 0,
+      "description": "Act.2をクリア（難易度HARD以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/7f41642e3b4b22406d18a1906bffd4bc7c4e76e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "6.8"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "テーバイ王「クレイオン」（HARD）",
+      "hidden": 0,
+      "description": "Act.3をクリア（難易度HARD以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/b75937ccc88b93541a1dfc1ddf75f3796bdfb01e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "5.8"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "俺のやり方（HARD）",
+      "hidden": 0,
+      "description": "Act.4をクリア（難易度HARD以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/88a84736911641deebe0a7f7bca19f50e8b42e88.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "ミッションコンプリート（HARD）",
+      "hidden": 0,
+      "description": "Act.5をクリア（難易度HARD以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/670c0915f490cb760da31a04aa851153569467cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "A.R.S.マスター",
+      "hidden": 0,
+      "description": "全Actをクリア（難易度HARD以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/48fe02022096c8171ad140b7768a24305fe43627.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "武器コレクター",
+      "hidden": 0,
+      "description": "全ての武器をスキャニング（入手）する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/eb3d65d32d5c4cb9978be375711201acc149a9f8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "45.6"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "レベルアッパー",
+      "hidden": 0,
+      "description": "武器レベルをどれか一種類MAXまで上げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/07d0da8fc003c0dc0387a92c3f0d427be6fbe0ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "闘争か逃走か",
+      "hidden": 0,
+      "description": "アクティブARモード中（能動的なスロー中）に敵を破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/a1971fd17f702569f64c49bbbfea80997b86d109.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "70.4"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "瞳孔拡大",
+      "hidden": 0,
+      "description": "アクティブARモード中（能動的なスロー中）に敵を連続で3体破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/ee4a6f799fbaa463499d7c70c826e624f30b3361.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "クローズコンバット",
+      "hidden": 0,
+      "description": "近接攻撃で敵を10体破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/2ac5b983a2d9abd344eb4c0de63ee15745909eba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "ガチムチ万歳",
+      "hidden": 0,
+      "description": "近接攻撃で敵を100体破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/298e8137ef7b6393942c21d59e2775203a9831d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "衛生兵",
+      "hidden": 0,
+      "description": "味方を回復する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/66757f03c2d8c00352e837149f421ded378934ad.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "77.9"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "ナイチンゲール",
+      "hidden": 0,
+      "description": "味方を20人回復する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/a0d56db30c5eef0f29bb2b815a61d8b75cb7be73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "32.2"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "死にたがり",
+      "hidden": 0,
+      "description": "1回のARモード中（ダメージによるスロー中）に敵を3体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/aed4d4d872f24588dec14ec3c6a86b34166d5363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "44.8"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "チキンレース",
+      "hidden": 0,
+      "description": "ブーストダッシュをゲージギリギリまで行い続ける",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/deeca18736bb771883a04433b1ca336a70d7581a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "19.7"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "本塁打",
+      "hidden": 0,
+      "description": "飛来するミサイル･グレネードを破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/a6bcfa6315607ad5f9c2300a8fd2a842b3e183aa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "69.9"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "ゴッド本塁打",
+      "hidden": 0,
+      "description": "飛来するミサイル･グレネードを10回破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/da77cd7b5f4c508ea81bce59bb1764787fa679b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "58.0"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "残虐行為",
+      "hidden": 0,
+      "description": "ロマノフの腕と脚を破壊してからトドメを刺す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/3129db2a8b8f3dd23b0ac84972ad7113a1d4397a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "ボコる",
+      "hidden": 0,
+      "description": "近接攻撃でロマノフを破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/3445c7ec617876dcd2d9de0891cb44cd52059890.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "ゴッドげんこつ",
+      "hidden": 0,
+      "description": "近接攻撃のみでロマノフを連続2体破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/8d216a589076200bf29bdf8ddd7cbe8bda1d8af7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "トリプルキル",
+      "hidden": 0,
+      "description": "1発のハンドグレネードで3体の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/3070b8019211f555e3421201c0244afcafea96c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "53.9"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "ホールインワン",
+      "hidden": 0,
+      "description": "ハンドグレネードでシケイン（カバー地形に変形する敵ロボット）を破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/0e4cc1fb5faefbd275d834511c89a0fd9d2a8f1b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "感電死",
+      "hidden": 0,
+      "description": "EMPエミッターで動けない敵を10体倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/7a37534f399bd11c113ef9a39872d37daccefc5a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "1ショットマルチキル",
+      "hidden": 0,
+      "description": "LFEガンで同時に2体以上の敵を倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/3ac56006b48ef57b37c2e9b0d1e025932124068a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "どこで使い方を習った？",
+      "hidden": 0,
+      "description": "ロケットランチャーの爆発に巻き込んで敵3体を破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/d9d3a91d29a5b845cf136c5f712d8f1edca79b28.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "迸る閃光",
+      "hidden": 0,
+      "description": "ロックオンレーザーで一度に4体破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/d20eda8896da1612bb3101564c6becd6a27d4697.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "4.6"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "なさけむよう",
+      "hidden": 0,
+      "description": "アルゴスの両腕・頭部・背部を全て破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/82ecf0e183852abb449a78b344eeb5931636f250.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "役立たずとは言わせない",
+      "hidden": 0,
+      "description": "Act.2-2「激流」にて敵飛行輸送機を奪取した後、敵を一機も逃さない",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/d7e5fb1b191e33f2519810d912b644a12a5ed078.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "41.4"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "失敗は成功のもと",
+      "hidden": 0,
+      "description": "Act.2-3「悪夢」にてアルゴス２体を二足歩行状態で破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/b33c82293c32a42207547a4a1c28da0f7048c5f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "3.2"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "楽天主義者保護キャンペーン",
+      "hidden": 0,
+      "description": "Act.3-2「強襲」広場のパングロス（コロニー建造者）の像を守り通す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/62c8933e898cae2445ecf94794d406202db4fd7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "2.9"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "破壊し尽くすだけだ!!",
+      "hidden": 0,
+      "description": "Act.3-3「眩暈」にてカノン砲を二台破壊してクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/f87783d9443247b8271fe06a6e717b5e26730bac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "フィッシャーおじさん",
+      "hidden": 0,
+      "description": "Act.3-4「飛龍」にてモノレール乗車中、サーチライトや敵に見つからずに通過",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/b1ec321a4c8e032512ca9cf7c6288f074c204856.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "蛇のように",
+      "hidden": 0,
+      "description": "Act.3-4「飛龍」に出現する浮遊タレットを全て破壊",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/18a41311096c08baafa661f925ddd55ae607be14.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "2.4"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "ガーディアン",
+      "hidden": 0,
+      "description": "Act.3-5「絶望」で味方AFVを一輌たりとも破壊させなかった",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/df8e6a5e62a239793539c0bada5be06dfca6e4c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "はやくしろ",
+      "hidden": 0,
+      "description": "Act.3-7「亡霊」にてクレイオン頭頂部で敵輸送機を5機以上破壊",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/8058b9b278aa3529d7a7255d921cd3db3d9582be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "軍属ならば営倉入りだ！",
+      "hidden": 0,
+      "description": "Act.4-1「静寂」にてエレベーター起動命令を無視し、敵の増援が無くなるまで粘る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/93f499bbb91bc8fe1ae7cedca5af2100e903a757.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "バザードハザード",
+      "hidden": 0,
+      "description": "Act.5-1「終局」にてバザードを地上に下ろすこと無く破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/a92112cea54eec527962baf070dcc29de7f0c15a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "健康を損なうおそれがあります",
+      "hidden": 0,
+      "description": "1ミッション内でタバコに注意をそらしている敵を10体破壊する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/4a251ea3a11a01262f457403d126c56948cd7486.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "蛍の光",
+      "hidden": 0,
+      "description": "タバコに注意をそらしている敵を連続で2キル",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/e8aeba6eb985e6a497b5ceedfbfb1b05f6c2d9d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "ACHIEVEMENT_48",
+      "defaultvalue": 0,
+      "displayName": "全ての発見は最善である",
+      "hidden": 0,
+      "description": "コロニー内にあるパングロス像を全て発見・射撃する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/e4c0e6ab9aabef381aa2d1036d30416704e505f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "1.3"
+    },
+    {
+      "name": "ACHIEVEMENT_49",
+      "defaultvalue": 0,
+      "displayName": "タクティカルチャレンジ賞受賞！",
+      "hidden": 0,
+      "description": "ヴァンキッシュタクティカルチャレンジを全てクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/5dd7caae62888c9b3e20bf50309c9942f4c22813.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ACHIEVEMENT_50",
+      "defaultvalue": 0,
+      "displayName": "Legend",
+      "hidden": 0,
+      "description": "ノーデスでクリアする（難易度は問わない）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/8e20b69b288e95343f3f175ca69bfcd191f460f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/460810/6533ed88aef4f4459daa69cd782c1b889100f9f8.jpg",
+      "percent": "2.1"
+    }
+  ]
+}

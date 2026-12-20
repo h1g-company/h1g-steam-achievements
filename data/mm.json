@@ -1,0 +1,292 @@
+{
+  "appid": 1962430,
+  "wiki": "mm",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "Trophy_00",
+      "defaultvalue": 0,
+      "displayName": "未来を継ぐもの",
+      "hidden": 0,
+      "description": "全ての実績を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/6aed570000ab8675c9e142bd91990d8fd2dbd97c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "6.5"
+    },
+    {
+      "name": "Trophy_01",
+      "defaultvalue": 0,
+      "displayName": "再起を誓う若者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "Trophy_02",
+      "defaultvalue": 0,
+      "displayName": "与力",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "50.3"
+    },
+    {
+      "name": "Trophy_03",
+      "defaultvalue": 0,
+      "displayName": "同心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "44.4"
+    },
+    {
+      "name": "Trophy_04",
+      "defaultvalue": 0,
+      "displayName": "舎人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "Trophy_05",
+      "defaultvalue": 0,
+      "displayName": "目付",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "41.1"
+    },
+    {
+      "name": "Trophy_06",
+      "defaultvalue": 0,
+      "displayName": "将補",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "39.9"
+    },
+    {
+      "name": "Trophy_07",
+      "defaultvalue": 0,
+      "displayName": "将曹",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "38.6"
+    },
+    {
+      "name": "Trophy_08",
+      "defaultvalue": 0,
+      "displayName": "将監",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "Trophy_09",
+      "defaultvalue": 0,
+      "displayName": "中将補",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "Trophy_10",
+      "defaultvalue": 0,
+      "displayName": "右近衛大将",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/f894455a82a403fd13c569f081d7fb1aa0c5a82e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "Trophy_11",
+      "defaultvalue": 0,
+      "displayName": "気力解放",
+      "hidden": 0,
+      "description": "気力を解放した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "81.5"
+    },
+    {
+      "name": "Trophy_12",
+      "defaultvalue": 0,
+      "displayName": "隙ありっ！",
+      "hidden": 0,
+      "description": "敵を崩した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "85.4"
+    },
+    {
+      "name": "Trophy_13",
+      "defaultvalue": 0,
+      "displayName": "疾風迅雷",
+      "hidden": 0,
+      "description": "戦闘時に第三環に上がった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "78.9"
+    },
+    {
+      "name": "Trophy_14",
+      "defaultvalue": 0,
+      "displayName": "切り捨て御免",
+      "hidden": 0,
+      "description": "切り捨て御免を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "58.9"
+    },
+    {
+      "name": "Trophy_15",
+      "defaultvalue": 0,
+      "displayName": "便利屋",
+      "hidden": 0,
+      "description": "依頼を５件達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "Trophy_16",
+      "defaultvalue": 0,
+      "displayName": "投資家の卵",
+      "hidden": 0,
+      "description": "はじめて投資した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "47.7"
+    },
+    {
+      "name": "Trophy_17",
+      "defaultvalue": 0,
+      "displayName": "探検家の卵",
+      "hidden": 0,
+      "description": "はじめて絶景を見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/373581486262a8d1e16291938834d661b089ef80.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "Trophy_18",
+      "defaultvalue": 0,
+      "displayName": "ヌコ詣り",
+      "hidden": 0,
+      "description": "ヤマトの各町にいるヌコに出会った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "Trophy_19",
+      "defaultvalue": 0,
+      "displayName": "常連さん",
+      "hidden": 0,
+      "description": "帝都装備屋の投資に最高まで達した項目がある。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "28.9"
+    },
+    {
+      "name": "Trophy_20",
+      "defaultvalue": 0,
+      "displayName": "揉め事請負人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "38.3"
+    },
+    {
+      "name": "Trophy_21",
+      "defaultvalue": 0,
+      "displayName": "裏ＡＢＬ現る",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "30.1"
+    },
+    {
+      "name": "Trophy_22",
+      "defaultvalue": 0,
+      "displayName": "ダイコンの天敵",
+      "hidden": 0,
+      "description": "ダイコン系の敵を全て倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "Trophy_23",
+      "defaultvalue": 0,
+      "displayName": "お大尽",
+      "hidden": 0,
+      "description": "所持金が100万センを超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "Trophy_24",
+      "defaultvalue": 0,
+      "displayName": "一撃入魂",
+      "hidden": 0,
+      "description": "一撃で大ダメージを与えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "Trophy_25",
+      "defaultvalue": 0,
+      "displayName": "お土産蒐集家",
+      "hidden": 0,
+      "description": "おみやげ品を全て購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/5b3e22e207d2ac6522cd544c977057a2e28391c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "Trophy_26",
+      "defaultvalue": 0,
+      "displayName": "全ＡＢＬ開通",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/f894455a82a403fd13c569f081d7fb1aa0c5a82e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "Trophy_27",
+      "defaultvalue": 0,
+      "displayName": "民の相談役",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/f894455a82a403fd13c569f081d7fb1aa0c5a82e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "Trophy_28",
+      "defaultvalue": 0,
+      "displayName": "凶敵全伐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/f894455a82a403fd13c569f081d7fb1aa0c5a82e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "Trophy_29",
+      "defaultvalue": 0,
+      "displayName": "最強ロボ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/f894455a82a403fd13c569f081d7fb1aa0c5a82e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1962430/e033b0b23dfe3526fc34f5efe4768c47327e0a4f.jpg",
+      "percent": "18.7"
+    }
+  ]
+}

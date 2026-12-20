@@ -1,0 +1,68 @@
+{
+  "appid": 1823710,
+  "wiki": "kairopark_onsen",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "KAIROKUN",
+      "defaultvalue": 0,
+      "displayName": "カイロくんも認めた旅館！",
+      "hidden": 0,
+      "description": "カイロくんが満足した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/e1900352bbd374a9a0a34b76451cd908d1b2760a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/844ef9eb071d9635e73ef8b14f1ed42b8e4b2506.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "GAMECLEAR",
+      "defaultvalue": 0,
+      "displayName": "老舗旅館の仲間入り？",
+      "hidden": 0,
+      "description": "温泉旅館を長年経営した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/e1900352bbd374a9a0a34b76451cd908d1b2760a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/844ef9eb071d9635e73ef8b14f1ed42b8e4b2506.jpg",
+      "percent": "25.2"
+    },
+    {
+      "name": "BIGBATH",
+      "defaultvalue": 0,
+      "displayName": "やっぱ大きい温泉でしょ",
+      "hidden": 0,
+      "description": "大浴場を設置した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/b2207338061bbd01859755beffa12eaa9a89e488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/e14a311443139945cde1c240b827465188b45fec.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "MANYGUESTS",
+      "defaultvalue": 0,
+      "displayName": "みんなに人気の旅館です",
+      "hidden": 0,
+      "description": "1日の宿泊客が多かった証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/b2207338061bbd01859755beffa12eaa9a89e488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/e14a311443139945cde1c240b827465188b45fec.jpg",
+      "percent": "20.2"
+    },
+    {
+      "name": "ALLGUIDES",
+      "defaultvalue": 0,
+      "displayName": "行きたい旅館No.1",
+      "hidden": 0,
+      "description": "ガイドブックを全制覇した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/b2207338061bbd01859755beffa12eaa9a89e488.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/e14a311443139945cde1c240b827465188b45fec.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "USEITEM",
+      "defaultvalue": 0,
+      "displayName": "小さな事からコツコツと",
+      "hidden": 0,
+      "description": "施設をアイテムで強化した証",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/14bffbe3997e1ea2408efaf63ae4af6bd4c9446f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1823710/3f46d7de1eacbbf483e753ea56f8b6895937d933.jpg",
+      "percent": "65.2"
+    }
+  ]
+}

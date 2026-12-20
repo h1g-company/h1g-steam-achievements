@@ -1,0 +1,148 @@
+{
+  "appid": 711380,
+  "wiki": "codeofprincess_ex",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "0_ACHIEVEMENT_CLEAR_TUTOR",
+      "defaultvalue": 0,
+      "displayName": "冒険のはじまり",
+      "hidden": 0,
+      "description": "チュートリアルをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "25.4"
+    },
+    {
+      "name": "1_ACHIEVEMENT_OPEN_SHOP",
+      "defaultvalue": 0,
+      "displayName": "マルネコ屋はじめました",
+      "hidden": 0,
+      "description": "ショップを解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "24.3"
+    },
+    {
+      "name": "2_ACHIEVEMENT_BUY_ALL_ITEM",
+      "defaultvalue": 0,
+      "displayName": "sold out",
+      "hidden": 0,
+      "description": "ショップのアイテムを全て買った",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "4.6"
+    },
+    {
+      "name": "3_ACHIEVEMENT_SOLANGE_SCENARIO_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "姫様の戦い",
+      "hidden": 0,
+      "description": "ソランジュでシナリオをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "7.0"
+    },
+    {
+      "name": "4_ACHIEVEMENT_ALI_SCENARIO_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "盗賊の戦い",
+      "hidden": 0,
+      "description": "アリーでシナリオをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "3.6"
+    },
+    {
+      "name": "5_ACHIEVEMENT_ZOZO_SCENARIO_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "ゾンビの戦い",
+      "hidden": 0,
+      "description": "ゾゾ子でシナリオをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "3.8"
+    },
+    {
+      "name": "6_ACHIEVEMENT_ALLEGRO_SCNEARIO_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "遊び人の戦い",
+      "hidden": 0,
+      "description": "アレグロでシナリオをクリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "3.5"
+    },
+    {
+      "name": "7_ACHIEVEMENT_CLEAR_100_QUEST",
+      "defaultvalue": 0,
+      "displayName": "町の人気者",
+      "hidden": 0,
+      "description": "クエストを100回クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "4.4"
+    },
+    {
+      "name": "8_ACHIEVEMENT_CLEAR_500_QUEST",
+      "defaultvalue": 0,
+      "displayName": "みんなの勇者様",
+      "hidden": 0,
+      "description": "クエストを500回クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "1.0"
+    },
+    {
+      "name": "9_ACHIEVEMENT_CLEAR_1000_QUEST",
+      "defaultvalue": 0,
+      "displayName": "稀代の英雄",
+      "hidden": 0,
+      "description": "クエストを1000回クリア",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "0.8"
+    },
+    {
+      "name": "10_ACHIEVEMENT_ALL_QUEST_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "冒険王の称号",
+      "hidden": 0,
+      "description": "全てのクエストをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "0.9"
+    },
+    {
+      "name": "11_ACHIEVEMENT_GET_ALL_ITEM",
+      "defaultvalue": 0,
+      "displayName": "アイテムコレクター",
+      "hidden": 0,
+      "description": "全てのアイテムを入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "0.8"
+    },
+    {
+      "name": "12_ACHIEVEMENT_OPEN_ALL_CHARA",
+      "defaultvalue": 0,
+      "displayName": "オールキャラ",
+      "hidden": 0,
+      "description": "全てのキャラクターを解放した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "1.6"
+    },
+    {
+      "name": "13_ACHIEVEMENT_OPEN_ALL_ACHIEVEMENT",
+      "defaultvalue": 0,
+      "displayName": "code of princess",
+      "hidden": 0,
+      "description": "全ての実績をオープン",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/711380/",
+      "percent": "0.7"
+    }
+  ]
+}

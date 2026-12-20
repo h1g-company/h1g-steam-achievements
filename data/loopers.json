@@ -1,0 +1,201 @@
+{
+  "appid": 1811500,
+  "wiki": "loopers",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_000",
+      "defaultvalue": 0,
+      "displayName": "コンプリート",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/6f758be13c6d6b07b954b332c0cc5921eff602d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/f5b4ad9b62704932ca48cb23765d357352f5c974.jpg",
+      "percent": "39.6"
+    },
+    {
+      "name": "ACHIEVEMENT_001",
+      "defaultvalue": 0,
+      "displayName": "プロローグ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b4baed7afaf8e910725bfa705095358a7869321a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "80.0"
+    },
+    {
+      "name": "ACHIEVEMENT_002",
+      "defaultvalue": 0,
+      "displayName": "幼馴染の再会と深夜の宝探し",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/e0c5680be1e52348803fabee0976a86082e05f73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "69.8"
+    },
+    {
+      "name": "ACHIEVEMENT_003",
+      "defaultvalue": 0,
+      "displayName": "不可解な現象と謎の少女",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b6a5c1a8281cb8d9120b31c915e7ff0182978ce2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "66.6"
+    },
+    {
+      "name": "ACHIEVEMENT_004",
+      "defaultvalue": 0,
+      "displayName": "『探し女』と狂気に陥る思考",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/ea2914f7adfa3baf18465d9d51ef542e619d8b1c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "64.1"
+    },
+    {
+      "name": "ACHIEVEMENT_005",
+      "defaultvalue": 0,
+      "displayName": "巻き戻った時と囚われた魂",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/df68297b24aca7cfbe8694df449fa8796909bb1a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "61.7"
+    },
+    {
+      "name": "ACHIEVEMENT_006",
+      "defaultvalue": 0,
+      "displayName": "時の渦とルーパーズ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/c4f3a849b42cdbe8b01e2c623fd4ab8ea7e90e0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "60.4"
+    },
+    {
+      "name": "ACHIEVEMENT_007",
+      "defaultvalue": 0,
+      "displayName": "豪遊の興奮と冷め切った心",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/82d2d73360ac0bc6a305b825cb7a95cce8944493.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "57.9"
+    },
+    {
+      "name": "ACHIEVEMENT_008",
+      "defaultvalue": 0,
+      "displayName": "宝探しと観覧車越しの花火",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/83ebb602fd10c08f63520e12c8b70f0b193c8540.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "57.1"
+    },
+    {
+      "name": "ACHIEVEMENT_009",
+      "defaultvalue": 0,
+      "displayName": "ミアの願いとルーパーズの仲間",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/5885e7128e913fc34d5afdcf37fd622a5187265f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "54.2"
+    },
+    {
+      "name": "ACHIEVEMENT_010",
+      "defaultvalue": 0,
+      "displayName": "繰り返す時と眠り続ける親友",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/e1974adb79db1f90f028c9c1b7c9bdedfc934515.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "52.9"
+    },
+    {
+      "name": "ACHIEVEMENT_011",
+      "defaultvalue": 0,
+      "displayName": "タイムカプセルと一つの奇跡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/a335bcbbbd7965d0f4fe0a3493bedb50014b87fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "51.7"
+    },
+    {
+      "name": "ACHIEVEMENT_012",
+      "defaultvalue": 0,
+      "displayName": "秘めた想いと最後の花火",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/ac022fc32bf781b8ef395f911f82cedc7023e974.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "51.2"
+    },
+    {
+      "name": "ACHIEVEMENT_013",
+      "defaultvalue": 0,
+      "displayName": "最高の仲間と脱出の時",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/aca1814ad2f212afd88a79b46d97a62680adc4e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "51.1"
+    },
+    {
+      "name": "ACHIEVEMENT_014",
+      "defaultvalue": 0,
+      "displayName": "混乱する頭とこぼれ落ちた奇跡",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/439b081703f2701a41cb9c9c4cbafece9e948a75.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "50.9"
+    },
+    {
+      "name": "ACHIEVEMENT_015",
+      "defaultvalue": 0,
+      "displayName": "本当の願いと永遠の終わり",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/9332be4b8ab1c5b5e749b8a64cfb886f05f3adc5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "ACHIEVEMENT_016",
+      "defaultvalue": 0,
+      "displayName": "おまじないと恐竜消しゴム",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/0dfb0ac84d983f329006a2391fc1177b009f3597.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "50.5"
+    },
+    {
+      "name": "ACHIEVEMENT_017",
+      "defaultvalue": 0,
+      "displayName": "本当の宝物",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/167715a971bf8f46b65fd3073dc2b226cc4b5013.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/b5875874df3b7cf163d9494335cd4704ee9cbdf7.jpg",
+      "percent": "50.0"
+    },
+    {
+      "name": "ACHIEVEMENT_018",
+      "defaultvalue": 0,
+      "displayName": "CHAPTER",
+      "hidden": 0,
+      "description": "CHAPTERをコンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/24e6434b3686d004cbd32147aea47d3b6c99438a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/f39103fa19da0e1258d8604a0e4e6656f23ef7ec.jpg",
+      "percent": "44.5"
+    },
+    {
+      "name": "ACHIEVEMENT_019",
+      "defaultvalue": 0,
+      "displayName": "GALLERY",
+      "hidden": 0,
+      "description": "GALLERYをコンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/c4a8da4d9659442561ee5141bf1b9fd2f2361e82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/510d7586c2e6ecc50d55d7d4b80119f664fbd703.jpg",
+      "percent": "44.7"
+    },
+    {
+      "name": "ACHIEVEMENT_020",
+      "defaultvalue": 0,
+      "displayName": "MUSIC",
+      "hidden": 0,
+      "description": "MUSICをコンプリートした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/324e0084e4319c4293ff57860ca3fc5af44d2534.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1811500/3a344ed2446e2159f62eb7b1d0ab9c4858926d77.jpg",
+      "percent": "40.9"
+    }
+  ]
+}

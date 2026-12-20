@@ -1,0 +1,488 @@
+{
+  "appid": 1369760,
+  "wiki": "ninja_gaiden3",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "NG3RE_achievement_00",
+      "defaultvalue": 0,
+      "displayName": "免許皆伝",
+      "hidden": 0,
+      "description": "全ての実績を取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/9f635ce67d86e67939cb00ff98efc848de7d69e4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "NG3RE_achievement_01",
+      "defaultvalue": 0,
+      "displayName": "滅却",
+      "hidden": 0,
+      "description": "滅却を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/de331b214fbaa19dc20381003f4cfd19a57c385a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "86.9"
+    },
+    {
+      "name": "NG3RE_achievement_02",
+      "defaultvalue": 0,
+      "displayName": "絶技",
+      "hidden": 0,
+      "description": "絶技を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/3bf2bec446d2174e21c039d4bfefd6403472073e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "82.7"
+    },
+    {
+      "name": "NG3RE_achievement_03",
+      "defaultvalue": 0,
+      "displayName": "忍法",
+      "hidden": 0,
+      "description": "忍法を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/ca994633839b9d1895ca4adf788cfb31d14784ef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "80.1"
+    },
+    {
+      "name": "NG3RE_achievement_04",
+      "defaultvalue": 0,
+      "displayName": "断骨",
+      "hidden": 0,
+      "description": "断骨を会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/72a57f8a56ba4fbde7975177b01606ff65a1fe1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "82.2"
+    },
+    {
+      "name": "NG3RE_achievement_05",
+      "defaultvalue": 0,
+      "displayName": "飯綱落とし",
+      "hidden": 0,
+      "description": "飯綱落としを会得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/bda2abd04484c236510a6041f94a4ce13f8f7c85.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "50.3"
+    },
+    {
+      "name": "NG3RE_achievement_06",
+      "defaultvalue": 0,
+      "displayName": "殺戮の凶手",
+      "hidden": 0,
+      "description": "DAY 1 をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/48b2743306ddacd691dfa88015c914568169060d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "61.8"
+    },
+    {
+      "name": "NG3RE_achievement_07",
+      "defaultvalue": 0,
+      "displayName": "撃墜",
+      "hidden": 0,
+      "description": "DAY 2 をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/45516f1f6a37c82f30c85ef0f93353ffcf0f491d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "50.5"
+    },
+    {
+      "name": "NG3RE_achievement_08",
+      "defaultvalue": 0,
+      "displayName": "協力関係",
+      "hidden": 0,
+      "description": "DAY 2 - AYANE をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/d38c70719c3ae4c72ff0b0a5e8153fed5d4b7aef.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "47.4"
+    },
+    {
+      "name": "NG3RE_achievement_09",
+      "defaultvalue": 0,
+      "displayName": "太古の眠り",
+      "hidden": 0,
+      "description": "DAY 3 をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/a80d146b3465deeea62ca8efadb8ec1fd94940cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "43.5"
+    },
+    {
+      "name": "NG3RE_achievement_10",
+      "defaultvalue": 0,
+      "displayName": "大脱走",
+      "hidden": 0,
+      "description": "DAY 4 をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/b65d149fd28dd71da8b157c7cb99dbf9ab6393b0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "40.9"
+    },
+    {
+      "name": "NG3RE_achievement_11",
+      "defaultvalue": 0,
+      "displayName": "忍の業",
+      "hidden": 0,
+      "description": "DAY 5 をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/2432344d1f6766c1cf4d78e9a004ec36be5088b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "39.4"
+    },
+    {
+      "name": "NG3RE_achievement_12",
+      "defaultvalue": 0,
+      "displayName": "待ち人",
+      "hidden": 0,
+      "description": "DAY 6 をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/33073e39177eebf8fdba47924d9eab60377cc704.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "37.4"
+    },
+    {
+      "name": "NG3RE_achievement_13",
+      "defaultvalue": 0,
+      "displayName": "後は任せたわ",
+      "hidden": 0,
+      "description": "DAY 6 - AYANE をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/a9e37a652c67447e97330f5025e9d8cf10029435.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "36.6"
+    },
+    {
+      "name": "NG3RE_achievement_14",
+      "defaultvalue": 0,
+      "displayName": "女神降誕",
+      "hidden": 0,
+      "description": "DAY 7 をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/6e055965b182240b827bb42e29be0d092c1d317a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "35.4"
+    },
+    {
+      "name": "NG3RE_achievement_15",
+      "defaultvalue": 0,
+      "displayName": "忍",
+      "hidden": 0,
+      "description": "NORMAL をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/d1a387731ea5a0b5327dd24b58f07c481ee533c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "NG3RE_achievement_16",
+      "defaultvalue": 0,
+      "displayName": "上忍",
+      "hidden": 0,
+      "description": "HARD をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/8fbfc326790996874166e054e25d16b0c8c4f54d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "NG3RE_achievement_17",
+      "defaultvalue": 0,
+      "displayName": "超忍",
+      "hidden": 0,
+      "description": "MASTER NINJA をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/fc6b46d3ce581976b526d12e3107404a02a14f68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "NG3RE_achievement_18",
+      "defaultvalue": 0,
+      "displayName": "極忍",
+      "hidden": 0,
+      "description": "ULTIMATE NINJA をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/7b48ac660b4383b4a8c3fd289368bd19cd07f1d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/eb20440d8c730a9354506aac81c3963b61455fc8.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "NG3RE_achievement_19",
+      "defaultvalue": 0,
+      "displayName": "業鎖",
+      "hidden": 0,
+      "description": "業鎖の刻のカルマ倍率を最大まで高めた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/a90d1d1ee78b0febce50e79ccb9aec62d41bc631.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "NG3RE_achievement_20",
+      "defaultvalue": 0,
+      "displayName": "百連撃の行",
+      "hidden": 0,
+      "description": "100Ｈｉｔコンボを達成した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/c74a33277b0f29c4532bb93d8dc1940a43606cc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "NG3RE_achievement_21",
+      "defaultvalue": 0,
+      "displayName": "刀の真打",
+      "hidden": 0,
+      "description": "刀をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/6af9cc7138a8ccee93e5360f543f0eb4a4c85d51.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "36.7"
+    },
+    {
+      "name": "NG3RE_achievement_22",
+      "defaultvalue": 0,
+      "displayName": "刀を極めし者",
+      "hidden": 0,
+      "description": "刀で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/08a4f29f6f1089335d7c3c9dc3057841cb8f8ae3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "NG3RE_achievement_23",
+      "defaultvalue": 0,
+      "displayName": "二刀の真打",
+      "hidden": 0,
+      "description": "二刀をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/c7eb93b9fd6d19f1120798e771de85597c5ab1ec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "29.5"
+    },
+    {
+      "name": "NG3RE_achievement_24",
+      "defaultvalue": 0,
+      "displayName": "二刀を極めし者",
+      "hidden": 0,
+      "description": "二刀で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/758618276978acf12e9953ec7f9f735da492523b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "NG3RE_achievement_25",
+      "defaultvalue": 0,
+      "displayName": "猛禽爪の真打",
+      "hidden": 0,
+      "description": "猛禽爪をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/39f12ce2b38b0226cd5f2df1cd3278d9addef8c4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "NG3RE_achievement_26",
+      "defaultvalue": 0,
+      "displayName": "猛禽爪を極めし者",
+      "hidden": 0,
+      "description": "猛禽爪で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/4176f0b3e44a8a92d8ed94fd76804bd840957559.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "NG3RE_achievement_27",
+      "defaultvalue": 0,
+      "displayName": "無想新月棍の真打",
+      "hidden": 0,
+      "description": "無想新月棍をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/22929f4665374d64ae65624ba5efeb67779375d5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "25.7"
+    },
+    {
+      "name": "NG3RE_achievement_28",
+      "defaultvalue": 0,
+      "displayName": "無想新月棍を極めし者",
+      "hidden": 0,
+      "description": "無想新月棍で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/a7c2f832d269ba8101fc82aebefb9663373aa708.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "NG3RE_achievement_29",
+      "defaultvalue": 0,
+      "displayName": "鎖鎌の真打",
+      "hidden": 0,
+      "description": "鎖鎌をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/81546f27502769ea607a0498697df3a959bfc3b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "18.0"
+    },
+    {
+      "name": "NG3RE_achievement_30",
+      "defaultvalue": 0,
+      "displayName": "鎖鎌を極めし者",
+      "hidden": 0,
+      "description": "鎖鎌で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/a47f66ea2c2588767e948e6acdf5a8d0b536e0d6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "NG3RE_achievement_31",
+      "defaultvalue": 0,
+      "displayName": "エクリプスサイスの真打",
+      "hidden": 0,
+      "description": "エクリプスサイスをレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/0afab5f767ba12792d64b3a4f21da076c0e294d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "NG3RE_achievement_32",
+      "defaultvalue": 0,
+      "displayName": "エクリプスサイスを極めし者",
+      "hidden": 0,
+      "description": "エクリプスサイスで1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/50d1940ad3632a6e6b2f0c2046117ff2f28026d7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "5.7"
+    },
+    {
+      "name": "NG3RE_achievement_33",
+      "defaultvalue": 0,
+      "displayName": "風舞小太刀の真打",
+      "hidden": 0,
+      "description": "風舞小太刀をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/4d11f44a51edf5b4be69614f4cb0473c4eb28441.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "34.7"
+    },
+    {
+      "name": "NG3RE_achievement_34",
+      "defaultvalue": 0,
+      "displayName": "風舞小太刀を極めし者",
+      "hidden": 0,
+      "description": "風舞小太刀で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/4570d563aafde12ce2371f715660c0e6f619ed68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "NG3RE_achievement_35",
+      "defaultvalue": 0,
+      "displayName": "天龍薙刀の真打",
+      "hidden": 0,
+      "description": "天龍薙刀をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/c6a4b9b20f5179f76fb93aeed4cb1f28bd25b85b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "NG3RE_achievement_36",
+      "defaultvalue": 0,
+      "displayName": "天龍薙刀を極めし者",
+      "hidden": 0,
+      "description": "天龍薙刀で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/5fdc2616fa6239b16ebc446460624dd10ebb5bc4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "NG3RE_achievement_37",
+      "defaultvalue": 0,
+      "displayName": "霧月刀の真打",
+      "hidden": 0,
+      "description": "霧月刀をレベル３まで強化した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/f921a21a25585bb8dffbf7e627b76c28ddd942c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "NG3RE_achievement_38",
+      "defaultvalue": 0,
+      "displayName": "霧月刀を極めし者",
+      "hidden": 0,
+      "description": "霧月刀で1000体の敵を撃破した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/ee46635bb727c32645deece6f505c1a15e246a64.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "NG3RE_achievement_39",
+      "defaultvalue": 0,
+      "displayName": "水晶ドクロ",
+      "hidden": 0,
+      "description": "全ての殲滅戦をクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/40828dc8953cf4170207d4fd1e7b36ee0c4d587a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "NG3RE_achievement_40",
+      "defaultvalue": 0,
+      "displayName": "黄金のスカラベ",
+      "hidden": 0,
+      "description": "黄金のスカラベを全て入手した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/279b882313bd5751b526abc66758bcf3b28c1b4c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "14.8"
+    },
+    {
+      "name": "NG3RE_achievement_41",
+      "defaultvalue": 0,
+      "displayName": "くノ一",
+      "hidden": 0,
+      "description": "あやね・紅葉・かすみで全チャプターのチャプターチャレンジをクリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/02825c5464e4cd24d1996bc8650574350da15fec.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "NG3RE_achievement_42",
+      "defaultvalue": 0,
+      "displayName": "達人",
+      "hidden": 0,
+      "description": "ハヤブサ・あやね・紅葉・かすみのNINJA SKILLを全て取得した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/9108b85da6ba832404b511f6f116ca04d5b23562.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "NG3RE_achievement_43",
+      "defaultvalue": 0,
+      "displayName": "登竜門",
+      "hidden": 0,
+      "description": "下忍の試練で10試練クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/5f583f7c4d073740144a0a9dced9e5cd77db5d0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "NG3RE_achievement_44",
+      "defaultvalue": 0,
+      "displayName": "檜舞台",
+      "hidden": 0,
+      "description": "上忍の試練で10試練クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/9f531d47c6b3bb6d0e54c790ec6078104d8a2f84.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "NG3RE_achievement_45",
+      "defaultvalue": 0,
+      "displayName": "威信",
+      "hidden": 0,
+      "description": "頭領の試練で 5試練クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/719233bb6ee6f25506fe0cea62926a880f755003.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "NG3RE_achievement_46",
+      "defaultvalue": 0,
+      "displayName": "君臨",
+      "hidden": 0,
+      "description": "超忍の試練で 5試練クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/64ebdba2fe2096e220e538e60275c4ffce40a61f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "NG3RE_achievement_47",
+      "defaultvalue": 0,
+      "displayName": "忍の極み",
+      "hidden": 0,
+      "description": "忍の極みで3試練クリアした",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/4cf79771187c2dc8e6217e80f3e7b7814dab1ea3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
+      "percent": "3.4"
+    }
+  ]
+}

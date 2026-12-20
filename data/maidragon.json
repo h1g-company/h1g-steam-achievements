@@ -1,0 +1,515 @@
+{
+  "appid": 2086380,
+  "wiki": "maidragon",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "Ach_01",
+      "defaultvalue": 0,
+      "displayName": "ちょろゴン☆ブレスの超越者",
+      "hidden": 0,
+      "description": "全てのトロフィーを獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/2d2b5f421d2e6801a7c2ccae7b74c720e2e23ca3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/a5edf85678d97d271d5d8eba0282ef42233e84c1.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "Ach_02",
+      "defaultvalue": 0,
+      "displayName": "極めし者",
+      "hidden": 0,
+      "description": "誰のHPも0にならずに全ステージをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/3d889906aa16af532fa32d21d668687cbbe487fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/8c57b585a3c206884f6029d91cfbd2d2b9e8fd2d.jpg",
+      "percent": "20.3"
+    },
+    {
+      "name": "Ach_03",
+      "defaultvalue": 0,
+      "displayName": "もう誰にも止められない！",
+      "hidden": 0,
+      "description": "スコア倍率が9倍に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/357dfede76128ad708d37b2b3b673966b7f3a533.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6b322c7d1c7a75a9e0f93945978e74dcf7bf06f0.jpg",
+      "percent": "24.4"
+    },
+    {
+      "name": "Ach_04",
+      "defaultvalue": 0,
+      "displayName": "最後のひとかけら",
+      "hidden": 0,
+      "description": "想い出のかけらのイラストのピースを全種類集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/b5460b51ba43401e062abd95eeaacfc79353f1c3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/da2f2e443209c639cc5a92e80b626e45f22c191a.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "Ach_05",
+      "defaultvalue": 0,
+      "displayName": "指折りの猛者",
+      "hidden": 0,
+      "description": "ボスラッシュモードをクリアする（１面開始、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/7f0397159d73b85272a2e49229f91151c51157d9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/1294892c5d73c95fd9861cb26e3452a6561e1ae4.jpg",
+      "percent": "13.5"
+    },
+    {
+      "name": "Ach_06",
+      "defaultvalue": 0,
+      "displayName": "ゲームクリア！",
+      "hidden": 0,
+      "description": "ゲームをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/51667fc39134adf44dc8184afdcc0f5e7b7805f2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/14a4be8bdc14e2eff1adc885d3963227bdf7da4c.jpg",
+      "percent": "28.7"
+    },
+    {
+      "name": "Ach_07",
+      "defaultvalue": 0,
+      "displayName": "凄腕の収集家",
+      "hidden": 0,
+      "description": "ギャラリー画像を全種類集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/0cded7d093eeb682fe502aa0affe633caf289bee.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/a8c38cb1e3fe41d0660ea696cc5aa766b841334b.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "Ach_08",
+      "defaultvalue": 0,
+      "displayName": "伝説のトレジャーハンター",
+      "hidden": 0,
+      "description": "秘宝を全種類集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/96b93c4a491e6d98eb672ccaa505f2b7ae83bbb4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/eb8cfcbbc9a82c0f0e4be630dc1672ee5db9834d.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "Ach_09",
+      "defaultvalue": 0,
+      "displayName": "S級スコアラー",
+      "hidden": 0,
+      "description": "スコアが30,000,000点を突破する（ストーリーモード）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/4290d304251e867c52052e464dba6ac98b943173.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6ab9a0559e67bb8ea3fccb2e41e32c2a951dfe51.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "Ach_10",
+      "defaultvalue": 0,
+      "displayName": "A級スコアラー",
+      "hidden": 0,
+      "description": "スコアが20,000,000点を突破する（ストーリーモード）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/34d2d6251b2daa554280bfa26ed2b2c539093b5d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/8cb0c623764bc79ff2b6f37d4d23053c898da252.jpg",
+      "percent": "26.9"
+    },
+    {
+      "name": "Ach_11",
+      "defaultvalue": 0,
+      "displayName": "B級スコアラー",
+      "hidden": 0,
+      "description": "スコアが10,000,000点を突破する（ストーリーモード）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/24fe34781caebfbf9a2e06c247e0d069b3b79634.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/220535f955873d1f35fde30cf520b8503df0b213.jpg",
+      "percent": "47.9"
+    },
+    {
+      "name": "Ach_12",
+      "defaultvalue": 0,
+      "displayName": "勇敢な冒険者",
+      "hidden": 0,
+      "description": "フィーネファンタジーをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c85218668d3e1d02eedf08da7c56e6ff13d2dec8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c02e3751b23d35ca8a7996fbf3dd49753b4d7b7f.jpg",
+      "percent": "75.4"
+    },
+    {
+      "name": "Ach_13",
+      "defaultvalue": 0,
+      "displayName": "レースの覇者",
+      "hidden": 0,
+      "description": "シュガーアスレチックをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/937a5d5bfab44257f630a76a2ae5ff761232f7c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/148ca14f3eac8b6312996e29e3f4c2a1cbca2b38.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "Ach_14",
+      "defaultvalue": 0,
+      "displayName": "怪鳥バスター",
+      "hidden": 0,
+      "description": "ゴシックナイトメアをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/5013dfcc882b0123c7c22ae71c95304a5cb7ff55.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/35e4d0401e26cd9440b82b6e255c045a1ec449d3.jpg",
+      "percent": "46.1"
+    },
+    {
+      "name": "Ach_15",
+      "defaultvalue": 0,
+      "displayName": "未来からの帰還者",
+      "hidden": 0,
+      "description": "タキオンブレイズをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6332560fd9e1b493ce8c8e46f8de6538660e9c98.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/d6203f41eef2d163351fe4df9fccc2f40b2e75fc.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "Ach_16",
+      "defaultvalue": 0,
+      "displayName": "獣を狩る者",
+      "hidden": 0,
+      "description": "モンスタークライシスをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/1a3d77771680a9504bf58c78b9c5d4858df970af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/3ef6a1c44d8db75e9419903e5c058b0a4aac4681.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "Ach_17",
+      "defaultvalue": 0,
+      "displayName": "プライバシーの守護者",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/86987f2860e2cd4f6b9ebbc9ba99fb876157f7b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/7b17e917d5658a4e453b2786e5499edddd1177b4.jpg",
+      "percent": "23.3"
+    },
+    {
+      "name": "Ach_18",
+      "defaultvalue": 0,
+      "displayName": "迷子のドラゴン達",
+      "hidden": 0,
+      "description": "エンディングＤ「電子に埋もれた社畜の叫び」を閲覧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/9efeb3876926acbfe3eec968bc589f4ddb80bddf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c6332b820b0d005a9ed70f6cebc62405debecd96.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "Ach_19",
+      "defaultvalue": 0,
+      "displayName": "未知なる予感",
+      "hidden": 0,
+      "description": "エンディングＣ「終わらぬ呪い」を閲覧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/59af071fe6fe8de90953e49bf847489407af46a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/0a1fcac499e2222f5dc0fa73809195b43993b7dd.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "Ach_20",
+      "defaultvalue": 0,
+      "displayName": "エマージェンシー",
+      "hidden": 0,
+      "description": "エンディングＢ「激戦の代償」を閲覧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c8ade209b8096c91f9193c1a619155729076ac73.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/b2b51c78b416bff393a22824b46f01a300202c8c.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "Ach_21",
+      "defaultvalue": 0,
+      "displayName": "家主の帰宅",
+      "hidden": 0,
+      "description": "エンディングＡ「帰還せし邪竜」を閲覧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/531b17e4d8730cdd4eddeac989c2d3c3f475ac25.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/eade1ec04d583e0454fbfc447a3ab0a8ba72716f.jpg",
+      "percent": "18.9"
+    },
+    {
+      "name": "Ach_22",
+      "defaultvalue": 0,
+      "displayName": "一件落着",
+      "hidden": 0,
+      "description": "エンディングＳ「帰ってきた穏やかな日常」を閲覧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/98ffc0e2a00421bf5679168ec06eed4135d739c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/1270ae65afb9dd14033586752da40a2cbb6cc2c9.jpg",
+      "percent": "19.0"
+    },
+    {
+      "name": "Ach_23",
+      "defaultvalue": 0,
+      "displayName": "メイドの怒り",
+      "hidden": 0,
+      "description": "トールの逆鱗スパークを全て見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/a46cfd6a78ba915913b8439bf318bbe147022092.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/3bc086f0cdae765efc74f83b98074b74ef056b9c.jpg",
+      "percent": "73.0"
+    },
+    {
+      "name": "Ach_24",
+      "defaultvalue": 0,
+      "displayName": "会社員の頑張り",
+      "hidden": 0,
+      "description": "エルマの逆鱗スパークを全て見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/d4dfc10b0f344039152a8bb21eec428a917c62e8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/755283ef7e890fcc4e22b56ace9d51d826cc6c11.jpg",
+      "percent": "69.3"
+    },
+    {
+      "name": "Ach_25",
+      "defaultvalue": 0,
+      "displayName": "小学生の驚き",
+      "hidden": 0,
+      "description": "カンナの逆鱗スパークを全て見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/b0e6ce40c1b5de06cb63ba86292b80277aa51238.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/d4758043debfa44efd0fad2dc15fa8213ddcc553.jpg",
+      "percent": "56.4"
+    },
+    {
+      "name": "Ach_26",
+      "defaultvalue": 0,
+      "displayName": "遊びはおしまい",
+      "hidden": 0,
+      "description": "イルルの逆鱗スパークを全て見る",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/da247a7c80902d2677865946ddf1096cabb7bc2d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/2bb08056c6a113812017323659e2e9f9c07fd727.jpg",
+      "percent": "29.7"
+    },
+    {
+      "name": "Ach_27",
+      "defaultvalue": 0,
+      "displayName": "本物と瓜二つ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/b22988d1241ceec5e60686c7e85236a7abae55c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/22ed5190839485438b1006d2023db5dc7c7bde72.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "Ach_28",
+      "defaultvalue": 0,
+      "displayName": "最初の一歩",
+      "hidden": 0,
+      "description": "初めてゲームオーバーになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c1fa5565189bfb53b62c1dd019f800163b89de2b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/a1f8fb665dd6a33f8851a3b0ac8d118fcfb3bdb6.jpg",
+      "percent": "87.5"
+    },
+    {
+      "name": "Ach_29",
+      "defaultvalue": 0,
+      "displayName": "蘇る想い出",
+      "hidden": 0,
+      "description": "初めて想い出のかけらのイラストを完成させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/95631554c4d44379893e55443fac04552bb5f7cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/312c6bb491d367798b4ca84d7bc3b3360652d42d.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "Ach_30",
+      "defaultvalue": 0,
+      "displayName": "トレジャーハント",
+      "hidden": 0,
+      "description": "初めて秘宝を獲得する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/b019c4e6751d84da2b35e96c0cc8f1fe73f01f4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/053766bbd2f4abe3865da30f9cb60d14792aaee3.jpg",
+      "percent": "59.7"
+    },
+    {
+      "name": "Ach_31",
+      "defaultvalue": 0,
+      "displayName": "さらなる発見を求めて",
+      "hidden": 0,
+      "description": "初めてステージ探索をプレイする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/33c17f426bb6d410fea2b573b6ddc74fb0ee77ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/ab2e548d8ffb224a1a8e85f73ee183a54528fc3b.jpg",
+      "percent": "31.0"
+    },
+    {
+      "name": "Ach_32",
+      "defaultvalue": 0,
+      "displayName": "強敵との戦い",
+      "hidden": 0,
+      "description": "初めてボスラッシュをプレイする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/4b5d3d8af5ab76d11eeae5c2cd95d66f26ecf99c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/42a7c06d1d3f44b49ecf6d655afc451d9a62d4d1.jpg",
+      "percent": "20.5"
+    },
+    {
+      "name": "Ach_33",
+      "defaultvalue": 0,
+      "displayName": "旅の終わり",
+      "hidden": 0,
+      "description": "フィーネファンタジーの秘宝を全て集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/2ffa6bc8b2dd982f8821d47727f85ea4cd5b1bdd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/29dd070e4449c8c00a8e5b08f9eb1efa26f22778.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "Ach_34",
+      "defaultvalue": 0,
+      "displayName": "レース終了",
+      "hidden": 0,
+      "description": "シュガーアスレチックの秘宝を全て集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/63f5f1edf6d2a49fa87a649c5fe6658a3b260be6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/913c7ff4f86ac6b3c06043aad18427a80909b1fb.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "Ach_35",
+      "defaultvalue": 0,
+      "displayName": "館の夜明け",
+      "hidden": 0,
+      "description": "ゴシックナイトメアの秘宝を全て集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/43f4545b58d8178d70bdca81004d42ca9a5c03ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/d339ce96bedc4be3031333dd9070ee1b270cf39f.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "Ach_36",
+      "defaultvalue": 0,
+      "displayName": "輝かしい未来",
+      "hidden": 0,
+      "description": "タキオンブレイズの秘宝を全て集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/da3f2a03df3f35c634e8e6a52a401561e3ea0066.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/18aa44d103035859a58d0353aa54789094cb288c.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "Ach_37",
+      "defaultvalue": 0,
+      "displayName": "熟練の狩人",
+      "hidden": 0,
+      "description": "モンスタークライシスの秘宝を全て集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c17e1feae92df3d619460cdf745e2ea8289a84af.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/82dbed45013e38579d7696632fafb2b6fa85ee6c.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "Ach_38",
+      "defaultvalue": 0,
+      "displayName": "追憶の果て",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/36421c4f47214f4b4a398ccce72bfbb29f5a0261.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6cdd572d4d479038a520f46bed9e9d764ce443a0.jpg",
+      "percent": "9.3"
+    },
+    {
+      "name": "Ach_39",
+      "defaultvalue": 0,
+      "displayName": "コンボの達人",
+      "hidden": 0,
+      "description": "コンボを150コンボ繋げる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/385c92ad9eefbc36bb9631c82050c847c20c591a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/d9a554fc8b11e582e8b68e9ae7d3d7c63282e197.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "Ach_40",
+      "defaultvalue": 0,
+      "displayName": "ナイスブレス！",
+      "hidden": 0,
+      "description": "一度のちょろゴン☆ブレスで消した敵弾が200発を超える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6a63b114fc5ac30d7fd4a83959a1ed2cc891e53e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/982d13bb31953b90ac0b929af77e6deebd3bff5b.jpg",
+      "percent": "44.2"
+    },
+    {
+      "name": "Ach_41",
+      "defaultvalue": 0,
+      "displayName": "向かうところ敵なし",
+      "hidden": 0,
+      "description": "累計1000体の敵をぶっ飛ばす",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/84f7f7b679c7c0969b088536532cc4cefea046b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/fa3bdc9f2c2166ed349a79f3b440e5d71b8e1adc.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "Ach_42",
+      "defaultvalue": 0,
+      "displayName": "渾身の一撃！",
+      "hidden": 0,
+      "description": "溜め攻撃で10体以上の敵を同時に攻撃する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c183efb70cac567b5e39e9510d8c1c34be499f46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/f546c58557e91067bf8ca9ee662571c8636d3d59.jpg",
+      "percent": "11.5"
+    },
+    {
+      "name": "Ach_43",
+      "defaultvalue": 0,
+      "displayName": "月まで飛んでいけ",
+      "hidden": 0,
+      "description": "いずれかのボスを溜めたぶっ飛ばし攻撃でぶっ飛ばす（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6b9314c50152070e4a4df17e58a505369388a440.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/324531cde6d497d1c89c8950a973951bab82b3fe.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "Ach_44",
+      "defaultvalue": 0,
+      "displayName": "怖いものなし",
+      "hidden": 0,
+      "description": "累計300体の敵をぶっ飛ばし攻撃で倒す",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/89559b37b78f7f107474174f7666b52e2efa9c49.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/00a8770d6c523ba1897ba6b948d14d20de6c5cb9.jpg",
+      "percent": "12.9"
+    },
+    {
+      "name": "Ach_45",
+      "defaultvalue": 0,
+      "displayName": "K.O.",
+      "hidden": 0,
+      "description": "ぶっ飛ばし攻撃のみでダメージを与えてボスをぶっ飛ばす（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/8d03b228798ac645eaad93240a6e7bd174f55314.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6d39c8661cf265399c68d8dcef8489189811cad3.jpg",
+      "percent": "12.2"
+    },
+    {
+      "name": "Ach_46",
+      "defaultvalue": 0,
+      "displayName": "時間切れ",
+      "hidden": 0,
+      "description": "タイムオーバーでいずれかのボスを倒す（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/f735a9b5596ee1098fcdfc6e0f0a5458cc436842.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/39db26ba0090e641eaffadb89d0c70985c868e3a.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "Ach_47",
+      "defaultvalue": 0,
+      "displayName": "流れるような身のこなし",
+      "hidden": 0,
+      "description": "ノーダメージでいずれかのボスを倒す（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/321122c91e779c81a63948d239b33a9e4c022fc1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/0feb4fb3e972c91544e2633211b1d946f1c20902.jpg",
+      "percent": "21.7"
+    },
+    {
+      "name": "Ach_48",
+      "defaultvalue": 0,
+      "displayName": "フルスロットル",
+      "hidden": 0,
+      "description": "龍玉の強化段階を最大まで上昇させる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/e296bf4b61cab505959b10240fb11e2179512043.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/96193c8834fd2bf3f0fe9cba65d149c1aece5d1f.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "Ach_49",
+      "defaultvalue": 0,
+      "displayName": "一途な思い",
+      "hidden": 0,
+      "description": "控えメンバーと一度も交代せずにゲームをクリアする（ストーリーモード、簡単以上）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c71aa665e9d5c75ac015baf704def0e8047139fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/eef341e93613db9e4f7d085ebff76380559ea3c0.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "Ach_50",
+      "defaultvalue": 0,
+      "displayName": "情報通",
+      "hidden": 0,
+      "description": "ボスを含む、全てのキャラクターのプロフィールを閲覧する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/84c4b738ded9d51d068b7a21ad62f78574570afc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/b78c77fa8659ae6abe855ff1ed81b0f4c09d75ac.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "Ach_51",
+      "defaultvalue": 0,
+      "displayName": "スリル満点",
+      "hidden": 0,
+      "description": "リスクレートを最大にしてステージをクリアする",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/571ed4ac7c09a075316e76ec2f0d05993ee53d54.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/a8f733cae760e43c1abf4e8c29ca8aa32153dba2.jpg",
+      "percent": "39.1"
+    }
+  ]
+}

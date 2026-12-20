@@ -1,0 +1,128 @@
+{
+  "appid": 1172470,
+  "wiki": "apexlegends",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "THE_PLAYER_0",
+      "defaultvalue": 0,
+      "displayName": "ザ・プレイヤー",
+      "hidden": 0,
+      "description": "プレイヤーレベル50に到達する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/cde23ba5b41f315f5d399064ed0bb9ff51fc1342.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/aa734b63cd00998c0f8316bc3819f65a0d896fd5.jpg",
+      "percent": "23.9"
+    },
+    {
+      "name": "DECKED_OUT_1",
+      "defaultvalue": 0,
+      "displayName": "飾り立てて",
+      "hidden": 0,
+      "description": "任意のレジェンダリーの装備品を2つ同時に装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/dc4f9a6c122b4890a3852818cb14430a7ae692b9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/7af27258469b7c3e435b53c0e649f30b2c446860.jpg",
+      "percent": "29.0"
+    },
+    {
+      "name": "TEAM_PLAYER_2",
+      "defaultvalue": 0,
+      "displayName": "チームプレイヤー",
+      "hidden": 0,
+      "description": "仲間をリスポーンさせる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/03754c9a8c98ec9362e245a8bd0e8cdbb2e22aea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/1d13d67691b11678a9006323a240d4b393c98a44.jpg",
+      "percent": "40.0"
+    },
+    {
+      "name": "FULLY_KITTED_3",
+      "defaultvalue": 0,
+      "displayName": "フルキット",
+      "hidden": 0,
+      "description": "フルキット武器を装備する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/8a11ed285547d9d5e04d3278c61255058da5cfce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/5231c24d2c93614bac309e65f71bfc6646d6aa11.jpg",
+      "percent": "42.3"
+    },
+    {
+      "name": "JUMPMASTER_4",
+      "defaultvalue": 0,
+      "displayName": "ジャンプマスター",
+      "hidden": 0,
+      "description": "5回ジャンプマスターになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/2828944fd7bb6f31f3f26c957d2dd2aea1e5d3ab.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/24ec0c5a80c45936e8f9bc24323620f3b85c652e.jpg",
+      "percent": "46.7"
+    },
+    {
+      "name": "WELL_ROUNDED_5",
+      "defaultvalue": 0,
+      "displayName": "オールラウンダー",
+      "hidden": 0,
+      "description": "8人の異なるレジェンドでダメージを5,000ポイント与える",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/6f44b7a073fb4fe324f9f12b527a910046f2809c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/26d2cb48419e87da5667845c964a4469e37fe1b4.jpg",
+      "percent": "16.7"
+    },
+    {
+      "name": "KILL_LEADER_6",
+      "defaultvalue": 0,
+      "displayName": "キルリーダー",
+      "hidden": 0,
+      "description": "キルリーダーになる",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/88c298423ddcf009d522b6833086bb51f9ee4fe6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/8b78c3214a906a8f0f1189688af2f0713ed97d6e.jpg",
+      "percent": "41.5"
+    },
+    {
+      "name": "APEX_OFFENSE_7",
+      "defaultvalue": 0,
+      "displayName": "Apexアサルト",
+      "hidden": 0,
+      "description": "アサルト型キャラクターで戦闘に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/65bc35fdbe07c89fe3e3b06ab3079e6fc143cc38.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/a8a376133726bfabfd49ea1bbd865519fbeb8914.jpg",
+      "percent": "31.4"
+    },
+    {
+      "name": "APEX_DEFENSE_8",
+      "defaultvalue": 0,
+      "displayName": "Apexコントローラー",
+      "hidden": 0,
+      "description": "コントローラー型キャラクターで戦闘に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/31a63848bdf4ae32577c6d2bd35e4db6875033a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/d2de6652bbef1f9cf191526a0b1f4b6b2cb6137e.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "APEX_SUPPORT_9",
+      "defaultvalue": 0,
+      "displayName": "Apexサポート",
+      "hidden": 0,
+      "description": "サポート型キャラクターで戦闘に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/527fbb4017b393f13d34bacb1fe58bcc616a1c27.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/44e05e3da4270f878b613d5a140629216da1754c.jpg",
+      "percent": "27.9"
+    },
+    {
+      "name": "APEX_RECON_10",
+      "defaultvalue": 0,
+      "displayName": "Apexリコン",
+      "hidden": 0,
+      "description": "リコン型キャラクターで戦闘に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/aab5291d3cad6c61b4c013494e3b87b9e59db9b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/e3815b001bf3cf12ca54949d0957929df0a17791.jpg",
+      "percent": "32.1"
+    },
+    {
+      "name": "APEX_LEGEND_11",
+      "defaultvalue": 0,
+      "displayName": "Apexレジェンド",
+      "hidden": 0,
+      "description": "8人の異なるレジェンドで戦闘に勝利する",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/b0f02c79abaea0b5be9a953d07d01dbbf0ebc45a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1172470/d4233a94eaacd25d4a881cb7c9dc952dfe877605.jpg",
+      "percent": "15.1"
+    }
+  ]
+}

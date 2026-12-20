@@ -1,0 +1,418 @@
+{
+  "appid": 3500390,
+  "wiki": "rockman_ryusei",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "LegendaryShootingStar",
+      "defaultvalue": 0,
+      "displayName": "流星の伝説",
+      "hidden": 0,
+      "description": "全てのアワードを獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/b8f3ef2004b2b43fae18927afc12a718e9198248.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7a842ee381332c6bb712f9e77915ea0c467703b0.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "JourneysOutset1",
+      "defaultvalue": 0,
+      "displayName": "旅の始まり 一章",
+      "hidden": 0,
+      "description": "流星のロックマン1 トラックの中に潜むFM星人を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/b448ee893d8d68866dba75c27a159222e26a860a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/ad2fc2159d1c0af2e5bed5b0d4a08e8dad545952.jpg",
+      "percent": "65.4"
+    },
+    {
+      "name": "StarTraveler1",
+      "defaultvalue": 0,
+      "displayName": "星の旅人 一章",
+      "hidden": 0,
+      "description": "流星のロックマン1 表シナリオをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/4e757a3fd7a1a8854f213995edf9e7bd08b3d027.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/fc7e9cfa1defb24194d5f02156fb1bf7dd3ab049.jpg",
+      "percent": "35.0"
+    },
+    {
+      "name": "JourneysOutset2",
+      "defaultvalue": 0,
+      "displayName": "旅の始まり 二章",
+      "hidden": 0,
+      "description": "流星のロックマン2 映画館に現れた電波体を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/e0e236cf8c8274f865d152a1d4c6facf2558e0be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/5911123adcd1e23b4449176a431fb6a142c6f5ff.jpg",
+      "percent": "29.6"
+    },
+    {
+      "name": "StarTraveler2",
+      "defaultvalue": 0,
+      "displayName": "星の旅人 二章",
+      "hidden": 0,
+      "description": "流星のロックマン2 表シナリオをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/6b05b7d35f91c1e2c1dd70508204a49dac67cdb3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/ffb30f81f7d69125851728a1b3c98f05eb37b483.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "JourneysOutset3",
+      "defaultvalue": 0,
+      "displayName": "旅の始まり 最終章",
+      "hidden": 0,
+      "description": "流星のロックマン3 ロケットの中に潜む暴走したウィザードを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/3b04f627b474b4714e46e30d743d2169a9530574.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7b0b422d4b8f7d63dab78d7092d3cdc42943e870.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "StarTraveler3",
+      "defaultvalue": 0,
+      "displayName": "星の旅人 最終章",
+      "hidden": 0,
+      "description": "流星のロックマン3 表シナリオをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/83a117a6c04279560f2f066cac7ca270e0e3f561.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/3c03212961a90f2aad24caa54a712d99e19d8f02.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "StandardCollector",
+      "defaultvalue": 0,
+      "displayName": "スタンダードコンプ ",
+      "hidden": 0,
+      "description": "流星のロックマン1,2,3 スタンダードクラスカードをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/a475fb309b9cea901831a618cab17b2200d0d325.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/f4fad2fb0957d491a77b7cc04a1e468e771efd45.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "MegaCollector",
+      "defaultvalue": 0,
+      "displayName": "メガコンプ ",
+      "hidden": 0,
+      "description": "流星のロックマン1,2,3 メガクラスカードをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/d3d673d93863aaedbd3cb621a13108e03aea919c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7edef78a8c84b1dc0860bb948ddf9136d99aa770.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "GigaCollector",
+      "defaultvalue": 0,
+      "displayName": "ギガコンプ ",
+      "hidden": 0,
+      "description": "流星のロックマン1,2,3 ギガクラスカードをコンプリートする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/5ef40ee04064070954a362ebc57f0317a17bba4d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/a12dfea325f3f06503e35a99a7d48fa037a2b8d8.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "SagesSurpassed",
+      "defaultvalue": 0,
+      "displayName": "賢者撃破",
+      "hidden": 0,
+      "description": "流星のロックマン1 裏シナリオをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/4c2ccc975e702a9c8860aa3b1877bf7b944c1828.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/c9ec552568693ed4c6cfae755c3dd584d52176f1.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "EscapingaTragicFate",
+      "defaultvalue": 0,
+      "displayName": "運命の回避",
+      "hidden": 0,
+      "description": "流星のロックマン2 裏シナリオをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/a2340ec50f518a031b0f3d95d62b1787f09f5f7c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/85e1d49241f1a50b152285ad60a07cd415b7c890.jpg",
+      "percent": "7.2"
+    },
+    {
+      "name": "ShiningThroughtheDark",
+      "defaultvalue": 0,
+      "displayName": "深淵を照らす流星",
+      "hidden": 0,
+      "description": "流星のロックマン3 裏シナリオをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/9a8f18cb76b728611ba8e1a445758f96499a4d2f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/dccc94b44299b777d49ed690217d3fba5ff0dc63.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "IndependentWarrior",
+      "defaultvalue": 0,
+      "displayName": "孤高の戦士",
+      "hidden": 0,
+      "description": "流星のロックマン1 \"こどくのココロ\"を入手する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/0c6fb01d3a0b9a64e1cac1e4d1139f9e7196d29f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/da2e1ec6836ca44c87ce3a3632882e6763cc38c7.jpg",
+      "percent": "13.1"
+    },
+    {
+      "name": "WallpaperCollector",
+      "defaultvalue": 0,
+      "displayName": "壁紙コレクター",
+      "hidden": 0,
+      "description": "流星のロックマン2 壁紙9枚をすべて所持する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/0e3ef829e58d6c421c4041db8133a344a792b072.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/043040d02946d71fa679b541cbb477b96e45e7be.jpg",
+      "percent": "4.3"
+    },
+    {
+      "name": "LegendaryWeapon",
+      "defaultvalue": 0,
+      "displayName": "伝説のヒーロー武器",
+      "hidden": 0,
+      "description": "流星のロックマン2 エグゼブラスターを入手する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/9dc808c925ba3ac7fd6dbc603a8bef3a7c1a5194.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7f3ab6bacd9feab74db35a957593537f5d44e89d.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "BestComboCreator",
+      "defaultvalue": 0,
+      "displayName": "ベストコンボメイカー",
+      "hidden": 0,
+      "description": "流星のロックマン2 ベストコンボを3つ登録する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/76957829b48bac472b51d11557c7e4f1ed039097.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/acb1916f59328989f48b51244e23c91f0c062d3f.jpg",
+      "percent": "7.6"
+    },
+    {
+      "name": "LegendCardCreator",
+      "defaultvalue": 0,
+      "displayName": "レジェンドカードメイカー",
+      "hidden": 0,
+      "description": "流星のロックマン2 レジェンドカードを作成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/c0f0f887a3054c6710dc1a297e86939f4ff623b3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/077cbd0c0a84d2cc2ef8b5ade2ef5ea980c1bd15.jpg",
+      "percent": "4.7"
+    },
+    {
+      "name": "OmegaTreasure",
+      "defaultvalue": 0,
+      "displayName": "Ωの秘宝",
+      "hidden": 0,
+      "description": "流星のロックマン3 オメガボスに勝利する。(どのボスでも達成可能)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/ef50d80b6bbf7526d911060146311fcf28d9a071.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/3e7734f1bcfffabb402d377670f504adc69ae973.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "NoiseCollector",
+      "defaultvalue": 0,
+      "displayName": "ノイズコレクター",
+      "hidden": 0,
+      "description": "流星のロックマン3  \"ノイズのかけら\"を30個以上所持する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/c2071402e4b605ab40cdabb1501d201b00ebdfe9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/170998cb39e8cdaf77334784e8b008b97d8b3c02.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "StarsAligned",
+      "defaultvalue": 0,
+      "displayName": "揃いし星々",
+      "hidden": 0,
+      "description": "流星のロックマン3 ギャラクシーアドバンスを組む。 ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7bf877f1303fe7ca99c36efd752f7ba81c5a677c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/ee8c02a3b9d368c3178ecc0b8a2942589265e7af.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "Overcard",
+      "defaultvalue": 0,
+      "displayName": "双璧撃破",
+      "hidden": 0,
+      "description": "流星のロックマン3 アシッド・エースBB、 グレイブ・ジョーカーRRの2体を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/732c18c4dada7615e54971e5fc7a3d663d80e8e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/5d249aea6e21b96ed8b76c1c7e314d9d58937a7e.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "PowerUp",
+      "defaultvalue": 0,
+      "displayName": "もっと強く！",
+      "hidden": 0,
+      "description": "アペンドカードを取り込む。(どのver.でも達成可能)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7ed41a3e42983e9e67fd5ba232e0c942aaf628c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/0722ef74ed0db492dd5b7c3e37c758dff60dfbd6.jpg",
+      "percent": "43.3"
+    },
+    {
+      "name": "SpecialMoves",
+      "defaultvalue": 0,
+      "displayName": "コマンド入力完了！",
+      "hidden": 0,
+      "description": "流星のロックマン2または3で バトル中に隠しコマンドを使用する。 ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/78fb0fbb62ba4039186c37cde38e2e72c0aaf6ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/982d1e89d91c2c134fc52a4a5ae660e368f88605.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "NowsYourChance",
+      "defaultvalue": 0,
+      "displayName": "チャンス到来！",
+      "hidden": 0,
+      "description": "流星のロックマン3 カードトレーダーでスターチャンスモードに突入する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/6d4e5fc21c2c459531caf7b21de2d122efa81797.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7ded7008bb2365355596e3f6f9c8cde5fdb49f22.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "QuickReflexes",
+      "defaultvalue": 0,
+      "displayName": "すべて見切った！",
+      "hidden": 0,
+      "description": "1バトル中に合計5回カウンターボーナスを 発生させる。(どのver.でも達成可能) ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/da086af95339863d573f753d00cc9bed8cf94d7a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/29c1b85b9f45a609d31d98232c0b01fdf2bd311b.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "RareData",
+      "defaultvalue": 0,
+      "displayName": "レアデータ発見！",
+      "hidden": 0,
+      "description": "金のミステリーウェーブを 入手する。(どのver.でも達成可能)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/5902e063fa07e56b234bb42fa7aab5260924fc3d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/118c6d66531c176356f5da81155a5952e4b0337b.jpg",
+      "percent": "25.1"
+    },
+    {
+      "name": "NoHurtforHertz",
+      "defaultvalue": 0,
+      "displayName": "優しきヒーロー",
+      "hidden": 0,
+      "description": "流星のロックマン2または3で バトル中に出現する\"デンパくん\"を30体助ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/d0fe9c7e7b1589258f030f1d3799174e7f16e2e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/a3ff0096470e4bc07bf31af789436ed309b6cbe2.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "HeartCollector",
+      "defaultvalue": 0,
+      "displayName": "ハートコレクター",
+      "hidden": 0,
+      "description": "HPメモリを50個以上入手する。 (どのver.でも達成可能)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/a096756245af6d8e007f326e5c4e49326051e889.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/2e8eac857541bc1d171f5e31232be314a064592b.jpg",
+      "percent": "24.8"
+    },
+    {
+      "name": "WaveofDestruction",
+      "defaultvalue": 0,
+      "displayName": "破壊王",
+      "hidden": 0,
+      "description": "バトル中に出現する\"障害物\"を30個以上破壊・除去する。 (どのver.でも達成可能) ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/9f5a3e88a93fbfe10e7cd59ca3e27ac4fc490770.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/74a19c07c932f00210140cafaf68bf4092f35d30.jpg",
+      "percent": "13.9"
+    },
+    {
+      "name": "StarSupporter",
+      "defaultvalue": 0,
+      "displayName": "頼れる流星",
+      "hidden": 0,
+      "description": "依頼イベントを30件以上解決する。 (どのver.でも達成可能)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/c0355c6bbdac3fdef45ba6edffa42ef9338196b7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/dd72fe97eaa54f2869f31426be492278c3c01fbc.jpg",
+      "percent": "14.5"
+    },
+    {
+      "name": "FriendlyFirepower",
+      "defaultvalue": 0,
+      "displayName": "相棒想い",
+      "hidden": 0,
+      "description": "ウォーロックの武器を 20個以上集める。(どのver.でも達成可能)",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/57163d31b1b54c1920c5b6e494fae87a94673ef9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/1c746e119c043ca72dc56bf05323bc1b09968130.jpg",
+      "percent": "25.4"
+    },
+    {
+      "name": "CloseandPersonal",
+      "defaultvalue": 0,
+      "displayName": "間一髪！",
+      "hidden": 0,
+      "description": "一番手前の横3マスの中でエネミーを デリートする。(どのver.でも達成可能) ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/8014cd51262843637215e5a3d22ed303f953e6fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/e6256a39b3df5ef48577f4dbef1be78580eca36c.jpg",
+      "percent": "32.7"
+    },
+    {
+      "name": "NoHoldingBack",
+      "defaultvalue": 0,
+      "displayName": "全力で行こう！",
+      "hidden": 0,
+      "description": "カスタム画面でカードを６枚全て選ぶ。 (どのver.でも達成可能) ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/a39dafc0e967f01539457bd35953037b62a0bf72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/042d76f195d0d93e2428bfeaacda23923f4c033b.jpg",
+      "percent": "59.5"
+    },
+    {
+      "name": "TheBlacklist",
+      "defaultvalue": 0,
+      "displayName": "禁断の図録",
+      "hidden": 0,
+      "description": "流星のロックマン3 イリーガルカードを10枚集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/73c256c223938802946a4597a1c5a2a076d5ce8b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/4e01b4c25bab56539dab5bc64fea61a94764f388.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "Ringleader",
+      "defaultvalue": 0,
+      "displayName": "影の収集家",
+      "hidden": 0,
+      "description": "流星のロックマン3 イリーガルカードを20枚集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/696fbd4527254d5536a7141b8576786951eba021.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/13167051191242a89c6b81db2cc7fc2c1a5ce0b6.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "Mastermind",
+      "defaultvalue": 0,
+      "displayName": "イリーガルマスター",
+      "hidden": 0,
+      "description": "流星のロックマン3 イリーガルカードを30枚集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/7568c865e065835655d879f07309fb7ef91e3066.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/4e66bd9f5b7fc1950d29409766c86952841ed8a8.jpg",
+      "percent": "13.8"
+    },
+    {
+      "name": "StuffedSnowball",
+      "defaultvalue": 0,
+      "displayName": "特大のゴロゴロ",
+      "hidden": 0,
+      "description": "流星のロックマン2または3で スノーボール系のカードで障害物を一度に2つ以上巻き込む。 ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/d424491bb34141fb646f6cc2b9376ff17f03052f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/c16dd18da79c9d8046f593a87aafe86cf7fa84c1.jpg",
+      "percent": "3.6"
+    },
+    {
+      "name": "PlayYourCardsRight",
+      "defaultvalue": 0,
+      "displayName": "手札は揃った！",
+      "hidden": 0,
+      "description": "流星のロックマン3 ノイズハンドボーナスを得る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/cb0efc264853dbeb9aa2d3cbf1b22a9a5ac46135.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/e4f4de27ffb797147e5f133bd1d9ea3509832567.jpg",
+      "percent": "15.0"
+    },
+    {
+      "name": "StageSweeper",
+      "defaultvalue": 0,
+      "displayName": "スッキリ大掃除！",
+      "hidden": 0,
+      "description": "パネルを吸い込むバトルカードを使い、 一度に15マス吸い込む。(どのver.でも達成可能) ※オフラインプレイ時のみ達成可能",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/a50589004e360b8d07384e465ed7ad75775a1b1f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/93dddbcd31ddc7161f033c9a91bfb671de3f11a4.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "HighlevelAccess",
+      "defaultvalue": 0,
+      "displayName": "ノイズの向こう側",
+      "hidden": 0,
+      "description": "流星のロックマン3 ノイズ率を500%以上に上昇させた状態で サーバーアクセスする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/c94d331ec1148b45e5a8ba7a78a4f3580ee79b31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3500390/fce217f91a3a44fa334d48d6ceaeeae90b3240db.jpg",
+      "percent": "11.0"
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "appid": 1580790,
+  "wiki": "ninja-gaiden-s2",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVE_00_ALL_MASTER",
+      "defaultvalue": 0,
+      "displayName": "免許皆伝",
+      "hidden": 0,
+      "description": "全ての実績を獲得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/d9cd6e6cac5cdfddebc87d59deb1988565c7163d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "ACHIEVE_01_TUTORIAL_A",
+      "defaultvalue": 0,
+      "displayName": "裏風を会得した",
+      "hidden": 0,
+      "description": "裏風を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/c0be1b122b4b2ce0dab1a9bf9dd31f53bca10973.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "79.2"
+    },
+    {
+      "name": "ACHIEVE_02_TUTORIAL_B",
+      "defaultvalue": 0,
+      "displayName": "疾風を会得した",
+      "hidden": 0,
+      "description": "疾風を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/d34600d6534be1cc67c9b30479ac25aafb6b94db.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "66.7"
+    },
+    {
+      "name": "ACHIEVE_03_TUTORIAL_C",
+      "defaultvalue": 0,
+      "displayName": "無影脚を会得した",
+      "hidden": 0,
+      "description": "無影脚を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/3b884a424f0d000ef5188962f478e669757b7bfc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "78.5"
+    },
+    {
+      "name": "ACHIEVE_04_TUTORIAL_D",
+      "defaultvalue": 0,
+      "displayName": "飛燕を会得した",
+      "hidden": 0,
+      "description": "飛燕を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2eb53292ab3abc5f0b7ef29ac08c05faa2ff46cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "73.0"
+    },
+    {
+      "name": "ACHIEVE_05_TUTORIAL_E",
+      "defaultvalue": 0,
+      "displayName": "飛鳥返しを会得した",
+      "hidden": 0,
+      "description": "飛鳥返しを会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/d6ebefa9c5fd3b8e01483cee6eb4dfda2a18fb99.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "76.0"
+    },
+    {
+      "name": "ACHIEVE_06_TUTORIAL_F",
+      "defaultvalue": 0,
+      "displayName": "滅却を会得した",
+      "hidden": 0,
+      "description": "滅却を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/7c0a4f8766081558b37739cfeb67bff5b19fc383.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "76.2"
+    },
+    {
+      "name": "ACHIEVE_07_TUTORIAL_G",
+      "defaultvalue": 0,
+      "displayName": "絶技を会得した",
+      "hidden": 0,
+      "description": "絶技を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/38963542069b5e17af52a45e975d2592aee65c72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "68.7"
+    },
+    {
+      "name": "ACHIEVE_08_TUTORIAL_O",
+      "defaultvalue": 0,
+      "displayName": "絶技引導を会得した",
+      "hidden": 0,
+      "description": "絶技引導を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/b33af204fd5c4470d993cb599b976e4f6638785c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "67.2"
+    },
+    {
+      "name": "ACHIEVE_09_TUTORIAL_H",
+      "defaultvalue": 0,
+      "displayName": "捌きを会得した",
+      "hidden": 0,
+      "description": "捌きを会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/dc9ae32f1e486edf7ddbc7540c70887fa908a236.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "61.0"
+    },
+    {
+      "name": "ACHIEVE_10_TUTORIAL_I",
+      "defaultvalue": 0,
+      "displayName": "無双脚を会得した",
+      "hidden": 0,
+      "description": "無双脚を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/1e8601b6eb23bfe39d75968dd5235b90d8fa9e29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "55.9"
+    },
+    {
+      "name": "ACHIEVE_11_TUTORIAL_J",
+      "defaultvalue": 0,
+      "displayName": "無道脚を会得した",
+      "hidden": 0,
+      "description": "無道脚を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/699231642c52f290e84e89692630070755e5d94d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "54.8"
+    },
+    {
+      "name": "ACHIEVE_12_TUTORIAL_K",
+      "defaultvalue": 0,
+      "displayName": "飯綱落としを会得した",
+      "hidden": 0,
+      "description": "飯綱落としを会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/1d456ae6c215e7da01ccbf578a6f05935d2270a4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "52.5"
+    },
+    {
+      "name": "ACHIEVE_13_TUTORIAL_L",
+      "defaultvalue": 0,
+      "displayName": "首切り投げを会得した",
+      "hidden": 0,
+      "description": "首切り投げを会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/0d6bcd3bc7f0a279773cd2c1d492927347f1c6d3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "41.6"
+    },
+    {
+      "name": "ACHIEVE_14_TUTORIAL_M",
+      "defaultvalue": 0,
+      "displayName": "忍法、火炎龍を会得した",
+      "hidden": 0,
+      "description": "忍法、火炎龍を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/4b747d3c5a52e89b0092076abc1d865bead7449b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "78.0"
+    },
+    {
+      "name": "ACHIEVE_15_TUTORIAL_N",
+      "defaultvalue": 0,
+      "displayName": "忍法、破魔裂風刃を会得した",
+      "hidden": 0,
+      "description": "忍法、破魔裂風刃を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2ed7ebe25b15c071a098e8f1f57997c1fb5fc091.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "45.3"
+    },
+    {
+      "name": "ACHIEVE_16_TUTORIAL_P",
+      "defaultvalue": 0,
+      "displayName": "忍法、鳳凰焔舞を会得した",
+      "hidden": 0,
+      "description": "忍法、鳳凰焔舞を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/15cdabd08e52fede2a700fa0b008431392a65c5e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "ACHIEVE_17_TUTORIAL_Q",
+      "defaultvalue": 0,
+      "displayName": "忍法、暗極重波弾を会得した",
+      "hidden": 0,
+      "description": "忍法、暗極重波弾を会得せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/3d147a871e546ee33bba7f1c1343463b4c7e1c20.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "40.3"
+    },
+    {
+      "name": "ACHIEVE_18_TRAVERSE_TOKYO",
+      "defaultvalue": 0,
+      "displayName": "東京摩天楼",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/a444e2ea812a6398f9dd2e3a6b210f77dfe724b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "68.6"
+    },
+    {
+      "name": "ACHIEVE_19_TRAVERSE_NEWYORK",
+      "defaultvalue": 0,
+      "displayName": "囚われの女神",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/09f2a08230e3e6553970f605ab2af1d87b624173.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "50.7"
+    },
+    {
+      "name": "ACHIEVE_20_TRAVERSE_VENICE",
+      "defaultvalue": 0,
+      "displayName": "人狼の城",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/c877f301861909210848fecbf422e9ad1c6e8ada.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "43.4"
+    },
+    {
+      "name": "ACHIEVE_21_TRAVERSE_RUSSIA",
+      "defaultvalue": 0,
+      "displayName": "服従か、死か！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/85f672a040514c5ae78d6df187f9e05272f114ba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "39.7"
+    },
+    {
+      "name": "ACHIEVE_22_TRAVERSE_AMAZON",
+      "defaultvalue": 0,
+      "displayName": "生贄の魔宮",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eae9eae170c4191da3424081488a05eaf9ceb3a8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "37.6"
+    },
+    {
+      "name": "ACHIEVE_23_GAMECLEAR_ACOLYTE",
+      "defaultvalue": 0,
+      "displayName": "最強の忍または忍の道を踏破した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/0fbda289025c09baefb14e6d171de6b291ea1b0c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "ACHIEVE_24_GAMECLEAR_WARRIOR",
+      "defaultvalue": 0,
+      "displayName": "強者の道を踏破した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/9059bd7d285a3d5b8e9005fdefd3aafa59f648be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "10.8"
+    },
+    {
+      "name": "ACHIEVE_25_GAMECLEAR_MENTOR",
+      "defaultvalue": 0,
+      "displayName": "悟りの道を踏破した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/c056f516b29344e71fdd1d88ce7edc2f37734ca8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "ACHIEVE_26_GAMECLEAR_MASTERNINJA",
+      "defaultvalue": 0,
+      "displayName": "超忍への道を踏破した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2cc8f9b55057516a06edf4c731b04b9f0fc17650.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "4.2"
+    },
+    {
+      "name": "ACHIEVE_27_MASTER_ACOLYTE",
+      "defaultvalue": 0,
+      "displayName": "忍の道を極めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/53827e5d95f12b5e617f149752b97ea3a780f8ac.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVE_28_MASTER_WARRIOR",
+      "defaultvalue": 0,
+      "displayName": "強者の道を極めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/31cb35f7356b2888614648283fe1a1f7582ba5c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "2.2"
+    },
+    {
+      "name": "ACHIEVE_29_MASTER_MENTOR",
+      "defaultvalue": 0,
+      "displayName": "悟りの道を極めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/efbb96aa254a55ecb0cc4e3a5575845d272b6a2a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVE_30_MASTER_MASTERNINJA",
+      "defaultvalue": 0,
+      "displayName": "超忍への道を極めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/f48266a8c8f3f98bb5f9c4c16aa270889c72de96.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVE_31_SKULL_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "水晶ドクロ",
+      "hidden": 0,
+      "description": "全ての水晶ドクロを集める",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/995c311b5997b2106d6415bcb1d0d95f6c4d716e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "ACHIEVE_32_COMBO_MASTER",
+      "defaultvalue": 0,
+      "displayName": "百連斬の行を極めた",
+      "hidden": 0,
+      "description": "100ヒットコンボを達成せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/d8e60487d60f24278f9767a1735f9aea0aeb75be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "23.1"
+    },
+    {
+      "name": "ACHIEVE_33_HAYABUSA_MASTER",
+      "defaultvalue": 0,
+      "displayName": "ハヤブサを極めた",
+      "hidden": 0,
+      "description": "ハヤブサで敵を1000体倒せ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/e3ce982a069bffb523149fc5e5627c38282be30e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "42.2"
+    },
+    {
+      "name": "ACHIEVE_34_AYANE_MASTER",
+      "defaultvalue": 0,
+      "displayName": "あやねを極めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2b513c541d9caa6f1c9a3a88033212e6e3e1f2ce.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACHIEVE_35_MOMIJI_MASTER",
+      "defaultvalue": 0,
+      "displayName": "紅葉を極めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/697cb51d4a2aaff8eaad172729d3657e984f09e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACHIEVE_36_RACHEL_MASTER",
+      "defaultvalue": 0,
+      "displayName": "レイチェルを極めた",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/1b1a6d628da0fd3dfd4c8911227064eb1b5f3b3e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACHIEVE_37_NINJARACE_1_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "コースを初めて走破した",
+      "hidden": 0,
+      "description": "NINJA RACE 1コースクリアー",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2a297ba731270d89affca6ab67ebb107e334653b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "ACHIEVE_38_NINJARACE_50_CHAIN",
+      "defaultvalue": 0,
+      "displayName": "チェーンを極めた",
+      "hidden": 0,
+      "description": "50チェーンを達成せよ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/8a6e3b94ad81ca3cb9d81744cba3c651ba923928.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/2f50e83767f4c6867a6835d033daa85c5948639a.jpg",
+      "percent": "4.0"
+    },
+    {
+      "name": "ACHIEVE_39_NINJARACE_ALL_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "全てのコースを走破した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/129f30e707113c096cca5902b7a329ff9f1ebab8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "3.3"
+    },
+    {
+      "name": "ACHIEVE_40_TAGMISSION_NORMAL_COMPLETE",
+      "defaultvalue": 0,
+      "displayName": "全てのNORMAL任務を踏破した",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/64296635be026cc567dfee40667b8d058e8dcddf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1580790/eed7ab57321ebf3cafe41914ec33dba2b93771f9.jpg",
+      "percent": "2.9"
+    }
+  ]
+}

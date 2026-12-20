@@ -1,0 +1,208 @@
+{
+  "appid": 636450,
+  "wiki": "rez_infinite",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "P1080_001",
+      "defaultvalue": 0,
+      "displayName": "The EARTH",
+      "hidden": 0,
+      "description": "playモードもしくは気楽にRezモードのarea1をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/16626fc08931dbe59392716de716977b4b83ec41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/32e155138877a0129786ff5bc2e206d517fa9235.jpg",
+      "percent": "74.0"
+    },
+    {
+      "name": "P1080_002",
+      "defaultvalue": 0,
+      "displayName": "The MARS",
+      "hidden": 0,
+      "description": "playモードもしくは気楽にRezモードのarea2をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/a1995fb1be58fa720d56edaf0a2544dc42a1698d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/aeab0d5faa26cb6a6c4f679309e1b04a2a1a4b19.jpg",
+      "percent": "47.3"
+    },
+    {
+      "name": "P1080_003",
+      "defaultvalue": 0,
+      "displayName": "The VENUS",
+      "hidden": 0,
+      "description": "playモードもしくは気楽にRezモードのarea3をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/648705814c5c9a617d41250a1d6526f709ef22f4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/7d7b29bce65981a8798bef3ee8929c1ca04e3fe7.jpg",
+      "percent": "34.1"
+    },
+    {
+      "name": "P1080_004",
+      "defaultvalue": 0,
+      "displayName": "The URANUS",
+      "hidden": 0,
+      "description": "playモードもしくは気楽にRezモードのarea4をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/b5b49075c2f81ee8a6c6395b535f397d1cedd2be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/30e82ee240ee42e5daef2054db8bdb6cf986d4e3.jpg",
+      "percent": "29.2"
+    },
+    {
+      "name": "P1080_005",
+      "defaultvalue": 0,
+      "displayName": "eden",
+      "hidden": 0,
+      "description": "playモードarea5をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/46a66a39e48fdfea8356fe8a878909c59a091d97.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/5755d3547fd50cc4070d070e3abe4fca80387487.jpg",
+      "percent": "22.6"
+    },
+    {
+      "name": "P1080_006",
+      "defaultvalue": 0,
+      "displayName": "The Forgotten",
+      "hidden": 0,
+      "description": "lost areaでハイスコアを達成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/7ada51bed375cd15fa217cce9ec6aef1bfa8de91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/c6b349edd00ddcb00d4ba153809f3e2975afb2c6.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "P1080_007",
+      "defaultvalue": 0,
+      "displayName": "Laser Assassin",
+      "hidden": 0,
+      "description": "area1～5の撃墜率を95%以上にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/7b8ab877139abbd6d524caaf86a9b187ed5f8963.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/a2959d54f7dafa4470522753be5ed7d3f5cd31f8.jpg",
+      "percent": "10.4"
+    },
+    {
+      "name": "P1080_008",
+      "defaultvalue": 0,
+      "displayName": "The Rezident",
+      "hidden": 0,
+      "description": "area1～5の撃墜率、アイテム取得率を100%にする。 もしくはプレイ時間10時間オーバー。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/e55290bb847aa704caf4477371a6c7cf20f4fedd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/706758914323acc082a9cec23973d96234689c62.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "P1080_009",
+      "defaultvalue": 0,
+      "displayName": "Trance Hacker",
+      "hidden": 0,
+      "description": "direct assault(trance)をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/775f327e667be07d104cfe24258f8104a2fb8a82.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/de88999e2c2ad7e55f66dc3b4ffa352920fe4af1.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "P1080_010",
+      "defaultvalue": 0,
+      "displayName": "Firewall Buster",
+      "hidden": 0,
+      "description": "boss rushでハイスコアを達成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/860ca138ddf8fc7bc3970c9aa76f4d1b3f68a9c0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/5e5017eae363d4033be1aa010025bed2afb32f95.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "P1080_011",
+      "defaultvalue": 0,
+      "displayName": "Power Breaker",
+      "hidden": 0,
+      "description": "score attackを30回以上クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/f90d3fb3ae2fe0f320c152307281748fccfd936b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/d126ba1d6663c0f3efb547365efa508219806fee.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "P1080_012",
+      "defaultvalue": 0,
+      "displayName": "Ultimate Cracker",
+      "hidden": 0,
+      "description": "score attackの5つのareaでハイスコアを達成する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/4afeff8d628e286269ba61d77b191e2e648d7c31.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/ef83ff512740e8be810eb96deb2746adc1c9363d.jpg",
+      "percent": "1.9"
+    },
+    {
+      "name": "P1080_013",
+      "defaultvalue": 0,
+      "displayName": "Butterfly Dream",
+      "hidden": 0,
+      "description": "蝶が舞うAreaXの最深部へ到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/743d37c0045f33c683aa9e6aa134da3ee04929b1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/674bce575276b3152ee93b33d400f4387caef0b4.jpg",
+      "percent": "14.9"
+    },
+    {
+      "name": "P1080_014",
+      "defaultvalue": 0,
+      "displayName": "Birds in the Sky",
+      "hidden": 0,
+      "description": "鳥が羽ばたくAreaXの最深部へ到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/2c363f77909b16fbf5ea7f656633663071b413b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/2a745e601e3b2451c6a27ff520264052844c79ed.jpg",
+      "percent": "11.2"
+    },
+    {
+      "name": "P1080_015",
+      "defaultvalue": 0,
+      "displayName": "Blue Butterfly",
+      "hidden": 0,
+      "description": "出現したエネミーを95％以上倒して蝶が舞うAreaXの最深部へ到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/1a31bf2451ec07bf41ac582b254e3faf60980a54.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/334a917c97602395bd7d4d4b7dd706cd179070da.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "P1080_016",
+      "defaultvalue": 0,
+      "displayName": "Blue Bird",
+      "hidden": 0,
+      "description": "出現したエネミーを95％以上倒して鳥が羽ばたくAreaXの最深部へ到達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/96a31ca568bf14dc5a53d438498e53b5ccccfac7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/a0f96591344a77afd70ef862679628deb89ed05d.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "P1080_017",
+      "defaultvalue": 0,
+      "displayName": "Singularity",
+      "hidden": 0,
+      "description": "プレイヤーレベルMAXでAereaXをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/6fd76398a28438a6995308ef36329e74c0dd64a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/867d2380224c1d51d208d40cb41d986c38bf14d9.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "P1080_018",
+      "defaultvalue": 0,
+      "displayName": "Artistry",
+      "hidden": 0,
+      "description": "ダメージを受けずにAreaXをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/6ff2465b94130e6b45dcf24d2115d3a17c72ce60.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/ce5a4c937363c1ebd5fb4a41703edd6292a0c612.jpg",
+      "percent": "7.4"
+    },
+    {
+      "name": "P1080_019",
+      "defaultvalue": 0,
+      "displayName": "Infinity",
+      "hidden": 0,
+      "description": "ビットエネミーを300体以上倒してAreaXをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/e11fcd3aea5aad464408e1d9809c09dfd88ef86c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/d2d859b764bd420d9525dc11c83a0a3ff8eb1935.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "P1080_020",
+      "defaultvalue": 0,
+      "displayName": "Master of Rez",
+      "hidden": 0,
+      "description": "Rez Infiniteの実績を全て獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/e33833cf8d4050769e163213f7c5a5ea7dd75d29.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/636450/07a9ddb12192f016e45ee77c7a3aae188c2d5bd7.jpg",
+      "percent": "0.6"
+    }
+  ]
+}

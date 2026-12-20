@@ -1,0 +1,448 @@
+{
+  "appid": 794580,
+  "wiki": "snkheroines",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVMENT_LOG_000",
+      "defaultvalue": 0,
+      "displayName": "SNK HEROINES Tag Team Frenzy",
+      "hidden": 0,
+      "description": "全ての実績を取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/1fb6751a667c5895b93883c48f260559bb787383.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "1.5"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_001",
+      "defaultvalue": 0,
+      "displayName": "俺様もだれか連れてくればよかった",
+      "hidden": 0,
+      "description": "交代を使いつつ25HITS以上のコンボを決めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/c364b71fe18f8535775d20a15a04c9428783f5ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "2.7"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_002",
+      "defaultvalue": 0,
+      "displayName": "ぬおっ…俺様の所持金額、多すぎ…？",
+      "hidden": 0,
+      "description": "総獲得ゴールドが50万を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/d43eedc46673ea46e86047361e3ba1045a5899f1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_003",
+      "defaultvalue": 0,
+      "displayName": "俺様のセンスに感謝しろ",
+      "hidden": 0,
+      "description": "衣装を30種類獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "22.4"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_004",
+      "defaultvalue": 0,
+      "displayName": "聞かせてもらおうか",
+      "hidden": 0,
+      "description": "アレンジボイスを30種類獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "6.9"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_005",
+      "defaultvalue": 0,
+      "displayName": "よりどりみどり",
+      "hidden": 0,
+      "description": "アクセサリーを100種類獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/bd75737a152d841789e438adb89edefe3e16b88b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_006",
+      "defaultvalue": 0,
+      "displayName": "むふふ、萌えたろ",
+      "hidden": 0,
+      "description": "TRAINING以外でカスタマイズされたキャラクターを50回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/bd75737a152d841789e438adb89edefe3e16b88b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/6bf8e51b0fb47b43a38b3563248f5c45e8a1e770.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_007",
+      "defaultvalue": 0,
+      "displayName": "俺様の妄想はこのままでは終わらんぞ",
+      "hidden": 0,
+      "description": "【STORY】14人のキャラクターエンディングを見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_008",
+      "defaultvalue": 0,
+      "displayName": "劇的☆めたもるふぉ～ぜっ！",
+      "hidden": 0,
+      "description": "【CUSTOMIZE】キャラクターのカスタマイズを50回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_009",
+      "defaultvalue": 0,
+      "displayName": "クックク、争え…もっと争え…",
+      "hidden": 0,
+      "description": "【VERSUS】対戦回数が50回を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "2.5"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_010",
+      "defaultvalue": 0,
+      "displayName": "バ、バカな・・・・",
+      "hidden": 0,
+      "description": "【SURVIVAL】30人倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "1.7"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_011",
+      "defaultvalue": 0,
+      "displayName": "お互いまだまだ現役なのよね",
+      "hidden": 0,
+      "description": "ルオン、シェルミーでストーリーをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_012",
+      "defaultvalue": 0,
+      "displayName": "女格チームに入らない？",
+      "hidden": 0,
+      "description": "テリー、ユリでストーリーをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "8.5"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_013",
+      "defaultvalue": 0,
+      "displayName": "Coco！逃げてください！",
+      "hidden": 0,
+      "description": "ナコルル、サリナでストーリーをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "6.6"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_014",
+      "defaultvalue": 0,
+      "displayName": "今度一緒にアイス食べようね",
+      "hidden": 0,
+      "description": "クーラ、シルヴィでストーリーをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_015",
+      "defaultvalue": 0,
+      "displayName": "衣装、いいと思うんだが・・・",
+      "hidden": 0,
+      "description": "アテナ、ラブでストーリーをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_016",
+      "defaultvalue": 0,
+      "displayName": "これでステルス任務も完璧ね",
+      "hidden": 0,
+      "description": "舞、レオナでストーリーをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "10.1"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_017",
+      "defaultvalue": 0,
+      "displayName": "さ、何処へ食べに行く？",
+      "hidden": 0,
+      "description": "ムイムイ、ミアンでストーリーをクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "6.3"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_018",
+      "defaultvalue": 0,
+      "displayName": "激アツ、100000G・・・GET！！",
+      "hidden": 0,
+      "description": "総獲得ゴールドが10万を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/4a215f09aa946563e6a3599e4e2065e71c28a8c7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_019",
+      "defaultvalue": 0,
+      "displayName": "俺様も手からビームでも出すか",
+      "hidden": 0,
+      "description": "TRAINING以外で必殺技を100回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "41.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_020",
+      "defaultvalue": 0,
+      "displayName": "城を壊す気か貴様ら",
+      "hidden": 0,
+      "description": "TRAINING以外でドリームフィニッシュを100回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "10.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_021",
+      "defaultvalue": 0,
+      "displayName": "俺様と交代してくれる奴を募集する",
+      "hidden": 0,
+      "description": "TRAINING以外で交代を100回行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_022",
+      "defaultvalue": 0,
+      "displayName": "勝てばよかろう",
+      "hidden": 0,
+      "description": "TRAINING以外でアイテムを100回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "14.3"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_023",
+      "defaultvalue": 0,
+      "displayName": "器物損壊罪で訴えるぞ",
+      "hidden": 0,
+      "description": "TRAINING以外でアイテムボックスを100回壊した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_024",
+      "defaultvalue": 0,
+      "displayName": "う～ん、セクスィー",
+      "hidden": 0,
+      "description": "TRAINING以外でカスタマイズされたキャラクターを1回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "14.7"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_025",
+      "defaultvalue": 0,
+      "displayName": "ヒュ～、ビューティフォ～",
+      "hidden": 0,
+      "description": "TRAINING以外でカスタマイズされたキャラクターを10回使用した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "9.1"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_026",
+      "defaultvalue": 0,
+      "displayName": "見ているぞ",
+      "hidden": 0,
+      "description": "【STORY】の中間デモを見た。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "49.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_027",
+      "defaultvalue": 0,
+      "displayName": "砂人形ゲットだぜ！",
+      "hidden": 0,
+      "description": "【SURVIVAL】1人倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_028",
+      "defaultvalue": 0,
+      "displayName": "砂人形がこんなに、クックックッ",
+      "hidden": 0,
+      "description": "【SURVIVAL】10人倒した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_029",
+      "defaultvalue": 0,
+      "displayName": "砂地獄への第一歩だ",
+      "hidden": 0,
+      "description": "【TUTORIAL】課題を全てクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "20.4"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_030",
+      "defaultvalue": 0,
+      "displayName": "諸君、俺様は戦いが好きだ",
+      "hidden": 0,
+      "description": "【VERSUS】対戦回数が10回を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "8.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_031",
+      "defaultvalue": 0,
+      "displayName": "魔王サンデルダークと呼んでくれ",
+      "hidden": 0,
+      "description": "称号を40種類獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_032",
+      "defaultvalue": 0,
+      "displayName": "さあ、俺様の手でコーディネートされるがよい",
+      "hidden": 0,
+      "description": "【CUSTOMIZE】キャラクターをカスタマイズした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "33.4"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_033",
+      "defaultvalue": 0,
+      "displayName": "金を使わざるを得ない",
+      "hidden": 0,
+      "description": "【CUSTOMIZE】アクセサリーを購入した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_034",
+      "defaultvalue": 0,
+      "displayName": "記念撮影しておくか",
+      "hidden": 0,
+      "description": "【CUSTOMIZE】アバターを作成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "6.7"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_035",
+      "defaultvalue": 0,
+      "displayName": "わ～お、コンビプレ～イ",
+      "hidden": 0,
+      "description": "交代を使いつつ5HITS以上のコンボを決めた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "37.5"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_036",
+      "defaultvalue": 0,
+      "displayName": "タッグって言葉知ってるか？",
+      "hidden": 0,
+      "description": "交代せずに戦闘に勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "36.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_037",
+      "defaultvalue": 0,
+      "displayName": "ほう、お気に入りはそいつか",
+      "hidden": 0,
+      "description": "一人のキャラクターの使用回数が100回を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "2.6"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_038",
+      "defaultvalue": 0,
+      "displayName": "何度でも甦るのか？面倒だ",
+      "hidden": 0,
+      "description": "コンティニューして戦闘に勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "38.9"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_039",
+      "defaultvalue": 0,
+      "displayName": "必死か",
+      "hidden": 0,
+      "description": "TRAINING以外で気力不足の必殺技で相手をスタンさせた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/6bf8e51b0fb47b43a38b3563248f5c45e8a1e770.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_040",
+      "defaultvalue": 0,
+      "displayName": "サンキュー、また会おう",
+      "hidden": 0,
+      "description": "【QUICK MATCH】ノーマル対戦を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_041",
+      "defaultvalue": 0,
+      "displayName": "賭けるぜ、超賭けるぜぇ～！！",
+      "hidden": 0,
+      "description": "【QUICK MATCH】ベット対戦を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "2.0"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_042",
+      "defaultvalue": 0,
+      "displayName": "遊べ！騒げ！そして楽しめ！",
+      "hidden": 0,
+      "description": "【ROOM MATCH】ルームで対戦を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/9706f568fc46bd9658725ec71ac6e623ee493363.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACHIEVMENT_LOG_043",
+      "defaultvalue": 0,
+      "displayName": "ちゃり～ん、ゲッチュ",
+      "hidden": 0,
+      "description": "総獲得ゴールドが5万を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/5d76c50aa84b4b4d1a6452450747d69b38a7cad0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/794580/205ab38b14f2e2a25ee3acbaee59ebe5b2616894.jpg",
+      "percent": "42.7"
+    }
+  ]
+}

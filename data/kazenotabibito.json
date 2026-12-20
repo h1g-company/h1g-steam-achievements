@@ -1,0 +1,148 @@
+{
+  "appid": 638230,
+  "wiki": "kazenotabibito",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ACH_Threshold",
+      "defaultvalue": 0,
+      "displayName": "境界",
+      "hidden": 0,
+      "description": "壊れた橋を完全に建て直さずに渡る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/74ec7b382cdfc71da205fc2246ab2d93bf581ba0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/332beba3a224e2b625c52a7c155a6bc8ab7e607b.jpg",
+      "percent": "6.4"
+    },
+    {
+      "name": "ACH_Mirage",
+      "defaultvalue": 0,
+      "displayName": "蜃気楼",
+      "hidden": 0,
+      "description": "隠れた砂漠の花を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/5be055e5bbdd8316fc5db0883467753fe89c4ae8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/f35f6c05d467aa77608091128b14a3872aaf2251.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "ACH_Explore",
+      "defaultvalue": 0,
+      "displayName": "探索",
+      "hidden": 0,
+      "description": "砂漠の布の生き物を全て発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/1b720be7be8fbeb702981df9049fd7862e7d060c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/dd6c6a14260bfbc2b0f3283b8f2deb25dc3b269e.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "ACH_Adventure",
+      "defaultvalue": 0,
+      "displayName": "冒険",
+      "hidden": 0,
+      "description": "沈んだ都市をサーフィンしながら、15の門をくぐり抜ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/d1c81db8f20de2140771d959cb00d4d4e41136dc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/01fd0dfea3ee981f6f3a7fe7d35e949e0d6edf58.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "ACH_Ancestors",
+      "defaultvalue": 0,
+      "displayName": "祖先",
+      "hidden": 0,
+      "description": "神殿に隠された、謎の生き物を見つける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/37566b3133727709bbaed88ddfb2999cc14f7770.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/6503078e5ada737adb763c554923328902f4ce8f.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "ACH_Trials",
+      "defaultvalue": 0,
+      "displayName": "試練",
+      "hidden": 0,
+      "description": "地下通路をそっと、スカーフを破ることなく通り抜ける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/b205f62c26563e1625ac52970aabe82561875cd3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/5c0d6c2225199284e602accb77588e2ca3a72819.jpg",
+      "percent": "34.9"
+    },
+    {
+      "name": "ACH_History",
+      "defaultvalue": 0,
+      "displayName": "歴史",
+      "hidden": 0,
+      "description": "古代象形文字を10個全て発見する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/5f6dda072e890a973f73b73e1ee5710710186d4c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/7ee2f3d1533840cb9baf719a9ee765b50f35d1dd.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACH_Crossing",
+      "defaultvalue": 0,
+      "displayName": "交差",
+      "hidden": 0,
+      "description": "出会った仲間と共にサミットに到達し、出発点に戻る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/ade3f1b81006c60c4c40e764ccc4b9b8ea370312.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/d1de1a5b3d5e1fad9a2a26c2d1d437c013d35dbe.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "ACH_Rebirth",
+      "defaultvalue": 0,
+      "displayName": "輪廻",
+      "hidden": 0,
+      "description": "ゲームを終了し、出発点に戻る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/d98c93739f1dc41bb7fe85fadf88f6a42e1eab17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/520ba0c83c76f12d61b5f7a75a5f409241666e24.jpg",
+      "percent": "45.9"
+    },
+    {
+      "name": "ACH_Companion",
+      "defaultvalue": 0,
+      "displayName": "仲間",
+      "hidden": 0,
+      "description": "旅の大半を同じパートナーと過ごしてゲームをクリアし、出発点に戻る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/70e1eb7640e5f773e152df042feb497d6d390a86.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/1f5083231250a10cc955bd50af0692178390285a.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "ACH_Reflection",
+      "defaultvalue": 0,
+      "displayName": "沈思",
+      "hidden": 0,
+      "description": "もう一人のプレイヤーと一緒に、20秒以上座り瞑想する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/fe08239d4f0878f812886fe9142849c35103db65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/19f1fa8c4c0a801bf5d06cdd4e12209d6d0d0095.jpg",
+      "percent": "9.7"
+    },
+    {
+      "name": "ACH_Wonder",
+      "defaultvalue": 0,
+      "displayName": "知りたがり",
+      "hidden": 0,
+      "description": "10人以上の違う旅人に出会う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/3e73c50e823e18fc947af3d3571ddc8894f25c43.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/842f3697193b9733f078b79d22d1cd6b7f6d2928.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "ACH_Return",
+      "defaultvalue": 0,
+      "displayName": "回帰",
+      "hidden": 0,
+      "description": "一週間を隔てて、また旅を始める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/c1106f16028b7b79393b4e9521ac3ef61357cc52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/172a8acb69750085e6c5019917dd496762c5bd89.jpg",
+      "percent": "27.3"
+    },
+    {
+      "name": "ACH_Transcendence",
+      "defaultvalue": 0,
+      "displayName": "超越",
+      "hidden": 0,
+      "description": "1回以上の旅を通じて、光るシンボルを全て集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/2c2682d36910321afeff191180d6565240d955e7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/638230/09c1598e2ee7b594801f679a25feefe9f0a0ad76.jpg",
+      "percent": "7.8"
+    }
+  ]
+}

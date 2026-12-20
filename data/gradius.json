@@ -1,0 +1,318 @@
+{
+  "appid": 2897590,
+  "wiki": "gradius",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "GRADIUS_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "グラディウス 全クリア",
+      "hidden": 0,
+      "description": "「グラディウス」いずれかのバージョンのオリジナルモードまたはイージーモードでエンディングに到達した（巻き戻し、コンティニュー、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/887d96bde77885dcb1406a9293e15ac1bd764a01.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "24.2"
+    },
+    {
+      "name": "SALAMANDER_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "沙羅曼蛇 全クリア",
+      "hidden": 0,
+      "description": "「沙羅曼蛇」いずれかのバージョンのオリジナルモードまたはイージーモードでエンディングに到達した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/3db52cc54d001a622533ec3d70e42dcb1aba585b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "13.7"
+    },
+    {
+      "name": "LIFEFORCE_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "ライフフォース 全クリア",
+      "hidden": 0,
+      "description": "「ライフフォース」日本版のオリジナルモードまたはイージーモードでエンディングに到達した（巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/6e79693ba39705571ab06e63404ac3434eb2c805.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "GRADIUS2_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "グラディウスII 全クリア",
+      "hidden": 0,
+      "description": "「グラディウスII」いずれかのバージョンのオリジナルモードまたはイージーモードでエンディングに到達した （巻き戻し、コンティニュー、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/e9f95e6bb9e0bfa56685864b53903e006576b414.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "GRADIUS3_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "グラディウスIII 全クリア",
+      "hidden": 0,
+      "description": "「グラディウスIII」いずれかのバージョンのオリジナルモードまたはイージーモードでエンディングに到達した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/d9ac9c67b363c9f1b5a75975d809b4e276242eba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "8.4"
+    },
+    {
+      "name": "SALAMANDER2_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "沙羅曼蛇２ 全クリア",
+      "hidden": 0,
+      "description": "「沙羅曼蛇２」のオリジナルモードまたはイージーモードでエンディングに到達した （巻き戻し、コンティニュー、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/0abacf8012dbe950f109367e3b466a07892495b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "17.7"
+    },
+    {
+      "name": "SALAMANDER3_CLEAR",
+      "defaultvalue": 0,
+      "displayName": "沙羅曼蛇III 全クリア",
+      "hidden": 0,
+      "description": "「沙羅曼蛇III」でエンディングに到達した（コンティニューの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/79e3eaea2facb8e25fc155dbdd0f37f51a585665.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "SALAMANDER_FFIELD",
+      "defaultvalue": 0,
+      "displayName": "フォースフィールドを守れ！",
+      "hidden": 0,
+      "description": "「沙羅曼蛇」日本版のオリジナルモードまたはイージーモードでステージ１をフォースフィールドを所持したままクリアした （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/9d0b911ec50f2fb1b10438bb6850e4f0b876067c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "GRADIUS2_DUCKER",
+      "defaultvalue": 0,
+      "displayName": "ダッカーの逆襲",
+      "hidden": 0,
+      "description": "「グラディウスII」いずれかのバージョンのオリジナルモードまたはイージーモードで、ネームエントリー6位の時に出現するダッカーを操作してビックバイパーを倒した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/5790be12ed639e2a824678e839665e633c2ffdd8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "GRADIUS3_BOSS3",
+      "defaultvalue": 0,
+      "displayName": "時間切れまで避けろ！",
+      "hidden": 0,
+      "description": "「グラディウスIII」いずれかのバージョンのオリジナルモードまたはイージーモードで「ビッグコアMk-III」を時間切れで破壊した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/3c42a0f20b38f5caf10e7ecdfbe712ceceead00a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "SALAMANDER2_GOLEM",
+      "defaultvalue": 0,
+      "displayName": "ゴーレムを倒せ！",
+      "hidden": 0,
+      "description": "「沙羅曼蛇２」のオリジナルモードまたはイージーモードで1面に出現するゴーレムをボス戦に入る前に倒した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/fddc3756a05bb65fa095d57f506b012d7d8c1d6a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "4.4"
+    },
+    {
+      "name": "SALAMANDER2_SHIP",
+      "defaultvalue": 0,
+      "displayName": "隠し戦艦を撃破せよ！",
+      "hidden": 0,
+      "description": "「沙羅曼蛇２」のオリジナルモードまたはイージーモードで4面に特定条件を満たすと出現する戦艦を撃破し、隠しボーナス点を獲得した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/2d82a9e950a2a604cee3ae5af347c8170a78e4b8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "3.0"
+    },
+    {
+      "name": "SYS_TRAINING",
+      "defaultvalue": 0,
+      "displayName": "トレーニング開始！",
+      "hidden": 0,
+      "description": "「トレーニングモード」を開始した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/419eb692458fa865155901aeeece63d3269873cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "SYS_KONAMI",
+      "defaultvalue": 0,
+      "displayName": "↑↑↓↓←→←→BA",
+      "hidden": 0,
+      "description": "隠されたコマンドを成立させた",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/789e740a71a7df7353c85cbf39e258b0fe4ba581.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "GRADIUS_SCORE",
+      "defaultvalue": 0,
+      "displayName": "グラディウス ハイスコア更新",
+      "hidden": 0,
+      "description": "「グラディウス」いずれかのバージョンのオリジナルモードまたはイージーモードで57,300点以上を獲得した（巻き戻し、コンティニュー、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/08ef699bffa71100a4a3f28525d2559a8a352995.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "SALAMANDER_SCORE",
+      "defaultvalue": 0,
+      "displayName": "沙羅曼蛇 ハイスコア更新",
+      "hidden": 0,
+      "description": "「沙羅曼蛇」いずれかのバージョンのオリジナルモードまたはイージーモードで57,300点以上を獲得した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/ed766d66e546b3b8e1f1f04acaff162d34a9dacf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "44.6"
+    },
+    {
+      "name": "LIFEFORCE_SCORE",
+      "defaultvalue": 0,
+      "displayName": "ライフフォース ハイスコア更新",
+      "hidden": 0,
+      "description": "「ライフフォース」日本版のオリジナルモードまたはイージーモードで57,300点以上を獲得した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/4d89adb1bccca053c644deead62e52cbe5085088.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "24.9"
+    },
+    {
+      "name": "GRADIUS2_SCORE",
+      "defaultvalue": 0,
+      "displayName": "グラディウスII ハイスコア更新",
+      "hidden": 0,
+      "description": "「グラディウスII」いずれかのバージョンのオリジナルモードまたはイージーモードで57,300点以上を獲得した（巻き戻し、コンティニュー、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/815a4edb951ff3ccdbee8da36fe055709b346179.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "35.3"
+    },
+    {
+      "name": "GRADIUS3_SCORE",
+      "defaultvalue": 0,
+      "displayName": "グラディウスIII ハイスコア更新",
+      "hidden": 0,
+      "description": "「グラディウスIII」のいずれかのバージョンのオリジナルモードまたはイージーモードで57,300点以上を獲得した（巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/f1b8443d396697f30d7e9be47d04174fc53f9637.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "27.7"
+    },
+    {
+      "name": "SALAMANDER2_SCORE",
+      "defaultvalue": 0,
+      "displayName": "沙羅曼蛇２ ハイスコア更新",
+      "hidden": 0,
+      "description": "「沙羅曼蛇２」のオリジナルモードまたはイージーモードで57,300点以上を獲得した（巻き戻し、コンティニュー、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/cbae4b934114d36c6d73bbc0958ab550f11b0055.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "30.5"
+    },
+    {
+      "name": "SALAMANDER3_SCORE",
+      "defaultvalue": 0,
+      "displayName": "沙羅曼蛇III ハイスコア更新",
+      "hidden": 0,
+      "description": "「沙羅曼蛇III」で57,300点以上を獲得した（コンティニューの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/f6794fc698bf7828ac40823dc473c8ef75162a22.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "47.2"
+    },
+    {
+      "name": "GRADIUS_ZABU",
+      "defaultvalue": 0,
+      "displayName": "ザブ全避け",
+      "hidden": 0,
+      "description": "「グラディウス」いずれかのバージョンのオリジナルモードまたはイージーモードで2面のザブラッシュをザブを1体も倒さずに避けきった （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/1e98df93981a40a418664a7c208da64f882ba8fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "5.0"
+    },
+    {
+      "name": "GRADIUS_SHIELD",
+      "defaultvalue": 0,
+      "displayName": "シールドから10秒逃げろ！",
+      "hidden": 0,
+      "description": "「グラディウス」いずれかのバージョンのオリジナルモードまたはイージーモードでパワーアップ「？」を決定してからシールドが自機に固定されないよう10秒以上逃げ続けた （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/cea5aa0f71e7b5cb9a27f21c0bdefec06c935d6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "SALAFORCE_ZAPPED",
+      "defaultvalue": 0,
+      "displayName": "出直してこい！",
+      "hidden": 0,
+      "description": "「沙羅曼蛇」いずれかのバージョンもしくは「ライフフォース」のオリジナルモードまたはイージーモードでゼロスフォースを破壊せずに脱出した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/55632b9f78d8cfcb84290b84400f3932219b38a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "5.9"
+    },
+    {
+      "name": "SALAFORCE_SHUTTER",
+      "defaultvalue": 0,
+      "displayName": "シャッター完全攻略",
+      "hidden": 0,
+      "description": "「沙羅曼蛇」いずれかのバージョンもしくは「ライフフォース」のオリジナルモードまたはイージーモードでゼロスフォース破壊後の脱出をノーミスでクリアした （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/23189f479b5d8367dc32c6c77a45e0ca7a1ca8ed.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "LIFEFORCE_SHIELD",
+      "defaultvalue": 0,
+      "displayName": "フォースフィールド最大",
+      "hidden": 0,
+      "description": "「ライフフォース」日本版のオリジナルモードまたはイージーモードでフォースフィールドの最大所持数（４個）を獲得した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/273cc56c595347c2297afcf93021ed9aa3caf329.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "3.8"
+    },
+    {
+      "name": "GRADIUS2_DRAGON",
+      "defaultvalue": 0,
+      "displayName": "撃たずとも",
+      "hidden": 0,
+      "description": "「グラディウスII」いずれかのバージョンのオリジナルモードまたはイージーモードでステージ１の人工太陽から出現する竜が吐く岩からショットを撃たずにパワーカプセルを獲得した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/6b1bd0414c76f264abef86b580aaf5d09b332c4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "11.8"
+    },
+    {
+      "name": "GRADIUS2_OPTION",
+      "defaultvalue": 0,
+      "displayName": "大損害",
+      "hidden": 0,
+      "description": "「グラディウスII」いずれかのバージョンのオリジナルモードでオプションハンターからオプションを4つ同時に奪われた（巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/29381ea3d5a48129b5c672ee24c39c03fca4b8d4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "7.7"
+    },
+    {
+      "name": "GRADIUS3_OPTION",
+      "defaultvalue": 0,
+      "displayName": "オプションを取り戻せ！",
+      "hidden": 0,
+      "description": "「グラディウスIII」いずれかのバージョンのオリジナルモードまたはイージーモードでオプションハンターから取り上げられたオプションを取り返した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/a8cbd80bdbd359f01c379dca63460c95baafe23b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "4.9"
+    },
+    {
+      "name": "GRADIUS3_LONGTIME",
+      "defaultvalue": 0,
+      "displayName": "A Long Time Ago",
+      "hidden": 0,
+      "description": "「グラディウスIII」いずれかのバージョンのオリジナルモードまたはイージーモードでステージ３の特定条件を満たして「A Long Time Ago」を再生した （巻き戻し、クイックロードの利用可能）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/fcf37f0af25ff80f43b20f72f63b636863611e24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "11.9"
+    },
+    {
+      "name": "PLATINUM",
+      "defaultvalue": 0,
+      "displayName": "オリジンコレクター",
+      "hidden": 0,
+      "description": "全てのアチーブメントを解禁した",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/1373734888e88f5e2122585c32424d1d05d644d8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2897590/bf015f5717f850c0e7c1370d66625ca0579db98d.jpg",
+      "percent": "2.0"
+    }
+  ]
+}

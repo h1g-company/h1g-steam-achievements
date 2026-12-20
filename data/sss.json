@@ -1,0 +1,278 @@
+{
+  "appid": 4549300,
+  "wiki": "sss",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "1",
+      "defaultvalue": 0,
+      "displayName": "災厄世界へようこそ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "79.4"
+    },
+    {
+      "name": "2",
+      "defaultvalue": 0,
+      "displayName": "誰かの囁き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "54.4"
+    },
+    {
+      "name": "3",
+      "defaultvalue": 0,
+      "displayName": "扉のカギは",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "42.4"
+    },
+    {
+      "name": "4",
+      "defaultvalue": 0,
+      "displayName": "不意の再帰",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "40.1"
+    },
+    {
+      "name": "5",
+      "defaultvalue": 0,
+      "displayName": "希望潰えて",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "38.4"
+    },
+    {
+      "name": "6",
+      "defaultvalue": 0,
+      "displayName": "亡者の覚悟",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "37.9"
+    },
+    {
+      "name": "7",
+      "defaultvalue": 0,
+      "displayName": "ふーの追憶",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "37.3"
+    },
+    {
+      "name": "8",
+      "defaultvalue": 0,
+      "displayName": "キナの望み",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "34.8"
+    },
+    {
+      "name": "9",
+      "defaultvalue": 0,
+      "displayName": "みーの出立",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "33.9"
+    },
+    {
+      "name": "10",
+      "defaultvalue": 0,
+      "displayName": "なつの飛翔",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "11",
+      "defaultvalue": 0,
+      "displayName": "にゅーの声",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "12",
+      "defaultvalue": 0,
+      "displayName": "蘇るセカイ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/ca0a565b01ce4ea01d001c84bd67ef50229bdb61.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "13",
+      "defaultvalue": 0,
+      "displayName": "彼女の幸福に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/873f028d4682d57b342d68d1985d5016d2e80dc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "36.5"
+    },
+    {
+      "name": "14",
+      "defaultvalue": 0,
+      "displayName": "過酷な世界に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "35.1"
+    },
+    {
+      "name": "15",
+      "defaultvalue": 0,
+      "displayName": "空虚な希望に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "16",
+      "defaultvalue": 0,
+      "displayName": "不在の片翼に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "33.1"
+    },
+    {
+      "name": "17",
+      "defaultvalue": 0,
+      "displayName": "無尽の忍耐に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/873f028d4682d57b342d68d1985d5016d2e80dc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "30.6"
+    },
+    {
+      "name": "18",
+      "defaultvalue": 0,
+      "displayName": "永遠の平穏に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "30.0"
+    },
+    {
+      "name": "19",
+      "defaultvalue": 0,
+      "displayName": "醜悪な幽霊に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "28.9"
+    },
+    {
+      "name": "20",
+      "defaultvalue": 0,
+      "displayName": "親愛なる透明人間に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/873f028d4682d57b342d68d1985d5016d2e80dc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.5"
+    },
+    {
+      "name": "21",
+      "defaultvalue": 0,
+      "displayName": "最悪に捧ぐ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/873f028d4682d57b342d68d1985d5016d2e80dc9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "22",
+      "defaultvalue": 0,
+      "displayName": "ジャージのクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "33.4"
+    },
+    {
+      "name": "23",
+      "defaultvalue": 0,
+      "displayName": "髪を縛っていないクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "24",
+      "defaultvalue": 0,
+      "displayName": "Ｔシャツのクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "25",
+      "defaultvalue": 0,
+      "displayName": "浴衣のクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "26",
+      "defaultvalue": 0,
+      "displayName": "へそ出しのクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.8"
+    },
+    {
+      "name": "27",
+      "defaultvalue": 0,
+      "displayName": "スーツのクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "28",
+      "defaultvalue": 0,
+      "displayName": "パーカーのクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "32.3"
+    },
+    {
+      "name": "29",
+      "defaultvalue": 0,
+      "displayName": "メイドのクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "38.7"
+    },
+    {
+      "name": "30",
+      "defaultvalue": 0,
+      "displayName": "甘ロリ服のクロとの対話",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/7e3789fb8a368ccb26a4763f91cfe1a5ab52f5be.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4549300/a21659321bc6a4b7432486f38462e6b64644a03d.jpg",
+      "percent": "38.7"
+    }
+  ]
+}

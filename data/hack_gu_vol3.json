@@ -1,0 +1,515 @@
+{
+  "appid": 525480,
+  "wiki": "hack_gu_vol3",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_00",
+      "defaultvalue": 0,
+      "displayName": "The Worldを極めし者",
+      "hidden": 0,
+      "description": "全ての実績を取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/30a4640ed964031e76074b918a68026b1bc2005d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2af4945b00bc7d9501e5e183c791ba8d6881c095.jpg",
+      "percent": "2.1"
+    },
+    {
+      "name": "ACHIEVEMENT_01",
+      "defaultvalue": 0,
+      "displayName": "再誕",
+      "hidden": 0,
+      "description": "Vol. 1「再誕」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/43f82ddf07bfe51d84effe660c5adfc04c8d4f4f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/9f367181299655651fdb8b86fcc2fa08662253d9.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "ACHIEVEMENT_02",
+      "defaultvalue": 0,
+      "displayName": "君想フ声",
+      "hidden": 0,
+      "description": "Vol. 2「君想フ声」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/861b73be72d7f08fbce457270493fc676d07f667.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/888c4bd215686675ca0e1af57330838c9ca8b5f7.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACHIEVEMENT_03",
+      "defaultvalue": 0,
+      "displayName": "歩くような速さで",
+      "hidden": 0,
+      "description": "Vol. 3「歩くような速さで」をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/44ee6383632027b59e077000bbc17ca2a3efff91.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/67a53f107e8ab0e4f2a7edb8b2f145336ae2afcd.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "ACHIEVEMENT_04",
+      "defaultvalue": 0,
+      "displayName": "あるいは世界を紡ぐ蛇たちの見る夢",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2791e3b0b9d90cab3cd69965ffddfc9f5dbae5cc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/a915e12b0ff49c3eac1d29262bc9a127a8aeb8c9.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "ACHIEVEMENT_05",
+      "defaultvalue": 0,
+      "displayName": "パーフェクトクリア",
+      "hidden": 0,
+      "description": "エリアリザルトで初めてトータルランクSを取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/6d3f1d639bbe6ec302a82779b9d79791b0393db0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/3e7dc9b9d214d66c589501731e80d0ffbc842f99.jpg",
+      "percent": "37.8"
+    },
+    {
+      "name": "ACHIEVEMENT_06",
+      "defaultvalue": 0,
+      "displayName": "エリアの練達者",
+      "hidden": 0,
+      "description": "エリアリザルトでトータルランクA以上を50回以上取得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/fab6c229ab55f74709e2c61ed1138985b339f569.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/f1eac19ab2e203d20a604d01be3d2c2d562e9138.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACHIEVEMENT_07",
+      "defaultvalue": 0,
+      "displayName": "取引成立",
+      "hidden": 0,
+      "description": "仲間とトレードを行った。（メンバーアドレス入手前の仲間も対象に含む）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/9b92d771a68dc449426214c363f036cc7cdbba17.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/c4d36b82437b505080eb93094cac21af8690f432.jpg",
+      "percent": "24.0"
+    },
+    {
+      "name": "ACHIEVEMENT_08",
+      "defaultvalue": 0,
+      "displayName": "スーパートレーダー",
+      "hidden": 0,
+      "description": "仲間とトレードを50回以上行った。（メンバーアドレス入手前の仲間も対象に含む）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/5644843793ce4a2f42c2eb9958c526f90713d2d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/9a84ae12aa25bc8a41150d006a016b70e14b82b3.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_09",
+      "defaultvalue": 0,
+      "displayName": "Present for you",
+      "hidden": 0,
+      "description": "仲間にプレゼントを贈った。（メンバーアドレス入手前の仲間も対象に含む）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/946ea234c4786d90b01d4390a2c0f5a1fac10cb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/aab1b211506c349e1c460dc5a4e108f5c6217c23.jpg",
+      "percent": "40.2"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "感謝の心",
+      "hidden": 0,
+      "description": "仲間にプレゼントを30回以上贈った。（メンバーアドレス入手前の仲間も対象に含む）",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2bb44f9b438ca1f042f27758d338241d4fcb91df.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/fe466d6b902fb240438080cb693f2ab0fdfedd90.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "新米ライダー",
+      "hidden": 0,
+      "description": "バイクに乗った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/041d11095d4024e7790ddae843cb6643a12fb94a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/309a676ffcb199d7151b98f24f75a2ef8a4fdbe9.jpg",
+      "percent": "40.6"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "一人前ライダー",
+      "hidden": 0,
+      "description": "バイクの走行時間が30分を超えた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/7452c47205246ebd637316b70f7c1fca4b6b8e6f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/0a714e428ccf0bce0810eb408415f0b3875b61ec.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "初めての錬成",
+      "hidden": 0,
+      "description": "錬成を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/c2e7c765702aeeceb5cdcc4d590e1d68f29b03c5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/d3dc4c5c2a53d5839279a7de3867f7d10270dff7.jpg",
+      "percent": "28.1"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "熟練の錬成術士",
+      "hidden": 0,
+      "description": "錬成を100回以上行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2547623344fa05d0b425b8545174688ba7c04549.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/4b6eda9180f018525cb9d4f6d2b0133160c577b2.jpg",
+      "percent": "7.5"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "メカ・グランティの救済者",
+      "hidden": 0,
+      "description": "メカ・グランティを5回以上救出した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/43d4940b05606cf2213be81165c761bfa2d828dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/1dffe664485e96d730b09f9081c11281e78493c7.jpg",
+      "percent": "33.0"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "アニマルキッカー",
+      "hidden": 0,
+      "description": "ラッキーアニマルを5回以上蹴った。またはバイクで体当たりした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/1d227eb0ac670a2f3381969b4b5f2078a7ee901d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/cec361d308fbcb25a5ff4f17ad2eeb52fcd81478.jpg",
+      "percent": "34.4"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "チムズキッカー",
+      "hidden": 0,
+      "description": "チムチムを30体以上蹴った。またはバイクで体当たりした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/18237c59681676460d9ea6ae469c32e95bc12f32.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/ddc5174f51c51c59cccb8ef1e7a4f69a95e7c335.jpg",
+      "percent": "40.4"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "コミュニケーション大好き",
+      "hidden": 0,
+      "description": "同一Vol.でPC10人以上に話しかけた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/750f91eb050c5d15c37dfa8b1ecda3ab02d535c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/c108aa388e66975202c12e9376468c73bf388325.jpg",
+      "percent": "33.7"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "PKK",
+      "hidden": 0,
+      "description": "同一Vol.でPKを5人以上討伐した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/6dbfff847347cc9e2c74bdb97b306e27939e5a41.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/f60d9c62dba56cdfa21ea5f359850b00be589b58.jpg",
+      "percent": "28.6"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "孤高の走り屋",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/97b3e959cb3f5233e1e213bfb6b113cc02120ccd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/50252955cf9c6f7c59f102ed44eb78262afe92d8.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "メカ・グランティの救世主",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/293047b95ed58af725737a179f7f1025ce4dedda.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/8984f3750306a5de264b1383d9ccec969bd01294.jpg",
+      "percent": "8.1"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "アニマルハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/5d478c58d247e115a53fe4d50637a720c3cc2539.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/20f9eb260fe11033a720efe2c3891d4e1c9eaccc.jpg",
+      "percent": "6.1"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "チムズハンター",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/288ee6d0b347aa3518335376d7dfddae87b97107.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/b308b6f8c91fd9a8de883d839974e2529c69e937.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "The Worldの有名人",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/1c92c9725f2ec6f2ee6636a84219230fdac55eb0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/20e59b5f0bf5ed057c685390586cf6132ad0e72b.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "死の恐怖",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/df48a72c7043b29ff11903386bfeb8667f0396c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/7d0a0a3f354e86987fa2df52bbc6ced5c6e8fb99.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "ハイウェイの帝王",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/0f8a6102b43e4ed6143e34a298c3daec874e270e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/cefb60d760ca3d9f60285febaa43f8a1e2685607.jpg",
+      "percent": "5.2"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "必殺の連舞",
+      "hidden": 0,
+      "description": "レンゲキ発動回数が100回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/fc647464296aea71aee87cbd730bff24667446c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/501da2173bda600a237e0e73c6fd86e128380b71.jpg",
+      "percent": "28.0"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "追撃の凶刃",
+      "hidden": 0,
+      "description": "レンゲキ発動回数が300回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/080df6d55c20aa1b73408185d963b2192f647f52.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2d08a29d21bd2ad06ffa4cb091f7f3929dcf42d4.jpg",
+      "percent": "17.5"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "背後からの猛襲",
+      "hidden": 0,
+      "description": "不意打ち回数が100回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/efc3e079c55baab7411485dea7d8769d2e7e475f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/9d09947491de6b6ec4cb7e7124f9f3ade233f26c.jpg",
+      "percent": "28.2"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "忍び寄る鋭鋒",
+      "hidden": 0,
+      "description": "不意打ち回数が500回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/710bb92a3663d2887ef09fd1427be7720a17a89e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/c1016047ae766d33ec13426ab698a2295b0c8912.jpg",
+      "percent": "10.7"
+    },
+    {
+      "name": "ACHIEVEMENT_31",
+      "defaultvalue": 0,
+      "displayName": "覚醒めし力",
+      "hidden": 0,
+      "description": "覚醒回数が50回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2c85af2c824a1f6a2a7562b9be798d6e0aeacca0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/a2ced8c562f790e004f6f9a29bce0dc3847b7069.jpg",
+      "percent": "16.4"
+    },
+    {
+      "name": "ACHIEVEMENT_32",
+      "defaultvalue": 0,
+      "displayName": "覚醒めし真の力",
+      "hidden": 0,
+      "description": "覚醒回数が200回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/8a41787b314cfee5320ef90272bca25e321f9d53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/1c1a85d5aaa3b5dfa5e3296ae7f0da5a733bc67c.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_33",
+      "defaultvalue": 0,
+      "displayName": "掃滅の戦士",
+      "hidden": 0,
+      "description": "戦闘勝利回数が100回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/4d1afab97e1776ac77273cc6cd06f6c81bc36f24.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/6b81da3c8ca531a2a2f384c14e7289926143cc8d.jpg",
+      "percent": "33.5"
+    },
+    {
+      "name": "ACHIEVEMENT_34",
+      "defaultvalue": 0,
+      "displayName": "歴戦の闘士",
+      "hidden": 0,
+      "description": "戦闘勝利回数が500回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/4be6c47343a9a1363f97c1af3258178a01e06b65.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/c2b76f52a2a0c1cf187ecb7c7265a43e2a0a8f49.jpg",
+      "percent": "17.4"
+    },
+    {
+      "name": "ACHIEVEMENT_35",
+      "defaultvalue": 0,
+      "displayName": "絶世の覇王",
+      "hidden": 0,
+      "description": "戦闘勝利回数が1000回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/82c74b54dafd2d4bb7906c05ea49e898abf1e58d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/b7910fee0d624d64a8a8427dc4d4dd54dbb6fae4.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "ACHIEVEMENT_36",
+      "defaultvalue": 0,
+      "displayName": "勇敢なる仲間達",
+      "hidden": 0,
+      "description": "アリーナの試合回数が50回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/04791a22b3c8ead7d4ef9d188aa92c3c0f4a3248.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2554df07bf2b27e14f23a2dbe3c68316f8e47f57.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "ACHIEVEMENT_37",
+      "defaultvalue": 0,
+      "displayName": "闘志溢れる戦友",
+      "hidden": 0,
+      "description": "アリーナの試合回数が200回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/7ef9bdee9ce0e628290991dae07384309c86d786.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/a25d08a6ccbd5d630c1967e22e061d1d6f6e2578.jpg",
+      "percent": "2.8"
+    },
+    {
+      "name": "ACHIEVEMENT_38",
+      "defaultvalue": 0,
+      "displayName": "刹那の一撃",
+      "hidden": 0,
+      "description": "反撃回数が50回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/1f33b3600485485dd2e54b0aa3c46beee668ecb5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/a6b068cd079a01548d2d8d5cd8cd52ad93868a0b.jpg",
+      "percent": "11.0"
+    },
+    {
+      "name": "ACHIEVEMENT_39",
+      "defaultvalue": 0,
+      "displayName": "神速の逆襲",
+      "hidden": 0,
+      "description": "反撃回数が200回以上に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/411a37f2b1bace877e4380ba0578860310218d72.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/66f649d62ffb0394661dea816eb5376452998aba.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "ACHIEVEMENT_40",
+      "defaultvalue": 0,
+      "displayName": "データドレイン",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/a64eb79fd68a419d69d88a481fa4136a0494e71e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2d24ae29c8a75d480f203616cd0ef78d570f6044.jpg",
+      "percent": "12.1"
+    },
+    {
+      "name": "ACHIEVEMENT_41",
+      "defaultvalue": 0,
+      "displayName": "Crimson VS中級者",
+      "hidden": 0,
+      "description": "Crimson VSでVol. 2とVol. 3を合わせて100回以上勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/863dfb33db3d4c0e9f8d1d8ede203174a53fb858.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/d72b19f9c598215d908903c3f33489fb6a1ce718.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "ACHIEVEMENT_42",
+      "defaultvalue": 0,
+      "displayName": "Crimson VS上級者",
+      "hidden": 0,
+      "description": "Crimson VSでVol. 2とVol. 3を合わせて500回以上勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/8353f1c70b065621c9814cd214cc5f5739492d34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/4e0b5d82036d93c73b032e63ef62355c0c1a7e59.jpg",
+      "percent": "12.0"
+    },
+    {
+      "name": "ACHIEVEMENT_43",
+      "defaultvalue": 0,
+      "displayName": "Crimson VS博士",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/f55cd1d3cb03500f9d9a2f141ac6f737beb1f8e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/27c4b20d75149d10e0bad228bf6e80bb11ea0926.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "ACHIEVEMENT_44",
+      "defaultvalue": 0,
+      "displayName": "特別な誓い",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/e1a4f449b677eef9ffd5afd94944fd4ac6114659.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/8d08471bd6ec14fe729d23b325490065b310c213.jpg",
+      "percent": "9.6"
+    },
+    {
+      "name": "ACHIEVEMENT_45",
+      "defaultvalue": 0,
+      "displayName": "ギルドランク９達成",
+      "hidden": 0,
+      "description": "Vol. 1から引き継ぎながらプレイし、Vol. 3で八百由旬ノ書を全て九段に到達させてギルドランク9になった。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/24ea157caf477ad3bac2ce794dc838b8fdaedeba.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/99c58742bcf7054d7406a69018a2a1e9adeeae36.jpg",
+      "percent": "3.1"
+    },
+    {
+      "name": "ACHIEVEMENT_46",
+      "defaultvalue": 0,
+      "displayName": "1stワードコレクター",
+      "hidden": 0,
+      "description": "Vol. 1からVol. 3のいずれかでエリアワード1stを累計60以上所持した。　※引き継ぎプレイ推奨。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/0565b939325773f984695d9dc7f4a70dc6a11610.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/1c2ba966b7515b3712f2c02d81cdce73cbdaa604.jpg",
+      "percent": "17.8"
+    },
+    {
+      "name": "ACHIEVEMENT_47",
+      "defaultvalue": 0,
+      "displayName": "2ndワードコレクター",
+      "hidden": 0,
+      "description": "Vol. 2、Vol. 3のいずれかでエリアワード2ndを累計60以上所持した。　※引き継ぎプレイ推奨。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/8883ba5727d1284d3152a6894ebe100e76d2b83c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/ae4fe0a260ed3f466440c592f953ded15f1342ee.jpg",
+      "percent": "16.5"
+    },
+    {
+      "name": "ACHIEVEMENT_48",
+      "defaultvalue": 0,
+      "displayName": "3rdワードコレクター",
+      "hidden": 0,
+      "description": "Vol. 1からVol. 3のいずれかでエリアワード3rdを累計60以上所持した。　※引き継ぎプレイ推奨。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/15bbdc34b5663d037d62bcbe4486eefbb241a3da.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/a964ac06fe246c155154caa5559925c4d531da4f.jpg",
+      "percent": "19.8"
+    },
+    {
+      "name": "ACHIEVEMENT_49",
+      "defaultvalue": 0,
+      "displayName": "レベル限界到達",
+      "hidden": 0,
+      "description": "Vol. 3もしくはVol. 4のチートモードを利用せず、ハセヲのレベルが150に到達した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/7d6c5b4a628feec1a02d805a66ad66d52cff62bd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/2fff652a632333da2b269317a0ce39aa4bf2532c.jpg",
+      "percent": "9.0"
+    },
+    {
+      "name": "ACHIEVEMENT_50",
+      "defaultvalue": 0,
+      "displayName": "事件の真相",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/50cfa1a4e94446360f6476e85b16727f71dae6b4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/7632a540de8c159358f580ab751a469bb05e3fac.jpg",
+      "percent": "5.5"
+    },
+    {
+      "name": "ACHIEVEMENT_51",
+      "defaultvalue": 0,
+      "displayName": "パロディーな世界",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/f99c8a44df935cd3cad493fac7599a41c9690e67.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525480/ce6d43920f2dcb9eb7307e3eb39bebebc0e9df1f.jpg",
+      "percent": "3.5"
+    }
+  ]
+}

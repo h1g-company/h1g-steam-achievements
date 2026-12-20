@@ -1,0 +1,371 @@
+{
+  "appid": 1740720,
+  "wiki": "have_a_nice_death",
+  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "achievements": [
+    {
+      "name": "ENFINLESVAC",
+      "defaultvalue": 0,
+      "displayName": "ついに休暇だ！",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/991921ea792f05254c27d28c9dfe9a2c4155a54d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "3.4"
+    },
+    {
+      "name": "GAGNERDUTEMPS",
+      "defaultvalue": 0,
+      "displayName": "時神を助ける",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/0e7c1fdb9a994cbaaf7727913bd1a51270001348.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "7.9"
+    },
+    {
+      "name": "PIQUEUNECRISE",
+      "defaultvalue": 0,
+      "displayName": "ブレイクダウンしそう！",
+      "hidden": 0,
+      "description": "最高難易度のランを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/b0fc3013050cc3d6c8165a593699205f2f7e7723.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "DEAL",
+      "defaultvalue": 0,
+      "displayName": "与える",
+      "hidden": 0,
+      "description": "Joe's のアイテムをすべてアンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/115d43f48c9bc7ade967acc63af01681d9b61ef7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "0.7"
+    },
+    {
+      "name": "ALAPORTE",
+      "defaultvalue": 0,
+      "displayName": "オー・シュー、オーシャ",
+      "hidden": 0,
+      "description": "百科事典の呪いをすべてアンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/3921a0b670db55e4cf9a3eaf848e1960b7d2d0a3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "FULLCODEX",
+      "defaultvalue": 0,
+      "displayName": "リル・ピットブックを見ろ！",
+      "hidden": 0,
+      "description": "社員ハンドブックの説明をすべてアンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/f8cb1ea8c302ccad78760007210080cdaa558499.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "SOMMETDELAVAGUE",
+      "defaultvalue": 0,
+      "displayName": "不沈",
+      "hidden": 0,
+      "description": "Ms. キャサリン・イマムラを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/53bb20d0d52af3cf4e977ae4c6a7f20ccd51e2a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "8.7"
+    },
+    {
+      "name": "WARBOSS",
+      "defaultvalue": 0,
+      "displayName": "お前が地獄と呼ぶものを、俺は Death Inc. と呼ぶ。",
+      "hidden": 0,
+      "description": "プリスハン少佐を倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/e534fefff439fe74d8f7949c294a65fb69fbed53.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "15.4"
+    },
+    {
+      "name": "ALLTHANAGERS",
+      "defaultvalue": 0,
+      "displayName": "鞭打ち人タナガー",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/8fabdac2cd143237b6ed148f565c59aaedda8ac9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "MAXLVL",
+      "defaultvalue": 0,
+      "displayName": "実地体験必須",
+      "hidden": 0,
+      "description": "経験値がレベル 20 に到達。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/b7905fe6eae6b48aa5a2009e9ad055e7b1e9d7fa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "4.8"
+    },
+    {
+      "name": "HARDRUN",
+      "defaultvalue": 0,
+      "displayName": "実はめっちゃ簡単だった！",
+      "hidden": 0,
+      "description": "難易度の高いランを完了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/cf11a508d9402cf1d41667cfda2009b995289d7e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "4.1"
+    },
+    {
+      "name": "ALLSCYTHES",
+      "defaultvalue": 0,
+      "displayName": "充実したツールラック",
+      "hidden": 0,
+      "description": "鎌をすべてアンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/8c308f285890a16206fa2bcdd8f77afeb578f704.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "15.3"
+    },
+    {
+      "name": "ALLCAPES",
+      "defaultvalue": 0,
+      "displayName": "充実したワードローブ",
+      "hidden": 0,
+      "description": "マントの武器をすべてアンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/0de453828c3f3f00085fb99c8e7e7798c9cc422e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "1.2"
+    },
+    {
+      "name": "ALLSPELLS",
+      "defaultvalue": 0,
+      "displayName": "分厚いピットブック",
+      "hidden": 0,
+      "description": "すべての呪文をアンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ba47e140dea53ddf29ec5148c4acb663320237dd.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "0.8"
+    },
+    {
+      "name": "DIEONCE",
+      "defaultvalue": 0,
+      "displayName": "燃え尽き症候群",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/12ec1b077c882841253604957256475ea296afca.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "64.0"
+    },
+    {
+      "name": "BEATSORROW",
+      "defaultvalue": 0,
+      "displayName": "#CancelYourBoss",
+      "hidden": 0,
+      "description": "初めてゲームボスを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/c58264eb1ba341dd58d7247f75148114075b3894.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "55.8"
+    },
+    {
+      "name": "FIRSTCONTRACTOR",
+      "defaultvalue": 0,
+      "displayName": "金＝現ナマ",
+      "hidden": 0,
+      "description": "Joe's で最初のアイテムをアンロックする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/01f190bcd3217fc3b766f9fdf9b3781765765312.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "58.8"
+    },
+    {
+      "name": "MAXREDUC",
+      "defaultvalue": 0,
+      "displayName": "利益を出せ！",
+      "hidden": 0,
+      "description": "Joe's のアイテムの最大割引レベルに達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/a523dce1c3f2a71ca772c4a243911b4afa79c9d1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "57.4"
+    },
+    {
+      "name": "MAXWEAPON",
+      "defaultvalue": 0,
+      "displayName": "ジェイコブの傑作",
+      "hidden": 0,
+      "description": "武器のアップグレードの最高レベルに達する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/6300c2c1431fa340b1b27b65d7099e28264456b6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "19.2"
+    },
+    {
+      "name": "MAXSCYTHE",
+      "defaultvalue": 0,
+      "displayName": "研究開発スポンサー",
+      "hidden": 0,
+      "description": "鎌を最大レベルまで変形させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/764f15906667a1a7c9d2e393ae8ec71a2acf7da3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "14.6"
+    },
+    {
+      "name": "ONERENOVATOR",
+      "defaultvalue": 0,
+      "displayName": "1 つの鎌、1 つのビジョン",
+      "hidden": 0,
+      "description": "ミュリエルで最初の商品を購入する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/87240dcc82844749ad2b7819316966363c14977d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "22.2"
+    },
+    {
+      "name": "ONECURSE",
+      "defaultvalue": 0,
+      "displayName": "シンプルな手続き",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/85a948872bfa4e37d18f325813c9f0e2e245db37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "66.2"
+    },
+    {
+      "name": "BRAD2.0",
+      "defaultvalue": 0,
+      "displayName": "#CancelBrad",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/6d8c720af1a62233e23a883a51ac81973720f2a7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "22.5"
+    },
+    {
+      "name": "VIPROOM",
+      "defaultvalue": 0,
+      "displayName": "嵐の前の静けさ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/3945c5eb097ed84f267bc98f6e2c9fb6766d915a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "24.5"
+    },
+    {
+      "name": "RESTROOM",
+      "defaultvalue": 0,
+      "displayName": "コーフィーはいかが？",
+      "hidden": 0,
+      "description": "休憩室を見学する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/557f4fd041f98ef929eb10fce9464ce05d1e52e2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "55.6"
+    },
+    {
+      "name": "BEATTHANAGER",
+      "defaultvalue": 0,
+      "displayName": "懲戒処分",
+      "hidden": 0,
+      "description": "タナガーを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/97a275720e99d19774698d8f576d1764dd3fe98d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "52.4"
+    },
+    {
+      "name": "EASYMODE",
+      "defaultvalue": 0,
+      "displayName": "苦しむためにいるんじゃない",
+      "hidden": 0,
+      "description": "イージーモードでプレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/2c1a97ea93f1ede80ff5becccc2c84c3d3e300c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "PATRICETOUR",
+      "defaultvalue": 0,
+      "displayName": "死後の世界へようこそ！",
+      "hidden": 0,
+      "description": "ガイドツアー中のパトリックのダイアログをすべて見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/336d9d64c36d291f49ed7e65c825f97e0851eb4a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "22.1"
+    },
+    {
+      "name": "MAXSOUL",
+      "defaultvalue": 0,
+      "displayName": "列に並べ！",
+      "hidden": 0,
+      "description": "魂カウンターを最大にする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/d9e0490bf661b7affc3954eeab3e9b0e15df9e9a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "9.2"
+    },
+    {
+      "name": "HALLOWEEN",
+      "defaultvalue": 0,
+      "displayName": "化石化するカボチャ",
+      "hidden": 0,
+      "description": "ハロウィンのナラティヴクエストを終了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/a28d182e15431e0f286dc55b0761362e9efa5a87.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "9.4"
+    },
+    {
+      "name": "PUMPDIALOGS",
+      "defaultvalue": 0,
+      "displayName": "最高のインターン",
+      "hidden": 0,
+      "description": "パンプ・クィンに（とても）よく話しかける。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/0a1060eae3b2a528ea7b8236e05c6d1924e80bea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "RUMEUR",
+      "defaultvalue": 0,
+      "displayName": "巷の噂",
+      "hidden": 0,
+      "description": "噂のナラティヴクエストを終了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/27e24654d256b369042b35e0b853b4f85504982b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "23.5"
+    },
+    {
+      "name": "APRILFOOLS",
+      "defaultvalue": 0,
+      "displayName": "エイプリルグール！",
+      "hidden": 0,
+      "description": "エイプリルグールのナラティヴクエストを終了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/d98971a35c9aeeac909ed103c56bb4d4032a462a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "11.3"
+    },
+    {
+      "name": "XMAS",
+      "defaultvalue": 0,
+      "displayName": "寛大なる贈り物",
+      "hidden": 0,
+      "description": "クリスマスのナラティヴクエストを終了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/200d024d3efb0757affe10162f80979c1e649deb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "4.5"
+    },
+    {
+      "name": "STRIKE",
+      "defaultvalue": 0,
+      "displayName": "一人の勝利はすべての人の勝利！",
+      "hidden": 0,
+      "description": "ストライキのナラティヴクエストを終了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/28eeb936b0bb523a3b328976036a2dc5f45ecbf1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "19.4"
+    },
+    {
+      "name": "ADDICTS",
+      "defaultvalue": 0,
+      "displayName": "一日一杯のコーフィー",
+      "hidden": 0,
+      "description": "コーフィーコンテストのナラティヴクエストを終了する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/e343921dc5f606cab328e9b33db5f84d5eb773d2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "22.0"
+    },
+    {
+      "name": "SWITCHSCYTHE",
+      "defaultvalue": 0,
+      "displayName": "鎌の交換",
+      "hidden": 0,
+      "description": "別の鎌を装備する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ccd7cfd080bfb0f4fed4e8f06b6a3b546dce542a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1740720/ab3a4ce9d4a9e7af8f89a1e2c2da4e6143ed9dbc.jpg",
+      "percent": "51.4"
+    }
+  ]
+}
