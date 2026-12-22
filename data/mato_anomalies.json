@@ -1,7 +1,7 @@
 {
   "appid": 2024390,
   "wiki": "mato_anomalies",
-  "updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "updated_at": "2026-12-22T00:59:42.363409+00:00",
   "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
   "achievements": [
     {
@@ -42,7 +42,7 @@
       "description": "曼珠沙華を倒す",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/b880f8e6a35737ca78785cf192e46393a3dc7d34.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/c2cde179ffdad98184d6797f68358e16570d7c89.jpg",
-      "percent": "11.2"
+      "percent": "11.3"
     },
     {
       "name": "Pass_42041",
@@ -202,7 +202,7 @@
       "description": "鍾馗がパーティーメンバーになる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/c0f8960381debdfdce75994402fed15c2d63a75d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/854acf698e356fc0dcc8fd16a5ea3f6930994cc9.jpg",
-      "percent": "78.6"
+      "percent": "78.7"
     },
     {
       "name": "unlock_all_character",
@@ -222,7 +222,7 @@
       "description": "個人イベントを1回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/c7b7079a6877f6d28b88f07e685ea356280b6ae3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/4ab0f8441e1e908179fbbdc62b51e4547d25bbd3.jpg",
-      "percent": "33.0"
+      "percent": "33.1"
     },
     {
       "name": "complete_all_event",
@@ -252,7 +252,7 @@
       "description": "回復ポイントでHPを回復する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/66d3d0a37de729f90b995211e0396449943ed295.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/09901d2415a2b99ec0f94ae1b1f4841b9b47243a.jpg",
-      "percent": "40.0"
+      "percent": "40.1"
     },
     {
       "name": "pick_readbook",
@@ -262,7 +262,7 @@
       "description": "書物を1回拾う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/fbfd352a4e5e807bba0c1a6a0997e7a157c9019a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/c49f37ff34d8e6597e46d2c3554f23985492e42d.jpg",
-      "percent": "40.4"
+      "percent": "40.5"
     },
     {
       "name": "pass_battle_10",
@@ -292,7 +292,7 @@
       "description": "宝箱を10個開ける",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/de4655e287c9152f9b1d6cad77977a23744e6467.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/8c7d0a6936feedd848f7ed29b606f52ff3075ca2.jpg",
-      "percent": "31.1"
+      "percent": "31.2"
     },
     {
       "name": "open_box_50",
@@ -322,7 +322,7 @@
       "description": "戦闘で敵を50回Weakにする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/04a6ca527a600e7abd28bddd41d4c8b28b986815.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/aca193dd040e7c4dba57ff9c25037973761bde5a.jpg",
-      "percent": "23.6"
+      "percent": "23.7"
     },
     {
       "name": "change_diff_weapon",
@@ -332,7 +332,7 @@
       "description": "キャラクターの武器を違う種類に交換する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/5c3cc6cf1c4d9bccc5e8d97102a759e1006e7000.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/b54a158e962a358168a1bc4258451ba33e545ff8.jpg",
-      "percent": "31.1"
+      "percent": "31.2"
     },
     {
       "name": "collect_weapon_5",
@@ -342,7 +342,7 @@
       "description": "武器を5個手に入れる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/388de630bba7c67f20c2dee840a880ca01d8cf19.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/147d754eaa1f82b46b2675fd02405fd95e726360.jpg",
-      "percent": "28.1"
+      "percent": "28.2"
     },
     {
       "name": "collect_weapon_50",
@@ -412,7 +412,7 @@
       "description": "装備品のセット効果を発動させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/500d98583db0e3a4607a7c87263d7c8258c5b0be.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/b0b504df521efcebc34d7dd542cadad51a31da8f.jpg",
-      "percent": "30.0"
+      "percent": "30.1"
     },
     {
       "name": "suit_level_reach_3",
@@ -432,7 +432,7 @@
       "description": "天賦スキルを一つ開放する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/51797bde089871087f412d3b9f7ac2a6b2a9e613.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/9e35247fa238ee21d24b26dd67b0f99a5a9fae94.jpg",
-      "percent": "28.9"
+      "percent": "29.0"
     },
     {
       "name": "unlock_all_talent_skill",
@@ -462,7 +462,7 @@
       "description": "マインドブレイクに1回成功する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/6b41670d815482ab6e5e8044747898b5df5fba00.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/62be2caec1f0103738fc1bc67a15b6d1afc3005a.jpg",
-      "percent": "56.9"
+      "percent": "57.0"
     },
     {
       "name": "build_inquest_group",
@@ -472,7 +472,7 @@
       "description": "マインドブレイクのアドバンスデッキを手に入れる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/31b9d9e50e6e97f73d0498b77d8cf24976c0af76.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/59cd600ac7994be3a46899edbbf3bdda5e02f0e5.jpg",
-      "percent": "12.3"
+      "percent": "12.4"
     },
     {
       "name": "get_all_inquest_card",
@@ -482,7 +482,7 @@
       "description": "マインドブレイクのデッキをすべて手に入れる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/f29db525225958371a4325ae5efcb4ea286ef2c0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/4354b4b98ad62c994fce4b0df70187227ba57e8b.jpg",
-      "percent": "8.1"
+      "percent": "8.2"
     },
     {
       "name": "buy_item",
@@ -492,7 +492,7 @@
       "description": "ショップでアイテムを1回購入する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/86cf3f629a95e3dd867cd34df6e574dab29df7be.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/ed6f77603b8b48be47172ccacbd9401513664e52.jpg",
-      "percent": "30.3"
+      "percent": "30.4"
     },
     {
       "name": "buy_item_50",

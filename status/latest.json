@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T21:55:38.344455+00:00",
-  "total_registered": 853,
+  "updated_at": "2026-12-22T00:59:42.363409+00:00",
+  "total_registered": 854,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -4266,6 +4266,11 @@
       "wiki": "sora3rd_psp",
       "status": "ok",
       "count": 26
+    },
+    {
+      "wiki": "taskbar_dragons",
+      "status": "error",
+      "error": "ValueError"
     }
   ]
 }
