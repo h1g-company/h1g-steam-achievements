@@ -1,0 +1,48 @@
+{
+  "updated_at": "2026-12-22T05:37:17.994988+00:00",
+  "total_registered": 854,
+  "results": [
+    {
+      "wiki": "shingeki3",
+      "status": "ok",
+      "count": 43,
+      "icon_status": "ok",
+      "icon_check": {
+        "checked_at": "2026-12-22T05:37:23.983959+00:00",
+        "checked_urls": 44,
+        "verified_urls": 44,
+        "rewritten_fields": 0,
+        "unresolved_fields": 0,
+        "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 86,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
+      }
+    },
+    {
+      "wiki": "layton-jouki",
+      "status": "ok",
+      "count": 43,
+      "icon_status": "ok",
+      "icon_check": {
+        "checked_at": "2026-12-22T05:37:31.384492+00:00",
+        "checked_urls": 47,
+        "verified_urls": 47,
+        "rewritten_fields": 0,
+        "unresolved_fields": 0,
+        "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 86,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
+      }
+    }
+  ]
+}
