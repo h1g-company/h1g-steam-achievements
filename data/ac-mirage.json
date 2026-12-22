@@ -64,7 +64,7 @@
       "displayName": "蛇の頭",
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035570/1f41c1244b65ff50cf35eb12d9ad81c63a79b5ad.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035570/99a97e2d3a702e9f14027cefb78f7a238d1c1005.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3035570/99a97e2d3a702e9f14027cefb78f7a238d1c1005.jpg",
       "percent": "34.6"
     },
     {
@@ -602,5 +602,14 @@
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035570/3d3f624722ef8b365f0ccc25c7b2fbac9b2870a7.jpg",
       "percent": "3.1"
     }
-  ]
+  ],
+  "icon_check": {
+    "checked_at": "2026-12-22T05:40:10.290707+00:00",
+    "checked_urls": 122,
+    "verified_urls": 122,
+    "rewritten_fields": 1,
+    "unresolved_fields": 0,
+    "missing_fields": 0,
+    "failures": []
+  }
 }

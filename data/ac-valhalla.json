@@ -899,8 +899,8 @@
       "displayName": "再生のサイクル",
       "hidden": 0,
       "description": "ニューゲーム+でメインストーリーを完了する",
-      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2208920/fe4e35bf3a9aff7e8059cb228416d1342cbe218d.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2208920/996a275dde01ead3c0dc487952f674826d802419.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2208920/fe4e35bf3a9aff7e8059cb228416d1342cbe218d.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2208920/996a275dde01ead3c0dc487952f674826d802419.jpg",
       "percent": "0.1"
     },
     {
@@ -909,9 +909,18 @@
       "displayName": "イーヴァルディの後継者",
       "hidden": 0,
       "description": "いずれかの「天」装具を完全にアップグレードする",
-      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2208920/be2f2403aefb1225c6070f5cb3d25b905331c84f.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2208920/753ab56abd04f1ebe9279f8a3c5d928321c60545.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2208920/be2f2403aefb1225c6070f5cb3d25b905331c84f.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2208920/753ab56abd04f1ebe9279f8a3c5d928321c60545.jpg",
       "percent": "0.5"
     }
-  ]
+  ],
+  "icon_check": {
+    "checked_at": "2026-12-22T05:39:57.911739+00:00",
+    "checked_urls": 186,
+    "verified_urls": 186,
+    "rewritten_fields": 4,
+    "unresolved_fields": 0,
+    "missing_fields": 0,
+    "failures": []
+  }
 }

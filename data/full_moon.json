@@ -1630,8 +1630,8 @@
       "displayName": "Monster Bane",
       "hidden": 0,
       "description": "Demon Hunter clears stage (Normal)",
-      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/769560/fe00816dab612991b9b1a5364f026910d8a3c6c3.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/769560/ad7e99db3e025ab0af35b0f90ef1de8d55738bea.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/769560/fe00816dab612991b9b1a5364f026910d8a3c6c3.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/769560/ad7e99db3e025ab0af35b0f90ef1de8d55738bea.jpg",
       "percent": "0.2"
     },
     {
@@ -1640,8 +1640,8 @@
       "displayName": "True Monster Bane",
       "hidden": 0,
       "description": "Demon Hunter clears stage (Hard VII)",
-      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/769560/fe00816dab612991b9b1a5364f026910d8a3c6c3.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/769560/ad7e99db3e025ab0af35b0f90ef1de8d55738bea.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/769560/fe00816dab612991b9b1a5364f026910d8a3c6c3.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/769560/ad7e99db3e025ab0af35b0f90ef1de8d55738bea.jpg",
       "percent": "0.1"
     },
     {
@@ -1650,9 +1650,18 @@
       "displayName": "Purchase the Demon Hunter.",
       "hidden": 0,
       "description": "Purchase the Demon Hunter.",
-      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/769560/fe00816dab612991b9b1a5364f026910d8a3c6c3.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/769560/ad7e99db3e025ab0af35b0f90ef1de8d55738bea.jpg",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/769560/fe00816dab612991b9b1a5364f026910d8a3c6c3.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/769560/ad7e99db3e025ab0af35b0f90ef1de8d55738bea.jpg",
       "percent": "0.3"
     }
-  ]
+  ],
+  "icon_check": {
+    "checked_at": "2026-12-22T06:26:36.185391+00:00",
+    "checked_urls": 310,
+    "verified_urls": 310,
+    "rewritten_fields": 6,
+    "unresolved_fields": 0,
+    "missing_fields": 0,
+    "failures": []
+  }
 }
