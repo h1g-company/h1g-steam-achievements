@@ -2,13 +2,25 @@ name: Collect Steam achievements
 on:
   schedule:
     - cron: '43 18 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'ops/icon-audit-request.json'
   workflow_dispatch:
     inputs:
       wiki:
-        description: "Wiki slug (blank = all titles)"
+        description: "Wiki slug(s), comma-separated (blank = all titles)"
         required: false
         default: ""
         type: string
+      force_schema:
+        description: "Refresh the official Steam schema now"
+        default: false
+        type: boolean
+      audit_icons:
+        description: "Check and repair existing icon URLs only"
+        default: false
+        type: boolean
 permissions:
   contents: write
 concurrency:
@@ -18,23 +30,53 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Collect
+      - name: Test icon validation
+        run: python -m unittest discover -s tests
+      - name: Collect or audit selected titles
         env:
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
           WIKI: ${{ inputs.wiki }}
-        run: python collect.py --wiki "$WIKI"
-      - name: Commit results
+          FORCE_SCHEMA: ${{ inputs.force_schema }}
+          AUDIT_ICONS: ${{ inputs.audit_icons }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            WIKI="$(python -c 'import json; print(",".join(json.load(open("ops/icon-audit-request.json"))["refresh_wikis"]))')"
+            test -n "$WIKI"
+            python collect.py --wiki "$WIKI" --force-schema
+          elif [ "$AUDIT_ICONS" = true ]; then
+            python collect.py --wiki "$WIKI" --audit-icons
+          elif [ "$FORCE_SCHEMA" = true ]; then
+            python collect.py --wiki "$WIKI" --force-schema
+          else
+            python collect.py --wiki "$WIKI"
+          fi
+      - name: Commit collection results
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add -A -- data status archive
           if ! git diff --cached --quiet; then
             git commit -m "Update Steam achievement data"
+            git push
+          fi
+      - name: Audit all registered titles (requested one-time audit)
+        if: github.event_name == 'push' && !cancelled()
+        run: python collect.py --audit-icons
+      - name: Commit full icon audit results
+        if: github.event_name == 'push' && !cancelled()
+        run: |
+          git add -A -- data status archive
+          if ! git diff --cached --quiet; then
+            git commit -m "Audit and repair Steam achievement icons"
             git push
           fi
