@@ -1,8 +1,8 @@
 {
   "appid": 740130,
   "wiki": "tales-of-arise",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "TROPHY_ID_SCENARIO_01",
@@ -177,7 +177,7 @@
       "description": "Tales of ARISE™ 本編ストーリーにて、すべての種類の魚を釣って、釣り親父に釣り手帳を見せる。あらゆる魚をその腕一本で仕留めた証",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/1d6bb56bdbf3db5fe0ce8b6a0e0dc41a22c90cf0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
-      "percent": "10.7"
+      "percent": "10.6"
     },
     {
       "name": "TROPHY_ID_COOKING_FIRST",
@@ -410,7 +410,7 @@
       "description": "Tales of ARISE™ 本編ストーリーにて、初めて牧場で収穫する。愛情込めて育み、感謝してその命をいただく",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/1f2371289966d356d68fced2c1c7a1b8f4f6e2a5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
-      "percent": "50.7"
+      "percent": "50.6"
     },
     {
       "name": "TROPHY_ID_FARM_MANY",
@@ -420,7 +420,7 @@
       "description": "Tales of ARISE™ 本編ストーリーにて、牧場で50回収穫する。そのお肉は一行の血となり力となり、戦いを陰から支える",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/63a0b7058f8192b5cb517cd84164f09b1138b3d4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
-      "percent": "21.1"
+      "percent": "21.0"
     },
     {
       "name": "TROPHY_ID_FINDING_OWL_FIRST",
@@ -430,7 +430,7 @@
       "description": "フクロウを13羽見つけて報告する。物寂しかった杜も賑わいを見せ始めた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/3f2343225ec2eecc966b4a0caf1a803c200878db.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/740130/327ff95a74c89c52b80a618c1f00b11f65b8c617.jpg",
-      "percent": "46.5"
+      "percent": "46.4"
     },
     {
       "name": "TROPHY_ID_FINDING_OWL_MANY",
@@ -557,7 +557,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:38:23.139079+00:00",
+    "checked_at": "2026-12-23T00:58:40.242901+00:00",
     "checked_urls": 61,
     "verified_urls": 61,
     "rewritten_fields": 0,

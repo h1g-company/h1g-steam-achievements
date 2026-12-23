@@ -1,8 +1,8 @@
 {
   "appid": 969760,
   "wiki": "omno",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACH_AREA_COMPLETE_1",
@@ -32,7 +32,7 @@
       "description": "マラハ平原をコンプリートする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/969760/0bf2f3790cf09bb6c62a5aa1ba12f3b26eb7115c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/969760/0318bb0380a7e994903737f178524b549989f08c.jpg",
-      "percent": "37.9"
+      "percent": "37.8"
     },
     {
       "name": "ACH_AREA_COMPLETE_4",
@@ -102,7 +102,7 @@
       "description": "フルアマオ崖をコンプリートする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/969760/7f97901fa5c6c10db0094000761cb98b5d8aadb9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/969760/b3201de2c25089b342a060544697ff7b914555aa.jpg",
-      "percent": "21.6"
+      "percent": "21.5"
     },
     {
       "name": "ACH_AREAS_ALL",
@@ -216,7 +216,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:47:42.529094+00:00",
+    "checked_at": "2026-12-22T23:47:32.125296+00:00",
     "checked_urls": 42,
     "verified_urls": 42,
     "rewritten_fields": 0,

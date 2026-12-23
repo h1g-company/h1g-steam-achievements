@@ -1,8 +1,8 @@
 {
   "appid": 1058450,
   "wiki": "mhaoj2",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "SkillUse100",
@@ -72,7 +72,7 @@
       "description": "Perform 50 Plus Ultras using heroes.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/774c4ba32b6de2f4a373f383fd5c8eb0e7e6e83d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/1d0fb78e326fd6ddc0c3f59c98d677f5559bbf8f.jpg",
-      "percent": "39.5"
+      "percent": "39.4"
     },
     {
       "name": "VillainUltraUse50",
@@ -102,7 +102,7 @@
       "description": "View 30 characters' battle entrances.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/f2803bde728322bc8ca6c29e42e729bbfd25b6f3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/36a6342e58816b41ca2908a786c22f6011a5aadd.jpg",
-      "percent": "13.8"
+      "percent": "13.7"
     },
     {
       "name": "StageBattle10",
@@ -122,7 +122,7 @@
       "description": "Won against 30 Heroes.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/c93b99966e6b7651188028d1ef2b32ed71adbd2b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/6890f0cbdd83916f320dc63791d38d53acc53684.jpg",
-      "percent": "33.9"
+      "percent": "33.8"
     },
     {
       "name": "VillainWin30",
@@ -362,7 +362,7 @@
       "description": "Completed ‘End of the First Day’ story.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/aa3ffef3b5d419955a1a8edeac32aeaad556792e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/355b8f247bdbf589c37ba39f278e32f320905165.jpg",
-      "percent": "36.6"
+      "percent": "36.5"
     },
     {
       "name": "Story5",
@@ -412,7 +412,7 @@
       "description": "Completed ‘Rewinding Quirk’ story.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/9b95b368a988dc1a8081a7d25d6318fe57d6c8d0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/f9b8785bb0bcea821e5d6f9067248d17b2f1e79a.jpg",
-      "percent": "18.1"
+      "percent": "18.0"
     },
     {
       "name": "StoryHeroAllClear",
@@ -576,7 +576,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:23:25.482964+00:00",
+    "checked_at": "2026-12-23T00:38:02.439057+00:00",
     "checked_urls": 114,
     "verified_urls": 114,
     "rewritten_fields": 0,

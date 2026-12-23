@@ -1,8 +1,8 @@
 {
   "appid": 365590,
   "wiki": "division",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "Division_Ach_1",
@@ -442,7 +442,7 @@
       "description": "ダークゾーンから汚染アイテムを回収する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/365590/e10e951968d45f7c627c1cc956fc06231c2340cc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/365590/45fbbd5ea0f5793e6d1385bb9787e5789a289bda.jpg",
-      "percent": "5.2"
+      "percent": "5.3"
     },
     {
       "name": "Division_Ach_45",
@@ -606,7 +606,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:43:38.549153+00:00",
+    "checked_at": "2026-12-23T01:05:38.167497+00:00",
     "checked_urls": 120,
     "verified_urls": 120,
     "rewritten_fields": 0,

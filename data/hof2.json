@@ -1,8 +1,8 @@
 {
   "appid": 456670,
   "wiki": "hof2",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "Achievement_01_The_Fool",
@@ -62,7 +62,7 @@
       "description": "7つの金貨チャレンジトークンをロック解除しました。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/456670/84fb45875193e1874257142d75a5acea85402a92.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/456670/11d9b332dc8b16aa196e9176216adf936f5bebef.jpg",
-      "percent": "25.9"
+      "percent": "25.8"
     },
     {
       "name": "Achievement_07_Dungeon_Master",
@@ -362,7 +362,7 @@
       "description": "片手武器の武器能力で複数の敵を殺しました。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/456670/5280caa9e8d5f95b740fe1bcae44d4566c2f72a6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/456670/59210ffcab31519018d5497aa6ba257895eec829.jpg",
-      "percent": "29.2"
+      "percent": "29.1"
     },
     {
       "name": "Achievement_37_Champion",
@@ -412,7 +412,7 @@
       "description": "豪傑のオーガ、ドラクナルを倒しました。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/456670/5280caa9e8d5f95b740fe1bcae44d4566c2f72a6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/456670/59210ffcab31519018d5497aa6ba257895eec829.jpg",
-      "percent": "19.5"
+      "percent": "19.4"
     },
     {
       "name": "Achievement_42_Thomas_Bane",
@@ -996,7 +996,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:17:05.638282+00:00",
+    "checked_at": "2026-12-23T00:29:00.451234+00:00",
     "checked_urls": 17,
     "verified_urls": 17,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 593600,
   "wiki": "pixark",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "13",
@@ -12,7 +12,7 @@
       "description": "Explorered the DoomLand",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/a35c8487f8f2594de601481261d109be0e9a9e38.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/d708e635ce69a1fa6f93901fe698e144ead043d3.jpg",
-      "percent": "25.9"
+      "percent": "25.8"
     },
     {
       "name": "12",
@@ -32,7 +32,7 @@
       "description": "Collected your first cloth",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/7d9e9c01590a10f7bcaf970151c67ac51a70689b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/b32991f04d7c60a135d034bcc174636ac9f0f59e.jpg",
-      "percent": "17.8"
+      "percent": "17.7"
     },
     {
       "name": "15",
@@ -42,7 +42,7 @@
       "description": "A poor creature was killed by you",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/b2fd05b7199e1c60a4de15d8eb62293b65616f4f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/85811370396f9da44248ce3af76412eec2afd358.jpg",
-      "percent": "44.3"
+      "percent": "44.2"
     },
     {
       "name": "16",
@@ -52,7 +52,7 @@
       "description": "Get a good partner",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/dd68af54b5d4c36f44cfe6e7da987e883776dc91.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/a61fc44aa1cde81672a0dcc8518e166d9b6bca39.jpg",
-      "percent": "38.7"
+      "percent": "38.6"
     },
     {
       "name": "17",
@@ -322,7 +322,7 @@
       "description": "Get something from the Supply Crate",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/e7b59e6fc95cd537f53476ab913f999df7349d9c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/9bce1a9908386817f09244084e8a48e3b2ab364c.jpg",
-      "percent": "17.3"
+      "percent": "17.2"
     },
     {
       "name": "67",
@@ -342,7 +342,7 @@
       "description": "Explorered the DoomLand",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/9c33ecea7638249e12ad993bb1dec4a21b720d13.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/593600/f6386b9ff6826625cff1e10cdeb7520b8ffb0325.jpg",
-      "percent": "24.8"
+      "percent": "24.7"
     },
     {
       "name": "69",
@@ -516,10 +516,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:35:33.027558+00:00",
+    "checked_at": "2026-12-23T00:54:50.365669+00:00",
     "checked_urls": 102,
     "verified_urls": 102,
-    "rewritten_fields": 32,
+    "rewritten_fields": 0,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

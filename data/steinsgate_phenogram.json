@@ -1,8 +1,8 @@
 {
   "appid": 930910,
   "wiki": "steinsgate_phenogram",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "Achievement_COMPLETE_ALL",
@@ -21,7 +21,7 @@
       "description": "STEINS;GATE 線形拘束のフェノグラムを開始した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/0bb078372b3281d6606c9ec15d0ea293bbc8636a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/618ae86f86dd6306f7a25fabd009e1cd69845635.jpg",
-      "percent": "64.7"
+      "percent": "64.8"
     },
     {
       "name": "Achievement_END_OKA",
@@ -30,7 +30,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/09844ddca96bdf5f26d7ca51657765bbb9302893.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "31.2"
+      "percent": "31.3"
     },
     {
       "name": "Achievement_END_DAR",
@@ -75,7 +75,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/333ed073b250b5a7c48f9d4a4b3eb379e18fedb0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "20.0"
+      "percent": "20.1"
     },
     {
       "name": "Achievement_END_RUK",
@@ -180,7 +180,7 @@
       "description": "CGを25％見た",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/d0eb10f59a6e3259b222002025c91d0e18f7d088.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "24.9"
+      "percent": "25.0"
     },
     {
       "name": "Achievement_OPEN_HALF",
@@ -200,7 +200,7 @@
       "description": "CGを75％見た",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/354cdea904f19539a5c55f0e7ed69162976e8cf8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "17.6"
+      "percent": "17.7"
     },
     {
       "name": "Achievement_OPEN_ALL_EV",
@@ -239,7 +239,7 @@
       "description": "【フォーントリガー】送信履歴を一度でも見た",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/d71cfd32d9a30c16f5c5c58f206648486e2c5418.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "31.3"
+      "percent": "31.4"
     },
     {
       "name": "Achievement_PH_READ_RECEIVED_MAIL",
@@ -249,7 +249,7 @@
       "description": "【フォーントリガー】着信履歴から一度でもメールを参照した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/798dc89c36213292b26fa201687c3a83b4e405ae.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "39.9"
+      "percent": "40.0"
     },
     {
       "name": "Achievement_PH_REPLY_MAIL",
@@ -279,7 +279,7 @@
       "description": "【フォーントリガー】待ち受け画面の壁紙を変更した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/8c3dfb65f74cee833525e975db9130b40626514e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "29.7"
+      "percent": "29.8"
     },
     {
       "name": "Achievement_PH_CHANGE_RingBGM",
@@ -309,7 +309,7 @@
       "description": "シナリオ２段目を開放した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/3ac49f1c989a99fc98b0c658fa1f4df532d0b63f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/930910/f460211e8a3c4241bc9f2cb9f886a9242b9e56ab.jpg",
-      "percent": "27.1"
+      "percent": "27.2"
     },
     {
       "name": "Achievement_START_3RD_GROUP",
@@ -342,7 +342,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:57:18.246339+00:00",
+    "checked_at": "2026-12-23T00:01:05.612048+00:00",
     "checked_urls": 37,
     "verified_urls": 37,
     "rewritten_fields": 0,

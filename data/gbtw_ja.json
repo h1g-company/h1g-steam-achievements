@@ -1,8 +1,8 @@
 {
   "appid": 3029540,
   "wiki": "gbtw_ja",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "GBTW_ACH_2407_QUEST_1",
@@ -32,7 +32,7 @@
       "description": "軍艦進水回数",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/365f04f57697166170717df78b3fa0c1a95d1f2f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/ffaf6c5175f932c386212a23c387d1717a688bbc.jpg",
-      "percent": "7.2"
+      "percent": "7.3"
     },
     {
       "name": "GBTW_ACH_2407_QUEST_4",
@@ -322,7 +322,7 @@
       "description": "英雄3個獲得(ランク関係なし)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/406622258f93827507334087c78e182e61e5e074.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/bbcdf0b47efbede9b928c83bbb65c7697e51a154.jpg",
-      "percent": "10.7"
+      "percent": "10.8"
     },
     {
       "name": "GBTW_ACH_2407_QUEST_36",
@@ -432,7 +432,7 @@
       "description": "スカイエースステージプレイ成功",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/e58bb21a29e2b29e0d3bd3ec12d72cdad8b044f9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3029540/ef30c5afb42ceca1ce2da5bdb06209b9834aba04.jpg",
-      "percent": "19.9"
+      "percent": "19.8"
     },
     {
       "name": "GBTW_ACH_2407_QUEST_47",
@@ -456,7 +456,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:48:19.681213+00:00",
+    "checked_at": "2026-12-22T23:48:43.296050+00:00",
     "checked_urls": 90,
     "verified_urls": 90,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 379430,
   "wiki": "kingdom_come",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "Alcoholic",
@@ -120,7 +120,7 @@
       "displayName": "Merciful",
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/379430/17b5d8b0c4afaca3a371b4db44f1f5b992857205.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/379430/24f2cfeb050294b42223f594e6a8fc8fa224f8c7.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/379430/24f2cfeb050294b42223f594e6a8fc8fa224f8c7.jpg",
       "percent": "0.9"
     },
     {
@@ -780,10 +780,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:40:09.318065+00:00",
+    "checked_at": "2026-12-23T01:00:56.681105+00:00",
     "checked_urls": 164,
     "verified_urls": 164,
-    "rewritten_fields": 0,
+    "rewritten_fields": 1,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

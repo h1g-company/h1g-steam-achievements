@@ -1,8 +1,8 @@
 {
   "appid": 785260,
   "wiki": "teamsonicracing",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "PerformMaximumBoostStart",
@@ -105,7 +105,7 @@
       "description": "チームアドベンチャーのどれか１つのチャプターを難易度ハードでクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/785260/5ab3379f4596301021f043aaea3ebf6f37551c02.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/785260/d867c77e7e74ef868135f7e8c114235d599a7c82.jpg",
-      "percent": "6.2"
+      "percent": "6.3"
     },
     {
       "name": "CompleteAllStagesInEveryChapterOnHard",
@@ -445,7 +445,7 @@
       "description": "シアン・レーザーで 2 人の敵をスピンさせる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/785260/45a62ebf73d82b681cf96b790c421f0aea12da64.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/785260/b190c76319f55a3ebb88097379c1586ee500e5d9.jpg",
-      "percent": "21.1"
+      "percent": "21.2"
     },
     {
       "name": "JadeWispIgnoreSlowDownSurface",
@@ -508,7 +508,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:06:05.308522+00:00",
+    "checked_at": "2026-12-23T00:13:43.381097+00:00",
     "checked_urls": 102,
     "verified_urls": 102,
     "rewritten_fields": 0,

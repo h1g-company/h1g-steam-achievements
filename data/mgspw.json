@@ -1,8 +1,8 @@
 {
   "appid": 2492660,
   "wiki": "mgspw",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACH_QXS_002",
@@ -486,10 +486,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:28:12.992653+00:00",
+    "checked_at": "2026-12-23T00:44:19.319623+00:00",
     "checked_urls": 100,
     "verified_urls": 100,
-    "rewritten_fields": 100,
+    "rewritten_fields": 0,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

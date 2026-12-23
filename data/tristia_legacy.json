@@ -1,8 +1,8 @@
 {
   "appid": 2244160,
   "wiki": "tristia_legacy",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "NEW_ACHIEVEMENT_1_0",
@@ -32,7 +32,7 @@
       "description": "アイテムを制作した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/996945c5fd6c4e1aa3b8a805541befd89c9092ef.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/d17146cf564ee7e23bd9d6ac8c56f71bbe4ae013.jpg",
-      "percent": "83.3"
+      "percent": "83.4"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_3",
@@ -52,7 +52,7 @@
       "description": "公共施設が5個建設された",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/5835e10384dcde757adcb65446752ac47cbedc9e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/179f8a64b95a35802fa9df416576f558052d9572.jpg",
-      "percent": "49.4"
+      "percent": "49.3"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_5",
@@ -198,7 +198,7 @@
       "description": "ノーマルエンド",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/031f2c8ccddb77529531bee1b71784a4b9c98069.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/967e06d176a03ff62ed8c07208a95d27decc36a0.jpg",
-      "percent": "7.0"
+      "percent": "7.1"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_21",
@@ -240,7 +240,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:11:49.800880+00:00",
+    "checked_at": "2026-12-23T00:21:32.531542+00:00",
     "checked_urls": 48,
     "verified_urls": 48,
     "rewritten_fields": 0,

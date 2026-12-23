@@ -1,8 +1,8 @@
 {
   "appid": 2024390,
   "wiki": "mato_anomalies",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "get_all_achievement",
@@ -42,7 +42,7 @@
       "description": "曼珠沙華を倒す",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/b880f8e6a35737ca78785cf192e46393a3dc7d34.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/c2cde179ffdad98184d6797f68358e16570d7c89.jpg",
-      "percent": "11.3"
+      "percent": "11.2"
     },
     {
       "name": "Pass_42041",
@@ -132,7 +132,7 @@
       "description": "第一章のサブストーリーをすべてクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/9280bfe2689bef7f25a93bbc8392ab1cea92edaa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/d597fd69375564eeb90eb8034d8732a403f0c5b1.jpg",
-      "percent": "19.3"
+      "percent": "19.2"
     },
     {
       "name": "clear_side_mission_2",
@@ -152,7 +152,7 @@
       "description": "第三章のサブストーリーをすべてクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/24e333061710b6fe514af7945bd128d8d1a86279.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/b000bce661023323d78025e1aa9d4d517273d5f2.jpg",
-      "percent": "11.2"
+      "percent": "11.1"
     },
     {
       "name": "clear_side_mission_4",
@@ -222,7 +222,7 @@
       "description": "個人イベントを1回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/c7b7079a6877f6d28b88f07e685ea356280b6ae3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/4ab0f8441e1e908179fbbdc62b51e4547d25bbd3.jpg",
-      "percent": "33.1"
+      "percent": "33.0"
     },
     {
       "name": "complete_all_event",
@@ -242,7 +242,7 @@
       "description": "戦闘で負ける",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/d9cc2e9b9be8ca6dd6d3756ff3ee223133493823.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/a4d03faabf6c0d2f12c2cfe33def0b9c500aca65.jpg",
-      "percent": "20.4"
+      "percent": "20.3"
     },
     {
       "name": "recovery_life",
@@ -252,7 +252,7 @@
       "description": "回復ポイントでHPを回復する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/66d3d0a37de729f90b995211e0396449943ed295.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/09901d2415a2b99ec0f94ae1b1f4841b9b47243a.jpg",
-      "percent": "40.1"
+      "percent": "40.0"
     },
     {
       "name": "pick_readbook",
@@ -292,7 +292,7 @@
       "description": "宝箱を10個開ける",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/de4655e287c9152f9b1d6cad77977a23744e6467.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/8c7d0a6936feedd848f7ed29b606f52ff3075ca2.jpg",
-      "percent": "31.2"
+      "percent": "31.1"
     },
     {
       "name": "open_box_50",
@@ -322,7 +322,7 @@
       "description": "戦闘で敵を50回Weakにする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/04a6ca527a600e7abd28bddd41d4c8b28b986815.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/aca193dd040e7c4dba57ff9c25037973761bde5a.jpg",
-      "percent": "23.7"
+      "percent": "23.6"
     },
     {
       "name": "change_diff_weapon",
@@ -332,7 +332,7 @@
       "description": "キャラクターの武器を違う種類に交換する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/5c3cc6cf1c4d9bccc5e8d97102a759e1006e7000.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/b54a158e962a358168a1bc4258451ba33e545ff8.jpg",
-      "percent": "31.2"
+      "percent": "31.1"
     },
     {
       "name": "collect_weapon_5",
@@ -342,7 +342,7 @@
       "description": "武器を5個手に入れる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/388de630bba7c67f20c2dee840a880ca01d8cf19.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/147d754eaa1f82b46b2675fd02405fd95e726360.jpg",
-      "percent": "28.2"
+      "percent": "28.1"
     },
     {
       "name": "collect_weapon_50",
@@ -382,7 +382,7 @@
       "description": "装備品を10個手に入れる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/25229062596303238eebff50d7ef106cb2b3f090.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/25408f9a513f389d43ad6e7722a0ef43cacf9824.jpg",
-      "percent": "26.1"
+      "percent": "26.0"
     },
     {
       "name": "collect_100_equip",
@@ -412,7 +412,7 @@
       "description": "装備品のセット効果を発動させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/500d98583db0e3a4607a7c87263d7c8258c5b0be.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/b0b504df521efcebc34d7dd542cadad51a31da8f.jpg",
-      "percent": "30.1"
+      "percent": "30.0"
     },
     {
       "name": "suit_level_reach_3",
@@ -432,7 +432,7 @@
       "description": "天賦スキルを一つ開放する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/51797bde089871087f412d3b9f7ac2a6b2a9e613.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/9e35247fa238ee21d24b26dd67b0f99a5a9fae94.jpg",
-      "percent": "29.0"
+      "percent": "28.9"
     },
     {
       "name": "unlock_all_talent_skill",
@@ -462,7 +462,7 @@
       "description": "マインドブレイクに1回成功する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/6b41670d815482ab6e5e8044747898b5df5fba00.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/62be2caec1f0103738fc1bc67a15b6d1afc3005a.jpg",
-      "percent": "57.0"
+      "percent": "56.9"
     },
     {
       "name": "build_inquest_group",
@@ -472,7 +472,7 @@
       "description": "マインドブレイクのアドバンスデッキを手に入れる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/31b9d9e50e6e97f73d0498b77d8cf24976c0af76.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/59cd600ac7994be3a46899edbbf3bdda5e02f0e5.jpg",
-      "percent": "12.4"
+      "percent": "12.3"
     },
     {
       "name": "get_all_inquest_card",
@@ -482,7 +482,7 @@
       "description": "マインドブレイクのデッキをすべて手に入れる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/f29db525225958371a4325ae5efcb4ea286ef2c0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/4354b4b98ad62c994fce4b0df70187227ba57e8b.jpg",
-      "percent": "8.2"
+      "percent": "8.1"
     },
     {
       "name": "buy_item",
@@ -492,7 +492,7 @@
       "description": "ショップでアイテムを1回購入する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/86cf3f629a95e3dd867cd34df6e574dab29df7be.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/ed6f77603b8b48be47172ccacbd9401513664e52.jpg",
-      "percent": "30.4"
+      "percent": "30.3"
     },
     {
       "name": "buy_item_50",
@@ -552,7 +552,7 @@
       "description": "ランダムダンジョンでバフを1回かける",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/78afa490e30f17fe0d1248921376237720517801.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2024390/e864e64197ed90b37db4e626c99b74cc9d3dfe48.jpg",
-      "percent": "23.3"
+      "percent": "23.2"
     },
     {
       "name": "corrosion_useup",
@@ -566,7 +566,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:42:18.667044+00:00",
+    "checked_at": "2026-12-22T23:39:49.478420+00:00",
     "checked_urls": 112,
     "verified_urls": 112,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 1174180,
   "wiki": "rdr2",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "Achievement1",
@@ -182,7 +182,7 @@
       "description": "ギャングの募金箱に250ドル寄付する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/db4c73fe207337b21d4112dcdf0e24b36d101792.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
-      "percent": "43.1"
+      "percent": "43.0"
     },
     {
       "name": "Achievement20",
@@ -212,7 +212,7 @@
       "description": "見知らぬ人のミッションセットを10個クリアする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/c97461b35c26b932a49485ff5ae47191fd181409.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
-      "percent": "11.2"
+      "percent": "11.3"
     },
     {
       "name": "Achievement23",
@@ -241,7 +241,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/901fc090f41e93f4f798e81e06ab226d06fb158c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
-      "percent": "2.9"
+      "percent": "3.0"
     },
     {
       "name": "Achievement26",
@@ -251,7 +251,7 @@
       "description": "キャンプの仲間に頼まれたアイテムを5個届ける。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/85fa32d0b3d635e177ad68ccc5665a115c0e8391.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
-      "percent": "8.3"
+      "percent": "8.4"
     },
     {
       "name": "Achievement27",
@@ -290,7 +290,7 @@
       "description": "ストーリーモードで各州の全動物を調べる。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/7d617edd1fe18419760f6f365a274c4fbe40567c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
-      "percent": "3.4"
+      "percent": "3.3"
     },
     {
       "name": "Achievement31",
@@ -340,7 +340,7 @@
       "description": "「レッド・デッド・オンライン」：イントロをクリアする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/926ad55990bb91ebce118232aef4606e9fdd64e0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
-      "percent": "32.2"
+      "percent": "32.1"
     },
     {
       "name": "Achievement36",
@@ -420,7 +420,7 @@
       "description": "「レッド・デッド・オンライン」：ランク50に到達する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/f23eb5e7531ff94d44c31bedc0ec1f6365f4504d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
-      "percent": "4.6"
+      "percent": "4.5"
     },
     {
       "name": "Achievement44",
@@ -504,7 +504,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:32:49.631871+00:00",
+    "checked_at": "2026-12-23T00:50:55.730322+00:00",
     "checked_urls": 53,
     "verified_urls": 53,
     "rewritten_fields": 0,

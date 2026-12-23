@@ -1,8 +1,8 @@
 {
   "appid": 1663220,
   "wiki": "ctep2",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACH_NEW_GAME_FIRST_TIME",
@@ -22,7 +22,7 @@
       "description": "Trash your drink for the first time",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1663220/fe43b503a4ed186cb80136691a1975bab0a6b5b2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1663220/0a55d1f0dee3e94efb5297bf6eea23dc6a96d275.jpg",
-      "percent": "77.2"
+      "percent": "77.3"
     },
     {
       "name": "ACH_BREW_FIRST_TIME",
@@ -427,7 +427,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1663220/f77ec113385097a69abc17baff07da40fb8bd9cf.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1663220/9b43b166fb023e16d9a0c628153b070bdb110b90.jpg",
-      "percent": "21.5"
+      "percent": "21.4"
     },
     {
       "name": "ACH_A_BUDDING_PARTNERSHIP",
@@ -516,7 +516,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:54:02.916027+00:00",
+    "checked_at": "2026-12-22T23:56:25.561854+00:00",
     "checked_urls": 106,
     "verified_urls": 106,
     "rewritten_fields": 0,

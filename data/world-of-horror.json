@@ -1,8 +1,8 @@
 {
   "appid": 913740,
   "wiki": "world-of-horror",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_FATALFRAME",
@@ -82,7 +82,7 @@
       "description": "Have 30+ FUNDS",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/913740/a9cdbb0e07b6377aad99783ac3ebefc122787634.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/913740/9f9a96d804cf3843757dd7d65620bd61bb73d8d7.jpg",
-      "percent": "0.3"
+      "percent": "0.2"
     },
     {
       "name": "ACHIEVEMENT_EELS",
@@ -121,7 +121,7 @@
       "description": "Unlock 10% of all in-game content",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/913740/a0bbd43ec4536445eb31ed32818c12f3df83754d.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/913740/bd677dbc24412fe9df36278211bd7cdf9c48d1af.jpg",
-      "percent": "2.7"
+      "percent": "2.6"
     },
     {
       "name": "ACHIEVEMENT_20",
@@ -225,10 +225,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:49:57.743652+00:00",
+    "checked_at": "2026-12-22T23:51:03.571318+00:00",
     "checked_urls": 44,
     "verified_urls": 44,
-    "rewritten_fields": 44,
+    "rewritten_fields": 0,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

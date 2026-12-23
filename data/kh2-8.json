@@ -1,8 +1,8 @@
 {
   "appid": 2552440,
   "wiki": "kh2-8",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACH_01",
@@ -20,7 +20,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/fdcee062a6e09c5ec98fd85bdb6982ba48753a16.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/e01dc20dc90af4ceefa29b89460924c7639be98c.jpg",
-      "percent": "36.9"
+      "percent": "37.0"
     },
     {
       "name": "ACH_03",
@@ -67,7 +67,7 @@
       "description": "全てのチャレンジを達成した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/ac707a3cd52b1f7a42cc5afc423745bad40643e4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/d9037851b5a97856103277cdd256a9b0955b7496.jpg",
-      "percent": "3.8"
+      "percent": "3.9"
     },
     {
       "name": "ACH_08",
@@ -117,7 +117,7 @@
       "description": "全ての魔法シチュエーションコマンドを使用した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/eaca4d98250337489fe20b2ecd311c3569716653.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/6771b70356d98a2b89e571e11e3a5dc2d0eef3ac.jpg",
-      "percent": "29.8"
+      "percent": "29.9"
     },
     {
       "name": "ACH_13",
@@ -137,7 +137,7 @@
       "description": "1つのマップを長く歩きつづけた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/5404b9f30d9c08678636e07b4e996b36dad85d0c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/1d0addf53938e0b0169dc5f9f3591c17ab7573de.jpg",
-      "percent": "35.6"
+      "percent": "35.7"
     },
     {
       "name": "ACH_15",
@@ -547,7 +547,7 @@
       "description": "1度のホーリーロープで6か所以上つないだ",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/f6a73972026570c6de79ba9955db576144c90588.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/e6aead1e167e479faa2494ad444c3b02795d6566.jpg",
-      "percent": "28.6"
+      "percent": "28.7"
     },
     {
       "name": "ACH_56",
@@ -647,7 +647,7 @@
       "description": "ソラとリクの両方で、カントリー・オブ・ザ・マスケティアのスペシャルポータルをすべてクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/ebe13af8a4d0f4b4336a5bf67e7253773ec5a5dd.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/d77e6d7cba41f39322a47c30ce46641b1f309721.jpg",
-      "percent": "4.1"
+      "percent": "4.2"
     },
     {
       "name": "ACH_66",
@@ -691,7 +691,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:50:11.623746+00:00",
+    "checked_at": "2026-12-22T23:51:19.696812+00:00",
     "checked_urls": 138,
     "verified_urls": 138,
     "rewritten_fields": 0,

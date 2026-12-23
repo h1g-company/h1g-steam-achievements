@@ -1,8 +1,8 @@
 {
   "appid": 1744330,
   "wiki": "nmh3",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACH_ALL_CLEAR",
@@ -22,7 +22,7 @@
       "description": "シルヴィアと通話する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/63df3208845df64b0505f27f164b4faf7ff497a4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/3ebc171d17bfdc78a55e6f02546f84692b626993.jpg",
-      "percent": "71.2"
+      "percent": "71.1"
     },
     {
       "name": "ACH_SAVE_IN_THE_TOILET",
@@ -32,7 +32,7 @@
       "description": "トイレでセーブする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/c10506eddc1cb64a6cdd9e10df07386658fd0ff6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/6e9f19175fe398df68e367db16830a6c4bf9a5ef.jpg",
-      "percent": "70.4"
+      "percent": "70.3"
     },
     {
       "name": "ACH_TRANSFER_TO_ATM",
@@ -62,7 +62,7 @@
       "description": "エピソード２　宇宙　をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/84be1acc9549ee9f4055ba96dfbf27710755876e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/a97a588a452a69ca3d2e509499efd4595764972a.jpg",
-      "percent": "39.8"
+      "percent": "39.7"
     },
     {
       "name": "ACH_CLEAR_EPISODE_03",
@@ -102,7 +102,7 @@
       "description": "エピソード６　地獄　をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/d52572f43a508dbd9dd1d2ea0390f061592bb5cf.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/b7acb0e581bd669d450b604a535e7e8d274707af.jpg",
-      "percent": "25.4"
+      "percent": "25.3"
     },
     {
       "name": "ACH_CLEAR_EPISODE_07",
@@ -232,7 +232,7 @@
       "description": "着替えを行う",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/ff997bf814bec074cdde2a1cbc2af274bb005ccb.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/3da73823b2545c403de98a48eb81f07d97e87880.jpg",
-      "percent": "52.7"
+      "percent": "52.6"
     },
     {
       "name": "ACH_DESTROY_ALL_SHELL",
@@ -422,7 +422,7 @@
       "description": "デスグローブスキルを全て解放する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/2ce9b7783874527cfb4b004f13708b7558ec3968.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1744330/f49f8c9ce9f3de0461d0bc106760905cdc0327c1.jpg",
-      "percent": "33.2"
+      "percent": "33.1"
     },
     {
       "name": "ACH_PLAY_DEATHMAN",
@@ -516,7 +516,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:13:40.218794+00:00",
+    "checked_at": "2026-12-23T00:24:11.693056+00:00",
     "checked_urls": 102,
     "verified_urls": 102,
     "rewritten_fields": 0,

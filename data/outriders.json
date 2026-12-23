@@ -1,8 +1,8 @@
 {
   "appid": 680420,
   "wiki": "outriders",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ach_story_1",
@@ -333,7 +333,7 @@
       "description": "武器と防具のクラフト用モジュールを125種類アンロックする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/680420/fcedde261aae2188ef040b44874300f594a968ca.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/680420/447831f353741eed5b30b9073b71709ed458ed3c.jpg",
-      "percent": "49.2"
+      "percent": "49.1"
     },
     {
       "name": "ach_legendary_item",
@@ -517,7 +517,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:38:10.426595+00:00",
+    "checked_at": "2026-12-22T23:34:06.630952+00:00",
     "checked_urls": 104,
     "verified_urls": 104,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 851850,
   "wiki": "dbar",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "NEW_ACHIEVEMENT_1_0",
@@ -30,7 +30,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/851850/37f0c03c545feb4dd9ede74bc93f7cdaf8117d96.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/851850/2b01e98623319903f56aeb4fff8e5cd87807df85.jpg",
-      "percent": "61.3"
+      "percent": "61.4"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_3",
@@ -113,7 +113,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/851850/c273c69e19b8e5cceac14f049a8269911384f025.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/851850/879560f5a5282e73c3f29d9a7c7026133b5b6eeb.jpg",
-      "percent": "14.6"
+      "percent": "14.7"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_12",
@@ -260,7 +260,7 @@
       "description": "必殺技ツリーで必殺技や極意を50回以上習得した。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/851850/cadb137ab8eb46443650f112723c89947f0bc79b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/851850/a85610c55bd0bf56ef67fc6ab8b210479a00e495.jpg",
-      "percent": "45.5"
+      "percent": "45.6"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_27",
@@ -413,7 +413,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:10:58.079560+00:00",
+    "checked_at": "2026-12-23T00:20:25.445836+00:00",
     "checked_urls": 62,
     "verified_urls": 62,
     "rewritten_fields": 0,

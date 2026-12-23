@@ -1,8 +1,8 @@
 {
   "appid": 3321460,
   "wiki": "crimsondesert",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "NoviceAdventurer",
@@ -22,7 +22,7 @@
       "description": "狼の丘のキャンプの有効化を完了する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/2df91d42db90145457a0561585d88108054d66f7.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/93d03a8d684ee0a2aa55cae660b209da11418a78.jpg",
-      "percent": "58.3"
+      "percent": "58.2"
     },
     {
       "name": "MazeHunter",
@@ -362,7 +362,7 @@
       "description": "依頼「空白」を完了する。",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3321460/cf856470d8db9599808cdd2d868b92ee828558c0.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3321460/44e1be01ce7df7ae309421e372f84f253c060bb7.jpg",
-      "percent": "1.6"
+      "percent": "1.7"
     },
     {
       "name": "37",
@@ -382,7 +382,7 @@
       "description": "「航海」チャレンジを完了する。",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3321460/b0d6d06caf7d14cf8e2aede29cfbc050c7fba961.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/3321460/dc9fc2f3b21e6f9d4fc18419648bc8056c397c2d.jpg",
-      "percent": "0.0"
+      "percent": "0.1"
     },
     {
       "name": "39",
@@ -416,10 +416,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:52:19.272952+00:00",
+    "checked_at": "2026-12-22T23:53:47.994626+00:00",
     "checked_urls": 82,
     "verified_urls": 82,
-    "rewritten_fields": 14,
+    "rewritten_fields": 0,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

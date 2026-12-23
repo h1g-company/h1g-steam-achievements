@@ -1,8 +1,8 @@
 {
   "appid": 1581040,
   "wiki": "elshaddai",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACH_TROPHY_01",
@@ -11,7 +11,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/6c295cf04759a5dab8fc92459904cb56690b3060.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/e79d3f39839c2a2be858d5331192a330b5660b8f.jpg",
-      "percent": "85.1"
+      "percent": "85.2"
     },
     {
       "name": "ACH_TROPHY_02",
@@ -65,7 +65,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/6943bade6447da2507401acdb4fd27147842f4fe.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/4f0ad21c24bfb66e4ae83beb0ca3600e30691d47.jpg",
-      "percent": "26.2"
+      "percent": "26.1"
     },
     {
       "name": "ACH_TROPHY_08",
@@ -101,7 +101,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/5112e981f5b3adc848204725f578a5928135905a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/a768a7de293cf6993abc11dad6936531b113718e.jpg",
-      "percent": "21.5"
+      "percent": "21.4"
     },
     {
       "name": "ACH_TROPHY_12",
@@ -196,7 +196,7 @@
       "description": "敵を500体以上撃破",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/064a4423be08d605886b66b1f326fc1eb4253d78.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1581040/0bfdf45e043a2f69b672a98c4576e8ec1f497b44.jpg",
-      "percent": "17.8"
+      "percent": "17.7"
     },
     {
       "name": "ACH_TROPHY_22",
@@ -459,7 +459,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:45:36.101676+00:00",
+    "checked_at": "2026-12-22T23:44:46.761782+00:00",
     "checked_urls": 98,
     "verified_urls": 98,
     "rewritten_fields": 0,

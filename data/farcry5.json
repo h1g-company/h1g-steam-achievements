@@ -1,8 +1,8 @@
 {
   "appid": 552520,
   "wiki": "farcry5",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "FC5_Ach_1",
@@ -442,7 +442,7 @@
       "description": "素手でウシを叩いて倒す(キャンペーンのみ)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/0c3829e7a42d034a6416fcb5ae014c5a87676b34.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/2489c11d167ebf09ebec3af8754de5f8f8e82520.jpg",
-      "percent": "0.8"
+      "percent": "0.9"
     },
     {
       "name": "FC5_Ach_45",
@@ -726,7 +726,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:19:56.887219+00:00",
+    "checked_at": "2026-12-23T00:32:47.452067+00:00",
     "checked_urls": 144,
     "verified_urls": 144,
     "rewritten_fields": 0,

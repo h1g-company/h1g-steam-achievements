@@ -1,8 +1,8 @@
 {
   "appid": 1790600,
   "wiki": "dbsz",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACH_0001",
@@ -12,7 +12,7 @@
       "description": "バトルで10回勝利した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/b63afab3cc5fa7bbebb8eb4bb2b5e92760982e1c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/6603a10f23d3e8401c4653edda31aeb4e3cb01bb.jpg",
-      "percent": "79.2"
+      "percent": "79.1"
     },
     {
       "name": "ACH_0002",
@@ -22,7 +22,7 @@
       "description": "バトルで100回勝利した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/77ff26dc88bb9dff3c2d73e93223e07476171ad6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/c9ee7d838467a9be53e4f542ebd9cd7f7a8b71d4.jpg",
-      "percent": "38.5"
+      "percent": "38.4"
     },
     {
       "name": "ACH_0003",
@@ -32,7 +32,7 @@
       "description": "オンラインバトルを3回行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/b352272f383dd0860e49d484c6f819937112d712.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/c0b6730150255e600ca3da4da228e1b68d00f6a5.jpg",
-      "percent": "46.4"
+      "percent": "46.3"
     },
     {
       "name": "ACH_0004",
@@ -42,7 +42,7 @@
       "description": "オンラインバトルを100回行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/6e8ddc334a0cca24fd92c56438d76244ab5153c8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/e61197af686db3178b761f4aff9edfc2d422b41d.jpg",
-      "percent": "13.0"
+      "percent": "12.9"
     },
     {
       "name": "ACH_0005",
@@ -52,7 +52,7 @@
       "description": "キャラクターカスタマイズを1回行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/a38ff6b0f77ad5519d2d3aadf05eae4f824be283.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/15f8268e75fffdb9e9a35ae598f2a958aecae6d9.jpg",
-      "percent": "57.4"
+      "percent": "57.3"
     },
     {
       "name": "ACH_0006",
@@ -112,7 +112,7 @@
       "description": "破壊神選抜格闘試合で1回優勝した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/6b93f62bb0d7c5ab8ca8805abe9b355110dc1095.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/d71a772cb7d6aa6d6560a5a0e0b4d061be061e22.jpg",
-      "percent": "17.8"
+      "percent": "17.7"
     },
     {
       "name": "ACH_0012",
@@ -168,7 +168,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/ebed66754fed6dff70a5b49cd9deeebd66051ec6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/61081210c4cf97abc85ee5a76d9851ad52dfa8bd.jpg",
-      "percent": "29.0"
+      "percent": "28.9"
     },
     {
       "name": "ACH_0018",
@@ -195,7 +195,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/7498685ff1324c62bc91e36e41e5ed4db206d091.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/abccfeaff68b6252207fc2f4596abc8e5445d4e9.jpg",
-      "percent": "22.8"
+      "percent": "22.7"
     },
     {
       "name": "ACH_0021",
@@ -341,7 +341,7 @@
       "description": "1回神龍を呼び出して願いをかなえた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/69fdce0a4f36fbb3b4f8bd87ede22a2a97a4f4b4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/2a50cd17d5e9f5739f7f76a46814412d85da8ef9.jpg",
-      "percent": "48.2"
+      "percent": "48.1"
     },
     {
       "name": "ACH_0037",
@@ -361,7 +361,7 @@
       "description": "1回超神龍を呼び出して願いをかなえた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/6246b736c69c414376891cc017ce7372bbdd690c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/bab4965323b3534dd8e4c4587199d67e3a6f5c1d.jpg",
-      "percent": "43.9"
+      "percent": "43.8"
     },
     {
       "name": "ACH_0039",
@@ -391,7 +391,7 @@
       "description": "ゼニーを1000000獲得した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/b46c2790547487f3b3e97ea6d268e2fce9bac4f6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/70d037e74f6d3580e0bc14b10706eabaebc07e7b.jpg",
-      "percent": "61.3"
+      "percent": "61.2"
     },
     {
       "name": "ACH_0042",
@@ -401,7 +401,7 @@
       "description": "ゼニーを1000000使用した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/88137700b903af3ca41453c47ec75eb5b2ac55f4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/36eec877fffbfa9bf3345ddd37eb5e943271d5fe.jpg",
-      "percent": "53.1"
+      "percent": "53.0"
     },
     {
       "name": "ACH_0043",
@@ -411,7 +411,7 @@
       "description": "性能アイテムを10種類獲得した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/f2d7e741dc56f47efa93d74706193bae1f9b8f4b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/fe010c10975f3abb1cff8364ec6ac06dc90624f4.jpg",
-      "percent": "22.2"
+      "percent": "22.1"
     },
     {
       "name": "ACH_0044",
@@ -431,7 +431,7 @@
       "description": "キャラクターを10体解放した（追加キャラクターを除く）",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/daa8f543ec36fb7fc6667f48f95337282df452dd.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/e1250e77c3b0941702c0ec4b50c6f635443d7b32.jpg",
-      "percent": "68.5"
+      "percent": "68.4"
     },
     {
       "name": "ACH_0046",
@@ -441,7 +441,7 @@
       "description": "キャラクターを40体解放した（追加キャラクターを除く）",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/feef5c93017a3a8439e6cced083551f0c91832a7.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/399a4ba6a8f6ee58682f4c7e896d9e5051b25ed9.jpg",
-      "percent": "42.0"
+      "percent": "41.9"
     },
     {
       "name": "ACH_0047",
@@ -461,7 +461,7 @@
       "description": "称号を1個獲得した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/835a9bbf1f0364fc7aac0d5b15c010d1fca1aad0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1790600/04e470ab436478e48de5c1af57b27d80142561e5.jpg",
-      "percent": "69.6"
+      "percent": "69.5"
     },
     {
       "name": "ACH_0049",
@@ -485,7 +485,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:10:51.864452+00:00",
+    "checked_at": "2026-12-23T00:20:16.953828+00:00",
     "checked_urls": 100,
     "verified_urls": 100,
     "rewritten_fields": 0,

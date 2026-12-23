@@ -1,8 +1,8 @@
 {
   "appid": 1276760,
   "wiki": "db_thebreakers",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_0",
@@ -32,7 +32,7 @@
       "description": "コスチュームを変更する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/cd0554854f2eacdbd906f5949ce5c36d7eb698ef.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/7234e9072968781df74849d182b638d1d9362d71.jpg",
-      "percent": "62.0"
+      "percent": "61.9"
     },
     {
       "name": "ACHIEVEMENT_3",
@@ -132,7 +132,7 @@
       "description": "1マッチ中に超タイムマシン起動キーを2つ設置完了する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/5e69187787864a3414f9a1cb5cef19b0bf669814.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/0c06c6763580441cff6d6d63d7531502898f779d.jpg",
-      "percent": "53.3"
+      "percent": "53.2"
     },
     {
       "name": "ACHIEVEMENT_13",
@@ -162,7 +162,7 @@
       "description": "タイムマシンを破壊する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/1b2099212615b619157774ac8408c24f5ec1b1dc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/4d104b837b09c3d5ceb29bdaa52befdb2ab53258.jpg",
-      "percent": "20.5"
+      "percent": "20.4"
     },
     {
       "name": "ACHIEVEMENT_16",
@@ -222,7 +222,7 @@
       "description": "1マッチ中に3度レイダーに追われて逃げ延びる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/2d3e471fdceb0c335f1d0367c57eda047d41a5bc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/d65df5c9a032312f5af948bb6aba2ada7815e71c.jpg",
-      "percent": "52.5"
+      "percent": "52.4"
     },
     {
       "name": "ACHIEVEMENT_22",
@@ -426,7 +426,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:11:11.102056+00:00",
+    "checked_at": "2026-12-23T00:20:42.898880+00:00",
     "checked_urls": 84,
     "verified_urls": 84,
     "rewritten_fields": 0,

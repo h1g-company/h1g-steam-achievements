@@ -1,8 +1,8 @@
 {
   "appid": 4012810,
   "wiki": "steinsgate_reboot",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "md00",
@@ -398,10 +398,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:57:34.579869+00:00",
+    "checked_at": "2026-12-23T00:01:16.085495+00:00",
     "checked_urls": 82,
     "verified_urls": 82,
-    "rewritten_fields": 82,
+    "rewritten_fields": 0,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

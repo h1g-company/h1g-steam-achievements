@@ -1,7 +1,7 @@
 {
   "appid": 5589330,
   "wiki": "dokimon-frontier",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
   "schema_updated_at": "2026-12-16T08:49:55.712365+00:00",
   "achievements": [
     {
@@ -12,7 +12,7 @@
       "description": "Finish Lumi's practice battle.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/c3d6b1930053fa86f0d317126052cff2c7da7251.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/8130b1a0cdaf2f790b32fc6c84ee00eeb05cd009.jpg",
-      "percent": "88.3"
+      "percent": "88.4"
     },
     {
       "name": "warp_speed",
@@ -22,7 +22,7 @@
       "description": "Take the portal down to your first run.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/9c90a5e9dec874908553b1e5d88cc8cb8fccd8c4.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/9b6ceb6bf03119cd701f1619923a9668b9f0d8ea.jpg",
-      "percent": "76.1"
+      "percent": "76.2"
     },
     {
       "name": "captal_gains",
@@ -32,7 +32,7 @@
       "description": "Catch your first Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/2d006bf68d6508f2eb30565be5a28ee77fba993f.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/fb3262ef7e1ae21c3ac7d46dc490d6a5abd1d7c7.jpg",
-      "percent": "67.1"
+      "percent": "67.3"
     },
     {
       "name": "guard_down",
@@ -42,7 +42,7 @@
       "description": "Beat an area's Guardian.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/2b46af93d677e19fe6030ccb23437596a76cc793.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/c87af28b15aabdcedb50eab88b91451e7b4ffd51.jpg",
-      "percent": "57.0"
+      "percent": "56.9"
     },
     {
       "name": "mission_clear",
@@ -52,7 +52,7 @@
       "description": "Clear Tier I of any area.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a0fa5d10085f2a568f2d8ad4f1850604260354ca.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a0f28306bd0cdb7438625882d709ac4b5d0a5df1.jpg",
-      "percent": "49.2"
+      "percent": "49.0"
     },
     {
       "name": "glow_up",
@@ -62,7 +62,7 @@
       "description": "Evolve a Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/eaa0d9766b54ed9c38b47932a6c7d997c1aca11e.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/f4c54818105be6aa9303aac7229c17470016eb01.jpg",
-      "percent": "13.9"
+      "percent": "14.0"
     },
     {
       "name": "xero_tolerance",
@@ -72,7 +72,7 @@
       "description": "Beat the boss of Xero's Base, the last area of World 1.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a47b95601fdc2e30cb10bc0aef6e950f7e34ed6a.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6cb2e79182551f7b0d98a311883d9bf0f81d9b0b.jpg",
-      "percent": "3.0"
+      "percent": "3.1"
     },
     {
       "name": "bamboozled",
@@ -92,7 +92,7 @@
       "description": "Beat the boss of the Wasteland, the last area of World 3.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/d7daaebfeb5d9e9547571b373cb7ffa383f42cb0.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/8dd999a5ccdc823f650b3f7729910b7f2c58632b.jpg",
-      "percent": "1.0"
+      "percent": "1.1"
     },
     {
       "name": "tier_three",
@@ -102,7 +102,7 @@
       "description": "Clear Tier III of any area.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/cc4588c57d2e38d67136a80c7f67cb58409c8461.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/caafafc99b993f33d33f02901227ec2d368aa00a.jpg",
-      "percent": "8.9"
+      "percent": "9.0"
     },
     {
       "name": "high_five",
@@ -162,7 +162,7 @@
       "description": "Reach floor 25 in Endless.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/dc19886372c278ecb0e25fb7239897fb73edc4d0.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/78597d053c7aeeb3befdd3973cac4bcbed45ec4d.jpg",
-      "percent": "1.1"
+      "percent": "1.2"
     },
     {
       "name": "still_going",
@@ -172,7 +172,7 @@
       "description": "Reach floor 50 in Endless.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/4a9ad1082376a7a478b150fa5daa49989a9a1db0.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/24235b88da77e7f0198e925165f82d56bb970319.jpg",
-      "percent": "1.0"
+      "percent": "1.1"
     },
     {
       "name": "rogue_wave",
@@ -182,7 +182,7 @@
       "description": "Reach wave 25 in DokiRogue.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/ee4a7ab47fa5f8781d63ba5da99307e47414201d.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6eb5b7b91fd78c8f5c748182e5b0fa01bc0936db.jpg",
-      "percent": "1.0"
+      "percent": "1.1"
     },
     {
       "name": "on_a_roll",
@@ -192,7 +192,7 @@
       "description": "Win 10 battles in a row in Streak.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/645ca9451880b436c15f2174815e2fa97d8a2b65.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/fdbca626a021f5f9fe109ce9413abb2352f91af2.jpg",
-      "percent": "3.5"
+      "percent": "3.6"
     },
     {
       "name": "sora_keeps_count",
@@ -212,7 +212,7 @@
       "description": "Catch 25 kinds of Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a496d9da006041bad1f183ee4551eaa900a8df82.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/eb8ed998cab9a2b4f7a93b5258787eace7733aaa.jpg",
-      "percent": "9.6"
+      "percent": "9.8"
     },
     {
       "name": "halfway_there",
@@ -222,7 +222,7 @@
       "description": "Catch 50 kinds of Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/ca05be36c78c7826f39da0c05ea9c266cf387429.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/435f9163e2dcc7666efb23aac6541c15524a1565.jpg",
-      "percent": "4.2"
+      "percent": "4.3"
     },
     {
       "name": "full_house",
@@ -242,7 +242,7 @@
       "description": "Catch or evolve one of the 3 legendary Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6a6ca57ee3a42be878001e1be67e74b1bb3868c9.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/d898e5e21a7b478302a2eb023e1b40d004ded9da.jpg",
-      "percent": "11.2"
+      "percent": "11.3"
     },
     {
       "name": "rookie_no_more",
@@ -282,7 +282,7 @@
       "description": "Clear a Tier as a Relic Hunter, a Beast Master and an Elementalist.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/406a75a5fbc421c9f8c69e4f7cc0ba9db8aa48a5.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/718bf2a5efe05dff826e8f02fd4bdc44df061e1b.jpg",
-      "percent": "1.1"
+      "percent": "1.2"
     },
     {
       "name": "dressed_to_warp",
@@ -292,7 +292,7 @@
       "description": "Buy an outfit at the mirror and wear it.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/4372ae25236e5a8234d42f04563f12a0e2f4f367.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/283492e378554d2fa726237770a8c1ee84aa94ef.jpg",
-      "percent": "34.3"
+      "percent": "34.1"
     },
     {
       "name": "room_for_one",
@@ -302,7 +302,7 @@
       "description": "Put a Dokimon in the Doki Chamber.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/70fd7148b9598e3c3e03d9a2d5cec70f966de93f.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6a40dae9ecf92ffeeb59f3904f5d25155a68d214.jpg",
-      "percent": "51.1"
+      "percent": "50.9"
     },
     {
       "name": "lumis_errands",
@@ -322,7 +322,7 @@
       "description": "Land one of the nine top-tier moves.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/c55c4f91f3442d7c95154af54f7408a1a34c83cc.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/dcd47944197ff0480ece13135bddc6e301c36b69.jpg",
-      "percent": "3.9"
+      "percent": "4.0"
     }
   ],
   "icon_check": {

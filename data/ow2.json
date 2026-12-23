@@ -1,8 +1,8 @@
 {
   "appid": 2357570,
   "wiki": "ow2",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "0x0E60000000000002",
@@ -42,7 +42,7 @@
       "description": "バトルパス・ティア25を獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/35783b57fb06b87eeb074a61b0a2696781c90507.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/4b0bfb46aae1ba914c3d173b100ffaf433a31daf.jpg",
-      "percent": "35.0"
+      "percent": "34.9"
     },
     {
       "name": "0x0E60000000000159",
@@ -52,7 +52,7 @@
       "description": "バトルパス・ティア50を獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/304c0a6377bbbdd3f1be47375ea07b5d3c316a8c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/5b3e8777e9581f33994e7e5ec816f62be5fa2d9a.jpg",
-      "percent": "28.8"
+      "percent": "28.7"
     },
     {
       "name": "0x0E6000000000015B",
@@ -472,7 +472,7 @@
       "description": "マーシーを使用し、一度も死なずに4人の味方それぞれのライフを150回復する（クイックもしくはライバル・プレイ）",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/7cf4472b646fb057b472e1155ce5b358667d53f8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/4a1f6ae3af60a544cb962fed733496248c414712.jpg",
-      "percent": "27.4"
+      "percent": "27.3"
     },
     {
       "name": "0x0E60000000000187",
@@ -602,7 +602,7 @@
       "description": "アナの<スリープ・ダーツ>で、アルティメット・アビリティを使用中の敵を眠らせる（クイックもしくはライバル・プレイ）",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/58184e72763522f2d4a6aa89077e0e87846afe31.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/72d3fbd7ba78077cd64b3db6084c94e98f2cd667.jpg",
-      "percent": "20.3"
+      "percent": "20.2"
     },
     {
       "name": "0x0E60000000000196",
@@ -662,7 +662,7 @@
       "description": "ソンブラを使用し、一度も死なずに15人の敵をハックする（クイックもしくはライバル・プレイ）",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/d7ee0d7ade08b11e6c4b0faae316ce0ce55e2491.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2357570/992ad3f87adf12f96ab25edbd9b47e11499da451.jpg",
-      "percent": "10.7"
+      "percent": "10.8"
     },
     {
       "name": "0x0E600000000001AA",
@@ -1646,7 +1646,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:47:06.377843+00:00",
+    "checked_at": "2026-12-22T23:46:44.511090+00:00",
     "checked_urls": 328,
     "verified_urls": 328,
     "rewritten_fields": 0,

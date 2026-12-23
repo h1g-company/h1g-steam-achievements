@@ -1,8 +1,8 @@
 {
   "appid": 2200580,
   "wiki": "kuromanto",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "Stage1Clear",
@@ -12,7 +12,7 @@
       "description": "ステージ1をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/d3fe704b7e055e4aa509c8ebce558682178678cf.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/3209cf42213cac867f007ae2b8075e17af0b027e.jpg",
-      "percent": "62.6"
+      "percent": "62.5"
     },
     {
       "name": "Stage2Clear",
@@ -22,7 +22,7 @@
       "description": "ステージ2をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/c5e04c9257d3e69f56cf36bd9eeab32d9e7caf1f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/35bbdaecbd154fab9a5e5f245d4c0f20bde1de84.jpg",
-      "percent": "43.0"
+      "percent": "42.9"
     },
     {
       "name": "Stage3Clear",
@@ -32,7 +32,7 @@
       "description": "ステージ3をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/9bd4fbc348af753755f2afe1367acd87d54fdbac.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/895a872995ffef748fd74f50aff9bd99f10e8a4a.jpg",
-      "percent": "33.2"
+      "percent": "33.1"
     },
     {
       "name": "Stage4Clear",
@@ -42,7 +42,7 @@
       "description": "ステージ4をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/c8988f3e0eb7cb8a43df9339a6c2904e3cee0300.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/08e91c9241daa2af55f69a5d4b2bb37d4f351ce4.jpg",
-      "percent": "29.5"
+      "percent": "29.4"
     },
     {
       "name": "Stage5Clear",
@@ -72,7 +72,7 @@
       "description": "ステージ7をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/4406ac0a996939df69828f5f7c4af410b00e7d70.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/99106a33fb166115bfa51b70072bb485130b4b90.jpg",
-      "percent": "24.0"
+      "percent": "23.9"
     },
     {
       "name": "Stage8Clear",
@@ -82,7 +82,7 @@
       "description": "ステージ8をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/cf400c76e22278716d6bb79dafd314a753afdd78.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/6fc0e4a663890624477025d792b7235c617dbc50.jpg",
-      "percent": "23.7"
+      "percent": "23.6"
     },
     {
       "name": "Coin3000",
@@ -102,7 +102,7 @@
       "description": "トータルコインが10000溜まった",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/0c78f7f96dde1c9936f22d06116d63af99ac2806.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/475f577943b180c626962f1e4d23e62f5be9c72c.jpg",
-      "percent": "3.8"
+      "percent": "3.7"
     },
     {
       "name": "NoContinue_Normal",
@@ -186,7 +186,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:48:29.082392+00:00",
+    "checked_at": "2026-12-22T23:48:59.695381+00:00",
     "checked_urls": 36,
     "verified_urls": 36,
     "rewritten_fields": 0,

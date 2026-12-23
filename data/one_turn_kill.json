@@ -1,8 +1,8 @@
 {
   "appid": 3151270,
   "wiki": "one_turn_kill",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ach_one_turn_kill",
@@ -57,7 +57,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3151270/0326c526b7d2847675a46b63a02dbe1319b82414.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3151270/56fdeb2acca8396b953c322592a2e51401e1d646.jpg",
-      "percent": "32.3"
+      "percent": "32.2"
     },
     {
       "name": "ach_shisai_bias5",
@@ -135,7 +135,7 @@
       "description": "150ダメージ以上を一度に与える",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3151270/27252fdcf97af06184a91ec4ad5db12aabc2d8cb.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3151270/56fdeb2acca8396b953c322592a2e51401e1d646.jpg",
-      "percent": "22.6"
+      "percent": "22.5"
     },
     {
       "name": "ach_defeat_kakashi",
@@ -164,7 +164,7 @@
       "description": "プロキオンデバイスを5個発動させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3151270/6fe8e402986bb379268cfefc594617f6cacebd04.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3151270/56fdeb2acca8396b953c322592a2e51401e1d646.jpg",
-      "percent": "17.4"
+      "percent": "17.3"
     },
     {
       "name": "ach_use_500cards",
@@ -178,7 +178,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:33:42.641139+00:00",
+    "checked_at": "2026-12-23T00:52:34.264506+00:00",
     "checked_urls": 19,
     "verified_urls": 19,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 1133760,
   "wiki": "cc_rd",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ach_eve1_yumemezame",
@@ -62,7 +62,7 @@
       "description": "時間要塞クロノポリスへ到着する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/fadb1fd5d6f2aacd0133457b7aaba3dfa2ac8da7.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/a22e35f88a3e5895f2c9c2a8b1e5d50312d76ed5.jpg",
-      "percent": "16.6"
+      "percent": "16.5"
     },
     {
       "name": "ach_eve7_fate",
@@ -112,7 +112,7 @@
       "description": "バッドエンディングを見る",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/38a49c1cad4f9cf8d9cb2910567360bb53d513b0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/fe28b9ed12f19e8cc543a8e255ff69c17d841767.jpg",
-      "percent": "7.2"
+      "percent": "7.1"
     },
     {
       "name": "ach_end3_kaihatu",
@@ -292,7 +292,7 @@
       "description": "アイテム「クロノクロス」を使用し全ての仲間を揃える",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/9d2b877d5e9cc1e5cf31e8b046bdfac91cbd537d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1133760/7d5645f9a3fb93677c60b665561d9921a4043fb7.jpg",
-      "percent": "2.6"
+      "percent": "2.7"
     },
     {
       "name": "ach_item1_nijibuki",
@@ -376,7 +376,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T05:55:20.296618+00:00",
+    "checked_at": "2026-12-22T23:58:04.779073+00:00",
     "checked_urls": 74,
     "verified_urls": 74,
     "rewritten_fields": 0,

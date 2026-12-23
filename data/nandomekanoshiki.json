@@ -1,8 +1,8 @@
 {
   "appid": 4485940,
   "wiki": "nandomekanoshiki",
-  "updated_at": "2026-12-22T00:59:42.363409+00:00",
-  "schema_updated_at": "2026-12-15T14:25:53.433235+00:00",
+  "updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_ID_COMPLETE_TITLE01",
@@ -12,7 +12,7 @@
       "description": "一章の最後に到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4485940/db095ddcbc4e5182deab0859478094f81753f099.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4485940/eeda20c0c9e9c9bb86dbbeb6147ab3915732034a.jpg",
-      "percent": "69.5"
+      "percent": "69.2"
     },
     {
       "name": "ACHIEVEMENT_ID_COMPLETE_TITLE02",
@@ -86,7 +86,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:12:04.092548+00:00",
+    "checked_at": "2026-12-23T00:22:01.104444+00:00",
     "checked_urls": 16,
     "verified_urls": 16,
     "rewritten_fields": 0,
