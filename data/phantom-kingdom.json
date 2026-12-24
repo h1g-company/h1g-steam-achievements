@@ -1,8 +1,8 @@
 {
   "appid": 1732060,
   "wiki": "phantom-kingdom",
-  "updated_at": "2026-12-23T23:30:30.951807+00:00",
-  "schema_updated_at": "2026-12-17T00:36:42.805066+00:00",
+  "updated_at": "2026-12-24T23:14:46.894406+00:00",
+  "schema_updated_at": "2026-12-24T23:14:46.894406+00:00",
   "achievements": [
     {
       "name": "ACH_CLEAR_EPISODE_1",
@@ -11,7 +11,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/5176a905a6f9b8d0f933d7f8f9ae0577362ccad4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/41cd88cc277ddf3600d5b870a53dc4af093e0638.jpg",
-      "percent": "60.0"
+      "percent": "59.9"
     },
     {
       "name": "ACH_CLEAR_EPISODE_2",
@@ -20,7 +20,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/d86c686c4e1daab8cb3f2813b8d0f61cc3bb454d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/eda7b695db95f0e8b08727f153038ef213846455.jpg",
-      "percent": "44.6"
+      "percent": "44.5"
     },
     {
       "name": "ACH_CLEAR_EPISODE_3",
@@ -38,7 +38,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/d409f5771ab8e48cbd0d3af4beda7f93e13c4d2c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/17947efc18c2b11c50c93474045b3ea441dfe067.jpg",
-      "percent": "28.8"
+      "percent": "28.7"
     },
     {
       "name": "ACH_CLEAR_EPISODE_5",
@@ -83,7 +83,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/c2c6c8fe80b7cb9740882f149bdba725919b9dca.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/2b415a0a3eae6513b3b92d964482e8e4f865aaac.jpg",
-      "percent": "17.2"
+      "percent": "17.1"
     },
     {
       "name": "ACH_CLEAR_PETTA_EPISODE_4",
@@ -142,7 +142,7 @@
       "description": "ステージの最高SCOREを達成した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/40abd69a5a4cf1bdeda12ca8a19725c1404010d4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1732060/52ccf44b1836a933b1936d75104ab5da0a2d079f.jpg",
-      "percent": "76.6"
+      "percent": "76.5"
     },
     {
       "name": "ACH_REACH_DOUBLE_MAXIMUM_STAGE_SCORE",
@@ -194,7 +194,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:53:09.037436+00:00",
+    "checked_at": "2026-12-24T23:43:47.176790+00:00",
     "checked_urls": 40,
     "verified_urls": 40,
     "rewritten_fields": 0,

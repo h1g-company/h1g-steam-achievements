@@ -1,7 +1,7 @@
 {
   "appid": 1672970,
   "wiki": "mc-dungeons",
-  "updated_at": "2026-12-23T23:30:30.951807+00:00",
+  "updated_at": "2026-12-24T23:14:46.894406+00:00",
   "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
@@ -32,7 +32,7 @@
       "description": "モブを 2,500 体倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/31b6d8651d297af5480c2e0742b8e67191e1ec48.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/53608bbbade7652b6ea5654b86779dc037f606e9.jpg",
-      "percent": "62.7"
+      "percent": "62.6"
     },
     {
       "name": "KILL_50_PASSIVE",
@@ -42,7 +42,7 @@
       "description": "友好的なモブを 50 体倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/c33c67de3f0f7f476509e35a2579e038ad479556.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/3d9a1b6a0401cb75436fcf737c5de74417e54f44.jpg",
-      "percent": "57.6"
+      "percent": "57.5"
     },
     {
       "name": "KILL_50_ENCHANTED",
@@ -52,7 +52,7 @@
       "description": "エンチャントされたモブを 50 体倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/b46561157372ce199e7e7ad7fa80303448170805.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/226196bb8cf634bcf0f96b30a91d42370bf9f253.jpg",
-      "percent": "50.1"
+      "percent": "50.0"
     },
     {
       "name": "LVL_10",
@@ -62,7 +62,7 @@
       "description": "レベル 10 になる。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/477aa231c7ae8174b948c469504910ef14ccc6a8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/90f4c59b200643968be045997baf5964bd78fb06.jpg",
-      "percent": "70.5"
+      "percent": "70.4"
     },
     {
       "name": "LVL_25",
@@ -102,7 +102,7 @@
       "description": "財宝チェストを 100 個開ける。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/d71fe3ce3e614679c6b3b9fd01545371ce35eefa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/1211bc3908d9b36c8bf16a246d57c2b0a9dd8930.jpg",
-      "percent": "36.9"
+      "percent": "36.8"
     },
     {
       "name": "EMERALD_1000",
@@ -122,7 +122,7 @@
       "description": "エメラルドを合計 5,000 個集める。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/8d4436e2fea04a1c27a88faedc3f5b64a535a17c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/99fab8f827872c7ee26557bb551badea2d7d0e74.jpg",
-      "percent": "57.7"
+      "percent": "57.6"
     },
     {
       "name": "EAT_200_FOOD",
@@ -132,7 +132,7 @@
       "description": "食べ物アイテムを 200 個食べる。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/7fdea0e00d0f65ab08d70ee596fae9cf4815c9b3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/58dd679dae2f701b48c3a9a631f7a470a549a17b.jpg",
-      "percent": "50.9"
+      "percent": "50.8"
     },
     {
       "name": "COMPLETE_SQUID_COAST",
@@ -162,7 +162,7 @@
       "description": "カボチャ草原と湿っぽい沼をクリアする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/3befaefb2ebb4d4a6bf2296c2745c2da63fe6292.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/c4131d9d64489c2c31eb26f9e75c137eb9214572.jpg",
-      "percent": "61.0"
+      "percent": "60.9"
     },
     {
       "name": "COMPLETE_LEVEL_GROUP2",
@@ -182,7 +182,7 @@
       "description": "砂漠の寺院、燃える鍛冶場、ハイブロック ホールをクリアする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/a3162fd11b8dc3abdcb7e42350affb3abbf0c9ee.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/b6c978ee9e56819c70074584c51933000e32f89a.jpg",
-      "percent": "47.4"
+      "percent": "47.3"
     },
     {
       "name": "DEFEAT_ARCH_ILLAGER_ANY",
@@ -192,7 +192,7 @@
       "description": "黒曜石の尖塔で邪悪な村人の王を倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/cd6d1739f6873eb68d24c6ca87c6f521aceaa9da.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/7389bacb84d40568cbde61ef7e3905858c7a86af.jpg",
-      "percent": "43.4"
+      "percent": "43.3"
     },
     {
       "name": "DEFEAT_ARCH_ILLAGER_HARD",
@@ -212,7 +212,7 @@
       "description": "TNT 火薬を使って、10 体のモブを一度に倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/c9e0a6dea10d0f2b3790adc7dd0033da34646280.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/9425d055278126d3624a8411942dc83f88537bea.jpg",
-      "percent": "40.6"
+      "percent": "40.5"
     },
     {
       "name": "FULL_ENCHANTED_GEAR_SET",
@@ -222,7 +222,7 @@
       "description": "完全にエンチャントされたアイテム (レベル 3 までアップグレードされたエンチャント スロット 3 つ) で構成される装備セットを装備する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/26fd3722d7cd07fc1a961607a58fe9ac3dd0e0b0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/f6782cbe91497124fa5bed348ed29e3040a4b3cb.jpg",
-      "percent": "15.3"
+      "percent": "15.2"
     },
     {
       "name": "FULLY_UPGRADE_ENCHANTMENT",
@@ -232,7 +232,7 @@
       "description": "アイテムをエンチャントして、そのエンチャントをランク 3 にアップグレードする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/5052eba8e7377553aadd9626f27f3b34a3726d32.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/23391f8e46efd56baf1d3bdea401e1566d8f947b.jpg",
-      "percent": "67.7"
+      "percent": "67.6"
     },
     {
       "name": "BEAST_MASTER",
@@ -252,7 +252,7 @@
       "description": "草木の生い茂る寺院をアドベンチャーかアポカリプスの難易度でクリアする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/d42ee3fef018b19a6df4eb31e420884f56d8e22f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/184f237a5fcf2902f7e53ee2d5406f918c8d43e3.jpg",
-      "percent": "7.8"
+      "percent": "7.7"
     },
     {
       "name": "COMPLETE_PANDA_PLATEAU",
@@ -482,7 +482,7 @@
       "description": "合計 500 ゴールドを収集する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/774ff0821b7bf18583d7c5b6b6dc5b4267675ada.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/9984fdc425d697da05b58d3380bd06b77431c5bd.jpg",
-      "percent": "11.6"
+      "percent": "11.5"
     },
     {
       "name": "MERCHANTS_6",
@@ -542,7 +542,7 @@
       "description": "フルにエンチャントされた黄金のユニーク武器を装備する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/ac7bb37e3ca103abbd60493f0f12b0ddbce079ba.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/6b0982a3de1b4ca40e46ffd03b236287b1bca032.jpg",
-      "percent": "11.2"
+      "percent": "11.1"
     },
     {
       "name": "COMPLETE_ABYSSAL_MONUMENT_APOCALYPSE",
@@ -649,7 +649,7 @@
       "description": "エンドポータルを通って果ての荒れ地に到達しよう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/2bf07159b72db03ef72049d91ec8b53434071bab.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/2b51dbf044c0ddae38fbf4c21eedf52bdbd96e99.jpg",
-      "percent": "23.1"
+      "percent": "23.0"
     },
     {
       "name": "ENTER_STRONGHOLD_VAULT",
@@ -668,7 +668,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/b554e61346e203bec77e0349cc296decd239fa4b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/6220b614df050b90bb9cdd2fca8de96ae28da8ad.jpg",
-      "percent": "9.3"
+      "percent": "9.2"
     },
     {
       "name": "UNLOCK_ALL_ITEMS_BASE_AND_DLC",
@@ -747,7 +747,7 @@
       "description": "タワーを登りながら近接武器、遠距離武器、防具、アーティファクトを手に入れよう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/e66e6d9f7d372e57d4630228251b2645a2ea0a8e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/bba29aa4bf2a049eaf7869d19793a10cb04fe218.jpg",
-      "percent": "46.2"
+      "percent": "46.1"
     },
     {
       "name": "TOWER_ALL_VENDOR_PURCHASE",
@@ -757,7 +757,7 @@
       "description": "タワーにいるそれぞれの売り手から買い物をしよう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/1ea50b75cd4b2ddc99f723ab48f93b3c16ecf05d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/5cde78ae965607ea02e01459dbd1a1f505120382.jpg",
-      "percent": "32.5"
+      "percent": "32.4"
     },
     {
       "name": "COMPLETE_TOWER_ADVENTURE",
@@ -777,7 +777,7 @@
       "description": "タワー ランをアポカリプス難易度で完了しよう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/b60520154157c5bad592fc984a4d67ffff0d7bbd.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/80ef80a6b51b340317be7023fa38373c321af0a9.jpg",
-      "percent": "11.4"
+      "percent": "11.3"
     },
     {
       "name": "STORAGE_ROOM",
@@ -796,7 +796,7 @@
       "description": "シーズン アドベンチャーのランク 10 に到達しよう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/97f2b34463baafffb2e1d9900d26559e98619904.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/b3937e8c7587a4bd889f8eaf0e50f080ba2be95a.jpg",
-      "percent": "38.6"
+      "percent": "38.5"
     },
     {
       "name": "SEASON_RANK_25",
@@ -876,7 +876,7 @@
       "description": "タワー アドベンチャーで 15 種類のバイオームを訪れよう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/4863d3702800c84e669f4b15a222a9a30a1cc634.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/1e57b8d211731eb108a49e133abafa78f939c5d2.jpg",
-      "percent": "15.3"
+      "percent": "15.2"
     },
     {
       "name": "WEEKLY_CHALLENGES_10",
@@ -1026,7 +1026,7 @@
       "description": "ギルド職人、エンチャントスミス、パワー職人の力を借りずに塔を完了する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/0a9cba051ccb772cc3dcfd24301b60627ed2ed83.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1672970/56cc7ced742a1e2b7494683885b45a86c58ed790.jpg",
-      "percent": "3.6"
+      "percent": "3.5"
     },
     {
       "name": "SUMMON_15_BEES_AT_ONCE",
