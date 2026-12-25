@@ -1,0 +1,501 @@
+{
+  "appid": 287390,
+  "wiki": "metro-redux",
+  "updated_at": "2026-12-25T23:12:10.662266+00:00",
+  "schema_updated_at": "2026-12-25T23:12:10.662266+00:00",
+  "achievements": [
+    {
+      "name": "air",
+      "defaultvalue": 0,
+      "displayName": "美味しい空気",
+      "hidden": 0,
+      "description": "フィルターの酸素を60分間吸う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f093ae771a87ed18df7a15ecf6b41dae0de2a44e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "61.5"
+    },
+    {
+      "name": "antibiotic",
+      "defaultvalue": 0,
+      "displayName": "ハンター",
+      "hidden": 0,
+      "description": "100体のミュータントを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/14af650943d49ca9ce964f58e70526d622fbfbe2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "57.9"
+    },
+    {
+      "name": "back_to_the_past",
+      "defaultvalue": 0,
+      "displayName": "失われし過去",
+      "hidden": 0,
+      "description": "亡霊の街で全てのビジョンを見る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/87e027d3aa7062536a5448c458a3ff92d32d49cb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "16.1"
+    },
+    {
+      "name": "big_momma",
+      "defaultvalue": 0,
+      "displayName": "ビッグママ",
+      "hidden": 0,
+      "description": "ライノを倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/84affe9236e0db6c02e1e8c64685fb53826955ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "55.2"
+    },
+    {
+      "name": "cest_la_vie",
+      "defaultvalue": 0,
+      "displayName": "これが人生さ",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/965ab39aed09da5db26c40ab25df3a4892ca69c2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "42.7"
+    },
+    {
+      "name": "clean_jailbreak",
+      "defaultvalue": 0,
+      "displayName": "鮮やかな逃走劇",
+      "hidden": 0,
+      "description": "ステージ「帝国」で、追ってくるファシストから一度も捕まらずに逃げ切る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/101bb01d90356cd5f8ca6ea4c54d8c97bf29c7ff.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "69.0"
+    },
+    {
+      "name": "commando",
+      "defaultvalue": 0,
+      "displayName": "コマンドー",
+      "hidden": 0,
+      "description": "ステージ「難民キャンプ」で、警報を鳴らされずに女性と子供を救出する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/c078b816399d9d3bc1e5b6ce8c85f06cbc32fb8c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "28.3"
+    },
+    {
+      "name": "derailed",
+      "defaultvalue": 0,
+      "displayName": "皆殺し",
+      "hidden": 0,
+      "description": "ステージ「レッドライン」で、増援部隊を含む敵全員を殺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/269f58c9e9b442a335bd3684dcbbe0dbe3faeb69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "12.4"
+    },
+    {
+      "name": "edison",
+      "defaultvalue": 0,
+      "displayName": "エジソン",
+      "hidden": 0,
+      "description": "壊すことなく、40個のライトを消す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/a909ab4f19330f1676bb720794a511adef3d8c30.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "47.1"
+    },
+    {
+      "name": "engineer",
+      "defaultvalue": 0,
+      "displayName": "エンジニア",
+      "hidden": 0,
+      "description": "10個のレバースイッチを使う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/fa163f7c7baf1cbe5de9945ef1d68933b23bca3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "66.0"
+    },
+    {
+      "name": "ever_vigilant",
+      "defaultvalue": 0,
+      "displayName": "爆弾処理班",
+      "hidden": 0,
+      "description": "10個のトラップを解除する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/484cbb6b52b57025efec8e82b98344de6826bde4.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "forest_guardian",
+      "defaultvalue": 0,
+      "displayName": "森の番人",
+      "hidden": 0,
+      "description": "戦闘後、ウォッチメンからベアを救う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f0591fd4162f62abf0aa7f8836a3ede5825af6f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "39.3"
+    },
+    {
+      "name": "freedom",
+      "defaultvalue": 0,
+      "displayName": "自由だ！",
+      "hidden": 0,
+      "description": "囚人を解放する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/eae37ab04fb266c296f9a83056b75a9a466e0b46.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "55.5"
+    },
+    {
+      "name": "invisible_intruder",
+      "defaultvalue": 0,
+      "displayName": "見えざる侵入者",
+      "hidden": 0,
+      "description": "ステージ「二度目の危機」を、敵を一人も殺さずに、また警報を鳴らされることなくクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/a2c01e0709d04ddafb13a6fcec57134aa0c0d656.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "10.2"
+    },
+    {
+      "name": "invisible_savior",
+      "defaultvalue": 0,
+      "displayName": "見えざる救世主",
+      "hidden": 0,
+      "description": "ステージ「救出」を、敵を一人も殺さずに、また警報を鳴らされることなくクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/38589f44ee8ccbec5ade3dc716eda3b64d8e0b68.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "13.3"
+    },
+    {
+      "name": "invisible_soldier",
+      "defaultvalue": 0,
+      "displayName": "見えざる兵士",
+      "hidden": 0,
+      "description": "ステージ「レッドライン」を、敵を一人も殺さずに、また警報を鳴らされることなくクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/343a92feec9e1f6740090ed09fc7b46f2817f5e5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "11.4"
+    },
+    {
+      "name": "max",
+      "defaultvalue": 0,
+      "displayName": "乾杯！",
+      "hidden": 0,
+      "description": "全ての機会で飲み物を飲む。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/3493207175fcf7befcd0ef5be77df4f599cd60ea.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "mouse",
+      "defaultvalue": 0,
+      "displayName": "マウス",
+      "hidden": 0,
+      "description": "ステージ「過去の幻影」で、ウォッチメンの群れをやりすごす。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f81fa92da6e93109a6c795891ad0a1972fad2fae.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "55.2"
+    },
+    {
+      "name": "no_shooting_allowed",
+      "defaultvalue": 0,
+      "displayName": "銃など必要ない",
+      "hidden": 0,
+      "description": "連続で10体の敵をスローイングナイフで倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/d8fd48d2e61467a6a86a5b6f91a49ef6c0210fc5.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "not_a_rabbit",
+      "defaultvalue": 0,
+      "displayName": "ウサギじゃない！",
+      "hidden": 0,
+      "description": "ステージ「焼け野原」を、攻撃を受けることなくクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/71a94ed3ab9b3ae1ccd47a111db242d22923555f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "29.4"
+    },
+    {
+      "name": "patron_of_the_arts",
+      "defaultvalue": 0,
+      "displayName": "芸術愛好家",
+      "hidden": 0,
+      "description": "ショーを最後まで観る。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/855ab5c74dc8553381290a059ffdd5bd9d6d8da3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "24.6"
+    },
+    {
+      "name": "published",
+      "defaultvalue": 0,
+      "displayName": "校了",
+      "hidden": 0,
+      "description": "“日記”を全43ページ集める。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/ae8f1b419e46ee21063003f8b057ad57828ce7e0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "6.2"
+    },
+    {
+      "name": "pyromaniac",
+      "defaultvalue": 0,
+      "displayName": "放火魔",
+      "hidden": 0,
+      "description": "50個のクモの巣を焼き払う。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/72e9ba73a75f763ebc7746319d2fc92203d6782d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "43.2"
+    },
+    {
+      "name": "rabbit",
+      "defaultvalue": 0,
+      "displayName": "ウサギ",
+      "hidden": 0,
+      "description": "トレーニングをクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/85503a93f75f2384bcecabc2cff9300fed7d41a9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "83.2"
+    },
+    {
+      "name": "rain_man",
+      "defaultvalue": 0,
+      "displayName": "レインマン",
+      "hidden": 0,
+      "description": "ステージ「終わりなき旅」を、敵を倒すことなくクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/fed8eb9bed1bec9b3ad8d7786501f547bfacd479.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "8.8"
+    },
+    {
+      "name": "redemption",
+      "defaultvalue": 0,
+      "displayName": "希望の光",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/1424f9015d8daad8f50dbb02e99b0bb2a406d300.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "15.1"
+    },
+    {
+      "name": "reunion",
+      "defaultvalue": 0,
+      "displayName": "運命の再会",
+      "hidden": 0,
+      "description": "クマのぬいぐるみを持ち主と再会させる。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/d87d48594760597ed31171e3e07c2c37b04e4eaa.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "34.6"
+    },
+    {
+      "name": "revelation",
+      "defaultvalue": 0,
+      "displayName": "インセプション",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/e24eb80db8930b965e1bac6661c728a17c3d1930.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "50.9"
+    },
+    {
+      "name": "revenge",
+      "defaultvalue": 0,
+      "displayName": "復讐",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/64ba62fe06a00678c2588c0dcafdd78daf7e0304.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "21.6"
+    },
+    {
+      "name": "savior",
+      "defaultvalue": 0,
+      "displayName": "愛という名のもとに",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f8bc2458c2647ff96e68914bb354dc23cc48e1fc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "17.2"
+    },
+    {
+      "name": "scram",
+      "defaultvalue": 0,
+      "displayName": "アンタッチャブル",
+      "hidden": 0,
+      "description": "レールカーを追ってくる全てのウォッチメンを触れられる前に倒す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/acf3bc03a5be05b985c5f2a162d1c792efc61a23.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "23.4"
+    },
+    {
+      "name": "secret",
+      "defaultvalue": 0,
+      "displayName": "恐るべき計画",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/0385bea6e1984f2bb69cd6950f4fe4cd68bb639f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "52.6"
+    },
+    {
+      "name": "shadow",
+      "defaultvalue": 0,
+      "displayName": "シャドー",
+      "hidden": 0,
+      "description": "ステルス状態で15体の敵を殺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/1ba4cdfbb83656c5df5923c59aaaa8aa496b10bf.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "62.2"
+    },
+    {
+      "name": "soldier",
+      "defaultvalue": 0,
+      "displayName": "ソルジャー",
+      "hidden": 0,
+      "description": "100体の人間を殺す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/22a66dc13d7ef9e8532cfba82f99f0d0ff754e00.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "63.8"
+    },
+    {
+      "name": "tortoise",
+      "defaultvalue": 0,
+      "displayName": "両面焼き",
+      "hidden": 0,
+      "description": "10体のスパイダーバグをひっくり返す。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/4ec73e4cf6c3f53441e8fe5b60eefaec2570861d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "32.1"
+    },
+    {
+      "name": "veteran",
+      "defaultvalue": 0,
+      "displayName": "ベテラン",
+      "hidden": 0,
+      "description": "異なる弾薬を使うメイン武器を3つ選択する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/03459f040462c9a4635bbfdbec66153cc9caedb1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "74.0"
+    },
+    {
+      "name": "within_a_hair_of_death",
+      "defaultvalue": 0,
+      "displayName": "危機一髪",
+      "hidden": 0,
+      "description": "レッドラインから脱出する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/a5a761ed85270215e5db3e7b5efe896a34ba0abc.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "67.0"
+    },
+    {
+      "name": "survival",
+      "defaultvalue": 0,
+      "displayName": "ACH_survival_34_NAME",
+      "hidden": 0,
+      "description": "ACH_survival_34_DESC",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/7d65a479163e6e2f7f3d11c9b2d624a6060fef6b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "31.7"
+    },
+    {
+      "name": "spartan",
+      "defaultvalue": 0,
+      "displayName": "ACH_spartan_34_NAME",
+      "hidden": 0,
+      "description": "ACH_spartan_34_DESC",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/627f58066a491121368ec96728da1dd54d1991fe.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "26.3"
+    },
+    {
+      "name": "safecracker",
+      "defaultvalue": 0,
+      "displayName": "ACH_safecracker_NAME",
+      "hidden": 0,
+      "description": "ACH_safecracker_DESC",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/e8a8e24a25850b2edcdbff3a5d37363a7176cddb.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "saboteur",
+      "defaultvalue": 0,
+      "displayName": "サボタージュ",
+      "hidden": 0,
+      "description": "ステージ「スナイパーチーム」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/6f2e73153123a35189fb52e677b0ad0074cc5706.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "9.8"
+    },
+    {
+      "name": "kshatriya",
+      "defaultvalue": 0,
+      "displayName": "クシャトリヤ",
+      "hidden": 0,
+      "description": "ステージ「クシャトリヤ」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/1ccce297c2d72aac9af61075872e6f46fbaa4247.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "7.0"
+    },
+    {
+      "name": "heil_reich",
+      "defaultvalue": 0,
+      "displayName": "帝国万歳！",
+      "hidden": 0,
+      "description": "ステージ「突撃兵」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/66ab78ab38061a7c1ab03e5a231582af1b17d103.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "11.6"
+    },
+    {
+      "name": "testcomplete",
+      "defaultvalue": 0,
+      "displayName": "テスト終了",
+      "hidden": 0,
+      "description": "ステージ「タワー」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/bcc33bd6611b993dcbf454fadb5e7138ca6f1126.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "5.4"
+    },
+    {
+      "name": "through_fire",
+      "defaultvalue": 0,
+      "displayName": "たとえ火の中",
+      "hidden": 0,
+      "description": "ステージ「スパイダーの巣」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/3a085a5b12e9dc0600e00cd886debdb8a584ad02.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "8.9"
+    },
+    {
+      "name": "developer",
+      "defaultvalue": 0,
+      "displayName": "開発者",
+      "hidden": 0,
+      "description": "ステージ「デベロッパー」を3時間プレイする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/01fe0ae6832a381cfd9518496f85252fe4f1f8b2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "6.0"
+    },
+    {
+      "name": "atas",
+      "defaultvalue": 0,
+      "displayName": "アトス",
+      "hidden": 0,
+      "description": "ステージ「パヴェル」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/29b0c00ff38c756c5ab0986c374f6d81a76ffc18.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "10.5"
+    },
+    {
+      "name": "nowayout",
+      "defaultvalue": 0,
+      "displayName": "背水の陣",
+      "hidden": 0,
+      "description": "ステージ「カーン」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/cd5bc718dfa9ffed6896aff20be1e6fe971b2e37.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "10.3"
+    },
+    {
+      "name": "sunsetofhope",
+      "defaultvalue": 0,
+      "displayName": "希望の夕日",
+      "hidden": 0,
+      "description": "ステージ「アンナ」をクリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/25d866ed7d7cdfc2b68a3cdc8623f99d8aa665c6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "percent": "11.3"
+    }
+  ],
+  "icon_check": {
+    "checked_at": "2026-12-25T23:44:26.023665+00:00",
+    "checked_urls": 50,
+    "verified_urls": 50,
+    "rewritten_fields": 0,
+    "unresolved_fields": 0,
+    "missing_fields": 0,
+    "failures": []
+  }
+}

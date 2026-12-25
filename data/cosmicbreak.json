@@ -1,0 +1,317 @@
+{
+  "appid": 1140620,
+  "wiki": "cosmicbreak",
+  "updated_at": "2026-12-25T23:12:10.662266+00:00",
+  "schema_updated_at": "2026-12-25T23:12:10.662266+00:00",
+  "achievements": [
+    {
+      "name": "ACHIEVEMENT_1",
+      "defaultvalue": 0,
+      "displayName": "「コズミックブレイク　ユニバーサル」の世界へようこそ！",
+      "hidden": 0,
+      "description": "「コズミックブレイク　ユニバーサル」にログインする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "36.8"
+    },
+    {
+      "name": "ACHIEVEMENT_2",
+      "defaultvalue": 0,
+      "displayName": "見習いのサムライ",
+      "hidden": 0,
+      "description": "近接攻撃で累計1,000点を獲得した証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "5.3"
+    },
+    {
+      "name": "ACHIEVEMENT_3",
+      "defaultvalue": 0,
+      "displayName": "円星のサムライ",
+      "hidden": 0,
+      "description": "近接攻撃で累計1,000,000点を獲得した証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "ACHIEVEMENT_4",
+      "defaultvalue": 0,
+      "displayName": "見習いのガンマン",
+      "hidden": 0,
+      "description": "射撃攻撃で累計1,000点を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "7.3"
+    },
+    {
+      "name": "ACHIEVEMENT_5",
+      "defaultvalue": 0,
+      "displayName": "円星のガンマン",
+      "hidden": 0,
+      "description": "射撃攻撃で累計1,000,000点を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "1.1"
+    },
+    {
+      "name": "ACHIEVEMENT_6",
+      "defaultvalue": 0,
+      "displayName": "円星のサポーター",
+      "hidden": 0,
+      "description": "サポートで累計1,000,000点を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.4"
+    },
+    {
+      "name": "ACHIEVEMENT_7",
+      "defaultvalue": 0,
+      "displayName": "円星のジャマー",
+      "hidden": 0,
+      "description": "ジャマーで累計1,000,000点を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.5"
+    },
+    {
+      "name": "ACHIEVEMENT_8",
+      "defaultvalue": 0,
+      "displayName": "円星のファイター",
+      "hidden": 0,
+      "description": "総攻撃で累計1,000,000点を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "1.4"
+    },
+    {
+      "name": "ACHIEVEMENT_9",
+      "defaultvalue": 0,
+      "displayName": "円星のコマンダー",
+      "hidden": 0,
+      "description": "スコアを累計1,000,000点を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "1.6"
+    },
+    {
+      "name": "ACHIEVEMENT_10",
+      "defaultvalue": 0,
+      "displayName": "円星のリペアラー",
+      "hidden": 0,
+      "description": "リペアで累計1,000,000点を獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/a6901d0b9eed5d2975f20fbc150983cc10f16280.jpg",
+      "percent": "0.6"
+    },
+    {
+      "name": "ACHIEVEMENT_11",
+      "defaultvalue": 0,
+      "displayName": "円星のキラー",
+      "hidden": 0,
+      "description": "累計5000回撃墜する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.3"
+    },
+    {
+      "name": "ACHIEVEMENT_12",
+      "defaultvalue": 0,
+      "displayName": "アリーナ好き",
+      "hidden": 0,
+      "description": "アリーナに累計10回参加する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "5.6"
+    },
+    {
+      "name": "ACHIEVEMENT_13",
+      "defaultvalue": 0,
+      "displayName": "ゴッド・オブ・アリーナ",
+      "hidden": 0,
+      "description": "アリーナに累計20000回参加する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/66e9d5e6f72651799ada55caadaa38987b77c433.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_14",
+      "defaultvalue": 0,
+      "displayName": "天上天下唯我独尊",
+      "hidden": 0,
+      "description": "アリーナで累計10000回勝利する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_15",
+      "defaultvalue": 0,
+      "displayName": "敢闘賞の征服者",
+      "hidden": 0,
+      "description": "アワード「敢闘賞」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_16",
+      "defaultvalue": 0,
+      "displayName": "リーダーシップの征服者",
+      "hidden": 0,
+      "description": "アワード「リーダーシップ」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/a6901d0b9eed5d2975f20fbc150983cc10f16280.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_17",
+      "defaultvalue": 0,
+      "displayName": "ソードマスターの征服者",
+      "hidden": 0,
+      "description": "アワード「ソードマスター」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_18",
+      "defaultvalue": 0,
+      "displayName": "ガンスリンガーの征服者",
+      "hidden": 0,
+      "description": "アワード「ガンスリンガー」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/a6901d0b9eed5d2975f20fbc150983cc10f16280.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_19",
+      "defaultvalue": 0,
+      "displayName": "撃墜王の征服者",
+      "hidden": 0,
+      "description": "アワード「撃墜王」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/a6901d0b9eed5d2975f20fbc150983cc10f16280.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_20",
+      "defaultvalue": 0,
+      "displayName": "特攻隊長の征服者",
+      "hidden": 0,
+      "description": "アワード「特攻隊長」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_21",
+      "defaultvalue": 0,
+      "displayName": "ベストサポーターの征服者",
+      "hidden": 0,
+      "description": "アワード「ベストサポーター」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_22",
+      "defaultvalue": 0,
+      "displayName": "ベストジャマーの征服者",
+      "hidden": 0,
+      "description": "アワード「ベストジャマー」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_23",
+      "defaultvalue": 0,
+      "displayName": "ベストリペアラーの征服者",
+      "hidden": 0,
+      "description": "アワード「ベストリペアラー」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_24",
+      "defaultvalue": 0,
+      "displayName": "ラストアタッカーの征服者",
+      "hidden": 0,
+      "description": "アワード「ラストアタッカー」を累計3000回獲得する。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/a6901d0b9eed5d2975f20fbc150983cc10f16280.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_25",
+      "defaultvalue": 0,
+      "displayName": "クエスト好き",
+      "hidden": 0,
+      "description": "クエストを累計10回クリアした証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "1.8"
+    },
+    {
+      "name": "ACHIEVEMENT_26",
+      "defaultvalue": 0,
+      "displayName": "クエストの征服者",
+      "hidden": 0,
+      "description": "クエストを累計5000回クリアした証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/66e9d5e6f72651799ada55caadaa38987b77c433.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_27",
+      "defaultvalue": 0,
+      "displayName": "ミッション好き",
+      "hidden": 0,
+      "description": "ミッションを累計10回クリアした証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "2.3"
+    },
+    {
+      "name": "ACHIEVEMENT_28",
+      "defaultvalue": 0,
+      "displayName": "ミッションの征服者",
+      "hidden": 0,
+      "description": "ミッションを累計5000回クリアした証。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/66e9d5e6f72651799ada55caadaa38987b77c433.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/a6901d0b9eed5d2975f20fbc150983cc10f16280.jpg",
+      "percent": "0.0"
+    },
+    {
+      "name": "ACHIEVEMENT_29",
+      "defaultvalue": 0,
+      "displayName": "コズミックヒーロー",
+      "hidden": 0,
+      "description": "コズミックヒーローにランクアップする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/a6901d0b9eed5d2975f20fbc150983cc10f16280.jpg",
+      "percent": "0.1"
+    },
+    {
+      "name": "ACHIEVEMENT_30",
+      "defaultvalue": 0,
+      "displayName": "深淵の支配者",
+      "hidden": 0,
+      "description": "ミッション「深淵にて待つ者」を10回クリアする。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/58517b526ae8a8b645765f9c663417ae8e9f60a0.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1140620/bddb6d4455b0d2067bee3126c27057e0e58574ab.jpg",
+      "percent": "0.0"
+    }
+  ],
+  "icon_check": {
+    "checked_at": "2026-12-25T23:44:17.481863+00:00",
+    "checked_urls": 4,
+    "verified_urls": 4,
+    "rewritten_fields": 0,
+    "unresolved_fields": 0,
+    "missing_fields": 0,
+    "failures": []
+  }
+}
