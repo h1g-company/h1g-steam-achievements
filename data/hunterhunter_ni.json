@@ -1,7 +1,7 @@
 {
   "appid": 2456420,
   "wiki": "hunterhunter_ni",
-  "updated_at": "2026-12-25T23:12:10.662266+00:00",
+  "updated_at": "2026-12-26T22:25:39.424086+00:00",
   "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
@@ -12,7 +12,7 @@
       "description": "他の全ての実績を解除した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/63fc11830248c63b67d6e962fbc54ad98d553b88.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/21eb668951c0e278d558198b30f7cce8dc8a1392.jpg",
-      "percent": "0.8"
+      "percent": "0.7"
     },
     {
       "name": "TP_TUTORIAL_CLEAR_ALL",
@@ -71,7 +71,7 @@
       "description": "オンラインモードで1勝",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/54cd1c38dcf108f883e35df4de2db0d648812aeb.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/909c19d180518c5d0c47ed9449669b345874a6fa.jpg",
-      "percent": "35.5"
+      "percent": "35.3"
     },
     {
       "name": "TP_ONLINE_BATTLE_100",
@@ -81,7 +81,7 @@
       "description": "オンラインモードで100回対戦",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a67ce67bd124c6375619047f3fd4d69de9448a1a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/f6c0c835b98055a3e349d174ab25a8fa77dfb9cc.jpg",
-      "percent": "11.9"
+      "percent": "11.8"
     },
     {
       "name": "TP_ONLINE_BATTLE_300",
@@ -101,7 +101,7 @@
       "description": "初めてプレイヤーマッチルームに参加した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9ab7bba11d6b846fe5d5541ffe5cf2c65599214b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d95162d847ce7894510abaaa9650faf9774759dc.jpg",
-      "percent": "28.7"
+      "percent": "28.5"
     },
     {
       "name": "TP_PLAYERMATCH_BATTLE",
@@ -111,7 +111,7 @@
       "description": "初めてプレイヤーマッチで１戦を終えた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/8c391f3d6f7046e5b6161f381b38d3548862c2fa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5874cd97a8ad1e12d2694f0fb8a44d11e6894289.jpg",
-      "percent": "22.2"
+      "percent": "22.1"
     },
     {
       "name": "TP_TITLE_100",
@@ -151,7 +151,7 @@
       "description": "G.I.カードを60種類保持",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c77e7fe955e071756e5d791563a16fb4270db5e4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d83621a265d680307de23fa8c662c50c64c6a346.jpg",
-      "percent": "3.1"
+      "percent": "3.0"
     },
     {
       "name": "TP_GI_100",
@@ -240,7 +240,7 @@
       "description": "コンボトライアルを1つクリア",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/1c761c9f812e604094778298825277acf316a9a1.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/86afdf56f332d9a6111db872d5674cf54a889041.jpg",
-      "percent": "23.4"
+      "percent": "23.2"
     },
     {
       "name": "TP_COMBO_CLEAR_5",
@@ -250,7 +250,7 @@
       "description": "コンボトライアルを5つクリア",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/83534b960d10c459f90b2332da7e213ae2cd5210.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/96029e991fb14c3575d1aa63e3018c92ec0eb4e9.jpg",
-      "percent": "12.8"
+      "percent": "12.7"
     },
     {
       "name": "TP_REPLAY_PLAY",
@@ -260,7 +260,7 @@
       "description": "初めてリプレイを再生",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/91dc2e38edaa2ad6b36f0b131134b8bc9fa37498.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4ad0f8cff847a7cb87664c4e7ec6a946877b47e1.jpg",
-      "percent": "8.7"
+      "percent": "8.6"
     },
     {
       "name": "TP_TRAINING_60",
@@ -270,7 +270,7 @@
       "description": "トレーニングモードを総計1時間プレイ",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/09043d6b53a1f50c0786d5bc303d555c7c0d0b8d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c300a39731b8d0f32659a27c4c69c70c0d6b8578.jpg",
-      "percent": "32.4"
+      "percent": "32.2"
     },
     {
       "name": "TP_TRAINING_RECORDING_1",
@@ -290,7 +290,7 @@
       "description": "ストーリー以外で、ゴンをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5241d56fdfffaf733ee25ecad546b3f59284a4b4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/3821db5f4c97584bc93f58e97bb652d11a5d439e.jpg",
-      "percent": "20.3"
+      "percent": "20.2"
     },
     {
       "name": "TP_p02a_WIN_10",
@@ -300,7 +300,7 @@
       "description": "ストーリー以外で、キルアをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c021fa8c118a9b1f9bca2adc7c1351b3b96c5833.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/c274cf98f766f7df0d53eeebff406d9434fd2ed3.jpg",
-      "percent": "22.8"
+      "percent": "22.7"
     },
     {
       "name": "TP_p03a_WIN_10",
@@ -310,7 +310,7 @@
       "description": "ストーリー以外で、ヒソカをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/abcd161db62d10c06503662c7928186ded5383f1.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/ded07f9fdda96e4f98d30fb56b24789bf1c0df23.jpg",
-      "percent": "22.9"
+      "percent": "22.8"
     },
     {
       "name": "TP_p04a_WIN_10",
@@ -320,7 +320,7 @@
       "description": "ストーリー以外で、クラピカをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/204727d75304239405fd2e7bfd498907a84636f8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4d6fbd4a279b81d82a8fb8cb75c5dcec831d4608.jpg",
-      "percent": "18.8"
+      "percent": "18.7"
     },
     {
       "name": "TP_p05a_WIN_10",
@@ -330,7 +330,7 @@
       "description": "ストーリー以外で、レオリオをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a1a1664139fbf707577e5d7ab24f6897f1684219.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/8b2dde48024de6d442b1ae0061034f7e6d279b6a.jpg",
-      "percent": "24.6"
+      "percent": "24.5"
     },
     {
       "name": "TP_p06a_WIN_10",
@@ -340,7 +340,7 @@
       "description": "ストーリー以外で、クロロをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5990e6c6d2ed790c404f770be188946488f855f6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4cf934f9d2c26c88cbe102812d4896ace257bed4.jpg",
-      "percent": "28.2"
+      "percent": "28.0"
     },
     {
       "name": "TP_p07a_WIN_10",
@@ -350,7 +350,7 @@
       "description": "ストーリー以外で、ウボォーギンをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/489bb15361195af54aa42c431ecfe541283effde.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a9591ec619854c70a220961fd951c99c38a21d7e.jpg",
-      "percent": "22.1"
+      "percent": "22.0"
     },
     {
       "name": "TP_p08a_WIN_10",
@@ -360,7 +360,7 @@
       "description": "ストーリー以外で、フェイタンをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/0de848067fc8bd4516eb2a08a7f7d269ef4b15c7.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/7609b7c3726025228a84405be00929b338a8e5da.jpg",
-      "percent": "21.6"
+      "percent": "21.5"
     },
     {
       "name": "TP_p09a_WIN_10",
@@ -370,7 +370,7 @@
       "description": "ストーリー以外で、マチをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/7df55454cc49dcfd96bf88079ddb2303fd58865a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9d6cd3a21a17d95c1aeb5b4968b5d565a2c6e83b.jpg",
-      "percent": "21.0"
+      "percent": "20.9"
     },
     {
       "name": "TP_p10a_WIN_10",
@@ -380,7 +380,7 @@
       "description": "ストーリー以外で、ビスケをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4dcd6bbff66e4ef07a924ee8c4475f2c369cdc02.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/8dc2062e1b83144e3b0c0abd0cb0ff49bee7450d.jpg",
-      "percent": "20.3"
+      "percent": "20.2"
     },
     {
       "name": "TP_p11a_WIN_10",
@@ -390,7 +390,7 @@
       "description": "ストーリー以外で、ゲンスルーをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/bc70898bbecc1b95c6463fda856d8468603ad365.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/9278460f07a310dc536cf2e28e425644994c3cd8.jpg",
-      "percent": "11.6"
+      "percent": "11.5"
     },
     {
       "name": "TP_p12a_WIN_10",
@@ -400,7 +400,7 @@
       "description": "ストーリー以外で、レイザーをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/894c757ed2fdc80555b317a5c7ce8fb56bceb0d2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/a494cc3cf8592e2b6151d0dee91e53124281562b.jpg",
-      "percent": "16.5"
+      "percent": "16.4"
     },
     {
       "name": "TP_p13a_WIN_10",
@@ -410,7 +410,7 @@
       "description": "ストーリー以外で、メルエムをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/5916858ef5aecbccf13b37df65cff71d5ace8a42.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/194661d3ae2486737ed94b85663d98875cb5e1e3.jpg",
-      "percent": "19.2"
+      "percent": "19.1"
     },
     {
       "name": "TP_p14a_WIN_10",
@@ -420,7 +420,7 @@
       "description": "ストーリー以外で、カイトをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/939a6c2de0e38b4283347efc361345e2af309219.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/d37c307322cc2ce1692cc7eb563fe892507c007c.jpg",
-      "percent": "19.9"
+      "percent": "19.8"
     },
     {
       "name": "TP_p15a_WIN_10",
@@ -430,7 +430,7 @@
       "description": "ストーリー以外で、ネテロをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/19601cefeaaf5df607fb3df90fddc90c0efd0d6c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/f45e8e9485228fd4361b0621f60c34aa0d62bde2.jpg",
-      "percent": "15.1"
+      "percent": "15.0"
     },
     {
       "name": "TP_p16a_WIN_10",
@@ -440,7 +440,7 @@
       "description": "ストーリー以外で、モラウをチームに入れて10戦した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/4cf87c9f8b59cdd0b61c2985710fbf3b5f046b18.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2456420/1bea244b5c01efd260883dbf21343f62afb17d6c.jpg",
-      "percent": "22.9"
+      "percent": "22.8"
     }
   ],
   "icon_check": {
