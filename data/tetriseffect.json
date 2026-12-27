@@ -1,8 +1,8 @@
 {
   "appid": 1003590,
   "wiki": "tetriseffect",
-  "updated_at": "2026-12-26T22:25:39.424086+00:00",
-  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "schema_updated_at": "2026-12-27T22:39:24.599478+00:00",
   "achievements": [
     {
       "name": "TR00",
@@ -22,7 +22,7 @@
       "description": "プレイヤーレベル10に到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1003590/78b45ad7696aa054b91736474f87dde5ab55324f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1003590/b3009facf93364f23c0d485677aebc37349c819c.jpg",
-      "percent": "43.2"
+      "percent": "43.3"
     },
     {
       "name": "TR02",
@@ -72,7 +72,7 @@
       "description": "1000ライン消去する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1003590/69db4bee951cd0431c65383d7ff86503ef186197.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1003590/f777bd22a96e84082a550508059cbae0e49addcb.jpg",
-      "percent": "52.9"
+      "percent": "53.0"
     },
     {
       "name": "TR07",
@@ -252,7 +252,7 @@
       "description": "Zoneを発動する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1003590/d5d141658af444a1564b0a4fbcf605c4a4f9bf74.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1003590/ba028c76a87c3e67779029f6aa84f5f7559b9397.jpg",
-      "percent": "58.0"
+      "percent": "58.1"
     },
     {
       "name": "TR25",
@@ -436,7 +436,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:57:49.815102+00:00",
+    "checked_at": "2026-12-27T23:15:32.775338+00:00",
     "checked_urls": 85,
     "verified_urls": 85,
     "rewritten_fields": 0,

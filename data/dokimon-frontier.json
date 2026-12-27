@@ -1,7 +1,7 @@
 {
   "appid": 5589330,
   "wiki": "dokimon-frontier",
-  "updated_at": "2026-12-26T22:25:39.424086+00:00",
+  "updated_at": "2026-12-27T22:39:24.599478+00:00",
   "schema_updated_at": "2026-12-23T23:30:30.951807+00:00",
   "achievements": [
     {
@@ -52,7 +52,7 @@
       "description": "Clear Tier I of any area.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a0fa5d10085f2a568f2d8ad4f1850604260354ca.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a0f28306bd0cdb7438625882d709ac4b5d0a5df1.jpg",
-      "percent": "48.8"
+      "percent": "48.9"
     },
     {
       "name": "glow_up",
@@ -72,7 +72,7 @@
       "description": "Beat the boss of Xero's Base, the last area of World 1.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a47b95601fdc2e30cb10bc0aef6e950f7e34ed6a.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6cb2e79182551f7b0d98a311883d9bf0f81d9b0b.jpg",
-      "percent": "3.6"
+      "percent": "3.7"
     },
     {
       "name": "bamboozled",
@@ -102,7 +102,7 @@
       "description": "Clear Tier III of any area.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/cc4588c57d2e38d67136a80c7f67cb58409c8461.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/caafafc99b993f33d33f02901227ec2d368aa00a.jpg",
-      "percent": "9.2"
+      "percent": "9.3"
     },
     {
       "name": "high_five",
@@ -132,7 +132,7 @@
       "description": "Clear Tier V in all 13 areas.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/f08832b5a18019ee3b196598d9901747e8fb876a.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/41116b154afb575845c6c719c40031799fa0b399.jpg",
-      "percent": "1.0"
+      "percent": "1.1"
     },
     {
       "name": "rush_hour",
@@ -192,7 +192,7 @@
       "description": "Win 10 battles in a row in Streak.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/645ca9451880b436c15f2174815e2fa97d8a2b65.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/fdbca626a021f5f9fe109ce9413abb2352f91af2.jpg",
-      "percent": "3.8"
+      "percent": "3.9"
     },
     {
       "name": "sora_keeps_count",
@@ -212,7 +212,7 @@
       "description": "Catch 25 kinds of Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a496d9da006041bad1f183ee4551eaa900a8df82.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/eb8ed998cab9a2b4f7a93b5258787eace7733aaa.jpg",
-      "percent": "10.1"
+      "percent": "10.3"
     },
     {
       "name": "halfway_there",
@@ -222,7 +222,7 @@
       "description": "Catch 50 kinds of Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/ca05be36c78c7826f39da0c05ea9c266cf387429.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/435f9163e2dcc7666efb23aac6541c15524a1565.jpg",
-      "percent": "4.7"
+      "percent": "4.8"
     },
     {
       "name": "full_house",
@@ -232,7 +232,7 @@
       "description": "Catch all 100 Dokimon in the base Dex.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/8dd72f65b4fd62369de4b7065f610d8c9a8b872e.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/0fd870f5fd724204780b87a6e248109025a838a6.jpg",
-      "percent": "1.6"
+      "percent": "1.7"
     },
     {
       "name": "monster_of_legend",
@@ -242,7 +242,7 @@
       "description": "Catch or evolve one of the 3 legendary Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6a6ca57ee3a42be878001e1be67e74b1bb3868c9.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/d898e5e21a7b478302a2eb023e1b40d004ded9da.jpg",
-      "percent": "11.5"
+      "percent": "11.7"
     },
     {
       "name": "rookie_no_more",
@@ -252,7 +252,7 @@
       "description": "Reach Ranger Lv 10.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/d3a9a1fbb13140cc12e10bfb9969f75d393f1ceb.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/4e834ddd860883b3dfda587b9c871ec80b105179.jpg",
-      "percent": "11.1"
+      "percent": "11.2"
     },
     {
       "name": "seasoned_ranger",
@@ -292,7 +292,7 @@
       "description": "Buy an outfit at the mirror and wear it.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/4372ae25236e5a8234d42f04563f12a0e2f4f367.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/283492e378554d2fa726237770a8c1ee84aa94ef.jpg",
-      "percent": "33.9"
+      "percent": "33.5"
     },
     {
       "name": "room_for_one",
@@ -302,7 +302,7 @@
       "description": "Put a Dokimon in the Doki Chamber.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/70fd7148b9598e3c3e03d9a2d5cec70f966de93f.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6a40dae9ecf92ffeeb59f3904f5d25155a68d214.jpg",
-      "percent": "50.7"
+      "percent": "50.8"
     },
     {
       "name": "lumis_errands",
@@ -322,7 +322,7 @@
       "description": "Land one of the nine top-tier moves.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/c55c4f91f3442d7c95154af54f7408a1a34c83cc.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/dcd47944197ff0480ece13135bddc6e301c36b69.jpg",
-      "percent": "4.3"
+      "percent": "4.4"
     }
   ],
   "icon_check": {

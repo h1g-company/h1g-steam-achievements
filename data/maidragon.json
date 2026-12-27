@@ -1,8 +1,8 @@
 {
   "appid": 2086380,
   "wiki": "maidragon",
-  "updated_at": "2026-12-26T22:25:39.424086+00:00",
-  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "schema_updated_at": "2026-12-27T22:39:24.599478+00:00",
   "achievements": [
     {
       "name": "Ach_01",
@@ -369,7 +369,7 @@
       "hidden": 0,
       "description": "モンスタークライシスの秘宝を全て集める",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/c17e1feae92df3d619460cdf745e2ea8289a84af.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/82dbed45013e38579d7696632fafb2b6fa85ee6c.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2086380/82dbed45013e38579d7696632fafb2b6fa85ee6c.jpg",
       "percent": "10.1"
     },
     {
@@ -378,7 +378,7 @@
       "displayName": "追憶の果て",
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/36421c4f47214f4b4a398ccce72bfbb29f5a0261.jpg",
-      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2086380/6cdd572d4d479038a520f46bed9e9d764ce443a0.jpg",
+      "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2086380/6cdd572d4d479038a520f46bed9e9d764ce443a0.jpg",
       "percent": "9.2"
     },
     {
@@ -513,10 +513,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:54:42.734627+00:00",
+    "checked_at": "2026-12-27T23:10:58.125203+00:00",
     "checked_urls": 102,
     "verified_urls": 102,
-    "rewritten_fields": 0,
+    "rewritten_fields": 2,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

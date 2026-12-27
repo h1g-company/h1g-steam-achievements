@@ -1,8 +1,8 @@
 {
   "appid": 363440,
   "wiki": "rockman",
-  "updated_at": "2026-12-26T22:25:39.424086+00:00",
-  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "schema_updated_at": "2026-12-27T22:39:24.599478+00:00",
   "achievements": [
     {
       "name": "MM1",
@@ -32,7 +32,7 @@
       "description": "ガンマを鉄屑にかえて、『ロックマン３』をクリアしよう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/363440/5a6441a97bc6ab427d152b7da29e27829e0f3a1c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/363440/404c50dbda5add345b386791dc7c656596a11bfb.jpg",
-      "percent": "11.6"
+      "percent": "11.5"
     },
     {
       "name": "MM4",
@@ -246,7 +246,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:55:35.138212+00:00",
+    "checked_at": "2026-12-27T23:12:16.687220+00:00",
     "checked_urls": 48,
     "verified_urls": 48,
     "rewritten_fields": 0,

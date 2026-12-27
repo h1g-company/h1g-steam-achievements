@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T22:25:39.424086+00:00",
-  "total_registered": 863,
+  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "total_registered": 866,
   "results": [
     {
       "wiki": "archetypearcadia",
@@ -9404,13 +9404,6 @@
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
-      },
-      "schema_hash_comparison": {
-        "same_hash": 144,
-        "changed_hash": 0,
-        "not_comparable": 0,
-        "new_achievements": 0,
-        "removed_achievements": 0
       }
     },
     {
@@ -9425,13 +9418,6 @@
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
-      },
-      "schema_hash_comparison": {
-        "same_hash": 24,
-        "changed_hash": 0,
-        "not_comparable": 0,
-        "new_achievements": 0,
-        "removed_achievements": 0
       }
     },
     {
@@ -9440,12 +9426,19 @@
       "count": 45,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:46:32.870060+00:00",
+        "checked_at": "2026-12-27T23:05:41.668079+00:00",
         "checked_urls": 90,
         "verified_urls": 90,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 90,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -9712,13 +9705,6 @@
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
-      },
-      "schema_hash_comparison": {
-        "same_hash": 100,
-        "changed_hash": 0,
-        "not_comparable": 0,
-        "new_achievements": 0,
-        "removed_achievements": 0
       }
     },
     {
@@ -9733,6 +9719,41 @@
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      }
+    },
+    {
+      "wiki": "biohazard_re4",
+      "status": "ok",
+      "count": 46,
+      "icon_status": "ok",
+      "icon_check": {
+        "checked_at": "2026-12-27T23:06:36.079453+00:00",
+        "checked_urls": 92,
+        "verified_urls": 92,
+        "rewritten_fields": 0,
+        "unresolved_fields": 0,
+        "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 92,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
+      }
+    },
+    {
+      "wiki": "blue_reflection",
+      "status": "ok",
+      "count": 47,
+      "icon_status": "ok",
+      "icon_check": {
+        "checked_at": "2026-12-27T23:06:47.791914+00:00",
+        "checked_urls": 94,
+        "verified_urls": 94,
+        "rewritten_fields": 0,
+        "unresolved_fields": 0,
+        "missing_fields": 0
       },
       "schema_hash_comparison": {
         "same_hash": 94,
@@ -9743,45 +9764,24 @@
       }
     },
     {
-      "wiki": "biohazard_re4",
-      "status": "ok",
-      "count": 46,
-      "icon_status": "ok",
-      "icon_check": {
-        "checked_at": "2026-12-22T06:49:44.436381+00:00",
-        "checked_urls": 92,
-        "verified_urls": 92,
-        "rewritten_fields": 0,
-        "unresolved_fields": 0,
-        "missing_fields": 0
-      }
-    },
-    {
-      "wiki": "blue_reflection",
-      "status": "ok",
-      "count": 47,
-      "icon_status": "ok",
-      "icon_check": {
-        "checked_at": "2026-12-22T06:49:53.866428+00:00",
-        "checked_urls": 94,
-        "verified_urls": 94,
-        "rewritten_fields": 0,
-        "unresolved_fields": 0,
-        "missing_fields": 0
-      }
-    },
-    {
       "wiki": "borderlands2",
       "status": "ok",
       "count": 75,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:50:08.878106+00:00",
+        "checked_at": "2026-12-27T23:07:05.070162+00:00",
         "checked_urls": 150,
         "verified_urls": 150,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 150,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -9790,12 +9790,19 @@
       "count": 20,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:50:09.086389+00:00",
+        "checked_at": "2026-12-27T23:07:07.677159+00:00",
         "checked_urls": 2,
         "verified_urls": 2,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 40,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -9804,12 +9811,19 @@
       "count": 12,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:50:11.494201+00:00",
+        "checked_at": "2026-12-27T23:07:12.380659+00:00",
         "checked_urls": 24,
         "verified_urls": 24,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 24,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -9851,12 +9865,19 @@
       "count": 27,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:50:37.074315+00:00",
+        "checked_at": "2026-12-27T23:07:25.538637+00:00",
         "checked_urls": 54,
         "verified_urls": 54,
-        "rewritten_fields": 16,
+        "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 54,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -9907,12 +9928,19 @@
       "count": 48,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:51:28.243618+00:00",
+        "checked_at": "2026-12-27T23:07:43.871610+00:00",
         "checked_urls": 96,
         "verified_urls": 96,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 96,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -9921,12 +9949,19 @@
       "count": 38,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:51:35.831967+00:00",
+        "checked_at": "2026-12-27T23:07:53.770877+00:00",
         "checked_urls": 76,
         "verified_urls": 76,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 76,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10166,12 +10201,19 @@
       "count": 35,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:13.839040+00:00",
+        "checked_at": "2026-12-27T23:08:50.734366+00:00",
         "checked_urls": 10,
         "verified_urls": 10,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 70,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10180,12 +10222,19 @@
       "count": 30,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:14.356333+00:00",
+        "checked_at": "2026-12-27T23:08:53.541642+00:00",
         "checked_urls": 5,
         "verified_urls": 5,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 60,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10194,12 +10243,19 @@
       "count": 34,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:21.137086+00:00",
+        "checked_at": "2026-12-27T23:09:02.724742+00:00",
         "checked_urls": 68,
         "verified_urls": 68,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 68,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10208,12 +10264,19 @@
       "count": 27,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:26.546138+00:00",
+        "checked_at": "2026-12-27T23:09:10.509480+00:00",
         "checked_urls": 54,
         "verified_urls": 54,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 54,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10222,12 +10285,19 @@
       "count": 46,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:35.740385+00:00",
+        "checked_at": "2026-12-27T23:09:21.964927+00:00",
         "checked_urls": 92,
         "verified_urls": 92,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 92,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10241,12 +10311,19 @@
       "count": 51,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:45.936366+00:00",
+        "checked_at": "2026-12-27T23:09:35.708871+00:00",
         "checked_urls": 102,
         "verified_urls": 102,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 102,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10255,12 +10332,19 @@
       "count": 6,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:46.537843+00:00",
+        "checked_at": "2026-12-27T23:09:38.729097+00:00",
         "checked_urls": 6,
         "verified_urls": 6,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 12,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10269,12 +10353,19 @@
       "count": 22,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:48.735053+00:00",
+        "checked_at": "2026-12-27T23:09:43.178232+00:00",
         "checked_urls": 22,
         "verified_urls": 22,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 44,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10283,12 +10374,19 @@
       "count": 56,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:54.458046+00:00",
+        "checked_at": "2026-12-27T23:09:51.456138+00:00",
         "checked_urls": 57,
         "verified_urls": 57,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 112,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10297,12 +10395,19 @@
       "count": 44,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:53:59.828174+00:00",
+        "checked_at": "2026-12-27T23:09:58.522626+00:00",
         "checked_urls": 48,
         "verified_urls": 48,
-        "rewritten_fields": 6,
+        "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 88,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10311,12 +10416,19 @@
       "count": 21,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:02.436415+00:00",
+        "checked_at": "2026-12-27T23:10:03.450145+00:00",
         "checked_urls": 26,
         "verified_urls": 26,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 42,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10325,12 +10437,19 @@
       "count": 51,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:12.631948+00:00",
+        "checked_at": "2026-12-27T23:10:15.994062+00:00",
         "checked_urls": 102,
         "verified_urls": 102,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 102,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10339,12 +10458,19 @@
       "count": 25,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:17.635534+00:00",
+        "checked_at": "2026-12-27T23:10:23.292605+00:00",
         "checked_urls": 50,
         "verified_urls": 50,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 50,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10358,12 +10484,19 @@
       "count": 49,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:27.452418+00:00",
+        "checked_at": "2026-12-27T23:10:37.055821+00:00",
         "checked_urls": 98,
         "verified_urls": 98,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 98,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10372,12 +10505,19 @@
       "count": 51,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:32.550365+00:00",
+        "checked_at": "2026-12-27T23:10:44.685963+00:00",
         "checked_urls": 51,
         "verified_urls": 51,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 102,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10386,12 +10526,19 @@
       "count": 51,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:42.734627+00:00",
+        "checked_at": "2026-12-27T23:10:58.125203+00:00",
         "checked_urls": 102,
         "verified_urls": 102,
-        "rewritten_fields": 0,
+        "rewritten_fields": 2,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 102,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10400,12 +10547,19 @@
       "count": 33,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:43.148788+00:00",
+        "checked_at": "2026-12-27T23:11:00.918057+00:00",
         "checked_urls": 4,
         "verified_urls": 4,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 66,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10414,12 +10568,19 @@
       "count": 48,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:48.147657+00:00",
+        "checked_at": "2026-12-27T23:11:08.329732+00:00",
         "checked_urls": 50,
         "verified_urls": 50,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 96,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10428,12 +10589,19 @@
       "count": 15,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:54:51.140942+00:00",
+        "checked_at": "2026-12-27T23:11:13.685273+00:00",
         "checked_urls": 30,
         "verified_urls": 30,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 30,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10442,12 +10610,19 @@
       "count": 113,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:13.754277+00:00",
+        "checked_at": "2026-12-27T23:11:38.656365+00:00",
         "checked_urls": 226,
         "verified_urls": 226,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 226,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10456,12 +10631,19 @@
       "count": 14,
       "icon_status": "warning",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:13.755776+00:00",
+        "checked_at": "2026-12-27T23:11:41.016870+00:00",
         "checked_urls": 1,
         "verified_urls": 0,
         "rewritten_fields": 0,
         "unresolved_fields": 28,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 0,
+        "changed_hash": 0,
+        "not_comparable": 28,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10475,12 +10657,19 @@
       "count": 30,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:19.734310+00:00",
+        "checked_at": "2026-12-27T23:11:51.356011+00:00",
         "checked_urls": 60,
         "verified_urls": 60,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 60,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10489,12 +10678,19 @@
       "count": 31,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:22.939504+00:00",
+        "checked_at": "2026-12-27T23:11:56.834823+00:00",
         "checked_urls": 32,
         "verified_urls": 32,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 62,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10503,12 +10699,19 @@
       "count": 21,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:27.133578+00:00",
+        "checked_at": "2026-12-27T23:12:03.684970+00:00",
         "checked_urls": 42,
         "verified_urls": 42,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 42,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10517,12 +10720,19 @@
       "count": 39,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:30.338477+00:00",
+        "checked_at": "2026-12-27T23:12:09.244588+00:00",
         "checked_urls": 32,
         "verified_urls": 32,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 78,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10531,12 +10741,19 @@
       "count": 24,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:35.138212+00:00",
+        "checked_at": "2026-12-27T23:12:16.687220+00:00",
         "checked_urls": 48,
         "verified_urls": 48,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 48,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10545,12 +10762,19 @@
       "count": 9,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:35.751354+00:00",
+        "checked_at": "2026-12-27T23:12:19.974620+00:00",
         "checked_urls": 6,
         "verified_urls": 6,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 18,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10559,12 +10783,19 @@
       "count": 44,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:40.451145+00:00",
+        "checked_at": "2026-12-27T23:12:26.955044+00:00",
         "checked_urls": 47,
         "verified_urls": 47,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 88,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10573,12 +10804,19 @@
       "count": 50,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:45.557943+00:00",
+        "checked_at": "2026-12-27T23:12:34.599317+00:00",
         "checked_urls": 51,
         "verified_urls": 51,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 100,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10592,12 +10830,19 @@
       "count": 50,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:55:55.779772+00:00",
+        "checked_at": "2026-12-27T23:12:48.280634+00:00",
         "checked_urls": 100,
         "verified_urls": 100,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 100,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10606,12 +10851,19 @@
       "count": 43,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:04.348597+00:00",
+        "checked_at": "2026-12-27T23:12:59.350502+00:00",
         "checked_urls": 86,
         "verified_urls": 86,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 86,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10620,12 +10872,19 @@
       "count": 46,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:13.550946+00:00",
+        "checked_at": "2026-12-27T23:13:11.241500+00:00",
         "checked_urls": 92,
         "verified_urls": 92,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 92,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10634,12 +10893,19 @@
       "count": 6,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:14.115142+00:00",
+        "checked_at": "2026-12-27T23:13:14.375565+00:00",
         "checked_urls": 6,
         "verified_urls": 6,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 12,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10648,12 +10914,19 @@
       "count": 15,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:17.111490+00:00",
+        "checked_at": "2026-12-27T23:13:19.816090+00:00",
         "checked_urls": 30,
         "verified_urls": 30,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 30,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10662,12 +10935,19 @@
       "count": 12,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:19.512564+00:00",
+        "checked_at": "2026-12-27T23:13:25.263878+00:00",
         "checked_urls": 24,
         "verified_urls": 24,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 24,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10676,12 +10956,19 @@
       "count": 52,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:29.913123+00:00",
+        "checked_at": "2026-12-27T23:13:38.140442+00:00",
         "checked_urls": 104,
         "verified_urls": 104,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 104,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10690,12 +10977,19 @@
       "count": 20,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:33.921000+00:00",
+        "checked_at": "2026-12-27T23:13:44.453600+00:00",
         "checked_urls": 40,
         "verified_urls": 40,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 40,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10704,12 +10998,19 @@
       "count": 70,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:47.919129+00:00",
+        "checked_at": "2026-12-27T23:14:00.716897+00:00",
         "checked_urls": 140,
         "verified_urls": 140,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 140,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10718,12 +11019,19 @@
       "count": 33,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:56:54.515079+00:00",
+        "checked_at": "2026-12-27T23:14:09.684984+00:00",
         "checked_urls": 66,
         "verified_urls": 66,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 66,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10732,12 +11040,19 @@
       "count": 29,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:00.316226+00:00",
+        "checked_at": "2026-12-27T23:14:17.799590+00:00",
         "checked_urls": 58,
         "verified_urls": 58,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 58,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10746,12 +11061,19 @@
       "count": 37,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:04.115009+00:00",
+        "checked_at": "2026-12-27T23:14:23.889968+00:00",
         "checked_urls": 38,
         "verified_urls": 38,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 74,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10760,12 +11082,19 @@
       "count": 75,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:19.132987+00:00",
+        "checked_at": "2026-12-27T23:14:41.177120+00:00",
         "checked_urls": 150,
         "verified_urls": 150,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 150,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10774,12 +11103,19 @@
       "count": 17,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:22.513665+00:00",
+        "checked_at": "2026-12-27T23:14:47.302470+00:00",
         "checked_urls": 34,
         "verified_urls": 34,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 34,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10788,12 +11124,19 @@
       "count": 16,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:25.715033+00:00",
+        "checked_at": "2026-12-27T23:14:53.443046+00:00",
         "checked_urls": 32,
         "verified_urls": 32,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 32,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10802,12 +11145,19 @@
       "count": 48,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:35.316811+00:00",
+        "checked_at": "2026-12-27T23:15:05.721225+00:00",
         "checked_urls": 96,
         "verified_urls": 96,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 96,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10816,12 +11166,19 @@
       "count": 6,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:36.110212+00:00",
+        "checked_at": "2026-12-27T23:15:09.771073+00:00",
         "checked_urls": 8,
         "verified_urls": 8,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 12,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10830,12 +11187,19 @@
       "count": 8,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:37.734753+00:00",
+        "checked_at": "2026-12-27T23:15:13.743332+00:00",
         "checked_urls": 16,
         "verified_urls": 16,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 16,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10844,12 +11208,19 @@
       "count": 14,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:40.517985+00:00",
+        "checked_at": "2026-12-27T23:15:18.874372+00:00",
         "checked_urls": 28,
         "verified_urls": 28,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 28,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10858,12 +11229,19 @@
       "count": 30,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:41.306539+00:00",
+        "checked_at": "2026-12-27T23:15:21.790145+00:00",
         "checked_urls": 4,
         "verified_urls": 4,
-        "rewritten_fields": 60,
+        "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 60,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10872,12 +11250,19 @@
       "count": 43,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:49.815102+00:00",
+        "checked_at": "2026-12-27T23:15:32.775338+00:00",
         "checked_urls": 85,
         "verified_urls": 85,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 86,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10886,12 +11271,19 @@
       "count": 20,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:53.813142+00:00",
+        "checked_at": "2026-12-27T23:15:39.048593+00:00",
         "checked_urls": 40,
         "verified_urls": 40,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 40,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10905,12 +11297,19 @@
       "count": 21,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:57:58.075009+00:00",
+        "checked_at": "2026-12-27T23:15:46.788700+00:00",
         "checked_urls": 42,
         "verified_urls": 42,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 42,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10919,12 +11318,19 @@
       "count": 25,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:00.113963+00:00",
+        "checked_at": "2026-12-27T23:15:51.469564+00:00",
         "checked_urls": 21,
         "verified_urls": 21,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 50,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10933,12 +11339,19 @@
       "count": 41,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:08.314654+00:00",
+        "checked_at": "2026-12-27T23:16:02.005471+00:00",
         "checked_urls": 82,
         "verified_urls": 82,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 82,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10947,12 +11360,19 @@
       "count": 41,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:12.621098+00:00",
+        "checked_at": "2026-12-27T23:16:08.625302+00:00",
         "checked_urls": 43,
         "verified_urls": 43,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 82,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10961,12 +11381,19 @@
       "count": 56,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:23.819115+00:00",
+        "checked_at": "2026-12-27T23:16:22.173468+00:00",
         "checked_urls": 112,
         "verified_urls": 112,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 112,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10975,12 +11402,19 @@
       "count": 41,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:28.113602+00:00",
+        "checked_at": "2026-12-27T23:16:28.723244+00:00",
         "checked_urls": 43,
         "verified_urls": 43,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 82,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -10989,12 +11423,19 @@
       "count": 45,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:32.815178+00:00",
+        "checked_at": "2026-12-27T23:16:35.982721+00:00",
         "checked_urls": 47,
         "verified_urls": 47,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 90,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11003,12 +11444,19 @@
       "count": 38,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:40.412455+00:00",
+        "checked_at": "2026-12-27T23:16:45.921601+00:00",
         "checked_urls": 76,
         "verified_urls": 76,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 76,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11017,12 +11465,19 @@
       "count": 27,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:45.814763+00:00",
+        "checked_at": "2026-12-27T23:16:53.635249+00:00",
         "checked_urls": 54,
         "verified_urls": 54,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 54,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11031,12 +11486,19 @@
       "count": 44,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:46.719480+00:00",
+        "checked_at": "2026-12-27T23:16:56.785782+00:00",
         "checked_urls": 9,
         "verified_urls": 9,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 88,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11045,12 +11507,19 @@
       "count": 23,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:58:51.315050+00:00",
+        "checked_at": "2026-12-27T23:17:03.728673+00:00",
         "checked_urls": 46,
         "verified_urls": 46,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 46,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11059,12 +11528,19 @@
       "count": 50,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:01.314980+00:00",
+        "checked_at": "2026-12-27T23:17:16.079397+00:00",
         "checked_urls": 100,
         "verified_urls": 100,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 100,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11073,12 +11549,19 @@
       "count": 50,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:11.312134+00:00",
+        "checked_at": "2026-12-27T23:17:28.423970+00:00",
         "checked_urls": 100,
         "verified_urls": 100,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 100,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11087,12 +11570,19 @@
       "count": 41,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:19.526789+00:00",
+        "checked_at": "2026-12-27T23:17:39.080717+00:00",
         "checked_urls": 82,
         "verified_urls": 82,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 82,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11106,12 +11596,19 @@
       "count": 57,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:30.925084+00:00",
+        "checked_at": "2026-12-27T23:17:54.013994+00:00",
         "checked_urls": 114,
         "verified_urls": 114,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 114,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11125,12 +11622,19 @@
       "count": 50,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:36.120574+00:00",
+        "checked_at": "2026-12-27T23:18:02.862519+00:00",
         "checked_urls": 52,
         "verified_urls": 52,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 100,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11144,12 +11648,19 @@
       "count": 12,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:38.514200+00:00",
+        "checked_at": "2026-12-27T23:18:08.849347+00:00",
         "checked_urls": 24,
         "verified_urls": 24,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 24,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11158,12 +11669,19 @@
       "count": 44,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:47.391728+00:00",
+        "checked_at": "2026-12-27T23:18:20.035958+00:00",
         "checked_urls": 88,
         "verified_urls": 88,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 88,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11172,12 +11690,19 @@
       "count": 26,
       "icon_status": "ok",
       "icon_check": {
-        "checked_at": "2026-12-22T06:59:52.611387+00:00",
+        "checked_at": "2026-12-27T23:18:27.601154+00:00",
         "checked_urls": 52,
         "verified_urls": 52,
         "rewritten_fields": 0,
         "unresolved_fields": 0,
         "missing_fields": 0
+      },
+      "schema_hash_comparison": {
+        "same_hash": 52,
+        "changed_hash": 0,
+        "not_comparable": 0,
+        "new_achievements": 0,
+        "removed_achievements": 0
       }
     },
     {
@@ -11283,6 +11808,30 @@
       "wiki": "alice_madness_returns",
       "status": "error",
       "error": "ValueError"
+    },
+    {
+      "wiki": "blazblue_ct",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "sf4",
+      "status": "error",
+      "error": "ValueError"
+    },
+    {
+      "wiki": "killerisdead",
+      "status": "ok",
+      "count": 48,
+      "icon_status": "ok",
+      "icon_check": {
+        "checked_at": "2026-12-27T23:18:59.551726+00:00",
+        "checked_urls": 96,
+        "verified_urls": 96,
+        "rewritten_fields": 0,
+        "unresolved_fields": 0,
+        "missing_fields": 0
+      }
     }
   ]
 }

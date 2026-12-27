@@ -1,8 +1,8 @@
 {
   "appid": 287290,
   "wiki": "biohazard_rev2",
-  "updated_at": "2026-12-26T22:25:39.424086+00:00",
-  "schema_updated_at": "2026-12-20T21:55:38.344455+00:00",
+  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "schema_updated_at": "2026-12-27T22:39:24.599478+00:00",
   "achievements": [
     {
       "name": "ACH_ALL_EP1_CLEAR",
@@ -172,7 +172,7 @@
       "description": "[MAIN EPISODE] 1発の弾丸で、2体の敵を倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/62d0b3b33bb435dc235c3ff73712847eb77c13ec.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/0beeb1466525beb933deef835d7b74e3d6ddf2d7.jpg",
-      "percent": "10.5"
+      "percent": "10.4"
     },
     {
       "name": "ACH_HOMU_WEAPON_DEST",
@@ -436,7 +436,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:56:04.348597+00:00",
+    "checked_at": "2026-12-27T23:12:59.350502+00:00",
     "checked_urls": 86,
     "verified_urls": 86,
     "rewritten_fields": 0,
