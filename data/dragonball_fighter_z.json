@@ -1,8 +1,8 @@
 {
   "appid": 678950,
   "wiki": "dragonball_fighter_z",
-  "updated_at": "2026-12-27T22:39:24.599478+00:00",
-  "schema_updated_at": "2026-12-22T00:59:42.363409+00:00",
+  "updated_at": "2026-12-29T02:04:54.730528+00:00",
+  "schema_updated_at": "2026-12-29T02:04:54.730528+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT001",
@@ -22,7 +22,7 @@
       "description": "【アーケードモード】　超重力宇宙船コースをクリアする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/678950/dad8f2871cc4f9569b7d2f19e605401768c742e9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/678950/ce65704528417a51dec51e76ac0403c7cd677e33.jpg",
-      "percent": "20.7"
+      "percent": "20.8"
     },
     {
       "name": "ACHIEVEMENT003",
@@ -351,7 +351,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:46:40.570241+00:00",
+    "checked_at": "2026-12-29T02:30:55.488871+00:00",
     "checked_urls": 70,
     "verified_urls": 70,
     "rewritten_fields": 0,

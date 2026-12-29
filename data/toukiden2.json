@@ -1,8 +1,8 @@
 {
   "appid": 551730,
   "wiki": "toukiden2",
-  "updated_at": "2026-12-27T22:39:24.599478+00:00",
-  "schema_updated_at": "2026-12-22T00:59:42.363409+00:00",
+  "updated_at": "2026-12-29T02:04:54.730528+00:00",
+  "schema_updated_at": "2026-12-29T02:04:54.730528+00:00",
   "achievements": [
     {
       "name": "TROPHY_000",
@@ -172,7 +172,7 @@
       "description": "１つの武器を最大まで鍛錬した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/551730/93f5acc44f233a821a16db4fb9aaff0edfe07e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/551730/e8331f742971f61aceefead1a079f7879267b22c.jpg",
-      "percent": "5.2"
+      "percent": "5.1"
     },
     {
       "name": "TROPHY_017",
@@ -252,7 +252,7 @@
       "description": "禊場で異性の仲間と過ごした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/551730/68ae58d20dceb7bba50a82a6117aa3312fa1b435.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/551730/e8331f742971f61aceefead1a079f7879267b22c.jpg",
-      "percent": "24.7"
+      "percent": "24.6"
     },
     {
       "name": "TROPHY_025",
@@ -506,7 +506,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:52:08.946874+00:00",
+    "checked_at": "2026-12-29T02:34:32.485047+00:00",
     "checked_urls": 51,
     "verified_urls": 51,
     "rewritten_fields": 0,

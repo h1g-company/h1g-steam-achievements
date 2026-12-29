@@ -1,7 +1,7 @@
 {
   "appid": 1276760,
   "wiki": "db_thebreakers",
-  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "updated_at": "2026-12-29T02:04:54.730528+00:00",
   "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
@@ -52,7 +52,7 @@
       "description": "いずれかのレイダーのスキルを+20まで強化する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ec5bc8525c715f54f701d31cc946511e3092cb47.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/d270ce42c9056278660a59ace00f52103ea361bc.jpg",
-      "percent": "14.2"
+      "percent": "14.3"
     },
     {
       "name": "ACHIEVEMENT_5",
@@ -82,7 +82,7 @@
       "description": "サバイバーレベル30になる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/6b0433f8bdf9189d15b53d8e19d37263186aab0e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/526c294a8dc9a7ba2af1001416529a5068a163bb.jpg",
-      "percent": "35.3"
+      "percent": "35.4"
     },
     {
       "name": "ACHIEVEMENT_8",
@@ -92,7 +92,7 @@
       "description": "レイダーレベル30になる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ee53174b5833a168e6435070a363af2c8e58596b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/78607953cb7851e31c4d4fd1c1e85f6c224732e3.jpg",
-      "percent": "14.0"
+      "percent": "14.3"
     },
     {
       "name": "ACHIEVEMENT_9",
@@ -242,7 +242,7 @@
       "description": "チェンジパワーを集めてレベル３に到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/30e962a87b680c954faf4aef5d913bda64050ae6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/077db2fa231997522b8af5417f409a7edcb62f6e.jpg",
-      "percent": "52.9"
+      "percent": "52.8"
     },
     {
       "name": "ACHIEVEMENT_24",
@@ -262,7 +262,7 @@
       "description": "味方にフィニッシュを決めようとしているレイダーを止める",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ee96f137a12a1323069ae9ebc7c77dc7d4fdad49.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/271ebb1d4a258b7876e1c07147158364134aabbc.jpg",
-      "percent": "36.2"
+      "percent": "36.1"
     },
     {
       "name": "ACHIEVEMENT_26",
@@ -272,7 +272,7 @@
       "description": "必殺技を使用している相手にバニッシュムーブを当てる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/c3399dc0ccb36230f3413fb008fd7c0c873f4ad9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/1a429366016ae3e01ac0fc792ce2aff6711d8de3.jpg",
-      "percent": "20.7"
+      "percent": "20.6"
     },
     {
       "name": "ACHIEVEMENT_27",
@@ -292,7 +292,7 @@
       "description": "レイダーより低いレベルのドラゴンチェンジで超タイムマシン起動システムを破壊しようとしているレイダーに殴りかかる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/b5163e7511a8f7065a7bb6eea0f737bf6ef427f8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/861616d15a2fb3c4060e932d3efa087065177209.jpg",
-      "percent": "26.7"
+      "percent": "26.6"
     },
     {
       "name": "ACHIEVEMENT_29",
@@ -312,7 +312,7 @@
       "description": "1マッチ中に3人のダウンした味方を蘇生する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/8b3935e70d7d811a28862ef85461525a43bdac1f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/bbc0838b6a9d65464fab4705e7c440e032062762.jpg",
-      "percent": "39.5"
+      "percent": "39.4"
     },
     {
       "name": "ACHIEVEMENT_31",
@@ -332,7 +332,7 @@
       "description": "エモーションする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/da06c6f5f474e6ceafdecf1feba74de042aa7681.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/4b70027c855f16758af4dce249f9dd4796e06250.jpg",
-      "percent": "68.3"
+      "percent": "68.2"
     },
     {
       "name": "ACHIEVEMENT_33",
@@ -352,7 +352,7 @@
       "description": "味方のシグナルに返答する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/824f8144dd47b031e7ed11eb6315111411a3fa17.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/7896c4d8ffdafaf24824f03a2b6f3ad0619446dc.jpg",
-      "percent": "17.7"
+      "percent": "17.8"
     },
     {
       "name": "ACHIEVEMENT_35",
@@ -362,7 +362,7 @@
       "description": "スタンプを送信する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/2db252e8dc4a241228a03e0f7cf743c769a2d885.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/fdf825933aacc72a2c22ff5ed2ed575dd8a8c28c.jpg",
-      "percent": "57.6"
+      "percent": "57.5"
     },
     {
       "name": "ACHIEVEMENT_36",
@@ -372,7 +372,7 @@
       "description": "レイダーでセリフを使用する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/dd88aebdb38c759391c270d3a128f1dfccc1265e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/aa92ee1bf3f6d36ca816c00cdfd8c70b1e9a40be.jpg",
-      "percent": "42.3"
+      "percent": "42.2"
     },
     {
       "name": "ACHIEVEMENT_37",

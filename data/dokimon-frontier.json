@@ -1,7 +1,7 @@
 {
   "appid": 5589330,
   "wiki": "dokimon-frontier",
-  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "updated_at": "2026-12-29T02:04:54.730528+00:00",
   "schema_updated_at": "2026-12-23T23:30:30.951807+00:00",
   "achievements": [
     {
@@ -42,7 +42,7 @@
       "description": "Beat an area's Guardian.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/2b46af93d677e19fe6030ccb23437596a76cc793.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/c87af28b15aabdcedb50eab88b91451e7b4ffd51.jpg",
-      "percent": "56.8"
+      "percent": "56.7"
     },
     {
       "name": "mission_clear",
@@ -52,7 +52,7 @@
       "description": "Clear Tier I of any area.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a0fa5d10085f2a568f2d8ad4f1850604260354ca.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/a0f28306bd0cdb7438625882d709ac4b5d0a5df1.jpg",
-      "percent": "48.9"
+      "percent": "48.8"
     },
     {
       "name": "glow_up",
@@ -132,7 +132,7 @@
       "description": "Clear Tier V in all 13 areas.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/f08832b5a18019ee3b196598d9901747e8fb876a.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/41116b154afb575845c6c719c40031799fa0b399.jpg",
-      "percent": "1.1"
+      "percent": "1.0"
     },
     {
       "name": "rush_hour",
@@ -192,7 +192,7 @@
       "description": "Win 10 battles in a row in Streak.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/645ca9451880b436c15f2174815e2fa97d8a2b65.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/fdbca626a021f5f9fe109ce9413abb2352f91af2.jpg",
-      "percent": "3.9"
+      "percent": "4.0"
     },
     {
       "name": "sora_keeps_count",
@@ -222,7 +222,7 @@
       "description": "Catch 50 kinds of Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/ca05be36c78c7826f39da0c05ea9c266cf387429.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/435f9163e2dcc7666efb23aac6541c15524a1565.jpg",
-      "percent": "4.8"
+      "percent": "4.7"
     },
     {
       "name": "full_house",
@@ -242,7 +242,7 @@
       "description": "Catch or evolve one of the 3 legendary Dokimon.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6a6ca57ee3a42be878001e1be67e74b1bb3868c9.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/d898e5e21a7b478302a2eb023e1b40d004ded9da.jpg",
-      "percent": "11.7"
+      "percent": "11.6"
     },
     {
       "name": "rookie_no_more",
@@ -252,7 +252,7 @@
       "description": "Reach Ranger Lv 10.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/d3a9a1fbb13140cc12e10bfb9969f75d393f1ceb.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/4e834ddd860883b3dfda587b9c871ec80b105179.jpg",
-      "percent": "11.2"
+      "percent": "11.1"
     },
     {
       "name": "seasoned_ranger",
@@ -292,7 +292,7 @@
       "description": "Buy an outfit at the mirror and wear it.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/4372ae25236e5a8234d42f04563f12a0e2f4f367.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/283492e378554d2fa726237770a8c1ee84aa94ef.jpg",
-      "percent": "33.5"
+      "percent": "32.6"
     },
     {
       "name": "room_for_one",
@@ -302,7 +302,7 @@
       "description": "Put a Dokimon in the Doki Chamber.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/70fd7148b9598e3c3e03d9a2d5cec70f966de93f.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/6a40dae9ecf92ffeeb59f3904f5d25155a68d214.jpg",
-      "percent": "50.8"
+      "percent": "50.7"
     },
     {
       "name": "lumis_errands",
@@ -322,7 +322,7 @@
       "description": "Land one of the nine top-tier moves.",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/c55c4f91f3442d7c95154af54f7408a1a34c83cc.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/5589330/dcd47944197ff0480ece13135bddc6e301c36b69.jpg",
-      "percent": "4.4"
+      "percent": "4.3"
     }
   ],
   "icon_check": {

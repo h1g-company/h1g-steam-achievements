@@ -1,7 +1,7 @@
 {
   "appid": 4611990,
   "wiki": "jsp3",
-  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "updated_at": "2026-12-29T02:04:54.730528+00:00",
   "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
@@ -12,7 +12,7 @@
       "description": "杉屋旅館の通常業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/763a8365a5f9be73743288bde465ad4f15385020.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/d8f3ba362cf44043041a8f2a81a11dc7fe3101b5.jpg",
-      "percent": "54.6"
+      "percent": "54.7"
     },
     {
       "name": "stage2_normal_clear",
@@ -22,7 +22,7 @@
       "description": "青い家の通常業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/5a326b87fbb4f11aef91d7414c9f2b01e101611d.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/ab291f8a5ad93bf5e02a8d97d2bdde1457d185f7.jpg",
-      "percent": "48.1"
+      "percent": "48.2"
     },
     {
       "name": "stage3_normal_clear",
@@ -32,7 +32,7 @@
       "description": "観音崎公園の通常業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/50eac3c4c210d9901d3b594bf46d90ae2a0cd483.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/6674130ba500fd78367d106afe962194545e5348.jpg",
-      "percent": "45.5"
+      "percent": "45.6"
     },
     {
       "name": "stage4_normal_clear",
@@ -51,7 +51,7 @@
       "description": "全物件の通常業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/83d8acc4682e74b7610a29cc68345b4b62bd8386.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/86b6bed196b8afe5a9c143964cdebce5d446f7b7.jpg",
-      "percent": "35.7"
+      "percent": "35.6"
     },
     {
       "name": "stage1_hard_clear",
@@ -61,7 +61,7 @@
       "description": "杉屋旅館の特別手当業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/c2b686d1878725200c5ad9d3e0c9adf4c09a4601.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/d863b26e1693f30b151d43c3e33a709a590832ce.jpg",
-      "percent": "23.4"
+      "percent": "23.3"
     },
     {
       "name": "stage2_hard_clear",
@@ -120,7 +120,7 @@
       "description": "杉屋旅館の通常業務の異常をすべて報告した",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/a1fb8b2111413ce36e4bad9e0ab0a14f551c145e.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/46df1279c3e2e0ef7cb7d138ecf7e0cfc58cc61b.jpg",
-      "percent": "12.9"
+      "percent": "13.0"
     },
     {
       "name": "stage2_normal_allanomalies",
@@ -169,7 +169,7 @@
       "description": "杉屋旅館の特別手当業務の異常をすべて報告した",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/492bb4ae6c6088f16b9cee25c756a03a26a97d36.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/95520a61d006b98f41dc538a167045441b281412.jpg",
-      "percent": "9.7"
+      "percent": "9.8"
     },
     {
       "name": "stage2_hard_allanomalies",
@@ -218,7 +218,7 @@
       "description": "杉屋旅館の協力業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/d40b4effdf85a45909d7b782fe393aae1406ce47.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/fd31579867449b46cd9b994b54e83105a7890620.jpg",
-      "percent": "38.2"
+      "percent": "38.1"
     },
     {
       "name": "stage2_multi_clear",
@@ -228,7 +228,7 @@
       "description": "青い家の協力業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/5971a4ea420025750d16699c393763af8b8f1d0c.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/ead976829d7a9499883d4c92243cd8ecdfd5349d.jpg",
-      "percent": "31.2"
+      "percent": "31.1"
     },
     {
       "name": "stage3_multi_clear",

@@ -1,7 +1,7 @@
 {
   "appid": 2058180,
   "wiki": "judgeeyes",
-  "updated_at": "2026-12-27T22:39:24.599478+00:00",
+  "updated_at": "2026-12-29T02:04:54.730528+00:00",
   "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
   "achievements": [
     {
@@ -51,7 +51,7 @@
       "description": "Chapter4をクリアした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/88c875b4f3d21a096d050c98c7a38601fa8d335b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/897c75bb4f1a155fe6fd155df257f52220ef6fb0.jpg",
-      "percent": "52.8"
+      "percent": "52.9"
     },
     {
       "name": "JUDGE_MAIN_STORY_02_HIDDEN",
@@ -98,7 +98,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/0e553141a3ea355bd589c8223d1dfe2c6d997714.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/fa017230fa262bcff931f01a38ab93e32ed466f6.jpg",
-      "percent": "39.7"
+      "percent": "39.8"
     },
     {
       "name": "JUDGE_MAIN_STORY_05",
@@ -246,7 +246,7 @@
       "description": "４人のガールフレンドから告白された。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/102ecbb982d6e7181b589557764551def1105306.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/1963dd779eaffb5bbd0ec891bbaec5f932ebc146.jpg",
-      "percent": "13.9"
+      "percent": "14.0"
     },
     {
       "name": "JUDGE_SKILL_A",
@@ -256,7 +256,7 @@
       "description": "スキルを３０個習得した。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/fa185566008d27bb7ffd1f161770aca31d07885e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/cf3a26d3009ccf04a8588032578ee5fd2bbc77d5.jpg",
-      "percent": "58.3"
+      "percent": "58.4"
     },
     {
       "name": "JUDGE_SKILL_B",
@@ -266,7 +266,7 @@
       "description": "スキルを６０個習得した。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/fa185566008d27bb7ffd1f161770aca31d07885e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/cf3a26d3009ccf04a8588032578ee5fd2bbc77d5.jpg",
-      "percent": "44.4"
+      "percent": "44.5"
     },
     {
       "name": "JUDGE_SKILL_ALL",
@@ -286,7 +286,7 @@
       "description": "ＫＡＭＧＯのショップミッションのうち５店舗をクリアした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/8001ba6f3bcaf37ea3f2bd27536fb479d64702d8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/2716625e13a4e56b927822d8e04df164845c6d15.jpg",
-      "percent": "27.7"
+      "percent": "27.8"
     },
     {
       "name": "JUDGE_KAMGO_SHOP_B",
@@ -316,7 +316,7 @@
       "description": "ＫＡＭＧＯのコンプリートミッションを１０個クリアした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/8001ba6f3bcaf37ea3f2bd27536fb479d64702d8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/2716625e13a4e56b927822d8e04df164845c6d15.jpg",
-      "percent": "55.3"
+      "percent": "55.4"
     },
     {
       "name": "JUDGE_KAMGO_COMPLETE_B",
@@ -326,7 +326,7 @@
       "description": "ＫＡＭＧＯのコンプリートミッションを３０個クリアした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/8001ba6f3bcaf37ea3f2bd27536fb479d64702d8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/2716625e13a4e56b927822d8e04df164845c6d15.jpg",
-      "percent": "35.7"
+      "percent": "35.8"
     },
     {
       "name": "JUDGE_KAMGO_COMPLETE_ALL",
@@ -366,7 +366,7 @@
       "description": "ドローンの累計操作時間が６０分を超えた。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/f508cf51be7921547f0be2634e7f33daa379910e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/a1be4a3d90c73b3ae84cb4d186efa13082dbb96e.jpg",
-      "percent": "5.2"
+      "percent": "5.3"
     },
     {
       "name": "JUDGE_PLAYED_FPS_MODE_BY_DRONE",
@@ -424,7 +424,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/b7f1371c3348774fb5bfa3c4e8dfd3cffd5dc691.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2058180/2dc618d433a6a9abadd35a16fd83b9bf36557ed6.jpg",
-      "percent": "7.4"
+      "percent": "7.5"
     },
     {
       "name": "JUDGE_ALL_ARCADE_GAME_PLAYED",

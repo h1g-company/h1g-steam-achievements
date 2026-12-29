@@ -1,8 +1,8 @@
 {
   "appid": 550,
   "wiki": "left4dead2",
-  "updated_at": "2026-12-27T22:39:24.599478+00:00",
-  "schema_updated_at": "2026-12-22T00:59:42.363409+00:00",
+  "updated_at": "2026-12-29T02:04:54.730528+00:00",
+  "schema_updated_at": "2026-12-29T02:04:54.730528+00:00",
   "achievements": [
     {
       "name": "ACH_HONK_A_CLOWNS_NOSE",
@@ -682,7 +682,7 @@
       "description": "対戦モード内の特殊感染者がドロップしたギフトを3つ集める。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/550/6378d5648f017f2c1039b927f7e4995fd4cc87ab.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/550/bbdbc3e9dde37cf3e5dacc5b38e6c30f9e7410dd.jpg",
-      "percent": "7.0"
+      "percent": "7.1"
     },
     {
       "name": "ACH_HELP_FREE_PLAYER_SURVIVE",
@@ -1016,7 +1016,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T06:52:54.049354+00:00",
+    "checked_at": "2026-12-29T02:35:30.390691+00:00",
     "checked_urls": 202,
     "verified_urls": 202,
     "rewritten_fields": 0,
