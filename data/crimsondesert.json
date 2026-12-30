@@ -1,8 +1,8 @@
 {
   "appid": 3321460,
   "wiki": "crimsondesert",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "NoviceAdventurer",
@@ -32,7 +32,7 @@
       "description": "「迷路」チャレンジを完了する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/119768c5fce4b96db3c8a45c5b918f75844c1d2d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/1c02a4dd34c24b2995f38fb8bcfaab0cf668ca2a.jpg",
-      "percent": "2.6"
+      "percent": "2.7"
     },
     {
       "name": "TowerBreaker",
@@ -282,7 +282,7 @@
       "description": "メインクエストチャプター7を完了する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/30efce32e45de2979d7405ca7a6df2b5bc957cae.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/19446c5736708aee5d9e0302ba222c92e60382f8.jpg",
-      "percent": "29.3"
+      "percent": "29.2"
     },
     {
       "name": "UltimateHunter",
@@ -312,7 +312,7 @@
       "description": "メインクエストを完了する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/790e5659ae8d8b915e47e57d753080df8724eb98.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3321460/40334f1caf8253b49bc393c9829124179419713f.jpg",
-      "percent": "11.8"
+      "percent": "11.9"
     },
     {
       "name": "ConqueroroftheAbysses",
@@ -416,7 +416,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:53:47.994626+00:00",
+    "checked_at": "2026-12-30T00:16:29.558601+00:00",
     "checked_urls": 82,
     "verified_urls": 82,
     "rewritten_fields": 0,

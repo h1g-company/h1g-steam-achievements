@@ -1,8 +1,8 @@
 {
   "appid": 694280,
   "wiki": "zombiearmy4",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "SE_COMPLETE_MILAN",
@@ -382,7 +382,7 @@
       "description": "ゾンビとなって復活した友人を殺す",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/694280/2f8cfba6b89e7790ed6e9c8e2019474885b6dfc5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/694280/6836d282e5297f4a042175b97e988d4967a21539.jpg",
-      "percent": "29.4"
+      "percent": "29.5"
     },
     {
       "name": "SE_TAKEDOWN_A_BLIND_SCREAMER",
@@ -422,7 +422,7 @@
       "description": "特攻ゾンビを自身の爆発物で爆死させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/694280/0970c58eadb79f202449e20e3cff5e5857f24cfd.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/694280/154f802903b540a4aa8781ac4c72d606727087ec.jpg",
-      "percent": "60.6"
+      "percent": "60.7"
     },
     {
       "name": "SE_KILL_X_ZOMBIES",
@@ -706,7 +706,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:10:31.757462+00:00",
+    "checked_at": "2026-12-30T00:33:35.079635+00:00",
     "checked_urls": 140,
     "verified_urls": 140,
     "rewritten_fields": 0,

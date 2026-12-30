@@ -1,8 +1,8 @@
 {
   "appid": 680420,
   "wiki": "outriders",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ach_story_1",
@@ -74,7 +74,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/680420/3e957704ba570dde304460eb4ec2c0ed30a1ee06.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/680420/0092b3f0e694005fd25123c05062226644e88990.jpg",
-      "percent": "52.9"
+      "percent": "53.0"
     },
     {
       "name": "ach_story_end",
@@ -163,7 +163,7 @@
       "description": "敵を3500体倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/680420/e6fc8de18c9c37b0122583918ed9595a12015e41.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/680420/7f96f026a6247a1770a2b19ad2ca1027be8389f8.jpg",
-      "percent": "53.8"
+      "percent": "53.9"
     },
     {
       "name": "ach_kills_2",
@@ -517,7 +517,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:34:06.630952+00:00",
+    "checked_at": "2026-12-29T23:56:37.197757+00:00",
     "checked_urls": 104,
     "verified_urls": 104,
     "rewritten_fields": 0,

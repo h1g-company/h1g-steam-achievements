@@ -1,8 +1,8 @@
 {
   "appid": 939960,
   "wiki": "fcnd",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "FCNewDawn_Ach_1",
@@ -72,7 +72,7 @@
       "description": "セレニーの貴重品を回収する。ホストのみ",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6f09624316142149c13e874572fd6da110dbfec1.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/fe671c3663b6e857605f3904164ce72f06edc508.jpg",
-      "percent": "17.5"
+      "percent": "17.4"
     },
     {
       "name": "FCNewDawn_Ach_8",
@@ -92,7 +92,7 @@
       "description": "ニック・ライとカルミナ、キムを再会させる。ホストのみ",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/b518b6a7ac99051172aa6a1a7003f52fc10a2369.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/469aa3d3b7667b6077b810db57aa9fc4cc79a0cd.jpg",
-      "percent": "15.4"
+      "percent": "15.3"
     },
     {
       "name": "FCNewDawn_Ach_10",
@@ -122,7 +122,7 @@
       "description": "ハイウェイマンの補給物資を横取りする。ただし、厳重に守られているので注意すること",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/efbef0aa478e109d57736847a0f8d24fcb1830de.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/5078a1882900499a082eebebe352791449fe2b9d.jpg",
-      "percent": "21.4"
+      "percent": "21.3"
     },
     {
       "name": "FCNewDawn_Ach_13",
@@ -172,7 +172,7 @@
       "description": "エタノールを積載したタンクローリーを奪い、味方の基地まで運ぶ",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6b50e7d187c05b9e6fbe68176a373ecf1ee2ee56.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/c62c4a3f10630cfc2a27595aac3b35cf05049cce.jpg",
-      "percent": "12.5"
+      "percent": "12.4"
     },
     {
       "name": "FCNewDawn_Ach_18",
@@ -232,7 +232,7 @@
       "description": "政府専用機墜落現場の探検でサム・フィッシャーのコスチュームを見つける",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/bb58afeb5333ce790bcf9b7bc2130e414ec489fa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/939960/6673995affcb35adfa1d296c33b2bb3523588689.jpg",
-      "percent": "2.4"
+      "percent": "2.3"
     },
     {
       "name": "FCNewDawn_Ach_24",
@@ -506,7 +506,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:55:15.189554+00:00",
+    "checked_at": "2026-12-30T01:19:05.090247+00:00",
     "checked_urls": 100,
     "verified_urls": 100,
     "rewritten_fields": 0,

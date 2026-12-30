@@ -1,8 +1,8 @@
 {
   "appid": 2452080,
   "wiki": "sf2r",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "DefeatedEgg",
@@ -32,7 +32,7 @@
       "description": "死せる賢者を倒した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
-      "percent": "32.8"
+      "percent": "32.7"
     },
     {
       "name": "OverArtsSkill30",
@@ -42,7 +42,7 @@
       "description": "いずれかの技・術のスキルレベルが30に達した ※成長能力継承は含まない",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
-      "percent": "49.1"
+      "percent": "49.0"
     },
     {
       "name": "LearnAllArts",
@@ -52,7 +52,7 @@
       "description": "全ての技を覚えた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
-      "percent": "13.2"
+      "percent": "13.1"
     },
     {
       "name": "LearnAllFusionArts",
@@ -82,7 +82,7 @@
       "description": "チップ流通量が15,000を超えた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
-      "percent": "28.2"
+      "percent": "28.1"
     },
     {
       "name": "Renkei4",
@@ -92,7 +92,7 @@
       "description": "4連携を発生させた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
-      "percent": "46.8"
+      "percent": "46.7"
     },
     {
       "name": "JoinAllChar",
@@ -102,7 +102,7 @@
       "description": "パーティ加入キャラクターを全員仲間にした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
-      "percent": "34.0"
+      "percent": "33.9"
     },
     {
       "name": "JoinAllDigger",
@@ -112,7 +112,7 @@
       "description": "DIG!DIG!ディガーのディガーを全員仲間にした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/7bd6f1714ab7bf5e83b5dbeb1f3f967f2738432c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/733e1abb4cd45319cccf196de8120535fd77e8e5.jpg",
-      "percent": "16.0"
+      "percent": "15.9"
     },
     {
       "name": "ClearGoldMine",
@@ -142,7 +142,7 @@
       "description": "ゴールデンアクスを敵から入手した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "22.1"
+      "percent": "22.0"
     },
     {
       "name": "FirstSkillInDuel",
@@ -172,7 +172,7 @@
       "description": "初めて合成術を学習した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "84.7"
+      "percent": "84.6"
     },
     {
       "name": "FirstRenkei",
@@ -202,7 +202,7 @@
       "description": "初めてロールの変更を行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "57.4"
+      "percent": "57.3"
     },
     {
       "name": "FirstInheritance",
@@ -212,7 +212,7 @@
       "description": "初めて成長能力継承を行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "65.2"
+      "percent": "65.1"
     },
     {
       "name": "FirstItemDisposal",
@@ -232,7 +232,7 @@
       "description": "初めてアイテムを修理した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "59.7"
+      "percent": "59.6"
     },
     {
       "name": "FirstItemCreate",
@@ -272,7 +272,7 @@
       "description": "敵からアイテムを入手してアイテム所持数がいっぱいになった",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "50.2"
+      "percent": "50.1"
     },
     {
       "name": "Over100000CR",
@@ -302,7 +302,7 @@
       "description": "バトルでLPを消費して技・術を使用した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "56.0"
+      "percent": "55.9"
     },
     {
       "name": "CombatArcher",
@@ -312,7 +312,7 @@
       "description": "コンバットで弓兵の支援を受けた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "58.9"
+      "percent": "58.8"
     },
     {
       "name": "GustavWinBandit",
@@ -322,7 +322,7 @@
       "description": "『ギュスターヴ１５才』で野盗をデュエルで倒した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "82.0"
+      "percent": "81.9"
     },
     {
       "name": "WillGetQuel",
@@ -371,7 +371,7 @@
       "description": "グリフォンを倒した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "33.4"
+      "percent": "33.3"
     },
     {
       "name": "DefeatedPursuer",
@@ -431,7 +431,7 @@
       "description": "ヴェスティアのランチメニューを全て見た",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "9.7"
+      "percent": "9.6"
     },
     {
       "name": "JohanPosion",
@@ -441,11 +441,11 @@
       "description": "ヨハンがサソリの毒で倒れた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/0fb60131dc129f0e722ea2b79cdbd9b94bb14e67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2452080/6bdefde6d94a1ba10062b100e323bf08d810fb4a.jpg",
-      "percent": "42.2"
+      "percent": "42.1"
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:59:13.426376+00:00",
+    "checked_at": "2026-12-30T00:21:59.351044+00:00",
     "checked_urls": 6,
     "verified_urls": 6,
     "rewritten_fields": 0,

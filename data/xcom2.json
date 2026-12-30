@@ -1,8 +1,8 @@
 {
   "appid": 268500,
   "wiki": "xcom2",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "Achievement_0",
@@ -175,7 +175,7 @@
       "description": "待ち伏せを成功させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268500/26db2cccf9d5a9b167792a9834a93588078087ef.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
-      "percent": "77.3"
+      "percent": "77.2"
     },
     {
       "name": "Achievement_19",
@@ -445,7 +445,7 @@
       "description": "アドヴェント・オフィサーをスカルジャックする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268500/de619fc8f80233b7b03fcac07ff8dc62cab08385.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
-      "percent": "57.3"
+      "percent": "57.2"
     },
     {
       "name": "Achievement_46",
@@ -463,7 +463,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268500/9a7f50ccb6f019bb33e43676fbbca9cc0ad9b7d0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
-      "percent": "32.4"
+      "percent": "32.3"
     },
     {
       "name": "Achievement_48",
@@ -876,7 +876,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:44:02.274948+00:00",
+    "checked_at": "2026-12-30T00:06:31.949538+00:00",
     "checked_urls": 91,
     "verified_urls": 91,
     "rewritten_fields": 0,

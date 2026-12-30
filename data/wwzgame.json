@@ -1,8 +1,8 @@
 {
   "appid": 699130,
   "wiki": "wwzgame",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "PP_SPECIALIST",
@@ -102,7 +102,7 @@
       "description": "Finish any level without dealing friendly damage",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/699130/7d36ee3a7ad43d421105e6f74a07a2ef90226889.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/699130/5445f57109f03213e0e089ca112ae06a98d96344.jpg",
-      "percent": "23.0"
+      "percent": "23.1"
     },
     {
       "name": "PVE_IMMUNITY",
@@ -232,7 +232,7 @@
       "description": "Burn 10 zombies with one gasoline puddle",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/699130/d21f47cfa81668366b57746147abac9a45fbaee7.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/699130/d8245865b26debb33047388ad80f5e140b501466.jpg",
-      "percent": "57.3"
+      "percent": "57.4"
     },
     {
       "name": "ENV_BUILDER",
@@ -356,7 +356,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:57:22.405114+00:00",
+    "checked_at": "2026-12-30T01:21:20.517769+00:00",
     "checked_urls": 70,
     "verified_urls": 70,
     "rewritten_fields": 0,

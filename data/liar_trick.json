@@ -1,8 +1,8 @@
 {
   "appid": 1297530,
   "wiki": "liar_trick",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ANALYSIS_SUCCESS_25",
@@ -12,7 +12,7 @@
       "description": "表情分析を成功させた回数。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/764a3a6918508431950189d4b4cc6406a52d51f2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/081ef830fbc9190e861477b0f20fcefdf4300697.jpg",
-      "percent": "38.1"
+      "percent": "38.0"
     },
     {
       "name": "ANALYSIS_SUCCESS_50",
@@ -42,7 +42,7 @@
       "description": "表情分析を成功させた回数。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/3cf2fe46fd9efd10b34b98c2114b8cd2893ed03b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/68a1dafced51683636c7f18638e3f59f49799387.jpg",
-      "percent": "14.3"
+      "percent": "14.2"
     },
     {
       "name": "COMMENT_SCORE_5",
@@ -52,7 +52,7 @@
       "description": "コメント・コンプの次の段階に到達。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/d2deddfca2b5ef2365630ea607754124fd0d1568.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/63a1806b1b85d3a3f400d7ebf08f457c0ddfe0b4.jpg",
-      "percent": "43.4"
+      "percent": "43.3"
     },
     {
       "name": "COMMENT_SCORE_10",
@@ -102,7 +102,7 @@
       "description": "コメント・コンプの次の段階に到達。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/653c4d491c105f80525ed1bb4ae2010f88fd8f89.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/5794bcc0c6695474a862a28fd1987960351dc6cb.jpg",
-      "percent": "3.0"
+      "percent": "2.9"
     },
     {
       "name": "DECISION_SUCCESS_5",
@@ -112,7 +112,7 @@
       "description": "選択を成功させた回数。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/29d8099bb9156c553f0d1001dfe5252b72f45049.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/34adfbcb52a0f9b92dd347c189be2fe755fb521b.jpg",
-      "percent": "35.1"
+      "percent": "35.0"
     },
     {
       "name": "DECISION_SUCCESS_10",
@@ -282,7 +282,7 @@
       "description": "メイン・ストーリーを終了。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/950ed7273184ada03a8013bc1f2b76478f8e2421.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/710f1e87b42c9131842db1f287652fe061aa49f3.jpg",
-      "percent": "15.9"
+      "percent": "15.8"
     },
     {
       "name": "FACE_LEVEL_5",
@@ -342,7 +342,7 @@
       "description": "推理を成功させた回数。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/486ee4eda64a1e812077f78686077e417bbefa95.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1297530/586cc6f919bc0045db66c9762f03d059cf814090.jpg",
-      "percent": "43.1"
+      "percent": "43.0"
     },
     {
       "name": "REASONING_SUCCESS_20",
@@ -376,7 +376,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:46:54.679272+00:00",
+    "checked_at": "2026-12-30T01:10:30.215176+00:00",
     "checked_urls": 74,
     "verified_urls": 74,
     "rewritten_fields": 0,

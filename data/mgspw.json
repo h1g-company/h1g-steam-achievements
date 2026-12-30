@@ -1,8 +1,8 @@
 {
   "appid": 2492660,
   "wiki": "mgspw",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_QXS_002",
@@ -47,7 +47,7 @@
       "hidden": 1,
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/e906db8ce35837354389b06c1b5b47676d153ffa.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/755a373f2da017ca0131a62ae5139f9c47852681.jpg",
-      "percent": "36.6"
+      "percent": "36.7"
     },
     {
       "name": "ACH_QXS_007",
@@ -56,7 +56,7 @@
       "hidden": 1,
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/76f8cf5c1a89b93d796c1bb44e69d9eb084ac1be.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/22ccb07d0188b8419a82b6a65712c8e883a8ae64.jpg",
-      "percent": "23.6"
+      "percent": "23.7"
     },
     {
       "name": "ACH_QXS_008",
@@ -187,7 +187,7 @@
       "description": "OUTER OPSをプレイした",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/77ee01b4f2588b158d5fc1abc026b54bc3bff388.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/a06ce573b32bf0efc9ba24fd28fc2b44db763bed.jpg",
-      "percent": "48.4"
+      "percent": "48.5"
     },
     {
       "name": "ACH_QXS_022",
@@ -293,7 +293,7 @@
       "description": "カズとのデートでSランクを獲得した",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/e9f74ddaa1c7e3307ba6a841c84db624a54c10c0.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/07de9799970dea80be77109c3a2718e8f78dc052.jpg",
-      "percent": "9.1"
+      "percent": "9.2"
     },
     {
       "name": "ACH_QXS_033",
@@ -442,7 +442,7 @@
       "description": "全てのEXTRA OPSをクリアした",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/01b201d192355480375c5090fa1ba4a365fb54d0.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2492660/a0ebbbf0216730369f5613b3c6ce9a5f0d5192b2.jpg",
-      "percent": "5.3"
+      "percent": "5.4"
     },
     {
       "name": "ACH_QXS_048",
@@ -486,7 +486,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:44:19.319623+00:00",
+    "checked_at": "2026-12-30T01:07:51.703580+00:00",
     "checked_urls": 100,
     "verified_urls": 100,
     "rewritten_fields": 0,

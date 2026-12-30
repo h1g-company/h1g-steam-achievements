@@ -1,8 +1,8 @@
 {
   "appid": 1924810,
   "wiki": "kamiwaza",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "PLATINUM",
@@ -20,7 +20,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/fbdd813c6b20d7880c121f36a955b34a49842905.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/5122edab02c237abdfa75b4b2d05d308884c2a2c.jpg",
-      "percent": "13.1"
+      "percent": "13.2"
     },
     {
       "name": "BYAKUMON_CLEAR",
@@ -132,7 +132,7 @@
       "description": "おやっさんで隠れ技を3つ習得した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/79a574187cfeca5dd11e6836fe95907c539bd490.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/af9d7fff1ddc132313a4320ed046fd6c6a3228bd.jpg",
-      "percent": "34.4"
+      "percent": "34.5"
     },
     {
       "name": "LEARN_HIDE_ALL",
@@ -182,7 +182,7 @@
       "description": "新たな風呂敷を3つ手に入れた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/45fc8930630ad457b10b51859c16764a062b3718.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/03025d1304cd37dc1077a3c836e159a23fb46cac.jpg",
-      "percent": "23.0"
+      "percent": "23.1"
     },
     {
       "name": "GET_FUROSHIKI_8",
@@ -212,7 +212,7 @@
       "description": "初めてネタをこなした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/4dead07d1a743e067f53100183be92e6c38cb7cd.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1924810/9e0b74db5fb736851250f77d5d8a5d8d9c53f048.jpg",
-      "percent": "53.6"
+      "percent": "53.7"
     },
     {
       "name": "NETA_10",
@@ -456,7 +456,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:48:15.353398+00:00",
+    "checked_at": "2026-12-30T00:10:50.581901+00:00",
     "checked_urls": 92,
     "verified_urls": 92,
     "rewritten_fields": 0,

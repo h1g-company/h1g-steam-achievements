@@ -1,8 +1,8 @@
 {
   "appid": 3548040,
   "wiki": "machine_child",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "MC_ACH_00",
@@ -32,7 +32,7 @@
       "description": "コネクションを入手する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/df0821b36cc7d96cdec5ea33e44f7d90f7088735.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "80.9"
+      "percent": "81.0"
     },
     {
       "name": "MC_ACH_03",
@@ -42,7 +42,7 @@
       "description": "服を着替える",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/cd5d54789d1c09b68b63f64e8d38df40d35a269c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "72.9"
+      "percent": "73.0"
     },
     {
       "name": "MC_ACH_04",
@@ -92,7 +92,7 @@
       "description": "トレーニングアイテムを購入する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/6db179fd2e795fcb5b8e7bbbb1fe4d05c10570a4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "63.6"
+      "percent": "63.7"
     },
     {
       "name": "MC_ACH_09",
@@ -152,7 +152,7 @@
       "description": "ヒロインにタッチする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/749b854ade2da999d1d92d219ee391e1ab889a55.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "84.8"
+      "percent": "84.9"
     },
     {
       "name": "MC_ACH_15",
@@ -182,7 +182,7 @@
       "description": "スペシャルバカンスを満喫する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/f9919713fd7d09a99c002a012e0f879784a17b31.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "54.1"
+      "percent": "54.2"
     },
     {
       "name": "MC_ACH_18",
@@ -612,7 +612,7 @@
       "description": "『悪魔』のエンディングに到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/e2a9d13c77e75224f3316ea8e0dfbea20b800901.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "14.0"
+      "percent": "14.1"
     },
     {
       "name": "MC_ACH_61",
@@ -732,7 +732,7 @@
       "description": "ソフィの服コレクションをコンプリートする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/427f4f0c08f2f12c30459da4c848b9a40f3811db.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "1.5"
+      "percent": "1.4"
     },
     {
       "name": "MC_ACH_73",
@@ -752,7 +752,7 @@
       "description": "BGMコレクションをコンプリートする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/dfb04e45949617f17eadb3826af3a5ea9a8322ab.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3548040/24494aba2a90882dfb9fe78be0fbbc318b24f947.jpg",
-      "percent": "4.2"
+      "percent": "4.1"
     },
     {
       "name": "MC_ACH_75",
@@ -786,10 +786,10 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:40:37.912536+00:00",
+    "checked_at": "2026-12-30T01:04:06.109096+00:00",
     "checked_urls": 79,
     "verified_urls": 79,
-    "rewritten_fields": 1,
+    "rewritten_fields": 0,
     "unresolved_fields": 0,
     "missing_fields": 0,
     "failures": []

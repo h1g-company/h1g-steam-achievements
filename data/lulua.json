@@ -1,8 +1,8 @@
 {
   "appid": 1045620,
   "wiki": "lulua",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "PLT_COMPLETE",
@@ -12,7 +12,7 @@
       "description": "すべてのトロフィーを取得した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/7e00e0a0776d68ee9e3fde14032c147f04e16379.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "8.3"
+      "percent": "8.2"
     },
     {
       "name": "EVENT_001",
@@ -62,7 +62,7 @@
       "description": "ロロナ、トトリ、メルルの思い出のアイテムを調合した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "39.8"
+      "percent": "39.7"
     },
     {
       "name": "EVENT_006",
@@ -162,7 +162,7 @@
       "description": "育児院のみんなにカレーを作った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "35.5"
+      "percent": "35.4"
     },
     {
       "name": "EVENT_016",
@@ -172,7 +172,7 @@
       "description": "魔晶石を破壊した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "28.6"
+      "percent": "28.5"
     },
     {
       "name": "EVENT_017",
@@ -182,7 +182,7 @@
       "description": "オーレルに最強の剣を作った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "28.5"
+      "percent": "28.4"
     },
     {
       "name": "EVENT_018",
@@ -262,7 +262,7 @@
       "description": "オーレルエンディングを見た",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "18.3"
+      "percent": "18.2"
     },
     {
       "name": "EVENT_026",
@@ -382,7 +382,7 @@
       "description": "品質５００以上のアイテム調合に成功した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/04c22e9619a4661c54be1cc85bd3f316d4d818de.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "27.9"
+      "percent": "27.8"
     },
     {
       "name": "SYSTEM_007",
@@ -442,7 +442,7 @@
       "description": "ＧＸ３＿ＦＳを倒した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "35.3"
+      "percent": "35.2"
     },
     {
       "name": "BATTLE_003",
@@ -482,7 +482,7 @@
       "description": "古の竜王を倒した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/d6df887a44eeab056815dc2286f791bff04e3ea4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1045620/6f5ad379a006bbd1f1416e0626437151e252a4b9.jpg",
-      "percent": "23.4"
+      "percent": "23.3"
     },
     {
       "name": "BATTLE_007",
@@ -506,7 +506,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:50:23.435176+00:00",
+    "checked_at": "2026-12-30T01:14:01.589368+00:00",
     "checked_urls": 7,
     "verified_urls": 7,
     "rewritten_fields": 0,

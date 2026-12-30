@@ -1,8 +1,8 @@
 {
   "appid": 606150,
   "wiki": "moonlighter",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "DEFEAT_GOLEM_BOSS",
@@ -22,7 +22,7 @@
       "description": "Defeat Carnivurous Mutae",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606150/5d302e8f96123f1015f7c0d27ca3973776cdaa93.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606150/ebf248a0fd31e755cad41a050690b126cb6a99a3.jpg",
-      "percent": "24.8"
+      "percent": "24.9"
     },
     {
       "name": "DEFEAT_DESERT_BOSS",
@@ -202,7 +202,7 @@
       "description": "Discover the mistery of the 5th door",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606150/30a07494f98f2164f15df1ec294604dfb8e8e736.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606150/85d6d85dbe78d49d33ab9adf0d713424d39b45b8.jpg",
-      "percent": "13.0"
+      "percent": "13.1"
     },
     {
       "name": "GOLD_QUANTITY_I",
@@ -551,7 +551,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606150/a700b1eaf7a859aa39764c2a0269f811a41328bc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/606150/3570682414b25b499a111cdfec4f397990036609.jpg",
-      "percent": "21.5"
+      "percent": "21.6"
     },
     {
       "name": "BEAT_GAME_UNDER_TIME",
@@ -658,7 +658,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:43:45.366786+00:00",
+    "checked_at": "2026-12-30T01:07:17.095716+00:00",
     "checked_urls": 131,
     "verified_urls": 131,
     "rewritten_fields": 0,

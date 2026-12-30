@@ -1,8 +1,8 @@
 {
   "appid": 2221490,
   "wiki": "division2",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "TCTD2_Ach_1",
@@ -52,7 +52,7 @@
       "description": "アメリカ歴史博物館で尋問データを回収する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/0c03f493ecf3f177a61fab3cf6372de6155987a9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/62123085a5732069699f02587522e803a1fa07e3.jpg",
-      "percent": "40.6"
+      "percent": "40.7"
     },
     {
       "name": "TCTD2_Ach_6",
@@ -62,7 +62,7 @@
       "description": "宇宙局本部でSHDの衛星ネットワークを復旧させる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/48ff35b5e4d7875c7bce92fcbee32ff69c43ca47.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/33cbd5945c2a139e41ff2b35e7c96377712dc65e.jpg",
-      "percent": "31.5"
+      "percent": "31.6"
     },
     {
       "name": "TCTD2_Ach_7",
@@ -202,7 +202,7 @@
       "description": "車のボンネットを滑って横切る",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/c0579cd471f321e1e77c20864335ab59600ec5ff.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2221490/d9370098b8f9d4d5e945200591a1876301a56ee3.jpg",
-      "percent": "35.2"
+      "percent": "35.3"
     },
     {
       "name": "TCTD2_Ach_21",
@@ -682,7 +682,7 @@
       "description": "アッパー・ウエストサイドのイントロミッションを完了",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/aaebb3e1dfb9d782d2a4d093fde4558a08a20d90.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/c6c08bfd41a81c67ecff9312ccd75c1dfb6caf1a.jpg",
-      "percent": "1.6"
+      "percent": "1.7"
     },
     {
       "name": "TCTD2_Ach_69",
@@ -752,7 +752,7 @@
       "description": "ミッション「マジェスティック」で、1分以内に爆弾を解除する",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/8eff5de317e2bc02e4641248581a79f5b26547b6.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/14e6fa631292ff8ff6c59eefdac59d16324b6009.jpg",
-      "percent": "1.0"
+      "percent": "1.1"
     },
     {
       "name": "TCTD2_Ach_76",
@@ -772,7 +772,7 @@
       "description": "いずれかのコンパニオンのシグネチャーアビリティの最終クラスを解除する",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/8189716c7f053e79f2dcab8737bbd03681cfeb08.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/97f31b7e358edbf8cfc6a6519ff51926304ed003.jpg",
-      "percent": "1.2"
+      "percent": "1.3"
     },
     {
       "name": "TCTD2_Ach_78",
@@ -782,11 +782,11 @@
       "description": "いずれかのコンパニオンのタレントを全て解除する",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/6c96623ac48fe1cd2abb134ab29dde33a78bf2f5.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2221490/97c47e99651e6d1ebdc3f2602382bca19774bf8c.jpg",
-      "percent": "0.8"
+      "percent": "0.9"
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:59:07.034675+00:00",
+    "checked_at": "2026-12-30T01:23:07.215482+00:00",
     "checked_urls": 156,
     "verified_urls": 156,
     "rewritten_fields": 0,

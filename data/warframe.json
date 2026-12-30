@@ -1,8 +1,8 @@
 {
   "appid": 230410,
   "wiki": "warframe",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_1",
@@ -112,7 +112,7 @@
       "description": "弓 タイプの武器いずれか2つでランク30を獲得する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/20ad54bd9cab654a0481c8900ad9e0bd13e283fa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/e13a801428794d8f5f5edf8a0c3b8f78784ec4d8.jpg",
-      "percent": "12.9"
+      "percent": "12.8"
     },
     {
       "name": "ACHIEVEMENT_12",
@@ -182,7 +182,7 @@
       "description": "ガントレットもしくは格闘タイプの武器でランク10を獲得する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/fc9611384cca181cca6a6d5dbe821743875ac6fa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/6061b814a645ebcebf74bfd0231166ff3ef35a7b.jpg",
-      "percent": "13.7"
+      "percent": "13.6"
     },
     {
       "name": "ACHIEVEMENT_19",
@@ -502,7 +502,7 @@
       "description": "WARFRAMEを10種類入手する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/c61123369d3d24d85390552abf63e015e32e05af.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/1e3894693deb8a01f83b3b406209cc5b450f893c.jpg",
-      "percent": "11.3"
+      "percent": "11.2"
     },
     {
       "name": "ACHIEVEMENT_51",
@@ -932,7 +932,7 @@
       "description": "サイス、 ポールアーム もしくは スタッフ タイプの武器でランク10を獲得する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/a289a9cd506ed4746edf414ae3175ac00f1ee90c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/880862325b89127d5936c9613b5db3eec81f5f7a.jpg",
-      "percent": "26.9"
+      "percent": "26.8"
     },
     {
       "name": "ACHIEVEMENT_94",
@@ -1232,7 +1232,7 @@
       "description": "ブーメラン、 ディスクブレード もしくは 投てき タイプの武器でランク10を獲得する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/dfaf14d765b1a639d57e8aa8243a010cbb5cfd94.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/230410/52e766d4d6010e11c7ee7596c132afd59a87ba9f.jpg",
-      "percent": "25.3"
+      "percent": "25.2"
     },
     {
       "name": "ACHIEVEMENT_124",
@@ -1936,7 +1936,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:43:07.243686+00:00",
+    "checked_at": "2026-12-30T00:05:36.090452+00:00",
     "checked_urls": 386,
     "verified_urls": 386,
     "rewritten_fields": 0,

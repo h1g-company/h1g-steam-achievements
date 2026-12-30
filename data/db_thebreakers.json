@@ -1,8 +1,8 @@
 {
   "appid": 1276760,
   "wiki": "db_thebreakers",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_0",
@@ -52,7 +52,7 @@
       "description": "いずれかのレイダーのスキルを+20まで強化する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ec5bc8525c715f54f701d31cc946511e3092cb47.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/d270ce42c9056278660a59ace00f52103ea361bc.jpg",
-      "percent": "14.3"
+      "percent": "14.2"
     },
     {
       "name": "ACHIEVEMENT_5",
@@ -82,7 +82,7 @@
       "description": "サバイバーレベル30になる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/6b0433f8bdf9189d15b53d8e19d37263186aab0e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/526c294a8dc9a7ba2af1001416529a5068a163bb.jpg",
-      "percent": "35.4"
+      "percent": "35.3"
     },
     {
       "name": "ACHIEVEMENT_8",
@@ -92,7 +92,7 @@
       "description": "レイダーレベル30になる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ee53174b5833a168e6435070a363af2c8e58596b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/78607953cb7851e31c4d4fd1c1e85f6c224732e3.jpg",
-      "percent": "14.3"
+      "percent": "14.0"
     },
     {
       "name": "ACHIEVEMENT_9",
@@ -262,7 +262,7 @@
       "description": "味方にフィニッシュを決めようとしているレイダーを止める",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/ee96f137a12a1323069ae9ebc7c77dc7d4fdad49.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/271ebb1d4a258b7876e1c07147158364134aabbc.jpg",
-      "percent": "36.1"
+      "percent": "36.2"
     },
     {
       "name": "ACHIEVEMENT_26",
@@ -292,7 +292,7 @@
       "description": "レイダーより低いレベルのドラゴンチェンジで超タイムマシン起動システムを破壊しようとしているレイダーに殴りかかる",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/b5163e7511a8f7065a7bb6eea0f737bf6ef427f8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/861616d15a2fb3c4060e932d3efa087065177209.jpg",
-      "percent": "26.6"
+      "percent": "26.7"
     },
     {
       "name": "ACHIEVEMENT_29",
@@ -312,7 +312,7 @@
       "description": "1マッチ中に3人のダウンした味方を蘇生する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/8b3935e70d7d811a28862ef85461525a43bdac1f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/bbc0838b6a9d65464fab4705e7c440e032062762.jpg",
-      "percent": "39.4"
+      "percent": "39.5"
     },
     {
       "name": "ACHIEVEMENT_31",
@@ -352,7 +352,7 @@
       "description": "味方のシグナルに返答する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/824f8144dd47b031e7ed11eb6315111411a3fa17.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/7896c4d8ffdafaf24824f03a2b6f3ad0619446dc.jpg",
-      "percent": "17.8"
+      "percent": "17.7"
     },
     {
       "name": "ACHIEVEMENT_35",
@@ -362,7 +362,7 @@
       "description": "スタンプを送信する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/2db252e8dc4a241228a03e0f7cf743c769a2d885.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1276760/fdf825933aacc72a2c22ff5ed2ed575dd8a8c28c.jpg",
-      "percent": "57.5"
+      "percent": "57.6"
     },
     {
       "name": "ACHIEVEMENT_36",
@@ -426,7 +426,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:20:42.898880+00:00",
+    "checked_at": "2026-12-30T00:43:56.319527+00:00",
     "checked_urls": 84,
     "verified_urls": 84,
     "rewritten_fields": 0,

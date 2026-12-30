@@ -1,8 +1,8 @@
 {
   "appid": 1335230,
   "wiki": "sumire",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_JOURNEY_BEGUN",
@@ -106,7 +106,7 @@
       "description": "ゲームをクリアする。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/08ac472aac73937115246b1e5d55989e05aa15c0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/52076d09d3da840d74185dc5468221932251ff1f.jpg",
-      "percent": "31.1"
+      "percent": "31.0"
     },
     {
       "name": "ACH_FINISH_ALL_SIDE_TASKS",
@@ -224,7 +224,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/fb46fa4f28a3d50c8a03c3e819665be3850821c5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1335230/7036a8cdba1e65e8643c1ec758a28f3d0201ec33.jpg",
-      "percent": "15.8"
+      "percent": "15.7"
     },
     {
       "name": "ACH_COMPLETE_ALL",
@@ -238,7 +238,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:06:09.860515+00:00",
+    "checked_at": "2026-12-30T00:29:07.860807+00:00",
     "checked_urls": 48,
     "verified_urls": 48,
     "rewritten_fields": 0,

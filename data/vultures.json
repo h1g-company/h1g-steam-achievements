@@ -1,8 +1,8 @@
 {
   "appid": 2537470,
   "wiki": "vultures",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "TUTORIAL",
@@ -71,7 +71,7 @@
       "description": "要塞の傷痕をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/c1b98f419da7c6cd3a310914ab399f7af663efa0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/ffeae0369573ee394ee064e6915828b36066b4d7.jpg",
-      "percent": "25.5"
+      "percent": "25.4"
     },
     {
       "name": "APARTMENT_COMPLEX",
@@ -160,7 +160,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/ff4b207b21e4963eb9b6bdfec6813e63af4d7967.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/4c3c88daa48742404d555203924f3ee8d7987108.jpg",
-      "percent": "53.9"
+      "percent": "54.0"
     },
     {
       "name": "CROSSBOW",
@@ -169,7 +169,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/890df3632a97515ade6e1cc451f4eb81705dfeb5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2537470/e5174d9b69534f4fd829786258d0f52a4501f2d7.jpg",
-      "percent": "32.4"
+      "percent": "32.3"
     },
     {
       "name": "STUN_ROD",
@@ -255,7 +255,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:48:53.781908+00:00",
+    "checked_at": "2026-12-30T00:11:29.870800+00:00",
     "checked_urls": 52,
     "verified_urls": 52,
     "rewritten_fields": 0,

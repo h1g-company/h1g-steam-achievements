@@ -1,8 +1,8 @@
 {
   "appid": 2072450,
   "wiki": "ryu-ga-gotoku8",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "PLATINUM",
@@ -57,7 +57,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2072450/08b4876705f5cbe53b7abd4fb0bba09ef4bd23d7.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2072450/a5d9e184064d56c6afa78a8beccbfe3f9ffdda1b.jpg",
-      "percent": "69.5"
+      "percent": "69.6"
     },
     {
       "name": "MAIN_STORY_6",
@@ -120,7 +120,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2072450/bd2aac2be206cae8f004be481455dfae416f7f23.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2072450/a5d9e184064d56c6afa78a8beccbfe3f9ffdda1b.jpg",
-      "percent": "55.2"
+      "percent": "55.3"
     },
     {
       "name": "MAIN_STORY_13",
@@ -129,7 +129,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2072450/f429d1beaf7719d41f7493b4ed7047dcb87f1f26.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2072450/a5d9e184064d56c6afa78a8beccbfe3f9ffdda1b.jpg",
-      "percent": "53.2"
+      "percent": "53.3"
     },
     {
       "name": "MAIN_STORY_CLEAR",
@@ -723,7 +723,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:49:16.631422+00:00",
+    "checked_at": "2026-12-30T01:12:53.044651+00:00",
     "checked_urls": 78,
     "verified_urls": 78,
     "rewritten_fields": 0,

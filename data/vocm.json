@@ -1,8 +1,8 @@
 {
   "appid": 1748660,
   "wiki": "vocm",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "NEW_ACHIEVEMENT_1_0",
@@ -41,7 +41,7 @@
       "description": "コレクション内の装備カードをコンプリートした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/18299865fbe404fec50fb95ec8052e6895789cc2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/6b34aae4cfc6c27f1e4a571eb2dcbb2afd30e88b.jpg",
-      "percent": "7.9"
+      "percent": "7.8"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_4",
@@ -71,7 +71,7 @@
       "description": "コレクション内のスキルカードをコンプリートした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/4e7739e06fd6194f8e5e374af310a05f4791685a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/d9634852e4ee6503356a0feeff9d030b69e71662.jpg",
-      "percent": "24.1"
+      "percent": "24.0"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_7",
@@ -81,7 +81,7 @@
       "description": "コレクション内のエネミーカードをコンプリートした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/23fea33a1a8ab43a068443bbc373d6511dfc0c62.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/6b34aae4cfc6c27f1e4a571eb2dcbb2afd30e88b.jpg",
-      "percent": "6.7"
+      "percent": "6.6"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_8",
@@ -117,7 +117,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/02f5f5a4f2201a5822be002341917848b3eae24d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/d9634852e4ee6503356a0feeff9d030b69e71662.jpg",
-      "percent": "37.3"
+      "percent": "37.2"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_12",
@@ -282,7 +282,7 @@
       "description": "連携スキルを使用した。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/d94494871f6fc0e1608eb6280dfda7623a873017.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/6b34aae4cfc6c27f1e4a571eb2dcbb2afd30e88b.jpg",
-      "percent": "61.3"
+      "percent": "61.2"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_30",
@@ -379,7 +379,7 @@
       "description": "遊戯場のスキル追加ルールで勝利した。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/1a28c8d7217a0608d54acf73e9f6ccc6001e11a8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/d9634852e4ee6503356a0feeff9d030b69e71662.jpg",
-      "percent": "26.2"
+      "percent": "26.1"
     },
     {
       "name": "NEW_ACHIEVEMENT_2_8",
@@ -399,11 +399,11 @@
       "description": "遊戯場のすべて解放ルールで勝利した。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/78e5a9a443607b31d2fbfe2b4bffc95193f08706.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1748660/d9634852e4ee6503356a0feeff9d030b69e71662.jpg",
-      "percent": "19.5"
+      "percent": "19.4"
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:41:38.732129+00:00",
+    "checked_at": "2026-12-30T00:04:09.390419+00:00",
     "checked_urls": 44,
     "verified_urls": 44,
     "rewritten_fields": 0,

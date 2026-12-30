@@ -1,8 +1,8 @@
 {
   "appid": 1234030,
   "wiki": "gothicmurder",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_ID_COMPLETE_TITLE01",
@@ -12,7 +12,7 @@
       "description": "Chapter１の最後に到達する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1234030/63baf5770e054825c55af0ed9d0fb153a511416b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1234030/789445c8212a4f6b584731d864a236f75247a957.jpg",
-      "percent": "68.8"
+      "percent": "68.9"
     },
     {
       "name": "ACHIEVEMENT_ID_COMPLETE_TITLE02",
@@ -66,7 +66,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:57:34.646680+00:00",
+    "checked_at": "2026-12-30T00:20:19.567205+00:00",
     "checked_urls": 12,
     "verified_urls": 12,
     "rewritten_fields": 0,

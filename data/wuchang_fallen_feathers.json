@@ -1,8 +1,8 @@
 {
   "appid": 2277560,
   "wiki": "wuchang_fallen_feathers",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_PLATINUM_01_F",
@@ -12,7 +12,7 @@
       "description": "すべての実績を獲得",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/8bcde58bb307d5ad8de9329c938691b74cceeac8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/1b3b469702d1c639fc97df42ff823aba4033bde5.jpg",
-      "percent": "8.4"
+      "percent": "8.3"
     },
     {
       "name": "ACH_GOLDEN_01_F",
@@ -58,7 +58,7 @@
       "description": "すべての「謎」に正解した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/90f1dbd9c228875d0ee910408c3d31789c12cdf6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/e72702a5c75f127e717db052b5f69ac2ca6dae70.jpg",
-      "percent": "18.3"
+      "percent": "18.2"
     },
     {
       "name": "ACH_SILVER_05_F",
@@ -299,7 +299,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/e6d410ef4b15055cd37247e10dc863509fd6e20c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/f57a81fe2a027f24dd1a918a3875dce6c5ff8ed6.jpg",
-      "percent": "34.4"
+      "percent": "34.3"
     },
     {
       "name": "ACH_COPPER_24_F",
@@ -377,11 +377,11 @@
       "description": "すべての厨子を解放した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/58d3cf388d54270513d93f446b2dc988af85c41b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2277560/ecc5d7c242225cac73ceff7497c794f0c7ad83a1.jpg",
-      "percent": "14.5"
+      "percent": "14.4"
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:42:54.833856+00:00",
+    "checked_at": "2026-12-30T01:06:25.969738+00:00",
     "checked_urls": 80,
     "verified_urls": 80,
     "rewritten_fields": 0,

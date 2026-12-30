@@ -1,8 +1,8 @@
 {
   "appid": 578080,
   "wiki": "pubg",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIVE000",
@@ -72,7 +72,7 @@
       "description": "ショットガン、サブマシンガン、ピストルでプレイヤー200人を倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/578080/2227412df7f1b33945a99744c4f3f70511b43f84.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/578080/6ec531cb74689d736344337df480780172ba01b2.jpg",
-      "percent": "8.1"
+      "percent": "8.0"
     },
     {
       "name": "ACHIVE007",
@@ -132,7 +132,7 @@
       "description": "グレネードでプレイヤー50人を倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/578080/9f1d67a040fcab3b271ed06371f90031a8358306.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/578080/281a6fc7f3f4781b819bfe37d0707aa04fc3ef7c.jpg",
-      "percent": "5.1"
+      "percent": "5.0"
     },
     {
       "name": "ACHIVE013",
@@ -302,7 +302,7 @@
       "description": "車両に乗った状態でプレイヤー10人を銃で倒す。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/578080/65481a8930ae7762ffb26e936e9039f29c6e6de8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/578080/fb1ccc43b26a2f2842d19848e4895634aabee3e9.jpg",
-      "percent": "4.0"
+      "percent": "3.9"
     },
     {
       "name": "ACHIVE030",
@@ -376,7 +376,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:29:28.474417+00:00",
+    "checked_at": "2026-12-30T00:52:47.388053+00:00",
     "checked_urls": 74,
     "verified_urls": 74,
     "rewritten_fields": 0,

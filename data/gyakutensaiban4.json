@@ -1,8 +1,8 @@
 {
   "appid": 2187220,
   "wiki": "gyakutensaiban4",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "AllComplete",
@@ -12,7 +12,7 @@
       "description": "すべての勲章を獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/741e88d08dbf3e44712ec22bab2b8e4bfcfe41ad.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/491b9d39401b2afc3a7c09b5d8473c10449fb84b.jpg",
-      "percent": "6.8"
+      "percent": "6.7"
     },
     {
       "name": "GS4_1_Clear",
@@ -192,7 +192,7 @@
       "description": "はじめて尋問にて、「つきつける」をおこなう\r(失敗時も含む)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/86d73380454f6c8c30ebce269a0f51273f043b4b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2187220/b3445ffe01ed61ed01cf48e52e2ea8eec03199ae.jpg",
-      "percent": "86.3"
+      "percent": "86.4"
     },
     {
       "name": "MasterScience",
@@ -326,7 +326,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:50:13.365836+00:00",
+    "checked_at": "2026-12-30T00:12:52.012373+00:00",
     "checked_urls": 64,
     "verified_urls": 64,
     "rewritten_fields": 0,

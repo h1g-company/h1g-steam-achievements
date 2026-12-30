@@ -1,8 +1,8 @@
 {
   "appid": 1173200,
   "wiki": "metal-unit",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_DRINK_POTION",
@@ -31,7 +31,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/c6c532dba56e492cc85c1a5c20ceb134d25da479.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/8a572b6377e3219106f1fb750c3485adbf39126d.jpg",
-      "percent": "62.6"
+      "percent": "62.7"
     },
     {
       "name": "ACH_CHAPTER_2_COMPLETE",
@@ -58,7 +58,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/12f083ff054a2fcbb1304ec531d3882fce686b38.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/01804f2f84a8fa16bc80f7e3e61c7c259859c963.jpg",
-      "percent": "21.7"
+      "percent": "21.6"
     },
     {
       "name": "ACH_CHAPTER_5_COMPLETE",
@@ -86,7 +86,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/6f6e2ff227c394550c8ab5d57e95d92e263625ee.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/4615d7fd4be9b80934285ea3776d0a6ebc965dea.jpg",
-      "percent": "18.7"
+      "percent": "18.6"
     },
     {
       "name": "ACH_CRAFT_ITEM",
@@ -116,7 +116,7 @@
       "description": "武器の合成を通じてアイテムをアップグレードする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/8e1db5edc7cc252d15bc2cbc660fcf2bd491a306.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/9389c62fda6bc1db432ccc2f344939f2a7b948b8.jpg",
-      "percent": "41.9"
+      "percent": "41.8"
     },
     {
       "name": "ACH_STRIKE_NPC_DEAL",
@@ -184,7 +184,7 @@
       "description": "ゲームのハードコアランを完了します。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/e2dcdd50e6ee6439db346db7a370381644f9c441.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1173200/b0f5eb5c924cb79757e9db011728005c012df446.jpg",
-      "percent": "5.4"
+      "percent": "5.3"
     },
     {
       "name": "ACH_COMPLETE_NG_2",
@@ -422,7 +422,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:44:47.613236+00:00",
+    "checked_at": "2026-12-30T01:08:20.908087+00:00",
     "checked_urls": 70,
     "verified_urls": 70,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 599140,
   "wiki": "graveyard_keeper",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "bury_1_body",
@@ -42,7 +42,7 @@
       "description": "最初の肉のひと切れを手に入れた。臭いは独特だが、見る分には普通に食用肉に見える…",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/599140/49b97c3f9c1580ccf8c1bad21229f60cb86b7ca3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/599140/1be3af219306bc768d863ec55d1001b16905bd19.jpg",
-      "percent": "93.2"
+      "percent": "93.1"
     },
     {
       "name": "first_slice_10",
@@ -482,7 +482,7 @@
       "description": "製粉機を修理した。もう手作業で挽く必要はなくなった。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/599140/df13242e677d11184d0421aaa1b057e9e9a18952.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/599140/2ca6511400f09ec7d45b2943fd3a199a169c6177.jpg",
-      "percent": "17.8"
+      "percent": "17.7"
     },
     {
       "name": "necronomicon",
@@ -777,7 +777,7 @@
       "description": "考古学的タイムマシンを初めて使った。意外にも正気を失うこともなかった。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/599140/179b412b5ed1b16d6fc872c529d3512fb196022a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/599140/19723599e52fa1b6d1e59471645b549744322eb3.jpg",
-      "percent": "11.7"
+      "percent": "11.6"
     },
     {
       "name": "dlc_stories_cut_scene_6",
@@ -1233,7 +1233,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:53:37.435573+00:00",
+    "checked_at": "2026-12-30T00:16:19.009528+00:00",
     "checked_urls": 250,
     "verified_urls": 250,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 2231380,
   "wiki": "ghost-recon_bp",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "GRBreakpoint_Ach_1",
@@ -162,7 +162,7 @@
       "description": "4つのクラスを解除する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/86e2d0b390c5d4655495b357312617d337d37c35.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2231380/9ae9181ee77d65165edf99bad6a18143c8ed4732.jpg",
-      "percent": "35.9"
+      "percent": "35.8"
     },
     {
       "name": "GRBreakpoint_Ach_17",
@@ -506,7 +506,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:58:31.864947+00:00",
+    "checked_at": "2026-12-30T01:22:31.371383+00:00",
     "checked_urls": 100,
     "verified_urls": 100,
     "rewritten_fields": 0,

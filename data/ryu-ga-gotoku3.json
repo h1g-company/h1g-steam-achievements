@@ -1,8 +1,8 @@
 {
   "appid": 1088710,
   "wiki": "ryu-ga-gotoku3",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_0",
@@ -47,7 +47,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1088710/dbfbe3fe6fd01ed1aa78ebb660b501ebb7ad8635.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1088710/4fe013e0735fd804ead1dd5457047234baf7d93a.jpg",
-      "percent": "62.5"
+      "percent": "62.6"
     },
     {
       "name": "ACHIEVEMENT_5",
@@ -260,7 +260,7 @@
       "description": "全ての師匠と出会った。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1088710/393a467d32fb0040fd7b830613912ba3572ed418.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1088710/5f6cee3237059ca7d298d81481160f69b8d72ebf.jpg",
-      "percent": "14.6"
+      "percent": "14.7"
     },
     {
       "name": "ACHIEVEMENT_27",
@@ -340,7 +340,7 @@
       "description": "\"ゲームセンター内の２種類のゲームでトロフィー条件を満たした。 ＵＦＯキャッチャーでぬいぐるみを５個取った。 シューティングでハイスコアを出した。\"",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1088710/393a467d32fb0040fd7b830613912ba3572ed418.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1088710/5f6cee3237059ca7d298d81481160f69b8d72ebf.jpg",
-      "percent": "4.5"
+      "percent": "4.4"
     },
     {
       "name": "ACHIEVEMENT_35",
@@ -491,7 +491,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T01:00:25.185274+00:00",
+    "checked_at": "2026-12-30T01:24:27.299728+00:00",
     "checked_urls": 33,
     "verified_urls": 33,
     "rewritten_fields": 0,

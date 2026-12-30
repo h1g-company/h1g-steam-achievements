@@ -1,8 +1,8 @@
 {
   "appid": 359870,
   "wiki": "ff10",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_COMPLETION_OF_FFX",
@@ -252,7 +252,7 @@
       "description": "スロットのリールを全て取得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/359870/541d2e48a56f374b95bc75455ebff45365680d98.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/359870/f441b5ed6bb6092092a81a570f00ace7657890c3.jpg",
-      "percent": "20.1"
+      "percent": "20.0"
     },
     {
       "name": "ACH_LEARNING",
@@ -696,7 +696,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:32:08.091588+00:00",
+    "checked_at": "2026-12-30T00:55:29.316069+00:00",
     "checked_urls": 138,
     "verified_urls": 138,
     "rewritten_fields": 0,

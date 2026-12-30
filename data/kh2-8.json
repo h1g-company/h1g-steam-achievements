@@ -1,8 +1,8 @@
 {
   "appid": 2552440,
   "wiki": "kh2-8",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_01",
@@ -167,7 +167,7 @@
       "description": "バトル達成率が100％になった",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/ede5162d0704229e4588552907cff2da4de71a61.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/b4f55a9718fcf7dd6c570c1bcd0ab9cb23051680.jpg",
-      "percent": "3.7"
+      "percent": "3.6"
     },
     {
       "name": "ACH_18",
@@ -467,7 +467,7 @@
       "description": "すべてのトレーニングトイを１度以上使った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/3a17f89261c2129a7a9317b1611d64a8adc10822.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2552440/5220b6c0e2b5e420dc162339a80c9b0dce082f0c.jpg",
-      "percent": "17.3"
+      "percent": "17.2"
     },
     {
       "name": "ACH_48",
@@ -691,7 +691,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:51:19.696812+00:00",
+    "checked_at": "2026-12-30T00:13:59.622160+00:00",
     "checked_urls": 138,
     "verified_urls": 138,
     "rewritten_fields": 0,

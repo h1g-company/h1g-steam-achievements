@@ -1,8 +1,8 @@
 {
   "appid": 4012810,
   "wiki": "steinsgate_reboot",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "md00",
@@ -75,7 +75,7 @@
       "hidden": 1,
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/b3436b3d3497d5ce901c785686c46b4f5163ffec.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/8674be23ebaa2b01c457ad71136c933b3cab3efd.jpg",
-      "percent": "33.2"
+      "percent": "33.3"
     },
     {
       "name": "md08",
@@ -93,7 +93,7 @@
       "hidden": 1,
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/1e5e9f8ac19f1314c1612098e8ee6ed3999f8c5d.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/fcd099f92fe2c58f50691308d389f5ca4007dea6.jpg",
-      "percent": "31.5"
+      "percent": "31.6"
     },
     {
       "name": "md10",
@@ -194,7 +194,7 @@
       "description": "CGを25％見た",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/ef4edf6ba6811a9af6fbdf6989409eb50fb0e19c.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/e34a3e8d7d2c25c01c0a7d5fc79ab05386fb9df5.jpg",
-      "percent": "30.6"
+      "percent": "30.7"
     },
     {
       "name": "md21",
@@ -214,7 +214,7 @@
       "description": "CGを75％見た",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/3b53a4bd78b5c176e494d4f1c8ef0dc1ffdd5763.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4012810/7f8bc76696dfdbd378c56b2c3b68c10617e6fb62.jpg",
-      "percent": "26.2"
+      "percent": "26.3"
     },
     {
       "name": "md23",
@@ -398,7 +398,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:01:16.085495+00:00",
+    "checked_at": "2026-12-30T00:24:03.158747+00:00",
     "checked_urls": 82,
     "verified_urls": 82,
     "rewritten_fields": 0,

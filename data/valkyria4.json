@@ -1,8 +1,8 @@
 {
   "appid": 790820,
   "wiki": "valkyria4",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_ID_000",
@@ -22,7 +22,7 @@
       "description": "すべての勲章を手に入れた。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/d01f24a8d0ca56843cff8be12a5ea10754fc1c3a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
-      "percent": "2.7"
+      "percent": "2.8"
     },
     {
       "name": "ACHIEVEMENT_ID_002",
@@ -322,7 +322,7 @@
       "description": "瀕死者を出さずに10回ミッションをクリアした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/7e1262f4572c26282f31f5b998865e211d2d2a91.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/790820/80a3f4d7b9a92c82869abab21f788f4c16816c26.jpg",
-      "percent": "41.7"
+      "percent": "41.6"
     },
     {
       "name": "ACHIEVEMENT_ID_032",
@@ -366,7 +366,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:08:19.083016+00:00",
+    "checked_at": "2026-12-30T00:31:19.989088+00:00",
     "checked_urls": 8,
     "verified_urls": 8,
     "rewritten_fields": 0,

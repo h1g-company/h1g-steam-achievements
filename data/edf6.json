@@ -1,8 +1,8 @@
 {
   "appid": 2291060,
   "wiki": "edf6",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "Conquest5",
@@ -22,7 +22,7 @@
       "description": "本編の総合達成率が１０％に到達",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/e1a22b19f4d32521087b645a21cb805425d751b8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/f51a6759392d01ebb61f3ffebd31eaa73a4e0992.jpg",
-      "percent": "53.7"
+      "percent": "53.8"
     },
     {
       "name": "Conquest15",
@@ -32,7 +32,7 @@
       "description": "本編の総合達成率が１５％に到達",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/26ad4dadd359f8eadaa8b5badd9413f62753cc4b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/36f32df5cdb8fe3cce19ffcacb913705b35d10f3.jpg",
-      "percent": "36.2"
+      "percent": "36.3"
     },
     {
       "name": "Conquest20",
@@ -92,7 +92,7 @@
       "description": "本編の総合達成率が４５％に到達",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/8c52d5804e9e213076c00bc7b80d565e7395c239.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/618d51272b3af1638069e25b31653a1062d03cc6.jpg",
-      "percent": "7.0"
+      "percent": "7.1"
     },
     {
       "name": "Conquest50",
@@ -342,7 +342,7 @@
       "description": "ウイングダイバーの体力が５５０に到達",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/221c5f5f3f9e6e5cd1762daff4112b4b7c856c3b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/5b4b8771ced51da220ba3e0b1e617eafdb7d0eb1.jpg",
-      "percent": "48.1"
+      "percent": "48.2"
     },
     {
       "name": "MasterAirRaider",
@@ -362,7 +362,7 @@
       "description": "フェンサーの体力が１２５０に到達",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/58334ebc1f1c34dd191902a5ea4de5ea15afb895.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/53aa64a0e18a22bbaf3daa54369e06242b462cff.jpg",
-      "percent": "36.7"
+      "percent": "36.8"
     },
     {
       "name": "Rescue",
@@ -372,7 +372,7 @@
       "description": "協力プレイ時に、他プレイヤーを５人救助した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/456558fab2ffa4a1ae9003033a02b330b6624e66.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2291060/3a1972e4f1c104629940e3d8a328a7673fb7da43.jpg",
-      "percent": "58.5"
+      "percent": "58.6"
     },
     {
       "name": "SuperRescue",
@@ -396,7 +396,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T01:01:29.896065+00:00",
+    "checked_at": "2026-12-30T01:25:21.981247+00:00",
     "checked_urls": 78,
     "verified_urls": 78,
     "rewritten_fields": 0,

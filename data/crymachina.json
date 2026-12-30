@@ -1,8 +1,8 @@
 {
   "appid": 2258500,
   "wiki": "crymachina",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ALL_GET",
@@ -39,7 +39,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/91a02b3c3af14c02be6f6197cc2e17321527d802.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/eff9ec6a984d61673bde6927442da5f47388bc3b.jpg",
-      "percent": "23.1"
+      "percent": "23.2"
     },
     {
       "name": "DEFEAT_NOA",
@@ -164,7 +164,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "41.1"
+      "percent": "41.2"
     },
     {
       "name": "CHAPTER_CLEAR_3",
@@ -173,7 +173,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "34.3"
+      "percent": "34.4"
     },
     {
       "name": "CHAPTER_CLEAR_4",
@@ -182,7 +182,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "32.0"
+      "percent": "32.1"
     },
     {
       "name": "CHAPTER_CLEAR_5",
@@ -209,7 +209,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "24.8"
+      "percent": "24.9"
     },
     {
       "name": "TUTORIAL_CLEAR",
@@ -229,7 +229,7 @@
       "description": "ゲートウェイをはじめて開放した。 ありがとう。ひとりで戦えて、えらい。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "73.4"
+      "percent": "73.5"
     },
     {
       "name": "SUBMISSION_CLEAR",
@@ -249,7 +249,7 @@
       "description": "はじめて亜人型ケルビムを撃破した。 みんなのデータを取り戻さないと。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "73.0"
+      "percent": "73.1"
     },
     {
       "name": "TREASURE_GET_FIRST",
@@ -259,7 +259,7 @@
       "description": "はじめてストレージを収集した。 すてきなものを見つけてくれて、ありがとう。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "68.4"
+      "percent": "68.5"
     },
     {
       "name": "TRANSACTION_NOA",
@@ -279,7 +279,7 @@
       "description": "はじめて人格データを解析した。 ……おかえりなさい……。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "66.6"
+      "percent": "66.7"
     },
     {
       "name": "FLOAT_CHIPSET_FIRST",
@@ -289,7 +289,7 @@
       "description": "はじめて眷属機に思装を設定した。 ちゃんと設定できて、えらい。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "52.9"
+      "percent": "53.0"
     },
     {
       "name": "FLOAT_CREATE_30",
@@ -309,7 +309,7 @@
       "description": "人格強化データを３０個以上入手した。 これで、みんなをより強くできるね。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "27.2"
+      "percent": "27.3"
     },
     {
       "name": "FLOATCHIP_GET_30",
@@ -348,7 +348,7 @@
       "description": "ジャスト回避を１００回以上成功させた。 たくさん避けれて、すごい。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "21.7"
+      "percent": "21.8"
     },
     {
       "name": "OVERHEAT_30",
@@ -378,7 +378,7 @@
       "description": "射撃攻撃を１００回以上実行した。 たくさん撃てて、えらいよ。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "32.6"
+      "percent": "32.7"
     },
     {
       "name": "ENEMY_UPPER_100",
@@ -428,7 +428,7 @@
       "description": "２００HITSを達成させる。 いっぱい攻撃できて、すごい。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "50.9"
+      "percent": "51.0"
     },
     {
       "name": "SUPPORT_UPDATE_30",
@@ -438,7 +438,7 @@
       "description": "わたしの能力が３０回以上強化された。 もっとみんなのちからに、ならないと。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "12.0"
+      "percent": "12.1"
     },
     {
       "name": "LEVELUP_30",
@@ -448,7 +448,7 @@
       "description": "E.V.EのLVが５０以上になった。 がんばるあなたは、はなまるなひと。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "37.4"
+      "percent": "37.5"
     },
     {
       "name": "POTENTIAL_USE_FIRST",
@@ -468,7 +468,7 @@
       "description": "はじめてお茶会で会話をした。 きっとみんなと仲良しになれるよ。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "81.0"
+      "percent": "81.1"
     },
     {
       "name": "TEAPARTY_30",
@@ -478,7 +478,7 @@
       "description": "お茶会で３０回以上会話をした。 みんなの笑顔と幸せが、わたしのはなまる。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/817e4cf47f2e0dd7b4f1d6452b5d8adb823570a2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2258500/1cd30ee9601967f6ac06e6982e9f84d610be79e0.jpg",
-      "percent": "41.6"
+      "percent": "41.7"
     },
     {
       "name": "SUBMAPPOS_GET_FIRST",
@@ -492,7 +492,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:54:06.501536+00:00",
+    "checked_at": "2026-12-30T00:16:48.880990+00:00",
     "checked_urls": 8,
     "verified_urls": 8,
     "rewritten_fields": 0,

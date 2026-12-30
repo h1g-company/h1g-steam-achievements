@@ -1,8 +1,8 @@
 {
   "appid": 265930,
   "wiki": "goat-simulator",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_BOULDER_OF_DEATH",
@@ -52,7 +52,7 @@
       "description": "光射すところ全てがあなたの王国だ。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/265930/3eb454e134028c802ff72f5d0d014e505de79dde.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/265930/6e073af48ee120f8b3988132fea5a9f59212b4aa.jpg",
-      "percent": "11.6"
+      "percent": "11.5"
     },
     {
       "name": "ACH_GOATHENGE",
@@ -512,7 +512,7 @@
       "description": "スティーブ・ワークスにリンゴをあげよう",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/265930/0abd616a7b83ce7f086d33ccd35b3cb60ca8152d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/265930/b4821c7df181605b6bc659d8c13fb3d5241898fe.jpg",
-      "percent": "18.3"
+      "percent": "18.2"
     },
     {
       "name": "ACH_BFF",
@@ -612,7 +612,7 @@
       "description": "楽しい旅を",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/265930/eb4adaecf95edd19c671d1041abc4d04982d6e15.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/265930/6220e0901ac46c412349edab6bfa88ac5ee44876.jpg",
-      "percent": "10.0"
+      "percent": "9.9"
     },
     {
       "name": "ACH_GOATPAD",
@@ -1276,7 +1276,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:56:05.632571+00:00",
+    "checked_at": "2026-12-30T00:18:49.567541+00:00",
     "checked_urls": 254,
     "verified_urls": 254,
     "rewritten_fields": 0,

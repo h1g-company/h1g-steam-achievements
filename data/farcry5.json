@@ -1,8 +1,8 @@
 {
   "appid": 552520,
   "wiki": "farcry5",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "FC5_Ach_1",
@@ -42,7 +42,7 @@
       "description": "最初の試練をクリアする(ソロキャンペーンのみ)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/0a2b14b47a9373ae03aa59e4bfcb4a19bf8088ee.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/338d3e455f03dc7ccff4ad6521204ac41c5d2799.jpg",
-      "percent": "17.7"
+      "percent": "17.8"
     },
     {
       "name": "FC5_Ach_5",
@@ -322,7 +322,7 @@
       "description": "弓かライフルで150メートル以上離れた所から敵のカルト信者をヘッドショットキルする(キャンペーンのみ)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/29eb23b6f798e9b0fc593fbfb6a1b9cbc134f2fc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/7139e88bf3341df806701712633ed26afb7c96a7.jpg",
-      "percent": "13.8"
+      "percent": "13.9"
     },
     {
       "name": "FC5_Ach_33",
@@ -422,7 +422,7 @@
       "description": "運転中かビークルから身を乗り出しているときに敵を25回倒す(キャンペーンのみ)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/965dce58bed6addcf65c3b8cd678d624bbb44f4e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/09b8cdc876644837fd6b277371b90a3711e6d860.jpg",
-      "percent": "28.7"
+      "percent": "28.8"
     },
     {
       "name": "FC5_Ach_43",
@@ -472,7 +472,7 @@
       "description": "ウィングスーツを使って5000メートル以上移動する(キャンペーンのみ)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/8f04a006bd2ada2873be415ddec1000feb2fd237.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/b3122b3cc47ef5f6f198236ee9ac597656a71289.jpg",
-      "percent": "9.4"
+      "percent": "9.5"
     },
     {
       "name": "FC5_Ach_48",
@@ -482,7 +482,7 @@
       "description": "接近戦でテイクダウンキルを25回行う(キャンペーンのみ)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/4f764bd34809faa19c88e34bb9eac2030c1f36dc.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/6317646418749210ad033b867209972149c5c7da.jpg",
-      "percent": "16.2"
+      "percent": "16.3"
     },
     {
       "name": "FC5_Ach_49",
@@ -602,7 +602,7 @@
       "description": "ラリーのメモを全て集める(ホストのみ)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/8ebbdc4b24c37fd46a90bdecdb851c3b9302dd67.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/e8b878edec2f51cab1ffaac00a8b3efba3ff6439.jpg",
-      "percent": "0.2"
+      "percent": "0.3"
     },
     {
       "name": "FC5_Ach_61",
@@ -692,7 +692,7 @@
       "description": "7つのムービープレゼンを全てクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/23b4452b917a5d8c7fb0f6af2385ef1ed9625f24.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/b0a89b320156c26119f5e862ed53e56a2e5a5d8b.jpg",
-      "percent": "0.8"
+      "percent": "0.9"
     },
     {
       "name": "FC5_Ach_70",
@@ -726,7 +726,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:32:47.452067+00:00",
+    "checked_at": "2026-12-30T00:56:09.074865+00:00",
     "checked_urls": 144,
     "verified_urls": 144,
     "rewritten_fields": 0,

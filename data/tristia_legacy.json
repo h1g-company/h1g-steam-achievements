@@ -1,8 +1,8 @@
 {
   "appid": 2244160,
   "wiki": "tristia_legacy",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "NEW_ACHIEVEMENT_1_0",
@@ -82,7 +82,7 @@
       "description": "アイテムを50個種類集めた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/1a4f9450902ee9dff7f8d8402e18dabff3738811.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/4d4bcd25eb9a2d36c09be5a4871b63968d626821.jpg",
-      "percent": "64.4"
+      "percent": "64.3"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_8",
@@ -188,7 +188,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/16ac947483403468d33d47214d14fe2319cb56d0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2244160/6454625edd45e71482fd37dbc9b44e42c762c82b.jpg",
-      "percent": "1.8"
+      "percent": "1.7"
     },
     {
       "name": "NEW_ACHIEVEMENT_1_20",
@@ -240,7 +240,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:21:32.531542+00:00",
+    "checked_at": "2026-12-30T00:44:46.964300+00:00",
     "checked_urls": 48,
     "verified_urls": 48,
     "rewritten_fields": 0,

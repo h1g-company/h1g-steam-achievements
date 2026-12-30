@@ -1,8 +1,8 @@
 {
   "appid": 2363180,
   "wiki": "darkauction",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "PROLOGUE_COMPLETE",
@@ -12,7 +12,7 @@
       "description": "序章をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/193f2a88a595981278a20cebe338bbc2c4970443.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/32451711b481113211c852849ba12b241e5936df.jpg",
-      "percent": "76.5"
+      "percent": "76.3"
     },
     {
       "name": "CHAPTER_1_COMPLETE",
@@ -22,7 +22,7 @@
       "description": "１章をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/1a53aa93758c6e831f9ec103fda6544d3e39ad9a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/cf4a7c569193a28615764af1199c53d2b4e3744c.jpg",
-      "percent": "59.3"
+      "percent": "59.1"
     },
     {
       "name": "CHAPTER_2_COMPLETE",
@@ -32,7 +32,7 @@
       "description": "２章をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/e4a334fc2ab5087a8044fa455123aeeffcf4954e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/753ee540184f8bcb6c2223cd26d33624a0621c0b.jpg",
-      "percent": "43.8"
+      "percent": "43.9"
     },
     {
       "name": "CHAPTER_3_COMPLETE",
@@ -52,7 +52,7 @@
       "description": "４章をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/d147b14c42a2255cae9df2c2557bc0dae6a0a199.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/6e1d04006ec8cc5bc11933d303c799dc0a191305.jpg",
-      "percent": "32.5"
+      "percent": "32.6"
     },
     {
       "name": "CHAPTER_5_COMPLETE",
@@ -62,7 +62,7 @@
       "description": "５章をクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/c6984cc2a5cf950ca58d0ced2f173ccc749d5887.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/c6107ee93d9e26e58050d7b90d571ff930b696bc.jpg",
-      "percent": "31.1"
+      "percent": "31.2"
     },
     {
       "name": "CHAPTER_6_COMPLETE",
@@ -102,7 +102,7 @@
       "description": "エレベーターの鍵を2個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/2dbcd19fc3e48c9d7a7e6cdc34f6f774abfcc2ca.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/98bd72886f8ad64281479749c3070da037647aa8.jpg",
-      "percent": "65.3"
+      "percent": "65.1"
     },
     {
       "name": "ELEVATOR_KEY_3",
@@ -112,7 +112,7 @@
       "description": "エレベーターの鍵を3個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/dbdbca2d699d6057c104118dfde7b7d787de4fb4.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/2a5d99f3da75915fc41b7e7f828577d42f152146.jpg",
-      "percent": "63.5"
+      "percent": "63.4"
     },
     {
       "name": "ELEVATOR_KEY_4",
@@ -122,7 +122,7 @@
       "description": "エレベーターの鍵を4個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/5d98507fc2ce1757f0604bd5e06d0bf5a5ff0045.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/0ad959ae37639c3f5c6c023bd2b8b5ae179ae0df.jpg",
-      "percent": "50.9"
+      "percent": "50.8"
     },
     {
       "name": "ELEVATOR_KEY_5",
@@ -132,7 +132,7 @@
       "description": "エレベーターの鍵を5個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/84d8701268250630e40e07c37e346037f220af9f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/2aa16de3dbc10abcc6a982a9dd316cb837e84646.jpg",
-      "percent": "39.5"
+      "percent": "39.4"
     },
     {
       "name": "ELEVATOR_KEY_6",
@@ -172,7 +172,7 @@
       "description": "ノアの記憶を30個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/66296cd52882f32795683345d07a3644723c5c59.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/54a95cb91c7acdd48024e5f8b1f76c89f9ebc886.jpg",
-      "percent": "57.5"
+      "percent": "57.3"
     },
     {
       "name": "NOAH_MEMORY_60",
@@ -182,7 +182,7 @@
       "description": "ノアの記憶を60個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/5b27b8a031cd414376a8ef24978f1ac28c8bd602.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/6223f4cc823466471a58ae2f52a7d70a5ab9288b.jpg",
-      "percent": "50.9"
+      "percent": "50.8"
     },
     {
       "name": "NOAH_MEMORY_90",
@@ -192,7 +192,7 @@
       "description": "ノアの記憶を90個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/9927f01eff37f1af18a7119ada009555e9b1ba92.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/75b70b1eb864fe6b5be6ff365487fec9afda2d4c.jpg",
-      "percent": "45.6"
+      "percent": "45.7"
     },
     {
       "name": "NOAH_MEMORY_120",
@@ -212,7 +212,7 @@
       "description": "オークションファイナルを1回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/fb6247d1372ad198b242c7d0f41a55a81dcac565.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/9b5b193802db6d8de2fe6234a2b9550d69de0e30.jpg",
-      "percent": "56.6"
+      "percent": "56.4"
     },
     {
       "name": "AUCTION_FINAL_CLEAR_2",
@@ -232,7 +232,7 @@
       "description": "オークションファイナルを3回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/ede9671f81e2b7aa5968121c0d17ed1ddcbfe61d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/f7a06d81eadf59009f4f4b97b39a94ea1c50c89e.jpg",
-      "percent": "36.6"
+      "percent": "36.5"
     },
     {
       "name": "AUCTION_FINAL_CLEAR_4",
@@ -262,7 +262,7 @@
       "description": "オークションファイナルを6回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/0c7719ab460a6d937d367b2eb1d61cb2d85abc7a.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/a7b3d3a99810cd40b6013a1ce8561dd37a35c80e.jpg",
-      "percent": "30.8"
+      "percent": "30.9"
     },
     {
       "name": "AUCTION_FINAL_CLEAR_7",
@@ -272,7 +272,7 @@
       "description": "オークションファイナルを7回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/0c8134eb9eb1f2aa711d946bc3c15b0847f66527.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/51cddf3e8d331907b341ec789572d1d7ab66c78a.jpg",
-      "percent": "30.3"
+      "percent": "30.4"
     },
     {
       "name": "AUCTION_NO_DAMAGE_1",
@@ -282,7 +282,7 @@
       "description": "メンタル値ノーダメージでオークションを1回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/566748f6d06582565e43657db08f0702719e2469.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/2c7902cdf09fe5f768d477a3c4ed99a4eeb23767.jpg",
-      "percent": "39.9"
+      "percent": "39.8"
     },
     {
       "name": "AUCTION_NO_DAMAGE_2",
@@ -292,7 +292,7 @@
       "description": "メンタル値ノーダメージでオークションを2回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/5dc43c812a1d51bb1286ea53c9f312741c93988b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/bdbd682213a42eb0c8702e5fb9079489fb8b71d1.jpg",
-      "percent": "22.8"
+      "percent": "23.0"
     },
     {
       "name": "AUCTION_NO_DAMAGE_3",
@@ -322,7 +322,7 @@
       "description": "メンタル値ノーダメージでオークションを5回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/47f9c6c73044f9e3d08cb104012e2d42cf8eb586.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/74fbf7c923c2edb403f69cddabf568db765c4917.jpg",
-      "percent": "18.1"
+      "percent": "18.2"
     },
     {
       "name": "AUCTION_NO_DAMAGE_6",
@@ -332,7 +332,7 @@
       "description": "メンタル値ノーダメージでオークションを6回クリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/fcf9d0ef9e8008e835675db28c75eb6d0ffaabd5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/08cf559738a02675bfbe0a961bc77e6bd397a21e.jpg",
-      "percent": "17.4"
+      "percent": "17.5"
     },
     {
       "name": "AUCTION_NO_DAMAGE_7",
@@ -352,7 +352,7 @@
       "description": "コインを3個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/8af028c63c9c745e8887ff2871fac71ba466c2b2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/118a0cd5703ab767d28e59d5ee74ac721b292e59.jpg",
-      "percent": "60.7"
+      "percent": "60.5"
     },
     {
       "name": "COIN_GET_6",
@@ -362,7 +362,7 @@
       "description": "コインを6個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/c2e7f8ed050d4c8cf7c3b912d771ae6c2d4d6138.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/9d9b8b8e19640b6fb6dd77bdbb1e7bc0e7e4625e.jpg",
-      "percent": "49.5"
+      "percent": "49.3"
     },
     {
       "name": "COIN_GET_9",
@@ -372,7 +372,7 @@
       "description": "コインを9個獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/fa2309d2323efeaf13d1611fec64f31b311ca976.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/a9976137e72bece3805fdc3a2756cc0b3fb5ae1a.jpg",
-      "percent": "38.6"
+      "percent": "38.5"
     },
     {
       "name": "COIN_GET_12",
@@ -402,11 +402,11 @@
       "description": "全てのコイン18個を獲得する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/6e3d410563e09d2fbf368dc9553ab6e2c6c8b4cd.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2363180/757d7065d1afe45a8ea3be04a240fe49551ea9b5.jpg",
-      "percent": "30.8"
+      "percent": "30.9"
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:11:45.608586+00:00",
+    "checked_at": "2026-12-30T00:34:49.476923+00:00",
     "checked_urls": 80,
     "verified_urls": 80,
     "rewritten_fields": 0,

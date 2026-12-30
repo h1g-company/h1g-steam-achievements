@@ -1,8 +1,8 @@
 {
   "appid": 1058450,
   "wiki": "mhaoj2",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "SkillUse100",
@@ -142,7 +142,7 @@
       "description": "Fought 1 online battle.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/669ec60b0848254229c4e90d665f7dbd04aade00.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/80696402880d5fa495af5f814da961e6b2ae9f33.jpg",
-      "percent": "29.4"
+      "percent": "29.3"
     },
     {
       "name": "OnlineBattle10",
@@ -252,7 +252,7 @@
       "description": "Acquired 25 titles.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/3633dc3f25607d4b014feb9095a5f64d695ae4ff.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/5c3288b499116617170cd0275b5dcb66d5f64311.jpg",
-      "percent": "45.3"
+      "percent": "45.2"
     },
     {
       "name": "TitleGet50",
@@ -472,7 +472,7 @@
       "description": "Won 10 battles using heroes.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/6a08210944f38d262afeee21464906110057cb82.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/a9ffcac46ef32cc7e5c617c4d82e52e4adf8e281.jpg",
-      "percent": "59.5"
+      "percent": "59.4"
     },
     {
       "name": "UseHeroWin30",
@@ -512,7 +512,7 @@
       "description": "Cleared Mission ‘Practice Run’.",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/754f13ea1069047555cd4513453207a1089896a3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058450/a9402dea4b2b05df9ccf113f930ada38724e09dc.jpg",
-      "percent": "28.9"
+      "percent": "28.8"
     },
     {
       "name": "MissionMapClear2",
@@ -576,7 +576,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:38:02.439057+00:00",
+    "checked_at": "2026-12-30T01:01:31.542602+00:00",
     "checked_urls": 114,
     "verified_urls": 114,
     "rewritten_fields": 0,

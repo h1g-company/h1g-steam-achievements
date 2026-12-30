@@ -1,8 +1,8 @@
 {
   "appid": 1983970,
   "wiki": "affogato",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_DAILY_1_0",
@@ -52,7 +52,7 @@
       "description": "「パンタ」が残り10以上の状態でクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/611315d8cd222ee84f1c2eb7630ccd224461039d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/eab7bab7951296d0ca20682fa493019df9419920.jpg",
-      "percent": "72.4"
+      "percent": "72.5"
     },
     {
       "name": "ACH_FIGHT_1_12",
@@ -62,7 +62,7 @@
       "description": "リトライとロードの合計が10回以上の状態でクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/53ce5eb32c4583ea340913b88a84142187416d38.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/69dec22ee11bd456f02d341a809dcd4df062d878.jpg",
-      "percent": "22.0"
+      "percent": "22.1"
     },
     {
       "name": "ACH_DAILY_1_3",
@@ -121,7 +121,7 @@
       "description": "水中世界で戦闘に敗北する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/9e111df9a24806ce52a1da79f23d5a66c2182930.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/5de52b9793bac2150f2fab60133fa13bd7c64153.jpg",
-      "percent": "27.7"
+      "percent": "27.8"
     },
     {
       "name": "ACH_FIGHT_1_20",
@@ -221,7 +221,7 @@
       "description": "初めて家具を入手する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/63c02252899f40f494176abdd22062b9efd46822.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/c06cf11fe48e04b536f87408fe68384a14f590da.jpg",
-      "percent": "84.4"
+      "percent": "84.5"
     },
     {
       "name": "ACH_DAILY_1_12",
@@ -251,7 +251,7 @@
       "description": "初めて隠しストーリーを解放する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/25645dd31b3fc0f689301bd5b4cd2762bce04497.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/5dacaf0f81963f07a04f8e6eb4793ecdd2f815d2.jpg",
-      "percent": "13.7"
+      "percent": "13.8"
     },
     {
       "name": "ACH_DAILY_1_15",
@@ -270,7 +270,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/b2640e28715c906df8dae2bad29a268775100a9e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/193998dc2b311012dc90ce979e54f2112bfeff8f.jpg",
-      "percent": "8.6"
+      "percent": "8.7"
     },
     {
       "name": "ACH_DAILY_1_18",
@@ -299,7 +299,7 @@
       "description": "「教皇」を入手した後、任意のステージを「隠者」と「教皇」なしでクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/e799345b78dfb90a1771b135b0a4757983eb1e1f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/08f5729eb8ff0c4e2fb1870dcdfef30d991c4aba.jpg",
-      "percent": "38.9"
+      "percent": "39.0"
     },
     {
       "name": "ACH_FIGHT_1_23",
@@ -309,11 +309,11 @@
       "description": "チャレンジ目標を5回達成する",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/dac17e54f5620fac2dfac4207f4040d7f2bc0f0f.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1983970/8c35db1f9646b6762f8707f140f0021db8794b20.jpg",
-      "percent": "48.6"
+      "percent": "48.7"
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:37:33.977491+00:00",
+    "checked_at": "2026-12-30T00:00:04.316857+00:00",
     "checked_urls": 62,
     "verified_urls": 62,
     "rewritten_fields": 0,

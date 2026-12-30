@@ -1,8 +1,8 @@
 {
   "appid": 4193270,
   "wiki": "jsp2",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "stage1_normal_clear",
@@ -22,7 +22,7 @@
       "description": "K邸の通常業務を成功させた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4193270/5d2e987388550ac436e86ceb46613a62ac5b0390.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4193270/524ba7fe9704d06a4422ed3b67967edccdff45a8.jpg",
-      "percent": "72.0"
+      "percent": "72.1"
     },
     {
       "name": "stage3_normal_clear",
@@ -90,7 +90,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4193270/fd68e26ec2e10962d536ffc0d99c43e25884ef04.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4193270/5305ebbd8a6ffacbf70c3cb155f25f97568257fd.jpg",
-      "percent": "25.6"
+      "percent": "25.7"
     },
     {
       "name": "allstage_hard_clear",
@@ -221,7 +221,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:22:52.282356+00:00",
+    "checked_at": "2026-12-30T00:46:08.082170+00:00",
     "checked_urls": 44,
     "verified_urls": 44,
     "rewritten_fields": 0,

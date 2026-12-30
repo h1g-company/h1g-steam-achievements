@@ -1,8 +1,8 @@
 {
   "appid": 1284410,
   "wiki": "gwent",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "Agressor",
@@ -302,7 +302,7 @@
       "description": "モードを問わずマルチプレイゲームで3連勝する。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1284410/c8cfac0efa2372fb43c629aab7dc88eae7bd0dd7.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1284410/64f59d255ab61db1056ca4ce0f3f17f2cec8d020.jpg",
-      "percent": "20.9"
+      "percent": "20.8"
     },
     {
       "name": "NoManLeftBehind",
@@ -466,7 +466,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:52:21.437865+00:00",
+    "checked_at": "2026-12-30T00:15:01.598767+00:00",
     "checked_urls": 46,
     "verified_urls": 46,
     "rewritten_fields": 0,

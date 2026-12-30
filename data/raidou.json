@@ -1,8 +1,8 @@
 {
   "appid": 2288350,
   "wiki": "raidou",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "MAIN_ALL_COMPLETE",
@@ -30,7 +30,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/fb94cf38b807bfad85fccf52c9408c61a9374a47.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/37432839e9718bc0f34a60fbf87a0529f436817b.jpg",
-      "percent": "62.5"
+      "percent": "62.4"
     },
     {
       "name": "MAIN_END_S02",
@@ -66,7 +66,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/dec515598f2f67fbc488307539a5f165c913c057.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/18f8a4adcc2c09c939cf3f8bf1c9d69f74f0df19.jpg",
-      "percent": "37.8"
+      "percent": "37.7"
     },
     {
       "name": "MAIN_END_S06",
@@ -111,7 +111,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/413474f9bfdfa7d6dbf3f257e691e72c49693de5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/8631a32eb08ed65e0d3015e9ede3d1121603e4cd.jpg",
-      "percent": "31.0"
+      "percent": "30.9"
     },
     {
       "name": "MAIN_END_S11",
@@ -189,7 +189,7 @@
       "description": "ザクロを初めて祓った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/ffb34d7d6b929c6860a397c8dfe2305e4f781506.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/05a954642236caae779ff1947a4c22a46801df8c.jpg",
-      "percent": "71.7"
+      "percent": "71.6"
     },
     {
       "name": "MAIN_ZAKURO_CLEAR_20",
@@ -199,7 +199,7 @@
       "description": "ザクロを20箇所祓った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/522b6c285d098b24906a296a98b3e947ed950cf2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/e050d8f27fb0dd7d7d256d69f94797585278634e.jpg",
-      "percent": "24.2"
+      "percent": "24.1"
     },
     {
       "name": "MAIN_BATTLE_WIN",
@@ -289,7 +289,7 @@
       "description": "悪魔合体を50回行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/dfc44e851193d477ffb21017705eb3b6731e0459.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2288350/23206584bf967dbfeb65ff1223feff1080cc58d4.jpg",
-      "percent": "27.5"
+      "percent": "27.4"
     },
     {
       "name": "MAIN_COMBINE_LETTER_100",
@@ -413,7 +413,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:47:22.471005+00:00",
+    "checked_at": "2026-12-30T01:10:58.536698+00:00",
     "checked_urls": 82,
     "verified_urls": 82,
     "rewritten_fields": 0,

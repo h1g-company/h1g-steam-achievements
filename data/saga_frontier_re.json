@@ -1,8 +1,8 @@
 {
   "appid": 1295270,
   "wiki": "saga_frontier_re",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ClearAll",
@@ -222,7 +222,7 @@
       "description": "金の売却で一定額以上儲けた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/7760e886b787608680188bf7a58cfcb44c78d44d.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/074a49760cfd13a702de88dda185562403c05c4a.jpg",
-      "percent": "31.2"
+      "percent": "31.1"
     },
     {
       "name": "HyouiSwordGun",
@@ -352,7 +352,7 @@
       "description": "印術の資質を入手した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
-      "percent": "40.3"
+      "percent": "40.2"
     },
     {
       "name": "MekaBodyAll",
@@ -442,7 +442,7 @@
       "description": "陽術の資質を入手した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/50db7db7654d8aaefe4a6a250947cce14895bb8c.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295270/a0cb6bf9c491d231b1816475acdc1910dbd1c18b.jpg",
-      "percent": "49.1"
+      "percent": "49.0"
     },
     {
       "name": "BossBattleChain",
@@ -466,7 +466,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:59:10.466435+00:00",
+    "checked_at": "2026-12-30T00:21:56.088957+00:00",
     "checked_urls": 10,
     "verified_urls": 10,
     "rewritten_fields": 0,

@@ -1,8 +1,8 @@
 {
   "appid": 2200580,
   "wiki": "kuromanto",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "Stage1Clear",
@@ -42,7 +42,7 @@
       "description": "ステージ4をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/c8988f3e0eb7cb8a43df9339a6c2904e3cee0300.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/08e91c9241daa2af55f69a5d4b2bb37d4f351ce4.jpg",
-      "percent": "29.4"
+      "percent": "29.3"
     },
     {
       "name": "Stage5Clear",
@@ -72,7 +72,7 @@
       "description": "ステージ7をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/4406ac0a996939df69828f5f7c4af410b00e7d70.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/99106a33fb166115bfa51b70072bb485130b4b90.jpg",
-      "percent": "23.9"
+      "percent": "23.8"
     },
     {
       "name": "Stage8Clear",
@@ -82,7 +82,7 @@
       "description": "ステージ8をクリアした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/cf400c76e22278716d6bb79dafd314a753afdd78.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/6fc0e4a663890624477025d792b7235c617dbc50.jpg",
-      "percent": "23.6"
+      "percent": "23.5"
     },
     {
       "name": "Coin3000",
@@ -102,7 +102,7 @@
       "description": "トータルコインが10000溜まった",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/0c78f7f96dde1c9936f22d06116d63af99ac2806.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/475f577943b180c626962f1e4d23e62f5be9c72c.jpg",
-      "percent": "3.7"
+      "percent": "3.8"
     },
     {
       "name": "NoContinue_Normal",
@@ -152,7 +152,7 @@
       "description": "アメノウズメでフリーモードをノーコンティニュークリア(難易度不問)",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/4f40544969190f36af43f83c2f65b58f24d19e7b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2200580/cd2346205e68007dd3f7ba18234eae00708ad9fe.jpg",
-      "percent": "2.4"
+      "percent": "2.5"
     },
     {
       "name": "NoContinue_Ikaduchi",
@@ -186,7 +186,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:48:59.695381+00:00",
+    "checked_at": "2026-12-30T00:11:36.157435+00:00",
     "checked_urls": 36,
     "verified_urls": 36,
     "rewritten_fields": 0,

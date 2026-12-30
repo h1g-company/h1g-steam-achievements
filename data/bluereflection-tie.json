@@ -1,8 +1,8 @@
 {
   "appid": 1423600,
   "wiki": "bluereflection-tie",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "PLT_COMPLETE",
@@ -32,7 +32,7 @@
       "description": "こころの記憶を取り戻した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c648491146f483f98fd064c13f54188447d223d9.jpg",
-      "percent": "63.4"
+      "percent": "63.3"
     },
     {
       "name": "EVENT_003",
@@ -292,7 +292,7 @@
       "description": "初めてお願いを叶えた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
-      "percent": "75.5"
+      "percent": "75.4"
     },
     {
       "name": "SYSTEM_018",
@@ -422,7 +422,7 @@
       "description": "すべての記憶の欠片を回収した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/8391aad3007773b61aec102e959b35c3cb023873.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1423600/c99384de7ece7363f5ef43db4a628539d0e2bd6a.jpg",
-      "percent": "24.1"
+      "percent": "24.0"
     },
     {
       "name": "SYSTEM_031",
@@ -496,7 +496,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:34:45.816211+00:00",
+    "checked_at": "2026-12-30T00:58:10.686840+00:00",
     "checked_urls": 6,
     "verified_urls": 6,
     "rewritten_fields": 0,

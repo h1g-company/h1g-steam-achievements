@@ -1,8 +1,8 @@
 {
   "appid": 4611990,
   "wiki": "jsp3",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "stage1_normal_clear",
@@ -81,7 +81,7 @@
       "description": "観音崎公園の特別手当業務を成功させた",
       "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/e41470a00dcd4c1cd0bc1095ebfca931e30a69e4.jpg",
       "icongray": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4611990/fb5fc344f97bb6d087be4286e7d6a211bd1cc0ed.jpg",
-      "percent": "14.2"
+      "percent": "14.1"
     },
     {
       "name": "stage4_hard_clear",
@@ -320,7 +320,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:23:00.924655+00:00",
+    "checked_at": "2026-12-30T00:46:16.926188+00:00",
     "checked_urls": 64,
     "verified_urls": 64,
     "rewritten_fields": 0,

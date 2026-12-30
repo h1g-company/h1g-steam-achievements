@@ -1,8 +1,8 @@
 {
   "appid": 1858630,
   "wiki": "saofd",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACH_001",
@@ -57,7 +57,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1858630/1fdb8a123752ba513bb6f5004abe4e2b82939c06.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1858630/6fe58094f7339ffff923ccea62e2e5d7111fadb8.jpg",
-      "percent": "40.6"
+      "percent": "40.5"
     },
     {
       "name": "ACH_007",
@@ -493,7 +493,7 @@
       "description": "いずれかのCo-Opクエストかボスレイドで覚醒レベル25以上でクリアする",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1858630/4facfd7942a0a01ca88b0b821a6c8db9cbe8b4aa.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1858630/6bdcb8b948d800cbeaa53bd7716ff3fe5dfff8e3.jpg",
-      "percent": "25.4"
+      "percent": "25.3"
     },
     {
       "name": "ACH_051",
@@ -517,7 +517,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:09:26.777335+00:00",
+    "checked_at": "2026-12-30T00:32:28.510996+00:00",
     "checked_urls": 104,
     "verified_urls": 104,
     "rewritten_fields": 0,

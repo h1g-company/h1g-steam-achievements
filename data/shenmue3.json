@@ -1,8 +1,8 @@
 {
   "appid": 878670,
   "wiki": "shenmue3",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "complete",
@@ -152,7 +152,7 @@
       "description": "店で10品買い物した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
-      "percent": "27.2"
+      "percent": "27.3"
     },
     {
       "name": "shopping2",
@@ -369,7 +369,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
-      "percent": "5.4"
+      "percent": "5.5"
     },
     {
       "name": "DLCSQ_disappear_zhang",
@@ -414,7 +414,7 @@
       "hidden": 1,
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/b00da42986cfffe320ed51bf55a372495cc7f9b5.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/878670/87cb858c92f2ba3844ebc4ff1acc84ec4d369be0.jpg",
-      "percent": "2.3"
+      "percent": "2.4"
     },
     {
       "name": "DLCSQ_snake_power",
@@ -607,7 +607,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:03:27.797005+00:00",
+    "checked_at": "2026-12-30T00:26:20.722826+00:00",
     "checked_urls": 9,
     "verified_urls": 9,
     "rewritten_fields": 0,

@@ -1,0 +1,461 @@
+{
+  "appid": 1490890,
+  "wiki": "kimetsu_ps4",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "achievements": [
+    {
+      "name": "Achievement_0_Id",
+      "defaultvalue": 0,
+      "displayName": "実績集成",
+      "hidden": 0,
+      "description": "「鬼滅の刃 ヒノカミ血風譚」の全ての実績を獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/2484114b4bc8f7d3f6d5693a79299ccbe0b61599.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/0ae0953136e1432e744becc60fbc319e31180fa8.jpg",
+      "percent": "3.7"
+    },
+    {
+      "name": "Achievement_1_Id",
+      "defaultvalue": 0,
+      "displayName": "序章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/71476e958fe237380325128f4e91fa4d4a60d3e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/d917e8a7cb475ce338e26951b5924d255bf538fc.jpg",
+      "percent": "90.6"
+    },
+    {
+      "name": "Achievement_2_Id",
+      "defaultvalue": 0,
+      "displayName": "第一章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/091a0213dd9ff4db11e8fae7e920d3b7b7bccc0f.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/62eb5ce427c35e9f2ec46de65f7d8d0c2d9da513.jpg",
+      "percent": "77.5"
+    },
+    {
+      "name": "Achievement_3_Id",
+      "defaultvalue": 0,
+      "displayName": "第二章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/ac7ff37057df5cfeab7df9b03091251bea5df787.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/add84af184e28ba80904db769f64fc07371077c2.jpg",
+      "percent": "67.6"
+    },
+    {
+      "name": "Achievement_4_Id",
+      "defaultvalue": 0,
+      "displayName": "第三章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/9ccd21201dd4af2a72942683024a148e7258b979.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/8cefe605e01dd146cf610d8e133ba080f595efb5.jpg",
+      "percent": "61.9"
+    },
+    {
+      "name": "Achievement_5_Id",
+      "defaultvalue": 0,
+      "displayName": "第四章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/0552b381b159db66aaf452fd76c77e49ab2a85c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/4d3ec97bd1f33450cb08185f4f848193620ad494.jpg",
+      "percent": "58.2"
+    },
+    {
+      "name": "Achievement_6_Id",
+      "defaultvalue": 0,
+      "displayName": "第五章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/068385edca3b9c73aab0456778113da5ad4859e9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/dccbb5a2ba6a2cf6f1bb53bf563f628767ba2999.jpg",
+      "percent": "54.0"
+    },
+    {
+      "name": "Achievement_7_Id",
+      "defaultvalue": 0,
+      "displayName": "第六章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/58ae50b0e921a0369bcdcf45807dbab8e4ab9f69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/4b7cc97dc01d9a5f2e87e6bb287568e806d97443.jpg",
+      "percent": "51.9"
+    },
+    {
+      "name": "Achievement_8_Id",
+      "defaultvalue": 0,
+      "displayName": "第七章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/b41eab123dfae6847937c1d06a671497584d7f34.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/6c25307d7861740b0a2952906ad4e10fa1a7ba26.jpg",
+      "percent": "50.2"
+    },
+    {
+      "name": "Achievement_9_Id",
+      "defaultvalue": 0,
+      "displayName": "第八章クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/af2498fea477e236b24a7757bc865ad25ba01bd6.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/bef8416134cb76649e90566ad5a29872fe0def25.jpg",
+      "percent": "48.2"
+    },
+    {
+      "name": "Achievement_10_Id",
+      "defaultvalue": 0,
+      "displayName": "物語クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/42677b9322e9c002f2db8bf9a899a33d676ebb57.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/8cefe605e01dd146cf610d8e133ba080f595efb5.jpg",
+      "percent": "47.3"
+    },
+    {
+      "name": "Achievement_11_Id",
+      "defaultvalue": 0,
+      "displayName": "序章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/71476e958fe237380325128f4e91fa4d4a60d3e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/d917e8a7cb475ce338e26951b5924d255bf538fc.jpg",
+      "percent": "55.0"
+    },
+    {
+      "name": "Achievement_12_Id",
+      "defaultvalue": 0,
+      "displayName": "第一章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/9c631abc24e3b1961a052f41944e4f920fa5e22b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/efe228f6f3731db033a86c41f5a81dd1a00402cd.jpg",
+      "percent": "18.1"
+    },
+    {
+      "name": "Achievement_13_Id",
+      "defaultvalue": 0,
+      "displayName": "第二章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/dadff9f8c2386bf4f85d8a3b9f4382cd2679142d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/82b00513557d230aea49d7adfbd33985e49884fb.jpg",
+      "percent": "16.3"
+    },
+    {
+      "name": "Achievement_14_Id",
+      "defaultvalue": 0,
+      "displayName": "第三章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/62dc0ab0ab2a0e70e01615dd477fd6471a9c96c8.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/7be08510882ab9e7dc8b53cc3bb1150927c70413.jpg",
+      "percent": "15.5"
+    },
+    {
+      "name": "Achievement_15_Id",
+      "defaultvalue": 0,
+      "displayName": "第四章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/c03868b5eea18fdb3d33af1e671bde2893c999a1.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/75cdead90e4b413725d488fc452283bd17e6b3f0.jpg",
+      "percent": "16.0"
+    },
+    {
+      "name": "Achievement_16_Id",
+      "defaultvalue": 0,
+      "displayName": "第五章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/e7e13cd8c28ac67171b06df69725c57a9165dd78.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/dd9f44218b98ca71c4f1fdba36341a1d19c1eee8.jpg",
+      "percent": "12.6"
+    },
+    {
+      "name": "Achievement_17_Id",
+      "defaultvalue": 0,
+      "displayName": "第六章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/eb1528010e99278cef778c88c02195cae844d96a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/209154d78e24ed9369282f028602933642e5b8d0.jpg",
+      "percent": "10.9"
+    },
+    {
+      "name": "Achievement_18_Id",
+      "defaultvalue": 0,
+      "displayName": "第七章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/65fdb9b2babfcc85c940ee358141907e1f971d54.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/7b5f19ddd50a724eda0ee2c66905e0c0d97ad1fc.jpg",
+      "percent": "8.3"
+    },
+    {
+      "name": "Achievement_19_Id",
+      "defaultvalue": 0,
+      "displayName": "第八章の章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/c53dc683dc10080c68a2de23b9b7ca26b4e7ca11.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/9b12768beddcaccd7607903e6913f7e8dc68d8ee.jpg",
+      "percent": "7.8"
+    },
+    {
+      "name": "Achievement_20_Id",
+      "defaultvalue": 0,
+      "displayName": "全ての章評価S",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/e6d995315e58c4114953cbc5c69d4009f35baca9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/08c5a1b2c70f689635c01b448bbe723d1ebdc268.jpg",
+      "percent": "7.1"
+    },
+    {
+      "name": "Achievement_21_Id",
+      "defaultvalue": 0,
+      "displayName": "特別任務初クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/8c0ddde2d9b1ba8c0c26d4f8ef52f98133d9568b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/b65ba8449a280711b77356ea16a70d7386c64b63.jpg",
+      "percent": "53.3"
+    },
+    {
+      "name": "Achievement_22_Id",
+      "defaultvalue": 0,
+      "displayName": "特別任務目録",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/4823285e2c9c9dddb38d1c3ce511dba86b6c73c9.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/754c11ba62cfe6a70c9947746caae76b8b7c6428.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "Achievement_23_Id",
+      "defaultvalue": 0,
+      "displayName": "想いの欠片開幕",
+      "hidden": 0,
+      "description": "想いの欠片を初めて確認した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/f92ba168cf58fc2972c6f860d671e2affc27bc6e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/bbc95144a419b6666db6ec16150f108bee7065eb.jpg",
+      "percent": "61.6"
+    },
+    {
+      "name": "Achievement_24_Id",
+      "defaultvalue": 0,
+      "displayName": "想いの欠片中位",
+      "hidden": 0,
+      "description": "想いの欠片を25個確認した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/f92ba168cf58fc2972c6f860d671e2affc27bc6e.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/bbc95144a419b6666db6ec16150f108bee7065eb.jpg",
+      "percent": "21.8"
+    },
+    {
+      "name": "Achievement_25_Id",
+      "defaultvalue": 0,
+      "displayName": "想いの欠片集成",
+      "hidden": 0,
+      "description": "想いの欠片を50個確認した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/beea68ece70e28e24dca5fc4f11d13998f7abcd2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/9b0457259c043ef96c33cffc033cdeb4b9392d49.jpg",
+      "percent": "14.4"
+    },
+    {
+      "name": "Achievement_26_Id",
+      "defaultvalue": 0,
+      "displayName": "深想の刻初発生",
+      "hidden": 0,
+      "description": "深想の刻を初めて発生させた。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/e22112a5437d2740853e6e6f84694426078ba67c.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/341c7ff506c6d6fcdf0cdb912a301e8ac938ddb2.jpg",
+      "percent": "87.9"
+    },
+    {
+      "name": "Achievement_27_Id",
+      "defaultvalue": 0,
+      "displayName": "瓢箪割り初クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/9647ef29f39fec14afc023d0302611842c49ed3b.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/da92c8aa31619ed9254d184cc0e0b712bd19b404.jpg",
+      "percent": "49.4"
+    },
+    {
+      "name": "Achievement_28_Id",
+      "defaultvalue": 0,
+      "displayName": "瓢箪割り免状",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/4ebbe6057e2f72c544b0edef6f262e53e1859421.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/ef8283809b8b7f38e5d4e3f75b6ac634edc26f7c.jpg",
+      "percent": "15.8"
+    },
+    {
+      "name": "Achievement_29_Id",
+      "defaultvalue": 0,
+      "displayName": "薬湯かけ初クリア",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/293c9c10fd91e2951800c36284476d0b63870d16.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/317a2bf376d0eb39c057f2eac475447a87b97ac6.jpg",
+      "percent": "49.3"
+    },
+    {
+      "name": "Achievement_30_Id",
+      "defaultvalue": 0,
+      "displayName": "薬湯かけ免状",
+      "hidden": 1,
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/65e94a01637205a73549b36a6747fb5e39a5bb3a.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/317a2bf376d0eb39c057f2eac475447a87b97ac6.jpg",
+      "percent": "23.7"
+    },
+    {
+      "name": "Achievement_31_Id",
+      "defaultvalue": 0,
+      "displayName": "初対戦",
+      "hidden": 0,
+      "description": "初めて対戦を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/6089269ada2d2844f228c6fda9e3d4a8a7f17849.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/2d8ce984bb3ea9289fee2c1c39938ab9bfb5f17c.jpg",
+      "percent": "66.2"
+    },
+    {
+      "name": "Achievement_32_Id",
+      "defaultvalue": 0,
+      "displayName": "初勝利",
+      "hidden": 0,
+      "description": "対戦で初めて勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/a22e31d336577eab72bab53f61279b51215da090.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/54e69effcb2e21eef5ecd259ad0c39a88d37566e.jpg",
+      "percent": "63.5"
+    },
+    {
+      "name": "Achievement_33_Id",
+      "defaultvalue": 0,
+      "displayName": "奥義フィニッシュでトドメ",
+      "hidden": 0,
+      "description": "対戦で奥義フィニッシュでトドメを刺した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/a22e31d336577eab72bab53f61279b51215da090.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/2d8ce984bb3ea9289fee2c1c39938ab9bfb5f17c.jpg",
+      "percent": "52.8"
+    },
+    {
+      "name": "Achievement_34_Id",
+      "defaultvalue": 0,
+      "displayName": "25コンボ達成",
+      "hidden": 0,
+      "description": "対戦で25コンボを達成した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/a22e31d336577eab72bab53f61279b51215da090.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/54e69effcb2e21eef5ecd259ad0c39a88d37566e.jpg",
+      "percent": "53.2"
+    },
+    {
+      "name": "Achievement_35_Id",
+      "defaultvalue": 0,
+      "displayName": "通常攻撃・五連でトドメ",
+      "hidden": 0,
+      "description": "対戦で通常攻撃・五連でトドメを刺した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/6089269ada2d2844f228c6fda9e3d4a8a7f17849.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/54e69effcb2e21eef5ecd259ad0c39a88d37566e.jpg",
+      "percent": "12.3"
+    },
+    {
+      "name": "Achievement_36_Id",
+      "defaultvalue": 0,
+      "displayName": "完全勝利",
+      "hidden": 0,
+      "description": "対戦で相手に1本も取られずに勝利した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/6089269ada2d2844f228c6fda9e3d4a8a7f17849.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/2d8ce984bb3ea9289fee2c1c39938ab9bfb5f17c.jpg",
+      "percent": "59.0"
+    },
+    {
+      "name": "Achievement_37_Id",
+      "defaultvalue": 0,
+      "displayName": "緊急離脱成功",
+      "hidden": 0,
+      "description": "対戦で緊急離脱を行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/6089269ada2d2844f228c6fda9e3d4a8a7f17849.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/54e69effcb2e21eef5ecd259ad0c39a88d37566e.jpg",
+      "percent": "62.7"
+    },
+    {
+      "name": "Achievement_38_Id",
+      "defaultvalue": 0,
+      "displayName": "プラクティス活用",
+      "hidden": 0,
+      "description": "プラクティスをプレイした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/a22e31d336577eab72bab53f61279b51215da090.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/54e69effcb2e21eef5ecd259ad0c39a88d37566e.jpg",
+      "percent": "51.3"
+    },
+    {
+      "name": "Achievement_39_Id",
+      "defaultvalue": 0,
+      "displayName": "戦術指南壱の段初クリア",
+      "hidden": 0,
+      "description": "戦術指南で初めて壱の段をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/58ae50b0e921a0369bcdcf45807dbab8e4ab9f69.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/0250b68ad15413ea94584d8de12d6ac60f38909e.jpg",
+      "percent": "39.1"
+    },
+    {
+      "name": "Achievement_40_Id",
+      "defaultvalue": 0,
+      "displayName": "戦術指南拾の段初クリア",
+      "hidden": 0,
+      "description": "戦術指南で初めて拾の段をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/53bf2b00ac7154ff9aa8b82ac06e65f92bf6893d.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/b64896e965be1163d714f398e4fc227ba485fa93.jpg",
+      "percent": "18.4"
+    },
+    {
+      "name": "Achievement_41_Id",
+      "defaultvalue": 0,
+      "displayName": "戦術指南目録",
+      "hidden": 0,
+      "description": "戦術指南で10人のキャラクターの拾の段をクリアした。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/78b8db2aa8eed3fc4f153ce1f7d5ab2d1fe57631.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/749c8e277c784038acaffa2fd10b6cc0b8ac9060.jpg",
+      "percent": "5.1"
+    },
+    {
+      "name": "Achievement_42_Id",
+      "defaultvalue": 0,
+      "displayName": "隊士票初設定",
+      "hidden": 0,
+      "description": "隊士票の設定を初めて行った。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/857099b102bfd0909203806d0b464704f0d5c0e3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/9f4459e0ec67e8134feb84699069c8621a5e7ad1.jpg",
+      "percent": "38.2"
+    },
+    {
+      "name": "Achievement_43_Id",
+      "defaultvalue": 0,
+      "displayName": "隊士票台紙集成",
+      "hidden": 0,
+      "description": "ダウンロード コンテンツ以外の隊士票台紙を200枚以上獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/d724e3ecc313204f2dfc044f7ec39fa7c374cae2.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/9f4459e0ec67e8134feb84699069c8621a5e7ad1.jpg",
+      "percent": "25.0"
+    },
+    {
+      "name": "Achievement_44_Id",
+      "defaultvalue": 0,
+      "displayName": "名言集成",
+      "hidden": 0,
+      "description": "ダウンロード コンテンツ以外の名言を200個以上獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/ff7628601101a518c3cbab67a47ee73a564fb3f7.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/1d4a8a917ec33752a57a87a756d9649ccf5326d4.jpg",
+      "percent": "22.3"
+    },
+    {
+      "name": "Achievement_45_Id",
+      "defaultvalue": 0,
+      "displayName": "BGM集成",
+      "hidden": 0,
+      "description": "BGMを50個以上獲得した。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/bef6eac2a895151de3c51568feedda32e8b42316.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/6796422d32ade903df1ba6b5411dd3cf3f74abe5.jpg",
+      "percent": "18.8"
+    },
+    {
+      "name": "Achievement_46_Id",
+      "defaultvalue": 0,
+      "displayName": "褒賞パネル集成",
+      "hidden": 0,
+      "description": "いずれかの褒賞盤で褒賞パネルを全て開放した（褒賞盤「鬼」を除く）。",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/83b7aae251077cb7474634b1722a903c1e0e96f3.jpg",
+      "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1490890/6ccc62ff2b702488844ddece64314fe7f2bc22d7.jpg",
+      "percent": "29.5"
+    }
+  ],
+  "icon_check": {
+    "checked_at": "2026-12-30T01:38:48.628098+00:00",
+    "checked_urls": 74,
+    "verified_urls": 74,
+    "rewritten_fields": 0,
+    "unresolved_fields": 0,
+    "missing_fields": 0,
+    "failures": []
+  }
+}

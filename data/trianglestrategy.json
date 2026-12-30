@@ -1,8 +1,8 @@
 {
   "appid": 1850510,
   "wiki": "trianglestrategy",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_001",
@@ -321,7 +321,7 @@
       "description": "味方を有利にするサポート行動を累計100回行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/9103f66752b506f1e2cec6bf05a821a84cf98028.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/f9785816f448c9addd96127efe23cb540e07a00e.jpg",
-      "percent": "42.2"
+      "percent": "42.1"
     },
     {
       "name": "ACHIEVEMENT_033",
@@ -351,7 +351,7 @@
       "description": "5体以上同時に倒した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/4eaa1ae3a7b73aae3fa690eca6e6eb8294241464.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/580ac8fadf09e54d2baeaf66b28f99e7c5b528bc.jpg",
-      "percent": "8.0"
+      "percent": "7.9"
     },
     {
       "name": "ACHIEVEMENT_036",
@@ -371,7 +371,7 @@
       "description": "トロッコでダメージを与えた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/35f463004be1239e0059f80c88ac33da2e575f43.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/2783eaee0f164efb8a0650915ae812a38e57d6b6.jpg",
-      "percent": "27.3"
+      "percent": "27.2"
     },
     {
       "name": "ACHIEVEMENT_038",
@@ -411,7 +411,7 @@
       "description": "所持金の累計獲得額が1000000になった",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/d128429116c86a27c3016ce80d60c9273de596a8.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/958a0735da1e60ba17d2dc3413ef198ed6dfaa3b.jpg",
-      "percent": "7.2"
+      "percent": "7.1"
     },
     {
       "name": "ACHIEVEMENT_042",
@@ -501,7 +501,7 @@
       "description": "セレノアを最強にした",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/f9c73651eb7fbf3daf585c6a59b88330272dc3b2.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1850510/9f617c6fde25d588d4ea534954f47ba6342cd7f4.jpg",
-      "percent": "11.1"
+      "percent": "11.0"
     },
     {
       "name": "ACHIEVEMENT_051",
@@ -1085,7 +1085,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T01:04:54.833279+00:00",
+    "checked_at": "2026-12-30T01:28:51.087075+00:00",
     "checked_urls": 216,
     "verified_urls": 216,
     "rewritten_fields": 0,

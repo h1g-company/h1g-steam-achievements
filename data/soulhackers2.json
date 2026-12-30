@@ -1,8 +1,8 @@
 {
   "appid": 1777620,
   "wiki": "soulhackers2",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "ACHIEVEMENT_0",
@@ -102,7 +102,7 @@
       "description": "仲間たち全員のビジョンクエストを1種類以上クリアした。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/aa9d8d173423d6b43a64fbe09d4fbd071485dbe0.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/3df092ff4aa6f32e4fc939720bedd2fd5d4dd456.jpg",
-      "percent": "47.1"
+      "percent": "47.2"
     },
     {
       "name": "ACHIEVEMENT_10",
@@ -172,7 +172,7 @@
       "description": "ダンジョンでポータルを4個以上開放した。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/cf012421f228ac53bb4b77b6db0cd963809c67b9.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1777620/7e399acc5eca322ff5d670db4c0c925208256e29.jpg",
-      "percent": "67.6"
+      "percent": "67.7"
     },
     {
       "name": "ACHIEVEMENT_17",
@@ -476,7 +476,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:09:36.389993+00:00",
+    "checked_at": "2026-12-30T00:32:38.785168+00:00",
     "checked_urls": 32,
     "verified_urls": 32,
     "rewritten_fields": 0,

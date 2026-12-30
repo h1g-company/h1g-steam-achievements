@@ -1,8 +1,8 @@
 {
   "appid": 525240,
   "wiki": "lostsphear",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "SKI_ACHIEVEMENT_01",
@@ -32,7 +32,7 @@
       "description": "機装を手に入れた",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
-      "percent": "40.6"
+      "percent": "40.5"
     },
     {
       "name": "SKI_ACHIEVEMENT_04",
@@ -52,7 +52,7 @@
       "description": "昼夜が復活した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
-      "percent": "35.0"
+      "percent": "34.9"
     },
     {
       "name": "SKI_ACHIEVEMENT_06",
@@ -62,7 +62,7 @@
       "description": "海が復活した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/ef70b9334624d1267bee9aaac84c2cd438390313.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
-      "percent": "32.0"
+      "percent": "31.9"
     },
     {
       "name": "SKI_ACHIEVEMENT_07",
@@ -292,7 +292,7 @@
       "description": "マシンキルで10回倒した",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/75aa1ff10bee07a68b836b92b8af58b79236e6d6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
-      "percent": "35.7"
+      "percent": "35.6"
     },
     {
       "name": "SKI_ACHIEVEMENT_30",
@@ -352,7 +352,7 @@
       "description": "弱点攻撃を15回行った",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/75aa1ff10bee07a68b836b92b8af58b79236e6d6.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/525240/e222eb40b89874f5f5a4f0ddad6552a917c47840.jpg",
-      "percent": "53.4"
+      "percent": "53.3"
     },
     {
       "name": "SKI_ACHIEVEMENT_36",
@@ -506,7 +506,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-23T00:50:58.846457+00:00",
+    "checked_at": "2026-12-30T01:14:42.315672+00:00",
     "checked_urls": 9,
     "verified_urls": 9,
     "rewritten_fields": 0,

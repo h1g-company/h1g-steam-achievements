@@ -1,8 +1,8 @@
 {
   "appid": 914710,
   "wiki": "catquest2",
-  "updated_at": "2026-12-29T02:04:54.730528+00:00",
-  "schema_updated_at": "2026-12-22T23:33:00.468060+00:00",
+  "updated_at": "2026-12-29T23:55:38.711773+00:00",
+  "schema_updated_at": "2026-12-29T23:55:38.711773+00:00",
   "achievements": [
     {
       "name": "com.thegentlebros.catquest2.level",
@@ -12,7 +12,7 @@
       "description": "レベル99に到達！",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/914710/190cac19bab975c5435154401a5cad456cf4829b.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/914710/e40bb4c81a29029c6d257c0defb2546cf710c64b.jpg",
-      "percent": "22.9"
+      "percent": "22.8"
     },
     {
       "name": "com.thegentlebros.catquest2.dungeons",
@@ -96,7 +96,7 @@
     }
   ],
   "icon_check": {
-    "checked_at": "2026-12-22T23:50:56.993669+00:00",
+    "checked_at": "2026-12-30T00:13:36.308069+00:00",
     "checked_urls": 18,
     "verified_urls": 18,
     "rewritten_fields": 0,
