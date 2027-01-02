@@ -1,7 +1,7 @@
 {
   "appid": 645730,
   "wiki": "endofeternity",
-  "updated_at": "2026-12-31T23:53:44.781494+00:00",
+  "updated_at": "2027-01-02T00:10:53.035114+00:00",
   "schema_updated_at": "2026-12-31T23:53:44.781494+00:00",
   "achievements": [
     {
@@ -12,7 +12,7 @@
       "description": "初めて敵を倒した時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/df7c2d50957c05410a17d7cf113fa59b134e2ef3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/5d242ac0c7c1fb473001983d7cad1424c4a241ef.jpg",
-      "percent": "76.1"
+      "percent": "76.0"
     },
     {
       "name": "ACHIEVE_FIRSTCLEARMISSION",
@@ -42,7 +42,7 @@
       "description": "初めてレゾナンス・アタックを成功させた時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/df7c2d50957c05410a17d7cf113fa59b134e2ef3.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/5d242ac0c7c1fb473001983d7cad1424c4a241ef.jpg",
-      "percent": "38.7"
+      "percent": "38.6"
     },
     {
       "name": "ACHIEVE_LV99",
@@ -152,7 +152,7 @@
       "description": "敵に与える一発のダメージが2000を超えた時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/adc7109d7abce5e6bc006fed96b02c0e93595796.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/5d242ac0c7c1fb473001983d7cad1424c4a241ef.jpg",
-      "percent": "19.7"
+      "percent": "19.6"
     },
     {
       "name": "ACHIEVE_COMPOSE",
@@ -162,7 +162,7 @@
       "description": "合成や分解を200回行った時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/adc7109d7abce5e6bc006fed96b02c0e93595796.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/5d242ac0c7c1fb473001983d7cad1424c4a241ef.jpg",
-      "percent": "5.1"
+      "percent": "5.0"
     },
     {
       "name": "ACHIEVE_COSTUMEGOLD",
@@ -182,7 +182,7 @@
       "description": "カスタムパーツの連結数が10になった時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/adc7109d7abce5e6bc006fed96b02c0e93595796.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/5d242ac0c7c1fb473001983d7cad1424c4a241ef.jpg",
-      "percent": "18.7"
+      "percent": "18.6"
     },
     {
       "name": "ACHIEVE_WORLDMAP_HALF",
@@ -212,7 +212,7 @@
       "description": "プロローグをクリアした時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/bb2999deab4713ea8e26c3deeb3698f20b72333e.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/6973503ca12378f48310367407c0a10dc83de339.jpg",
-      "percent": "55.6"
+      "percent": "55.5"
     },
     {
       "name": "ACHIEVE_CLEAR_CHAPTER1",
@@ -302,7 +302,7 @@
       "description": "CHAPTER 9をクリアした時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/2cd0da8519aab7b449b33e16f9ca5514547ffb08.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/af95aabb6b62372fa7eb5270ea6e01c7d607ac07.jpg",
-      "percent": "12.3"
+      "percent": "12.2"
     },
     {
       "name": "ACHIEVE_CLEAR_CHAPTER10",
@@ -392,7 +392,7 @@
       "description": "一度に敵を2体以上倒した時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/adc7109d7abce5e6bc006fed96b02c0e93595796.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/5d242ac0c7c1fb473001983d7cad1424c4a241ef.jpg",
-      "percent": "50.3"
+      "percent": "50.2"
     },
     {
       "name": "ACHIEVE_FRIENDLYFIRE",
@@ -402,7 +402,7 @@
       "description": "爆発に巻き込まれてキャラクターが死亡した時に獲得できます。",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/adc7109d7abce5e6bc006fed96b02c0e93595796.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/5d242ac0c7c1fb473001983d7cad1424c4a241ef.jpg",
-      "percent": "8.1"
+      "percent": "8.0"
     },
     {
       "name": "ACHIEVE_KILLED_RARE",
@@ -452,7 +452,7 @@
       "description": "すべてのミッションをクリアした時に獲得できます。 伝説は本当だったんだ！",
       "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/d4a63c2cf9f81a02bab296bec5d50330a43c2574.jpg",
       "icongray": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/645730/11d8b9e63059113093d90ab59ac49a5cbdb29698.jpg",
-      "percent": "5.2"
+      "percent": "5.1"
     },
     {
       "name": "ACHIEVE_CLEAR_CHAPTER16",
